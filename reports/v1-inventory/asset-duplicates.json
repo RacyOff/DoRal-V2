@@ -1,0 +1,1802 @@
+[
+  {
+    "sha256": "f9267ba39f9a966b976aebeacd27a64b4e5eb18b240a402c2bea28555d722c53",
+    "copies": 2,
+    "bytesEach": 10014890,
+    "redundantBytes": 10014890,
+    "paths": [
+      "wp-content/uploads/2023/04/Interchar-1260-letak-1.pdf",
+      "wp-content/uploads/2023/04/Interchar-1260-letak.pdf"
+    ]
+  },
+  {
+    "sha256": "bc71a530a1a80ae60638839d33e9fed7cd5a6797a8c17d196029871b6dd19258",
+    "copies": 3,
+    "bytesEach": 4845863,
+    "redundantBytes": 9691726,
+    "paths": [
+      "wp-content/uploads/2023/04/Lignatur-Protect-Hartol-NG-1-1.pdf",
+      "wp-content/uploads/2023/04/Lignatur-Protect-Hartol-NG-1.pdf",
+      "wp-content/uploads/2023/04/Lignatur-Protect-Hartol-NG.pdf"
+    ]
+  },
+  {
+    "sha256": "5527a5bde5adf9935b9cb69cc7d8c93efebe69f1ddd91318e2c2c3898513de4c",
+    "copies": 2,
+    "bytesEach": 8426841,
+    "redundantBytes": 8426841,
+    "paths": [
+      "wp-content/uploads/2023/04/Interchar-404-letak-1.pdf",
+      "wp-content/uploads/2023/04/Interchar-404-letak.pdf"
+    ]
+  },
+  {
+    "sha256": "59648edd336beee049bb48ba222829a0c17ae27e2705f0b590b5a4b5b79feb1e",
+    "copies": 2,
+    "bytesEach": 7215916,
+    "redundantBytes": 7215916,
+    "paths": [
+      "wp-content/uploads/2023/04/Letak-Sistem-Lignovit-Protect-NG-2.pdf",
+      "wp-content/uploads/2023/04/Letak-Sistem-Lignovit-Protect-NG-4.pdf"
+    ]
+  },
+  {
+    "sha256": "f23a1ff8138e0b42c3e0a3a1e78239d0d3c2c754a7d06a03bdcd2307b123224c",
+    "copies": 2,
+    "bytesEach": 6503071,
+    "redundantBytes": 6503071,
+    "paths": [
+      "wp-content/uploads/2023/04/Letak-Lignovit-Interior-UV-100-NG-2.pdf",
+      "wp-content/uploads/2023/04/Letak-Lignovit-Interior-UV-100-NG-4.pdf"
+    ]
+  },
+  {
+    "sha256": "a0d1e720dd2bc93e6596aa443af4d35e76aa7a206fdb718c90edc20997b565ba",
+    "copies": 2,
+    "bytesEach": 6309276,
+    "redundantBytes": 6309276,
+    "paths": [
+      "wp-content/uploads/2023/04/Interthane-990SG-letak-1.pdf",
+      "wp-content/uploads/2023/04/Interthane-990SG-letak.pdf"
+    ]
+  },
+  {
+    "sha256": "bdf81ca09561d33a84dc65b53e6f0d5cbd6befc0693b4a801c155a6f45eb2046",
+    "copies": 2,
+    "bytesEach": 5506881,
+    "redundantBytes": 5506881,
+    "paths": [
+      "wp-content/uploads/2023/04/Intergard-251HS-letak-1.pdf",
+      "wp-content/uploads/2023/04/Intergard-251HS-letak.pdf"
+    ]
+  },
+  {
+    "sha256": "4d65b504b89965903621a02f650634165e09ff6242237db16d1843b88bd2e4e2",
+    "copies": 2,
+    "bytesEach": 5470029,
+    "redundantBytes": 5470029,
+    "paths": [
+      "wp-content/uploads/2023/04/Interthane-1070-letak-1.pdf",
+      "wp-content/uploads/2023/04/Interthane-1070-letak.pdf"
+    ]
+  },
+  {
+    "sha256": "ab534d146c6fa3d87313f2d451ec15f17327893c077c78b26c1b216da15d7f7e",
+    "copies": 2,
+    "bytesEach": 4574840,
+    "redundantBytes": 4574840,
+    "paths": [
+      "wp-content/uploads/2023/04/Interthane-870-letak-1.pdf",
+      "wp-content/uploads/2023/04/Interthane-870-letak.pdf"
+    ]
+  },
+  {
+    "sha256": "8142e5e3b8ed0eaa480d97699ac4d0340aedf84236dbc328f8b6cb845b3fb6a5",
+    "copies": 2,
+    "bytesEach": 4208106,
+    "redundantBytes": 4208106,
+    "paths": [
+      "wp-content/uploads/2023/04/Intergard-345-letak-1.pdf",
+      "wp-content/uploads/2023/04/Intergard-345-letak.pdf"
+    ]
+  },
+  {
+    "sha256": "eebb7af7e6fa183516524985ba0b5e3b8b2a7efd18aa51e6854dcec41bb19e61",
+    "copies": 2,
+    "bytesEach": 3440015,
+    "redundantBytes": 3440015,
+    "paths": [
+      "wp-content/uploads/2023/04/Letak-Pullex-impragniergrund-1.pdf",
+      "wp-content/uploads/2023/04/Letak-Pullex-impragniergrund.pdf"
+    ]
+  },
+  {
+    "sha256": "cdf381ea9da47a6056fd2b2942ff7fa891f7fecff3c1dd3f25bff78d9471fb65",
+    "copies": 2,
+    "bytesEach": 2587552,
+    "redundantBytes": 2587552,
+    "paths": [
+      "wp-content/uploads/2023/04/Letak-Pullex-plus-lasure-1.pdf",
+      "wp-content/uploads/2023/04/Letak-Pullex-plus-lasure.pdf"
+    ]
+  },
+  {
+    "sha256": "31e8a2343a960ccbc541535246e2fe8bef56a409e62f5de34b2db2c087afe782",
+    "copies": 2,
+    "bytesEach": 2378341,
+    "redundantBytes": 2378341,
+    "paths": [
+      "wp-content/uploads/2023/04/Puridur-holzeffekt-mattlack-2.pdf",
+      "wp-content/uploads/2023/04/Puridur-holzeffekt-mattlack-4.pdf"
+    ]
+  },
+  {
+    "sha256": "55a582f96a567f766a9c11fbdc47acefeef4049800c605f0ac3cd50d3dd455a8",
+    "copies": 2,
+    "bytesEach": 2152940,
+    "redundantBytes": 2152940,
+    "paths": [
+      "wp-content/uploads/2023/04/Letak-Lignovit-Plus-2.pdf",
+      "wp-content/uploads/2023/04/Letak-Lignovit-Plus-4.pdf"
+    ]
+  },
+  {
+    "sha256": "583b679904e72583c248355c58d63a28b07f5011e8e916235b8ed2d590ff2267",
+    "copies": 3,
+    "bytesEach": 680341,
+    "redundantBytes": 1360682,
+    "paths": [
+      "assets/wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-2048x1365.jpg",
+      "wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-2048x1365.jpg",
+      "wp-content/uploads/2025/12/Stare-avgust-2023-Foto-Ziga-Intihar-173-2048x1365.jpg"
+    ]
+  },
+  {
+    "sha256": "c543429c7f2fd174fa545090b34bce0b7e27fe6eb2213c94b192d71b560d8596",
+    "copies": 2,
+    "bytesEach": 1325386,
+    "redundantBytes": 1325386,
+    "paths": [
+      "wp-content/uploads/2023/04/Letak-Lignovit-Color-2.pdf",
+      "wp-content/uploads/2023/04/Letak-Lignovit-Color-4.pdf"
+    ]
+  },
+  {
+    "sha256": "46d7b2244963fe8b38d5d28792c9084aedca85442881c33552cd31b023bbbbf0",
+    "copies": 2,
+    "bytesEach": 1152181,
+    "redundantBytes": 1152181,
+    "paths": [
+      "wp-content/uploads/2023/04/Letak-Lignovit-Lasur-2.pdf",
+      "wp-content/uploads/2023/04/Letak-Lignovit-Lasur-4.pdf"
+    ]
+  },
+  {
+    "sha256": "5cf4b42e547e4d489cb386059021c07b5aa49136183320ac55bd790e4276ef42",
+    "copies": 2,
+    "bytesEach": 1018729,
+    "redundantBytes": 1018729,
+    "paths": [
+      "wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-scaled.jpg",
+      "wp-content/uploads/2025/12/Stare-avgust-2023-Foto-Ziga-Intihar-173-scaled.jpg"
+    ]
+  },
+  {
+    "sha256": "a5af8e4c513523613c56333ad3508c56db6ddce2837288a6a2fa5b6c05798783",
+    "copies": 2,
+    "bytesEach": 826339,
+    "redundantBytes": 826339,
+    "paths": [
+      "wp-content/uploads/2023/04/Letak-Lignovit-Terra-2.pdf",
+      "wp-content/uploads/2023/04/Letak-Lignovit-Terra-4.pdf"
+    ]
+  },
+  {
+    "sha256": "7e7e4ef0255c7b5ab8f22ef22566e7632c5431f6e221b2db056ba8f4fc814d1a",
+    "copies": 2,
+    "bytesEach": 784864,
+    "redundantBytes": 784864,
+    "paths": [
+      "wp-content/uploads/2023/04/Letak-Pullex-teakol-1.pdf",
+      "wp-content/uploads/2023/04/Letak-Pullex-teakol.pdf"
+    ]
+  },
+  {
+    "sha256": "ffc24d5a1008afcd6b3629c68c68c6db893b47d948fe3933563105d759edac61",
+    "copies": 3,
+    "bytesEach": 392104,
+    "redundantBytes": 784208,
+    "paths": [
+      "assets/wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-1536x1024.jpg",
+      "wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-1536x1024.jpg",
+      "wp-content/uploads/2025/12/Stare-avgust-2023-Foto-Ziga-Intihar-173-1536x1024.jpg"
+    ]
+  },
+  {
+    "sha256": "61a8be4d0e0827577cb833b6ad95cd7f71614990ba2be61bd9d1c79c8721a81e",
+    "copies": 2,
+    "bytesEach": 649734,
+    "redundantBytes": 649734,
+    "paths": [
+      "wp-content/uploads/2023/04/Letak-PURIDUR-SAPHIR-1.pdf",
+      "wp-content/uploads/2023/04/Letak-PURIDUR-SAPHIR.pdf"
+    ]
+  },
+  {
+    "sha256": "53985e8a577ce559bc8af847470ee01ded35ed60941a5f5e215f9f1223fdcbe2",
+    "copies": 2,
+    "bytesEach": 556154,
+    "redundantBytes": 556154,
+    "paths": [
+      "wp-content/uploads/2023/04/Letak-Pullex-holzol-1.pdf",
+      "wp-content/uploads/2023/04/Letak-Pullex-holzol.pdf"
+    ]
+  },
+  {
+    "sha256": "d65be0829cff4a9b6520d34e2f58f989493ad742b9d60c4d987b88a4355eaead",
+    "copies": 3,
+    "bytesEach": 178341,
+    "redundantBytes": 356682,
+    "paths": [
+      "assets/wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-1024x683.jpg",
+      "wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-1024x683.jpg",
+      "wp-content/uploads/2025/12/Stare-avgust-2023-Foto-Ziga-Intihar-173-1024x683.jpg"
+    ]
+  },
+  {
+    "sha256": "d6d4208d88a6c15233098133cab3466a4315d9f20f4d7dcb8c5ecd73e2637f86",
+    "copies": 3,
+    "bytesEach": 158804,
+    "redundantBytes": 317608,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/naftna-industrija.jpg",
+      "media/naftna-industrija.jpg",
+      "wp-content/uploads/2023/04/naftna-industrija.jpg"
+    ]
+  },
+  {
+    "sha256": "113dd10372fc0de005d04faebfebc4d3e810f3a440c10fc1c52fab3b842c6daa",
+    "copies": 2,
+    "bytesEach": 312998,
+    "redundantBytes": 312998,
+    "paths": [
+      "wp-content/uploads/2023/04/Interseal-670HS-SLO-tehnicni-list-1.pdf",
+      "wp-content/uploads/2023/04/Interseal-670HS-SLO-tehnicni-list.pdf"
+    ]
+  },
+  {
+    "sha256": "f107c277d23b26aa306ae4a5785d090b8b0c3ac43bc7af4d74a0f4ca349c1742",
+    "copies": 3,
+    "bytesEach": 153734,
+    "redundantBytes": 307468,
+    "paths": [
+      "assets/wp-content/uploads/2023/03/zunanji-premazi.jpg",
+      "media/zunanji-premazi.jpg",
+      "wp-content/uploads/2023/03/zunanji-premazi.jpg"
+    ]
+  },
+  {
+    "sha256": "d4f0cd7fa751a008c1bd71723d8cad6e9d2320c23f3fddf4457bd734f89f4a6b",
+    "copies": 2,
+    "bytesEach": 288502,
+    "redundantBytes": 288502,
+    "paths": [
+      "assets/wp-content/uploads/2023/06/alder-logo_en.png",
+      "wp-content/uploads/2023/06/alder-logo_en.png"
+    ]
+  },
+  {
+    "sha256": "158531f878b708617e97e36ecba2eb8568e78c72f4bc2ac9b09d7fdf1b115071",
+    "copies": 2,
+    "bytesEach": 263500,
+    "redundantBytes": 263500,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/mahle.jpg",
+      "wp-content/uploads/2023/04/mahle.jpg"
+    ]
+  },
+  {
+    "sha256": "ee791488da4ebd00af355ed17d0b95a40b16676a0c0c594a77f03bc14a9396ab",
+    "copies": 2,
+    "bytesEach": 233194,
+    "redundantBytes": 233194,
+    "paths": [
+      "assets/wp-content/uploads/2021/04/hotel-bohinj.jpg",
+      "wp-content/uploads/2021/04/hotel-bohinj.jpg"
+    ]
+  },
+  {
+    "sha256": "2cd23f4c0cfff441b19231be6e1afe5d44a3791c842935a737cba310d0c383e4",
+    "copies": 2,
+    "bytesEach": 213712,
+    "redundantBytes": 213712,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/organs_katowice.jpg",
+      "wp-content/uploads/2023/05/organs_katowice.jpg"
+    ]
+  },
+  {
+    "sha256": "86780aa6972647fc725d1d1816523e5b7e455e3979ca845f6e9ed7dee67bff7a",
+    "copies": 2,
+    "bytesEach": 213430,
+    "redundantBytes": 213430,
+    "paths": [
+      "assets/wp-content/uploads/2020/01/terme_dobrna_prikazna.jpg",
+      "wp-content/uploads/2020/01/terme_dobrna_prikazna.jpg"
+    ]
+  },
+  {
+    "sha256": "23a9559b76231552200c005b7b9b498b09601321b3bc1841e3fd6898d258b47a",
+    "copies": 2,
+    "bytesEach": 208881,
+    "redundantBytes": 208881,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/innofreight.jpg",
+      "wp-content/uploads/2023/04/innofreight.jpg"
+    ]
+  },
+  {
+    "sha256": "3d06af1f31cd83ace7a265a014b8fb5dee15770ecac8f7a55555190e627e03c2",
+    "copies": 2,
+    "bytesEach": 202744,
+    "redundantBytes": 202744,
+    "paths": [
+      "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.ttf",
+      "wp-content/themes/industrium/fonts/fa-solid-900.ttf"
+    ]
+  },
+  {
+    "sha256": "70ce853355f715332bc014f3400f593a2430adda90e47a2dabd2f55aa8a93c85",
+    "copies": 2,
+    "bytesEach": 202284,
+    "redundantBytes": 202284,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/ljubljana-letalisce.jpg",
+      "wp-content/uploads/2023/04/ljubljana-letalisce.jpg"
+    ]
+  },
+  {
+    "sha256": "037a4d1e984a130b17dd73e2042d52c9205af5220cf04a7ef30659ab67d627b7",
+    "copies": 3,
+    "bytesEach": 100261,
+    "redundantBytes": 200522,
+    "paths": [
+      "assets/wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-768x512.jpg",
+      "wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-768x512.jpg",
+      "wp-content/uploads/2025/12/Stare-avgust-2023-Foto-Ziga-Intihar-173-768x512.jpg"
+    ]
+  },
+  {
+    "sha256": "b242c9455428908edf339bdd08a7ba609aa43f5b2c229ed748eba5c04f96db01",
+    "copies": 2,
+    "bytesEach": 200018,
+    "redundantBytes": 200018,
+    "paths": [
+      "wp-content/uploads/2023/04/Letak-VARIOPUR-BRILLIANT-1-1.pdf",
+      "wp-content/uploads/2023/04/Letak-VARIOPUR-BRILLIANT-1.pdf"
+    ]
+  },
+  {
+    "sha256": "79d11bbc2866ec33c14c2d26284a48572227cc6fa1c8c5c969b9911735d4fe26",
+    "copies": 2,
+    "bytesEach": 198976,
+    "redundantBytes": 198976,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/kmetijska-meh.jpg",
+      "wp-content/uploads/2023/04/kmetijska-meh.jpg"
+    ]
+  },
+  {
+    "sha256": "a9a1bc212098cac83b91cd85b44ae866c070c33e8c3decbf4e3aec2080d22fef",
+    "copies": 2,
+    "bytesEach": 198499,
+    "redundantBytes": 198499,
+    "paths": [
+      "assets/wp-content/uploads/2020/04/Aquawood-Primo-A1_5451_100492__R10-600x533.png",
+      "wp-content/uploads/2020/04/Aquawood-Primo-A1_5451_100492__R10-600x533.png"
+    ]
+  },
+  {
+    "sha256": "90acf3654f3ce625dd722629cfa2908dd3f9eaa8c23b7257bb9f17205067bf60",
+    "copies": 2,
+    "bytesEach": 187487,
+    "redundantBytes": 187487,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/hotel_soca.jpg",
+      "wp-content/uploads/2023/05/hotel_soca.jpg"
+    ]
+  },
+  {
+    "sha256": "1409eaa1beefbcb91593da6930c2399571aa411f990216b991d69e171acec839",
+    "copies": 2,
+    "bytesEach": 178386,
+    "redundantBytes": 178386,
+    "paths": [
+      "assets/wp-content/uploads/2022/09/sintal_referenca.jpg",
+      "wp-content/uploads/2022/09/sintal_referenca.jpg"
+    ]
+  },
+  {
+    "sha256": "bc8e8c232a13ed2c836c35d40c445358e2f0803b3aaa349a56de44499e3a843c",
+    "copies": 2,
+    "bytesEach": 167159,
+    "redundantBytes": 167159,
+    "paths": [
+      "wp-content/uploads/2023/04/IP0274-Intershield-300_UK_LR-1.pdf",
+      "wp-content/uploads/2023/04/IP0274-Intershield-300_UK_LR.pdf"
+    ]
+  },
+  {
+    "sha256": "b70cd0857d997ab19421c5ef2cc3a9fb4acdb275d583dfd7d79723fbc4ed8ee0",
+    "copies": 2,
+    "bytesEach": 166687,
+    "redundantBytes": 166687,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/ventilacijski.jpg",
+      "wp-content/uploads/2023/04/ventilacijski.jpg"
+    ]
+  },
+  {
+    "sha256": "bcb9031c175d711c81a9875c687b267e35259f0b5e3a93b87337477223107f15",
+    "copies": 2,
+    "bytesEach": 154138,
+    "redundantBytes": 154138,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/center_bled.jpg",
+      "wp-content/uploads/2023/05/center_bled.jpg"
+    ]
+  },
+  {
+    "sha256": "59330366ca8945a53163891b2a6718f4721e332b4a7bde9eab1e025b5cb61f15",
+    "copies": 2,
+    "bytesEach": 153565,
+    "redundantBytes": 153565,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/naftna-industrija-768x693.jpg",
+      "wp-content/uploads/2023/04/naftna-industrija-768x693.jpg"
+    ]
+  },
+  {
+    "sha256": "95e6e7ce1422193bc9d8201b614213a1eb050e3ffdc190ae973faa6231cca097",
+    "copies": 2,
+    "bytesEach": 149105,
+    "redundantBytes": 149105,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/bonboniera_kras.jpg",
+      "wp-content/uploads/2023/05/bonboniera_kras.jpg"
+    ]
+  },
+  {
+    "sha256": "ecb34b35853d1b5714be8ba2d28f02bf918c56d547294466b71629c51d630c0b",
+    "copies": 2,
+    "bytesEach": 148414,
+    "redundantBytes": 148414,
+    "paths": [
+      "wp-content/uploads/2023/04/VARIOPUR-PRIMO-33055-6-pigm-1.pdf",
+      "wp-content/uploads/2023/04/VARIOPUR-PRIMO-33055-6-pigm.pdf"
+    ]
+  },
+  {
+    "sha256": "a445608057074cb8b92f60f72d73b0b77a1b85d70dfe227e8365cec1940882b0",
+    "copies": 2,
+    "bytesEach": 139741,
+    "redundantBytes": 139741,
+    "paths": [
+      "assets/wp-content/uploads/2023/06/ladijski_program2.jpg",
+      "wp-content/uploads/2023/06/ladijski_program2.jpg"
+    ]
+  },
+  {
+    "sha256": "06f4d00923ea24697df5df0b92984175991d8bd25776a02d531bb401e393ec42",
+    "copies": 2,
+    "bytesEach": 134040,
+    "redundantBytes": 134040,
+    "paths": [
+      "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.ttf",
+      "wp-content/themes/industrium/fonts/fa-brands-400.ttf"
+    ]
+  },
+  {
+    "sha256": "137ef3aed2c4894df0bd3192fc4f5c722702de2205693a94e712b0d420c0c2eb",
+    "copies": 2,
+    "bytesEach": 130305,
+    "redundantBytes": 130305,
+    "paths": [
+      "assets/wp-content/uploads/2023/06/ladijski_program2-1024x924.jpg",
+      "wp-content/uploads/2023/06/ladijski_program2-1024x924.jpg"
+    ]
+  },
+  {
+    "sha256": "a78af5d1b793a47f3e59a62ba476b01611267467c1cf383477e4f1973b54b4e1",
+    "copies": 3,
+    "bytesEach": 61849,
+    "redundantBytes": 123698,
+    "paths": [
+      "assets/wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-600x400.jpg",
+      "wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-600x400.jpg",
+      "wp-content/uploads/2025/12/Stare-avgust-2023-Foto-Ziga-Intihar-173-600x400.jpg"
+    ]
+  },
+  {
+    "sha256": "a56866474a164eefde3cd836df126df8afeaeb2e349dbfdef412ce5c6f630edc",
+    "copies": 2,
+    "bytesEach": 121606,
+    "redundantBytes": 121606,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/transport-768x693.jpg",
+      "wp-content/uploads/2023/04/transport-768x693.jpg"
+    ]
+  },
+  {
+    "sha256": "38e626e738582a9daf8f1c77b7cd522c946fa89f1fa8f834e98f549efa42117c",
+    "copies": 2,
+    "bytesEach": 121404,
+    "redundantBytes": 121404,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/transport.jpg",
+      "wp-content/uploads/2023/04/transport.jpg"
+    ]
+  },
+  {
+    "sha256": "cfc44754107a37ada2b7337547858ee9487c756363daa58113581a64ef991dcf",
+    "copies": 2,
+    "bytesEach": 105001,
+    "redundantBytes": 105001,
+    "paths": [
+      "media/home-video-poster-zgradba.jpg",
+      "wp-content/uploads/2023/03/doral-zgradba.jpg"
+    ]
+  },
+  {
+    "sha256": "3f2815739dbbb75dee8aaa8d823153ab05606976b095fc58b00a1dd779c8f72c",
+    "copies": 2,
+    "bytesEach": 102050,
+    "redundantBytes": 102050,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/naftna-industrija-600x542.jpg",
+      "wp-content/uploads/2023/04/naftna-industrija-600x542.jpg"
+    ]
+  },
+  {
+    "sha256": "74edc18b67c487e32f181719fdb347e2e77020744651f446e9acd7bd6821e2e7",
+    "copies": 2,
+    "bytesEach": 101652,
+    "redundantBytes": 101652,
+    "paths": [
+      "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff",
+      "wp-content/themes/industrium/fonts/fa-solid-900.woff"
+    ]
+  },
+  {
+    "sha256": "a1ee2e74b514a3ffba3591489582f7eca8b8748f19c6ae1022ebae3292f27e00",
+    "copies": 3,
+    "bytesEach": 47825,
+    "redundantBytes": 95650,
+    "paths": [
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-1-1.jpg",
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-1.jpg",
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1.jpg"
+    ]
+  },
+  {
+    "sha256": "2d5db01dfec762b1b6fcd83ec90caecae00349dcfd6bca82c4aeffb890967cbf",
+    "copies": 2,
+    "bytesEach": 94532,
+    "redundantBytes": 94532,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/vila_pavlina.jpg",
+      "wp-content/uploads/2023/05/vila_pavlina.jpg"
+    ]
+  },
+  {
+    "sha256": "417c57a2845d24f0de1c42db0c5f91eafb0faa0bee9794213e4d8a136abfd749",
+    "copies": 3,
+    "bytesEach": 46769,
+    "redundantBytes": 93538,
+    "paths": [
+      "assets/wp-content/uploads/2023/03/notranji-premazi.jpg",
+      "wp-content/uploads/2023/03/notranji-premazi.jpg",
+      "wp-content/uploads/2023/04/Slika-notranji-premazi.jpg"
+    ]
+  },
+  {
+    "sha256": "aff76e5c986f295d4bc6f8142a78e2a31888b101c2d025db89f79c75f64fd90b",
+    "copies": 2,
+    "bytesEach": 90060,
+    "redundantBytes": 90060,
+    "paths": [
+      "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff",
+      "wp-content/themes/industrium/fonts/fa-brands-400.woff"
+    ]
+  },
+  {
+    "sha256": "1ad05a4817a783afe70af0d48e23c09afbd332ed84e24fd5364d904837d181ae",
+    "copies": 2,
+    "bytesEach": 85883,
+    "redundantBytes": 85883,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/naftna-industrija-542x489.jpg",
+      "wp-content/uploads/2023/04/naftna-industrija-542x489.jpg"
+    ]
+  },
+  {
+    "sha256": "3dd9298d500f83930d7040b35b836240a47117483daefb7d3302d853d62f48a3",
+    "copies": 2,
+    "bytesEach": 81173,
+    "redundantBytes": 81173,
+    "paths": [
+      "assets/wp-content/uploads/2023/06/ladijski_program2-768x693.jpg",
+      "wp-content/uploads/2023/06/ladijski_program2-768x693.jpg"
+    ]
+  },
+  {
+    "sha256": "45ee36e4f694f7de3e6e4c9ed3f85033855c2d783ae4d448209d7f05c92bdb5e",
+    "copies": 2,
+    "bytesEach": 79317,
+    "redundantBytes": 79317,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/transport-600x542.jpg",
+      "wp-content/uploads/2023/04/transport-600x542.jpg"
+    ]
+  },
+  {
+    "sha256": "d0b4256abed72481585662971262eabee345c19f837af00d7ce24239d3b40eef",
+    "copies": 2,
+    "bytesEach": 78196,
+    "redundantBytes": 78196,
+    "paths": [
+      "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2",
+      "wp-content/themes/industrium/fonts/fa-solid-900.woff2"
+    ]
+  },
+  {
+    "sha256": "43c072c16c9ee6d67acdfa6c6d6685ff1e74eb4237b7cc3c1348ab1c108b26af",
+    "copies": 2,
+    "bytesEach": 76764,
+    "redundantBytes": 76764,
+    "paths": [
+      "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2",
+      "wp-content/themes/industrium/fonts/fa-brands-400.woff2"
+    ]
+  },
+  {
+    "sha256": "ac581cb9df2c8e414dd2c454e9c51eeae19e76fa591395f3a8656465560bde63",
+    "copies": 2,
+    "bytesEach": 74785,
+    "redundantBytes": 74785,
+    "paths": [
+      "assets/wp-content/uploads/2020/01/terme_dobrna_prikazna-600x366.jpg",
+      "wp-content/uploads/2020/01/terme_dobrna_prikazna-600x366.jpg"
+    ]
+  },
+  {
+    "sha256": "5e729c967c3a841761014de43177f447f833e9f83a62b27770f2dab5c1bd15bf",
+    "copies": 2,
+    "bytesEach": 74388,
+    "redundantBytes": 74388,
+    "paths": [
+      "assets/wp-content/uploads/2023/06/pula.jpg",
+      "wp-content/uploads/2023/06/pula.jpg"
+    ]
+  },
+  {
+    "sha256": "205c83bf9c8104a47e435f6d79746a88d287edb70376032691e8026e406e742e",
+    "copies": 2,
+    "bytesEach": 73887,
+    "redundantBytes": 73887,
+    "paths": [
+      "wp-content/uploads/2020/04/2023-06-21-12_58_46-international-interchar-–-Iskanje-Google-–-Mozilla-Firefox-257x300.png",
+      "wp-content/uploads/2020/04/2023-06-21-12_58_46-international-interchar-–-Iskanje-Google-–-Mozilla-Firefox1-257x300.png"
+    ]
+  },
+  {
+    "sha256": "93c9d7416a2d67c446bcfa576a50a640d348b5793dbd32f626494ced3021c7b2",
+    "copies": 2,
+    "bytesEach": 70019,
+    "redundantBytes": 70019,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/vila_pavlina-600x366.jpg",
+      "wp-content/uploads/2023/05/vila_pavlina-600x366.jpg"
+    ]
+  },
+  {
+    "sha256": "97f28d67973c35d0feee1f3bbfcfcf673f496507ce61d29129b06cc60b85a296",
+    "copies": 2,
+    "bytesEach": 69012,
+    "redundantBytes": 69012,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/organs_katowice-600x366.jpg",
+      "wp-content/uploads/2023/05/organs_katowice-600x366.jpg"
+    ]
+  },
+  {
+    "sha256": "9079742157642a8b4a1ed3e1cf9240dd418d4e819bd59e0ce21f6806589b3e55",
+    "copies": 2,
+    "bytesEach": 66520,
+    "redundantBytes": 66520,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/transport-542x489.jpg",
+      "wp-content/uploads/2023/04/transport-542x489.jpg"
+    ]
+  },
+  {
+    "sha256": "160da390ff6bbcef996d2d92e37c5664cc38deab9ee8441684598d5f7a3bc917",
+    "copies": 2,
+    "bytesEach": 62882,
+    "redundantBytes": 62882,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/hotel_soca-600x366.jpg",
+      "wp-content/uploads/2023/05/hotel_soca-600x366.jpg"
+    ]
+  },
+  {
+    "sha256": "65126af4ff198d8bbff5f3abce632530bd8c28f148c2a94c4f9a5391d6a00bb7",
+    "copies": 2,
+    "bytesEach": 59443,
+    "redundantBytes": 59443,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/protipozarna_zascita.jpg",
+      "wp-content/uploads/2023/04/protipozarna_zascita.jpg"
+    ]
+  },
+  {
+    "sha256": "dd3e11aa3eb04b6d7514880ed4e8c9e91a498d6ae61fb002de79de3f224a3675",
+    "copies": 2,
+    "bytesEach": 57229,
+    "redundantBytes": 57229,
+    "paths": [
+      "assets/wp-content/uploads/2023/06/pula-600x366.jpg",
+      "wp-content/uploads/2023/06/pula-600x366.jpg"
+    ]
+  },
+  {
+    "sha256": "f04510c5264eb237e566f0783c830e917100df62b2b8fe58263e063cfec4b2f8",
+    "copies": 2,
+    "bytesEach": 56939,
+    "redundantBytes": 56939,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/protipozarna_zascita-542x489.jpg",
+      "wp-content/uploads/2023/04/protipozarna_zascita-542x489.jpg"
+    ]
+  },
+  {
+    "sha256": "f6897c93d72b0e151f1b48c892a0f3adc1a44e87e261847ff3ca0394a91403bc",
+    "copies": 2,
+    "bytesEach": 56358,
+    "redundantBytes": 56358,
+    "paths": [
+      "assets/wp-content/uploads/2021/04/hotel-bohinj-600x366.jpg",
+      "wp-content/uploads/2021/04/hotel-bohinj-600x366.jpg"
+    ]
+  },
+  {
+    "sha256": "f91fb27eb2564fc2be795d60a14814cee85a43eb636752f9c7226e4147d53706",
+    "copies": 2,
+    "bytesEach": 55889,
+    "redundantBytes": 55889,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/mahle-600x366.jpg",
+      "wp-content/uploads/2023/04/mahle-600x366.jpg"
+    ]
+  },
+  {
+    "sha256": "54679affa5a045e8612c31d4d303c46d7cc6057b520a2ea8a2851ad4aaa99beb",
+    "copies": 4,
+    "bytesEach": 18358,
+    "redundantBytes": 55074,
+    "paths": [
+      "assets/wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-1-1-600x533.jpg",
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-1-1-600x533.jpg",
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-1-600x533.jpg",
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-600x533.jpg"
+    ]
+  },
+  {
+    "sha256": "f33e2979a449231dd09c6814f66416ec90a824c6bd058659ce3dc8fda5ed1fab",
+    "copies": 2,
+    "bytesEach": 54283,
+    "redundantBytes": 54283,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/lesko_prikazna.jpg",
+      "wp-content/uploads/2023/05/lesko_prikazna.jpg"
+    ]
+  },
+  {
+    "sha256": "3981fff598290652352440d3644684d7fef49d30b1d992108e5fff491bc4ed04",
+    "copies": 2,
+    "bytesEach": 53152,
+    "redundantBytes": 53152,
+    "paths": [
+      "assets/wp-content/uploads/2023/06/ladijski_program2-600x542.jpg",
+      "wp-content/uploads/2023/06/ladijski_program2-600x542.jpg"
+    ]
+  },
+  {
+    "sha256": "0093bb6f8c80f1563b393b4bbb0510e4e4d80e392f45a786d4b6fc61d7289892",
+    "copies": 3,
+    "bytesEach": 26507,
+    "redundantBytes": 53014,
+    "paths": [
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-1-1-768x768.jpg",
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-1-768x768.jpg",
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-768x768.jpg"
+    ]
+  },
+  {
+    "sha256": "9dd9ecf219907e9453c4d5fa9187e7123507f9a618f9d9b7eecd3ebd23528d8c",
+    "copies": 2,
+    "bytesEach": 52640,
+    "redundantBytes": 52640,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/innofreight-600x366.jpg",
+      "wp-content/uploads/2023/04/innofreight-600x366.jpg"
+    ]
+  },
+  {
+    "sha256": "0d94e9ed343145ea1a8184a91a6f0b1f85f40a9afde5eca6bd48a1789db0701b",
+    "copies": 2,
+    "bytesEach": 51483,
+    "redundantBytes": 51483,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/bonboniera_kras-600x366.jpg",
+      "wp-content/uploads/2023/05/bonboniera_kras-600x366.jpg"
+    ]
+  },
+  {
+    "sha256": "0d3a497f3cca6e13f3cdb442443e93d5d14a7bd2bc3bef2731476caa7a227820",
+    "copies": 2,
+    "bytesEach": 49898,
+    "redundantBytes": 49898,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/doors_okna_vrata.jpg",
+      "wp-content/uploads/2023/05/doors_okna_vrata.jpg"
+    ]
+  },
+  {
+    "sha256": "6ed065395530f69fd886a6d18236368022c9a5211c3859aca1e361feb14cedee",
+    "copies": 2,
+    "bytesEach": 49859,
+    "redundantBytes": 49859,
+    "paths": [
+      "assets/wp-content/uploads/2020/04/intercare-600x533.jpg",
+      "wp-content/uploads/2020/04/intercare-600x533.jpg"
+    ]
+  },
+  {
+    "sha256": "5505f83ded15d44d934d2229a25f9fe8300e7aa02cec901cabdf6cab2c20bca1",
+    "copies": 2,
+    "bytesEach": 49808,
+    "redundantBytes": 49808,
+    "paths": [
+      "assets/wp-content/uploads/2020/04/highres-600x533.jpg",
+      "wp-content/uploads/2020/04/highres-600x533.jpg"
+    ]
+  },
+  {
+    "sha256": "6d6911c2b94b487e796d685b1ae21a431907498809f0729f9d63406e4d1cb5ac",
+    "copies": 2,
+    "bytesEach": 49781,
+    "redundantBytes": 49781,
+    "paths": [
+      "assets/wp-content/uploads/2020/04/sq-600x533.jpg",
+      "wp-content/uploads/2020/04/sq-600x533.jpg"
+    ]
+  },
+  {
+    "sha256": "15485a6c6f006a9fd21357b0ff82618ff30997851b423c58e7d0426f20061741",
+    "copies": 2,
+    "bytesEach": 47936,
+    "redundantBytes": 47936,
+    "paths": [
+      "assets/wp-content/uploads/2020/04/flow-600x533.jpg",
+      "wp-content/uploads/2020/04/flow-600x533.jpg"
+    ]
+  },
+  {
+    "sha256": "503f07f095dde92a7faa360b067bf1de27279aa368ac44c2a65ece8e587f93a4",
+    "copies": 2,
+    "bytesEach": 47793,
+    "redundantBytes": 47793,
+    "paths": [
+      "assets/wp-content/uploads/2020/04/finapro-600x533.jpg",
+      "wp-content/uploads/2020/04/finapro-600x533.jpg"
+    ]
+  },
+  {
+    "sha256": "6c918d652b0a45f6e5f80a8ed9ea3d6bdab1d3087a3d134aaea827252c0733de",
+    "copies": 2,
+    "bytesEach": 47092,
+    "redundantBytes": 47092,
+    "paths": [
+      "assets/wp-content/uploads/2020/04/fineline-600x533.jpg",
+      "wp-content/uploads/2020/04/fineline-600x533.jpg"
+    ]
+  },
+  {
+    "sha256": "508c8f131e2af66e7db4b944c24e465792e5a781b36b62b8c3612c0b6784c771",
+    "copies": 2,
+    "bytesEach": 46206,
+    "redundantBytes": 46206,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/center_bled-600x366.jpg",
+      "wp-content/uploads/2023/05/center_bled-600x366.jpg"
+    ]
+  },
+  {
+    "sha256": "d06eeddf78eedf6c4e5d29acafac352bf161e8954fd9897199f594e5e685625d",
+    "copies": 2,
+    "bytesEach": 45378,
+    "redundantBytes": 45378,
+    "paths": [
+      "assets/wp-content/uploads/2020/04/carat-600x533.jpg",
+      "wp-content/uploads/2020/04/carat-600x533.jpg"
+    ]
+  },
+  {
+    "sha256": "bd45250ce1d3fc9960fe30fc8075a644e4cd67eacfffb3f1b76def26ffa7a71b",
+    "copies": 2,
+    "bytesEach": 44859,
+    "redundantBytes": 44859,
+    "paths": [
+      "assets/wp-content/uploads/2020/04/covapro-600x533.jpg",
+      "wp-content/uploads/2020/04/covapro-600x533.jpg"
+    ]
+  },
+  {
+    "sha256": "50e9805f9ae33a763f668c695daf0ad7150e2c939fdfcdc3885dcaecd52448cb",
+    "copies": 2,
+    "bytesEach": 44496,
+    "redundantBytes": 44496,
+    "paths": [
+      "assets/wp-content/uploads/2023/06/ladijski_program2-542x489.jpg",
+      "wp-content/uploads/2023/06/ladijski_program2-542x489.jpg"
+    ]
+  },
+  {
+    "sha256": "1403ffb85efda7ed91c73cc01de28143a627e5b2bfde847bb852f76a8c6a93e8",
+    "copies": 2,
+    "bytesEach": 44368,
+    "redundantBytes": 44368,
+    "paths": [
+      "assets/wp-content/uploads/2020/04/nativa-600x533.jpg",
+      "wp-content/uploads/2020/04/nativa-600x533.jpg"
+    ]
+  },
+  {
+    "sha256": "5ef836faf2e4a74a514a4a969c1496e3f7b3217d2f3755ab5d02dfebbb113188",
+    "copies": 2,
+    "bytesEach": 44367,
+    "redundantBytes": 44367,
+    "paths": [
+      "assets/wp-content/uploads/2023/03/zunanji-premazi-300x202.jpg",
+      "wp-content/uploads/2023/03/zunanji-premazi-300x202.jpg"
+    ]
+  },
+  {
+    "sha256": "f6ea1848291dde6a75a1ed372be887e7f7dbacab9801edbcefb472a11f2df8ec",
+    "copies": 2,
+    "bytesEach": 43854,
+    "redundantBytes": 43854,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/kmetijska-meh-600x366.jpg",
+      "wp-content/uploads/2023/04/kmetijska-meh-600x366.jpg"
+    ]
+  },
+  {
+    "sha256": "7879e5ae198837fc4113036f87e91597b0a0686136ccbfa1486966fe6e08ea39",
+    "copies": 2,
+    "bytesEach": 43013,
+    "redundantBytes": 43013,
+    "paths": [
+      "assets/wp-content/uploads/2020/04/based-600x533.jpg",
+      "wp-content/uploads/2020/04/based-600x533.jpg"
+    ]
+  },
+  {
+    "sha256": "d4553f43710457d638cafc2dbbbbe91e7e3ca69d4d36fad37e8cb7edf2e777c6",
+    "copies": 2,
+    "bytesEach": 42663,
+    "redundantBytes": 42663,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/ljubljana-letalisce-600x366.jpg",
+      "wp-content/uploads/2023/04/ljubljana-letalisce-600x366.jpg"
+    ]
+  },
+  {
+    "sha256": "0dc2cb76a500a92ee5b95477668248f6cdf993e49cf3ca2b231e19b41f457b0b",
+    "copies": 2,
+    "bytesEach": 42341,
+    "redundantBytes": 42341,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/lesko_prikazna-600x366.jpg",
+      "wp-content/uploads/2023/05/lesko_prikazna-600x366.jpg"
+    ]
+  },
+  {
+    "sha256": "a716dab44d76bf28327a975b46d77fc2504bef96e878a91ceb911a7b1640e0f8",
+    "copies": 3,
+    "bytesEach": 20969,
+    "redundantBytes": 41938,
+    "paths": [
+      "assets/wp-content/uploads/2023/03/notranji-premazi-300x202.jpg",
+      "wp-content/uploads/2023/03/notranji-premazi-300x202.jpg",
+      "wp-content/uploads/2023/04/Slika-notranji-premazi-300x202.jpg"
+    ]
+  },
+  {
+    "sha256": "0298b382a7523b56e1d44dc7d931e4a1d6e579347af3365440cc40cd58bcb554",
+    "copies": 2,
+    "bytesEach": 41877,
+    "redundantBytes": 41877,
+    "paths": [
+      "assets/wp-content/uploads/2020/04/Intergard-Intertherm-1024x1024-1-600x533.jpg",
+      "wp-content/uploads/2020/04/Intergard-Intertherm-1024x1024-1-600x533.jpg"
+    ]
+  },
+  {
+    "sha256": "fa51e201463196da6873f1dc928e911349af8f606a817bf7c6db582e9255237d",
+    "copies": 2,
+    "bytesEach": 41036,
+    "redundantBytes": 41036,
+    "paths": [
+      "assets/wp-content/uploads/2023/03/electric-windmill-cropped-1024x924.jpg",
+      "wp-content/uploads/2023/03/electric-windmill-cropped-1024x924.jpg"
+    ]
+  },
+  {
+    "sha256": "8f6df1de4481b8f93575d2520f44adba51383bfedc8fd0476062bd4c2f557ad7",
+    "copies": 2,
+    "bytesEach": 40180,
+    "redundantBytes": 40180,
+    "paths": [
+      "assets/wp-content/uploads/2020/04/basel-600x533.jpg",
+      "wp-content/uploads/2020/04/basel-600x533.jpg"
+    ]
+  },
+  {
+    "sha256": "48119ce33adc291ce37e10fa2e270dd6f5b6ca6ed38a64027b54e3de2177d2d3",
+    "copies": 2,
+    "bytesEach": 37541,
+    "redundantBytes": 37541,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/konstruckije.jpg",
+      "wp-content/uploads/2023/04/konstruckije.jpg"
+    ]
+  },
+  {
+    "sha256": "83631d05bccb790259fa2ed7c3a010810232a5ee156cb3c4bce762a71cbf7f0e",
+    "copies": 3,
+    "bytesEach": 18718,
+    "redundantBytes": 37436,
+    "paths": [
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-1-1-600x600.jpg",
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-1-600x600.jpg",
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-600x600.jpg"
+    ]
+  },
+  {
+    "sha256": "81a28d79e725f0790480baffe4563c280b98e501c7d497bc9bea6fc195c85bf3",
+    "copies": 2,
+    "bytesEach": 36290,
+    "redundantBytes": 36290,
+    "paths": [
+      "assets/wp-content/uploads/2022/09/sintal_referenca-600x366.jpg",
+      "wp-content/uploads/2022/09/sintal_referenca-600x366.jpg"
+    ]
+  },
+  {
+    "sha256": "d5deccecefef31d1e5c0cf40b18249b8a0e2c6d5f37441cb933d6193b2dc2972",
+    "copies": 2,
+    "bytesEach": 35728,
+    "redundantBytes": 35728,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/konstruckije-542x489.jpg",
+      "wp-content/uploads/2023/04/konstruckije-542x489.jpg"
+    ]
+  },
+  {
+    "sha256": "653bcf1d82e0979e790ec3e713802d4d0ab84791a868ddd2038e8bebe70fe5bc",
+    "copies": 2,
+    "bytesEach": 35648,
+    "redundantBytes": 35648,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/doors_okna_vrata-600x366.jpg",
+      "wp-content/uploads/2023/05/doors_okna_vrata-600x366.jpg"
+    ]
+  },
+  {
+    "sha256": "4683b96c0d241837e3ac698822d9ffde2fd92f3df16f622c373bd36ec7786156",
+    "copies": 2,
+    "bytesEach": 35559,
+    "redundantBytes": 35559,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/primo1a-600x533.jpg",
+      "wp-content/uploads/2023/04/primo1a-600x533.jpg"
+    ]
+  },
+  {
+    "sha256": "dd1a0404a5d2d170ff855d5ac0797f611208aa674a0bc77d1c97b4adda4a5910",
+    "copies": 2,
+    "bytesEach": 35113,
+    "redundantBytes": 35113,
+    "paths": [
+      "assets/wp-content/uploads/2020/06/ena_kantica-600x533.jpg",
+      "wp-content/uploads/2020/06/ena_kantica-600x533.jpg"
+    ]
+  },
+  {
+    "sha256": "d10677288536b2d01f08592ff496e78e2c7f67a1549c47f640f1731a057e0e1d",
+    "copies": 2,
+    "bytesEach": 33884,
+    "redundantBytes": 33884,
+    "paths": [
+      "assets/wp-content/uploads/2023/06/votteler_logo.png",
+      "wp-content/uploads/2023/06/votteler_logo.png"
+    ]
+  },
+  {
+    "sha256": "45607eae34e3f954095091e49377968b08b957a7277ad48ea231578418920a66",
+    "copies": 3,
+    "bytesEach": 16902,
+    "redundantBytes": 33804,
+    "paths": [
+      "assets/wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-300x200.jpg",
+      "wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-300x200.jpg",
+      "wp-content/uploads/2025/12/Stare-avgust-2023-Foto-Ziga-Intihar-173-300x200.jpg"
+    ]
+  },
+  {
+    "sha256": "c05abeb74cf763d80a56dbb8816c9e95c7186208259d1ca35577aaa9095a0679",
+    "copies": 2,
+    "bytesEach": 33168,
+    "redundantBytes": 33168,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/ventilacijski-600x366.jpg",
+      "wp-content/uploads/2023/04/ventilacijski-600x366.jpg"
+    ]
+  },
+  {
+    "sha256": "50972713c51b574916c1bf8dbf273470b4ce54a4364a351d633970173af49748",
+    "copies": 2,
+    "bytesEach": 30749,
+    "redundantBytes": 30749,
+    "paths": [
+      "assets/wp-content/uploads/2020/04/protorprimo-600x533.jpg",
+      "wp-content/uploads/2020/04/protorprimo-600x533.jpg"
+    ]
+  },
+  {
+    "sha256": "50ad6d94e69acaf139ba5bfaf508ee51adb1e36c7c0325bb66bf23f2d9b8eac4",
+    "copies": 2,
+    "bytesEach": 29985,
+    "redundantBytes": 29985,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/naftna-industrija-300x271.jpg",
+      "wp-content/uploads/2023/04/naftna-industrija-300x271.jpg"
+    ]
+  },
+  {
+    "sha256": "d5d374e4abe6a66b9ca959a11db6bf2602b7014a5debdbd8924ff585a7ecc29f",
+    "copies": 2,
+    "bytesEach": 29912,
+    "redundantBytes": 29912,
+    "paths": [
+      "assets/wp-content/uploads/2020/06/33320-1-0000-puridur-hochglanzlack-600x533.jpg",
+      "wp-content/uploads/2020/06/33320-1-0000-puridur-hochglanzlack-600x533.jpg"
+    ]
+  },
+  {
+    "sha256": "54a772a92ed14cd1b7105ce1e063d611e863c44c7d3dded8bb9c992ebbefcd45",
+    "copies": 2,
+    "bytesEach": 27913,
+    "redundantBytes": 27913,
+    "paths": [
+      "assets/wp-content/uploads/2023/03/electric-windmill-cropped-768x693.jpg",
+      "wp-content/uploads/2023/03/electric-windmill-cropped-768x693.jpg"
+    ]
+  },
+  {
+    "sha256": "6a74186a7a5553452d34b891db5087ae0bbe31741daa8ee6e08ae90a64882a74",
+    "copies": 2,
+    "bytesEach": 27433,
+    "redundantBytes": 27433,
+    "paths": [
+      "assets/wp-content/uploads/2023/06/international-logo.png",
+      "wp-content/uploads/2023/06/international-logo.png"
+    ]
+  },
+  {
+    "sha256": "260b5b4da80b07e0678e4a3475592e5debc0e87d35efcef4153619c73a602159",
+    "copies": 2,
+    "bytesEach": 23453,
+    "redundantBytes": 23453,
+    "paths": [
+      "assets/wp-content/uploads/2023/03/aaa_2122.png",
+      "wp-content/uploads/2023/03/aaa_2122.png"
+    ]
+  },
+  {
+    "sha256": "f2bb31090f43a41e47a9b1a4ffe035aef5cfb9c7afae16eee2c07f91de767935",
+    "copies": 2,
+    "bytesEach": 23089,
+    "redundantBytes": 23089,
+    "paths": [
+      "assets/wp-content/uploads/2020/01/terme_dobrna_prikazna-300x183.jpg",
+      "wp-content/uploads/2020/01/terme_dobrna_prikazna-300x183.jpg"
+    ]
+  },
+  {
+    "sha256": "8005050f44f70a7c1b335b52481646a4a640abe5e48d1420df83110dac165dd8",
+    "copies": 2,
+    "bytesEach": 23024,
+    "redundantBytes": 23024,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/transport-300x271.jpg",
+      "wp-content/uploads/2023/04/transport-300x271.jpg"
+    ]
+  },
+  {
+    "sha256": "b3eb2c981b02d23b834fac81fb2e45dbc9686cd58c80d0c117658cb696f024bc",
+    "copies": 2,
+    "bytesEach": 22256,
+    "redundantBytes": 22256,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/vila_pavlina-300x183.jpg",
+      "wp-content/uploads/2023/05/vila_pavlina-300x183.jpg"
+    ]
+  },
+  {
+    "sha256": "1f53b0f2708789bfd8a55f35cafb852ca5d94ab9d2d945bbd27397e1af72b46b",
+    "copies": 2,
+    "bytesEach": 21563,
+    "redundantBytes": 21563,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/protipozarna_zascita-300x271.jpg",
+      "wp-content/uploads/2023/04/protipozarna_zascita-300x271.jpg"
+    ]
+  },
+  {
+    "sha256": "845275bd9ad57c2707119e4c49e3a58d627798cede35d35d1998362ec5d0e443",
+    "copies": 2,
+    "bytesEach": 21066,
+    "redundantBytes": 21066,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/organs_katowice-300x183.jpg",
+      "wp-content/uploads/2023/05/organs_katowice-300x183.jpg"
+    ]
+  },
+  {
+    "sha256": "ba8ba5e7911df5f81de83229eaddd472c281dffa45a32eb7c1e1512efb7ae55f",
+    "copies": 2,
+    "bytesEach": 21038,
+    "redundantBytes": 21038,
+    "paths": [
+      "assets/wp-content/uploads/2023/06/solvepi-logo-no-bg.png",
+      "wp-content/uploads/2023/06/solvepi-logo-no-bg.png"
+    ]
+  },
+  {
+    "sha256": "49d5474e104138477215b142fe505e15bac19c0a89de66f896dd55a2d8288e3c",
+    "copies": 2,
+    "bytesEach": 20930,
+    "redundantBytes": 20930,
+    "paths": [
+      "assets/wp-content/uploads/2023/03/electric-windmill-cropped.jpg",
+      "wp-content/uploads/2023/03/electric-windmill-cropped.jpg"
+    ]
+  },
+  {
+    "sha256": "9e34a239a802811efdd692072cdc0b9dd773a162398eb9314ff4485271ed228c",
+    "copies": 2,
+    "bytesEach": 20537,
+    "redundantBytes": 20537,
+    "paths": [
+      "assets/wp-content/uploads/2023/03/aaa_2122-300x92.png",
+      "wp-content/uploads/2023/03/aaa_2122-300x92.png"
+    ]
+  },
+  {
+    "sha256": "1453524ffb908a45e2110ece01eb08c09a132af78fd3848881e9653ec841ea13",
+    "copies": 2,
+    "bytesEach": 20205,
+    "redundantBytes": 20205,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/hotel_soca-300x183.jpg",
+      "wp-content/uploads/2023/05/hotel_soca-300x183.jpg"
+    ]
+  },
+  {
+    "sha256": "3d0e14c9760d61bf1f0d65fd169bcde7f66c6e02cb4e0ce7cc3e5c59561ff86f",
+    "copies": 2,
+    "bytesEach": 19766,
+    "redundantBytes": 19766,
+    "paths": [
+      "assets/wp-content/uploads/2023/03/electric-windmill-cropped-600x542.jpg",
+      "wp-content/uploads/2023/03/electric-windmill-cropped-600x542.jpg"
+    ]
+  },
+  {
+    "sha256": "e83d674f03be70b959e688563e73599b57f2f9c0f0a349b59cd07b11b19ef15f",
+    "copies": 2,
+    "bytesEach": 18853,
+    "redundantBytes": 18853,
+    "paths": [
+      "assets/wp-content/uploads/2023/06/pula-300x183.jpg",
+      "wp-content/uploads/2023/06/pula-300x183.jpg"
+    ]
+  },
+  {
+    "sha256": "e27da440eb90857a04a942192dfd276955c773d8e1ed92e71806b07f86b47d64",
+    "copies": 2,
+    "bytesEach": 18840,
+    "redundantBytes": 18840,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/innofreight-300x183.jpg",
+      "wp-content/uploads/2023/04/innofreight-300x183.jpg"
+    ]
+  },
+  {
+    "sha256": "8ce614f1d6380ba7cbdd004529d4ebe87b769ac61ae1044eee82bf7cb110afb3",
+    "copies": 2,
+    "bytesEach": 17720,
+    "redundantBytes": 17720,
+    "paths": [
+      "assets/wp-content/uploads/2021/04/hotel-bohinj-300x183.jpg",
+      "wp-content/uploads/2021/04/hotel-bohinj-300x183.jpg"
+    ]
+  },
+  {
+    "sha256": "97caaed83883767c12d4d52c5cb79304513fbe2c3d780bb3002cfd1e52693caa",
+    "copies": 2,
+    "bytesEach": 17495,
+    "redundantBytes": 17495,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/bonboniera_kras-300x183.jpg",
+      "wp-content/uploads/2023/05/bonboniera_kras-300x183.jpg"
+    ]
+  },
+  {
+    "sha256": "f318900619d65ce8a68a3e357c9ed29b1514e235e15a762238782dc4ca3f2c8d",
+    "copies": 2,
+    "bytesEach": 17165,
+    "redundantBytes": 17165,
+    "paths": [
+      "assets/wp-content/uploads/2023/03/electric-windmill-cropped-542x489.jpg",
+      "wp-content/uploads/2023/03/electric-windmill-cropped-542x489.jpg"
+    ]
+  },
+  {
+    "sha256": "64c279ed9b74adc6b958792c7c7650734c5348806bbe8f9d3ca5d6f181793fcf",
+    "copies": 2,
+    "bytesEach": 16659,
+    "redundantBytes": 16659,
+    "paths": [
+      "assets/wp-content/uploads/2023/06/ladijski_program2-300x271.jpg",
+      "wp-content/uploads/2023/06/ladijski_program2-300x271.jpg"
+    ]
+  },
+  {
+    "sha256": "6c8892a80893edd0101891eedb53610988e9668ee00d9e03c784a4f4cf49b729",
+    "copies": 2,
+    "bytesEach": 16651,
+    "redundantBytes": 16651,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/kmetijska-meh-300x183.jpg",
+      "wp-content/uploads/2023/04/kmetijska-meh-300x183.jpg"
+    ]
+  },
+  {
+    "sha256": "2e1855167548c836302e25e7488ccd5140fe11c39fa4bc7dbcb70d3008ee372e",
+    "copies": 2,
+    "bytesEach": 16259,
+    "redundantBytes": 16259,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/mahle-300x183.jpg",
+      "wp-content/uploads/2023/04/mahle-300x183.jpg"
+    ]
+  },
+  {
+    "sha256": "1f8a8c3a6bbaf9d4c76c722d351227d91b18036a06f51de9152d56d65b7762c0",
+    "copies": 2,
+    "bytesEach": 14772,
+    "redundantBytes": 14772,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/lesko_prikazna-300x183.jpg",
+      "wp-content/uploads/2023/05/lesko_prikazna-300x183.jpg"
+    ]
+  },
+  {
+    "sha256": "39035c88d6c2e590e1ade77fd7bd35d5f2c47efd0ffa02eced7592ac1fb13e40",
+    "copies": 2,
+    "bytesEach": 14246,
+    "redundantBytes": 14246,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/center_bled-300x183.jpg",
+      "wp-content/uploads/2023/05/center_bled-300x183.jpg"
+    ]
+  },
+  {
+    "sha256": "5dd243547de2de43bf0729350511ce4bd8d106fafb7377821ceb9cbd6ebfa4a3",
+    "copies": 2,
+    "bytesEach": 13807,
+    "redundantBytes": 13807,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/ljubljana-letalisce-300x183.jpg",
+      "wp-content/uploads/2023/04/ljubljana-letalisce-300x183.jpg"
+    ]
+  },
+  {
+    "sha256": "a7ffbbafc80a0f2945bed7db1901f27132b7123ba4e8842353378447f0575e6f",
+    "copies": 3,
+    "bytesEach": 6803,
+    "redundantBytes": 13606,
+    "paths": [
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-1-1-300x300.jpg",
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-1-300x300.jpg",
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-300x300.jpg"
+    ]
+  },
+  {
+    "sha256": "8afc6e5e842baab16010c2ce6fcf48ec4ded8e1579a37c1f1bc027e120d04951",
+    "copies": 2,
+    "bytesEach": 13276,
+    "redundantBytes": 13276,
+    "paths": [
+      "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff2",
+      "wp-content/themes/industrium/fonts/fa-regular-400.woff2"
+    ]
+  },
+  {
+    "sha256": "c59064410e37d29ec8f3d40779938ff765c75f5b76147799771675eee75ed088",
+    "copies": 2,
+    "bytesEach": 13249,
+    "redundantBytes": 13249,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/konstruckije-300x271.jpg",
+      "wp-content/uploads/2023/04/konstruckije-300x271.jpg"
+    ]
+  },
+  {
+    "sha256": "8f226b58f00790e091cb54b2cadf9ea09fc7bbabd8f16c5342e184e91141caa3",
+    "copies": 2,
+    "bytesEach": 12847,
+    "redundantBytes": 12847,
+    "paths": [
+      "assets/wp-content/uploads/2022/09/sintal_referenca-300x183.jpg",
+      "wp-content/uploads/2022/09/sintal_referenca-300x183.jpg"
+    ]
+  },
+  {
+    "sha256": "fb4099df8db229a8eb1a5d514b4ee19f065c9ad81d95cdb0aeb76f18c5b137b1",
+    "copies": 2,
+    "bytesEach": 12551,
+    "redundantBytes": 12551,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/ventilacijski-300x183.jpg",
+      "wp-content/uploads/2023/04/ventilacijski-300x183.jpg"
+    ]
+  },
+  {
+    "sha256": "7e0a28d082551d7f0facc1188b96abe28901036ec4cf3a7662bdaba2308759cc",
+    "copies": 2,
+    "bytesEach": 11023,
+    "redundantBytes": 11023,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/doors_okna_vrata-300x183.jpg",
+      "wp-content/uploads/2023/05/doors_okna_vrata-300x183.jpg"
+    ]
+  },
+  {
+    "sha256": "24878694f069d490445430de8867ecd31ffca92167db4d720e4e7aacd1e4a7ac",
+    "copies": 2,
+    "bytesEach": 9578,
+    "redundantBytes": 9578,
+    "paths": [
+      "assets/wp-content/uploads/2020/05/slika_izdelka_logo-600x533.png",
+      "wp-content/uploads/2020/05/slika_izdelka_logo-600x533.png"
+    ]
+  },
+  {
+    "sha256": "f26bd74f7dfab5ab114a7227a397e33040f82fb79e87597df0349f3699d83c63",
+    "copies": 2,
+    "bytesEach": 9092,
+    "redundantBytes": 9092,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/naftna-industrija-150x135.jpg",
+      "wp-content/uploads/2023/04/naftna-industrija-150x135.jpg"
+    ]
+  },
+  {
+    "sha256": "7549f88688030d281991f326b149c09af81d943c95ec70a02b07a83c1a68d1b4",
+    "copies": 2,
+    "bytesEach": 7642,
+    "redundantBytes": 7642,
+    "paths": [
+      "assets/wp-content/uploads/2023/03/electric-windmill-cropped-300x271.jpg",
+      "wp-content/uploads/2023/03/electric-windmill-cropped-300x271.jpg"
+    ]
+  },
+  {
+    "sha256": "4a440c24e6b278f90f80c641dbc6b97bb5dcce4efc5c3689953a228fb7ace8f7",
+    "copies": 2,
+    "bytesEach": 7368,
+    "redundantBytes": 7368,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/protipozarna_zascita-150x135.jpg",
+      "wp-content/uploads/2023/04/protipozarna_zascita-150x135.jpg"
+    ]
+  },
+  {
+    "sha256": "4b53fcd54eca0f77f8ec12006b8fcfccd0f9baf9eaa9a98b54becf2dc8696096",
+    "copies": 2,
+    "bytesEach": 7196,
+    "redundantBytes": 7196,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/transport-150x135.jpg",
+      "wp-content/uploads/2023/04/transport-150x135.jpg"
+    ]
+  },
+  {
+    "sha256": "bc00dd2273e2da6e64111554e1533b4bd9e91151314a623131fb6d9053d5253d",
+    "copies": 2,
+    "bytesEach": 6786,
+    "redundantBytes": 6786,
+    "paths": [
+      "wp-content/uploads/2020/04/2023-06-21-12_58_46-international-interchar-–-Iskanje-Google-–-Mozilla-Firefox-64x75.png",
+      "wp-content/uploads/2020/04/2023-06-21-12_58_46-international-interchar-–-Iskanje-Google-–-Mozilla-Firefox1-64x75.png"
+    ]
+  },
+  {
+    "sha256": "a1fad07584ef205054ee30a078573b9fa81ccc37b637dd2c72aafa2fd6b063df",
+    "copies": 2,
+    "bytesEach": 5993,
+    "redundantBytes": 5993,
+    "paths": [
+      "assets/wp-content/uploads/2023/06/ladijski_program2-150x135.jpg",
+      "wp-content/uploads/2023/06/ladijski_program2-150x135.jpg"
+    ]
+  },
+  {
+    "sha256": "9403706e0f25f591f88146ff9da35b4fe106694cd819d67d9edbd14b6c0e8abb",
+    "copies": 3,
+    "bytesEach": 2758,
+    "redundantBytes": 5516,
+    "paths": [
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-1-1-150x150.jpg",
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-1-150x150.jpg",
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-150x150.jpg"
+    ]
+  },
+  {
+    "sha256": "ff444c8bf85bf721e258ddc660c937b72faae83b56dbf57d563014fa362afeb7",
+    "copies": 2,
+    "bytesEach": 5067,
+    "redundantBytes": 5067,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/konstruckije-150x135.jpg",
+      "wp-content/uploads/2023/04/konstruckije-150x135.jpg"
+    ]
+  },
+  {
+    "sha256": "a1e8c61ccc1b754c0db0eba7524541c1a0a6101a86e930d132405889047f1034",
+    "copies": 2,
+    "bytesEach": 5005,
+    "redundantBytes": 5005,
+    "paths": [
+      "assets/wp-content/uploads/2023/04/doral_logo.svg",
+      "wp-content/uploads/2023/04/doral_logo.svg"
+    ]
+  },
+  {
+    "sha256": "082076282e19589d2de2bbd6d899250f7ca382d754cb86fbf8dce627f6e1d0ac",
+    "copies": 2,
+    "bytesEach": 4813,
+    "redundantBytes": 4813,
+    "paths": [
+      "assets/wp-content/uploads/2021/06/doral_logo.svg",
+      "wp-content/uploads/2021/06/doral_logo.svg"
+    ]
+  },
+  {
+    "sha256": "4ad07b4336a9a19c2d01db7175b286cd0104257624846fdf0a187e733b0abdef",
+    "copies": 2,
+    "bytesEach": 4629,
+    "redundantBytes": 4629,
+    "paths": [
+      "assets/wp-content/uploads/2025/12/nordtreat-brez-ozadja-srednji-e1765199095864.png",
+      "wp-content/uploads/2025/12/nordtreat-brez-ozadja-srednji-e1765199095864.png"
+    ]
+  },
+  {
+    "sha256": "053e9fba2fd57843998a8aab55fafe68cddef1f7d1a6d11827e9c210b333fa96",
+    "copies": 2,
+    "bytesEach": 4141,
+    "redundantBytes": 4141,
+    "paths": [
+      "assets/wp-content/uploads/2023/06/icro_logo-no-bg.png",
+      "wp-content/uploads/2023/06/icro_logo-no-bg.png"
+    ]
+  },
+  {
+    "sha256": "64099f2689b61a200cb3655862f80e5cb70376cc0e363e8b19e1f49f699cae7d",
+    "copies": 2,
+    "bytesEach": 3417,
+    "redundantBytes": 3417,
+    "paths": [
+      "assets/wp-content/uploads/2023/03/electric-windmill-cropped-150x135.jpg",
+      "wp-content/uploads/2023/03/electric-windmill-cropped-150x135.jpg"
+    ]
+  },
+  {
+    "sha256": "e86614618815215669f729fc42fc8931caaf26fc7f9e8f3f4631f69426583d4e",
+    "copies": 3,
+    "bytesEach": 1686,
+    "redundantBytes": 3372,
+    "paths": [
+      "assets/wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-64x43.jpg",
+      "wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-64x43.jpg",
+      "wp-content/uploads/2025/12/Stare-avgust-2023-Foto-Ziga-Intihar-173-64x43.jpg"
+    ]
+  },
+  {
+    "sha256": "14e76b8c07de944c3a6820737e1be3ea6c5dcc52fb5e2626183e01f753be15b5",
+    "copies": 2,
+    "bytesEach": 2672,
+    "redundantBytes": 2672,
+    "paths": [
+      "assets/wp-content/uploads/2023/03/aaa_2122-64x20.png",
+      "wp-content/uploads/2023/03/aaa_2122-64x20.png"
+    ]
+  },
+  {
+    "sha256": "462a1af727de1df7c1e9bfbd34326fd0e97870c483e74011546d31a4f489ca06",
+    "copies": 2,
+    "bytesEach": 2645,
+    "redundantBytes": 2645,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/vila_pavlina-64x39.jpg",
+      "wp-content/uploads/2023/05/vila_pavlina-64x39.jpg"
+    ]
+  },
+  {
+    "sha256": "7e2438dfcd6c6ca796a45308d78415ec1efe0c18ffa76ae5f188d8b925a5c1e7",
+    "copies": 2,
+    "bytesEach": 2434,
+    "redundantBytes": 2434,
+    "paths": [
+      "assets/wp-content/uploads/2020/01/terme_dobrna_prikazna-64x39.jpg",
+      "wp-content/uploads/2020/01/terme_dobrna_prikazna-64x39.jpg"
+    ]
+  },
+  {
+    "sha256": "6819797ca3a19ed0241f69ddd2526a2aff9367a13f95aa7530bc2fb32f2986bb",
+    "copies": 2,
+    "bytesEach": 2413,
+    "redundantBytes": 2413,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/hotel_soca-64x39.jpg",
+      "wp-content/uploads/2023/05/hotel_soca-64x39.jpg"
+    ]
+  },
+  {
+    "sha256": "a08dae0bd58b3dab384a87cc7c4e3b2c32b98adf102daf4ce11550b47b5e12e9",
+    "copies": 2,
+    "bytesEach": 2369,
+    "redundantBytes": 2369,
+    "paths": [
+      "assets/wp-content/uploads/2023/06/ladijski_program2-64x58.jpg",
+      "wp-content/uploads/2023/06/ladijski_program2-64x58.jpg"
+    ]
+  },
+  {
+    "sha256": "21f5fdff9876b0e703dfe9844e75f907bcee539e925db61d27b33014f9a16ce9",
+    "copies": 2,
+    "bytesEach": 2334,
+    "redundantBytes": 2334,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/organs_katowice-64x39.jpg",
+      "wp-content/uploads/2023/05/organs_katowice-64x39.jpg"
+    ]
+  },
+  {
+    "sha256": "ef8cb236f719a56e0698866c46c851b1ef3bcb40d9f03c54953993f835061042",
+    "copies": 2,
+    "bytesEach": 2322,
+    "redundantBytes": 2322,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/bonboniera_kras-64x39.jpg",
+      "wp-content/uploads/2023/05/bonboniera_kras-64x39.jpg"
+    ]
+  },
+  {
+    "sha256": "331c864942650893f60af41d7a6d2db779df15e62170d8e290fa433c20a6f80d",
+    "copies": 2,
+    "bytesEach": 2223,
+    "redundantBytes": 2223,
+    "paths": [
+      "assets/wp-content/uploads/2023/06/pula-64x39.jpg",
+      "wp-content/uploads/2023/06/pula-64x39.jpg"
+    ]
+  },
+  {
+    "sha256": "6a770505dba70d79c664020eaca3812e39873751cef43293308f94a42d340bda",
+    "copies": 2,
+    "bytesEach": 2220,
+    "redundantBytes": 2220,
+    "paths": [
+      "assets/wp-content/plugins/sitepress-multilingual-cms/res/flags/sl.svg",
+      "wp-content/plugins/sitepress-multilingual-cms/res/flags/sl.svg"
+    ]
+  },
+  {
+    "sha256": "15988536380897717a0c39a1a3c21534ddcfcef64533235254ff1649fdbf4b8c",
+    "copies": 3,
+    "bytesEach": 1092,
+    "redundantBytes": 2184,
+    "paths": [
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-1-1-64x64.jpg",
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-1-64x64.jpg",
+      "wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-64x64.jpg"
+    ]
+  },
+  {
+    "sha256": "dc040eeffe285d80ca8804174c648a8abf323e30ba6f7879cb395268a83f36e4",
+    "copies": 2,
+    "bytesEach": 2145,
+    "redundantBytes": 2145,
+    "paths": [
+      "assets/wp-content/uploads/2021/04/hotel-bohinj-64x39.jpg",
+      "wp-content/uploads/2021/04/hotel-bohinj-64x39.jpg"
+    ]
+  },
+  {
+    "sha256": "854c93429b148950729c23e6ca6f9403c7d8715225a0500047cefbebec3fa13e",
+    "copies": 2,
+    "bytesEach": 2112,
+    "redundantBytes": 2112,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/lesko_prikazna-64x39.jpg",
+      "wp-content/uploads/2023/05/lesko_prikazna-64x39.jpg"
+    ]
+  },
+  {
+    "sha256": "2aea8c3cdbbfdc54518baf8b3237df942f46e9e0270ae999bbd32cea43e30132",
+    "copies": 2,
+    "bytesEach": 2086,
+    "redundantBytes": 2086,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/center_bled-64x39.jpg",
+      "wp-content/uploads/2023/05/center_bled-64x39.jpg"
+    ]
+  },
+  {
+    "sha256": "8d3f731c23bfe14b1a5a7e8f189f157cc2ce36c505f301136de93e3bbab3ea48",
+    "copies": 2,
+    "bytesEach": 2039,
+    "redundantBytes": 2039,
+    "paths": [
+      "assets/wp-content/uploads/2023/05/doors_okna_vrata-64x39.jpg",
+      "wp-content/uploads/2023/05/doors_okna_vrata-64x39.jpg"
+    ]
+  },
+  {
+    "sha256": "4c5edc0c143fffe3bfed4126d2b3527e6e21c57499af43f9577b45c6eb93e598",
+    "copies": 2,
+    "bytesEach": 1290,
+    "redundantBytes": 1290,
+    "paths": [
+      "assets/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.svg",
+      "wp-content/plugins/sitepress-multilingual-cms/res/flags/en.svg"
+    ]
+  },
+  {
+    "sha256": "69539b5b3777cffda28a66d7f2aa9b17c91ee1ec8fd50c00c442af91753a60f7",
+    "copies": 2,
+    "bytesEach": 68,
+    "redundantBytes": 68,
+    "paths": [
+      "assets/wp-content/plugins/revslider/public/assets/assets/dummy.png",
+      "wp-content/plugins/revslider/public/assets/assets/dummy.png"
+    ]
+  }
+]

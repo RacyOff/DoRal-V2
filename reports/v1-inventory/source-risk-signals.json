@@ -1,0 +1,194 @@
+[
+  {
+    "path": "src/data/mirror-manifest.json",
+    "bytes": 107010,
+    "lines": 2512,
+    "sha256": "6d211e3113c408036d5bf5f0c9af287ca4fa9d93047306658a6a6b8a37d26dc5",
+    "signals": {
+      "replaceAllCalls": 0,
+      "replaceCalls": 0,
+      "elementRangeMentions": 0,
+      "adminAjaxMentions": 0,
+      "wpJsonMentions": 0,
+      "customProductsMentions": 0,
+      "customPairsMentions": 0,
+      "translationMentions": 0
+    }
+  },
+  {
+    "path": "src/lib/customize-page.mjs",
+    "bytes": 122501,
+    "lines": 1384,
+    "sha256": "ec777e6a9ab61188620ca08b227c428a49d273f6cda1577b7d9531fed007d170",
+    "signals": {
+      "replaceAllCalls": 48,
+      "replaceCalls": 139,
+      "elementRangeMentions": 30,
+      "adminAjaxMentions": 0,
+      "wpJsonMentions": 0,
+      "customProductsMentions": 0,
+      "customPairsMentions": 0,
+      "translationMentions": 0
+    }
+  },
+  {
+    "path": "src/lib/internationalization.mjs",
+    "bytes": 43628,
+    "lines": 642,
+    "sha256": "d75f49694aa9a8f1c6c669db140e7b33c959467d34f208e7729a48d65a7b96cf",
+    "signals": {
+      "replaceAllCalls": 19,
+      "replaceCalls": 16,
+      "elementRangeMentions": 0,
+      "adminAjaxMentions": 0,
+      "wpJsonMentions": 0,
+      "customProductsMentions": 0,
+      "customPairsMentions": 0,
+      "translationMentions": 10
+    }
+  },
+  {
+    "path": "src/lib/hr-generated-translations.mjs",
+    "bytes": 181599,
+    "lines": 867,
+    "sha256": "1aa86d9866a50432a562d07172d5391273314f14220adacc500433c47365c4bc",
+    "signals": {
+      "replaceAllCalls": 0,
+      "replaceCalls": 0,
+      "elementRangeMentions": 0,
+      "adminAjaxMentions": 0,
+      "wpJsonMentions": 0,
+      "customProductsMentions": 0,
+      "customPairsMentions": 0,
+      "translationMentions": 0
+    }
+  },
+  {
+    "path": "src/lib/team-cards.mjs",
+    "bytes": 2786,
+    "lines": 27,
+    "sha256": "bcfad07913cd540736ddc7fcd179f053c344e0d1ef853ffa083189c5366683bc",
+    "signals": {
+      "replaceAllCalls": 1,
+      "replaceCalls": 0,
+      "elementRangeMentions": 0,
+      "adminAjaxMentions": 0,
+      "wpJsonMentions": 0,
+      "customProductsMentions": 0,
+      "customPairsMentions": 0,
+      "translationMentions": 0
+    }
+  },
+  {
+    "path": "src/fragments/contact-cards.html",
+    "bytes": 5835,
+    "lines": 205,
+    "sha256": "64c393d593ae36ff7db4416b4352b3650e4abb1d1da29711d2dcde50c407e12b",
+    "signals": {
+      "replaceAllCalls": 0,
+      "replaceCalls": 0,
+      "elementRangeMentions": 0,
+      "adminAjaxMentions": 0,
+      "wpJsonMentions": 0,
+      "customProductsMentions": 0,
+      "customPairsMentions": 0,
+      "translationMentions": 0
+    }
+  },
+  {
+    "path": "scripts/build-search-index.mjs",
+    "bytes": 2194,
+    "lines": 26,
+    "sha256": "e84ebf634ca1f9622ac510858bd5622b6d54677587efd65bb588e115acd8c626",
+    "signals": {
+      "replaceAllCalls": 3,
+      "replaceCalls": 3,
+      "elementRangeMentions": 0,
+      "adminAjaxMentions": 0,
+      "wpJsonMentions": 0,
+      "customProductsMentions": 2,
+      "customPairsMentions": 0,
+      "translationMentions": 0
+    }
+  },
+  {
+    "path": "src/pages/sitemap.xml.js",
+    "bytes": 2103,
+    "lines": 28,
+    "sha256": "169b773d3c46bd438777776aa80500fef460b6dbbf2cc8a88261cd5a1b352410",
+    "signals": {
+      "replaceAllCalls": 0,
+      "replaceCalls": 2,
+      "elementRangeMentions": 0,
+      "adminAjaxMentions": 0,
+      "wpJsonMentions": 0,
+      "customProductsMentions": 0,
+      "customPairsMentions": 2,
+      "translationMentions": 0
+    }
+  },
+  {
+    "path": "public/language-routing.js",
+    "bytes": 766,
+    "lines": 14,
+    "sha256": "3d8edae57cb368f3d82e0578b74973dbb46913b300bc8815fc712c45627da8e6",
+    "signals": {
+      "replaceAllCalls": 0,
+      "replaceCalls": 1,
+      "elementRangeMentions": 0,
+      "adminAjaxMentions": 0,
+      "wpJsonMentions": 0,
+      "customProductsMentions": 0,
+      "customPairsMentions": 0,
+      "translationMentions": 0
+    }
+  },
+  {
+    "path": "public/local-search.js",
+    "bytes": 1750,
+    "lines": 28,
+    "sha256": "bd2755916613269b11410410d8d48a68b224da0ed18777fefd58264a7156f2b8",
+    "signals": {
+      "replaceAllCalls": 0,
+      "replaceCalls": 1,
+      "elementRangeMentions": 0,
+      "adminAjaxMentions": 0,
+      "wpJsonMentions": 0,
+      "customProductsMentions": 0,
+      "customPairsMentions": 0,
+      "translationMentions": 0
+    }
+  },
+  {
+    "path": "public/site-additions.css",
+    "bytes": 71079,
+    "lines": 1167,
+    "sha256": "9afa4624dbd033c7c9206cbf6b57567cad99c7d8758542227e81d19ca441d994",
+    "signals": {
+      "replaceAllCalls": 0,
+      "replaceCalls": 0,
+      "elementRangeMentions": 0,
+      "adminAjaxMentions": 0,
+      "wpJsonMentions": 0,
+      "customProductsMentions": 0,
+      "customPairsMentions": 0,
+      "translationMentions": 0
+    }
+  },
+  {
+    "path": "public/responsive.css",
+    "bytes": 4821,
+    "lines": 143,
+    "sha256": "c590b47ee8c477494027ba555839067b51d5456329236c4fb7187b3401953e02",
+    "signals": {
+      "replaceAllCalls": 0,
+      "replaceCalls": 0,
+      "elementRangeMentions": 0,
+      "adminAjaxMentions": 0,
+      "wpJsonMentions": 0,
+      "customProductsMentions": 0,
+      "customPairsMentions": 0,
+      "translationMentions": 0
+    }
+  }
+]

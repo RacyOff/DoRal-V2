@@ -1,0 +1,64 @@
+---
+import Footer from "@/components/Footer.astro";
+import Header from "@/components/Header.astro";
+import { site } from "@/config/site";
+import { ui } from "@/i18n/translations";
+import { htmlLanguage } from "@/i18n/utils";
+import type { AlternateLink, Locale } from "@/types/site";
+import "@/styles/global.css";
+
+interface Props {
+  locale: Locale;
+  title: string;
+  description: string;
+  canonicalPath: string;
+  alternates?: AlternateLink[];
+  noindex?: boolean;
+}
+
+const {
+  locale,
+  title,
+  description,
+  canonicalPath,
+  alternates = [],
+  noindex = false,
+} = Astro.props;
+const canonical = new URL(canonicalPath, Astro.site ?? Astro.url.origin);
+const fullTitle = title === site.name ? title : `${title} | ${site.name}`;
+---
+
+<!doctype html>
+<html lang={htmlLanguage(locale)}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    {alternates.map((item) => (
+      <link
+        rel="alternate"
+        hreflang={item.locale}
+        href={new URL(item.href, Astro.site ?? Astro.url.origin)}
+      />
+    ))}
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href={new URL("/", Astro.site ?? Astro.url.origin)}
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">
+      {ui[locale].skipToContent}
+    </a>
+    <Header locale={locale} />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer locale={locale} />
+  </body>
+</html>

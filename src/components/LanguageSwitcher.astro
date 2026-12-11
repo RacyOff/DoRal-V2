@@ -1,0 +1,46 @@
+---
+import { homePath } from "@/i18n/utils";
+import type { Locale } from "@/types/site";
+
+interface Props {
+  locale: Locale;
+  label: string;
+}
+
+const { locale, label } = Astro.props;
+const languageNames: Record<Locale, string> = { sl: "SL", en: "EN", hr: "HR" };
+---
+
+<nav class="language-switcher" aria-label={label}>
+  {(Object.keys(languageNames) as Locale[]).map((item) => (
+    <a
+      href={homePath(item)}
+      lang={item}
+      aria-current={item === locale ? "page" : undefined}
+    >
+      {languageNames[item]}
+    </a>
+  ))}
+</nav>
+
+<style>
+  .language-switcher {
+    display: flex;
+    gap: 0.25rem;
+  }
+
+  a {
+    border-radius: 999px;
+    color: var(--color-text-muted);
+    font-size: 0.875rem;
+    font-weight: 700;
+    padding: 0.45rem 0.6rem;
+    text-decoration: none;
+  }
+
+  a:hover,
+  a[aria-current="page"] {
+    background: var(--color-surface-strong);
+    color: var(--color-text);
+  }
+</style>

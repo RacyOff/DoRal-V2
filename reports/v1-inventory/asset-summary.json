@@ -1,0 +1,1122 @@
+{
+  "publicFiles": 2032,
+  "publicBytes": 528802039,
+  "byTopLevelGroup": [
+    {
+      "group": "wp-content",
+      "files": 1818,
+      "bytes": 440968383
+    },
+    {
+      "group": "documents",
+      "files": 20,
+      "bytes": 43122429
+    },
+    {
+      "group": "media",
+      "files": 35,
+      "bytes": 35696900
+    },
+    {
+      "group": "assets",
+      "files": 137,
+      "bytes": 8621602
+    },
+    {
+      "group": "wp-includes",
+      "files": 11,
+      "bytes": 275855
+    },
+    {
+      "group": "site-additions.css",
+      "files": 1,
+      "bytes": 71079
+    },
+    {
+      "group": "search-index.json",
+      "files": 1,
+      "bytes": 25384
+    },
+    {
+      "group": "home-metal-carousel.js",
+      "files": 1,
+      "bytes": 5011
+    },
+    {
+      "group": "responsive.css",
+      "files": 1,
+      "bytes": 4821
+    },
+    {
+      "group": "reference-gallery.js",
+      "files": 1,
+      "bytes": 2467
+    },
+    {
+      "group": "category-navigation.js",
+      "files": 1,
+      "bytes": 2272
+    },
+    {
+      "group": "responsive.js",
+      "files": 1,
+      "bytes": 2069
+    },
+    {
+      "group": "local-search.js",
+      "files": 1,
+      "bytes": 1750
+    },
+    {
+      "group": "home-partners-carousel.js",
+      "files": 1,
+      "bytes": 1189
+    },
+    {
+      "group": "language-routing.js",
+      "files": 1,
+      "bytes": 766
+    },
+    {
+      "group": "robots.txt",
+      "files": 1,
+      "bytes": 62
+    }
+  ],
+  "byExtension": [
+    {
+      "extension": ".pdf",
+      "files": 207,
+      "bytes": 322344421
+    },
+    {
+      "extension": ".jpg",
+      "files": 1400,
+      "bytes": 95479190
+    },
+    {
+      "extension": ".png",
+      "files": 164,
+      "bytes": 85114563
+    },
+    {
+      "extension": ".mp4",
+      "files": 1,
+      "bytes": 16946031
+    },
+    {
+      "extension": ".css",
+      "files": 150,
+      "bytes": 4114494
+    },
+    {
+      "extension": ".ttf",
+      "files": 14,
+      "bytes": 1914440
+    },
+    {
+      "extension": ".js",
+      "files": 51,
+      "bytes": 1393263
+    },
+    {
+      "extension": ".woff",
+      "files": 7,
+      "bytes": 527408
+    },
+    {
+      "extension": ".woff2",
+      "files": 8,
+      "bytes": 448772
+    },
+    {
+      "extension": ".webp",
+      "files": 8,
+      "bytes": 370218
+    },
+    {
+      "extension": ".jpeg",
+      "files": 1,
+      "bytes": 66592
+    },
+    {
+      "extension": ".svg",
+      "files": 19,
+      "bytes": 57201
+    },
+    {
+      "extension": ".json",
+      "files": 1,
+      "bytes": 25384
+    },
+    {
+      "extension": ".txt",
+      "files": 1,
+      "bytes": 62
+    }
+  ],
+  "directlyReferencedPaths": 1788,
+  "directlyReferencedExistingPaths": 1779,
+  "directlyReferencedMissingPaths": [
+    {
+      "path": "wp-includes/wlwmanifest.xml",
+      "references": 410,
+      "existsInPublic": false
+    },
+    {
+      "path": "xmlrpc.php",
+      "references": 410,
+      "existsInPublic": false
+    },
+    {
+      "path": "wp-content/plugins/woocommerce/packages/woocommerce-blocks/build/price-filter-frontend.js",
+      "references": 13,
+      "existsInPublic": false
+    },
+    {
+      "path": "wp-content/uploads/2022/07/cover-bg-247x300.jpg",
+      "references": 13,
+      "existsInPublic": false
+    },
+    {
+      "path": "wp-content/uploads/2022/07/cover-bg-64x78.jpg",
+      "references": 13,
+      "existsInPublic": false
+    },
+    {
+      "path": "wp-content/uploads/2022/07/cover-bg.jpg",
+      "references": 13,
+      "existsInPublic": false
+    },
+    {
+      "path": "wp-content/uploads/woocommerce-placeholder-600x533.png",
+      "references": 6,
+      "existsInPublic": false
+    },
+    {
+      "path": "wp-content/uploads/2020/05/BROŠURA-ICRO-katalog-produktov.pdf",
+      "references": 2,
+      "existsInPublic": false
+    },
+    {
+      "path": "wp-content/uploads/2023/04/pdf.png",
+      "references": 2,
+      "existsInPublic": false
+    }
+  ],
+  "filesWithoutDirectHtmlReference": 253,
+  "duplicateContentGroups": 178,
+  "duplicateContentRedundantBytes": 97182290,
+  "largestDuplicateGroups": [
+    {
+      "sha256": "f9267ba39f9a966b976aebeacd27a64b4e5eb18b240a402c2bea28555d722c53",
+      "copies": 2,
+      "bytesEach": 10014890,
+      "redundantBytes": 10014890,
+      "paths": [
+        "wp-content/uploads/2023/04/Interchar-1260-letak-1.pdf",
+        "wp-content/uploads/2023/04/Interchar-1260-letak.pdf"
+      ]
+    },
+    {
+      "sha256": "bc71a530a1a80ae60638839d33e9fed7cd5a6797a8c17d196029871b6dd19258",
+      "copies": 3,
+      "bytesEach": 4845863,
+      "redundantBytes": 9691726,
+      "paths": [
+        "wp-content/uploads/2023/04/Lignatur-Protect-Hartol-NG-1-1.pdf",
+        "wp-content/uploads/2023/04/Lignatur-Protect-Hartol-NG-1.pdf",
+        "wp-content/uploads/2023/04/Lignatur-Protect-Hartol-NG.pdf"
+      ]
+    },
+    {
+      "sha256": "5527a5bde5adf9935b9cb69cc7d8c93efebe69f1ddd91318e2c2c3898513de4c",
+      "copies": 2,
+      "bytesEach": 8426841,
+      "redundantBytes": 8426841,
+      "paths": [
+        "wp-content/uploads/2023/04/Interchar-404-letak-1.pdf",
+        "wp-content/uploads/2023/04/Interchar-404-letak.pdf"
+      ]
+    },
+    {
+      "sha256": "59648edd336beee049bb48ba222829a0c17ae27e2705f0b590b5a4b5b79feb1e",
+      "copies": 2,
+      "bytesEach": 7215916,
+      "redundantBytes": 7215916,
+      "paths": [
+        "wp-content/uploads/2023/04/Letak-Sistem-Lignovit-Protect-NG-2.pdf",
+        "wp-content/uploads/2023/04/Letak-Sistem-Lignovit-Protect-NG-4.pdf"
+      ]
+    },
+    {
+      "sha256": "f23a1ff8138e0b42c3e0a3a1e78239d0d3c2c754a7d06a03bdcd2307b123224c",
+      "copies": 2,
+      "bytesEach": 6503071,
+      "redundantBytes": 6503071,
+      "paths": [
+        "wp-content/uploads/2023/04/Letak-Lignovit-Interior-UV-100-NG-2.pdf",
+        "wp-content/uploads/2023/04/Letak-Lignovit-Interior-UV-100-NG-4.pdf"
+      ]
+    },
+    {
+      "sha256": "a0d1e720dd2bc93e6596aa443af4d35e76aa7a206fdb718c90edc20997b565ba",
+      "copies": 2,
+      "bytesEach": 6309276,
+      "redundantBytes": 6309276,
+      "paths": [
+        "wp-content/uploads/2023/04/Interthane-990SG-letak-1.pdf",
+        "wp-content/uploads/2023/04/Interthane-990SG-letak.pdf"
+      ]
+    },
+    {
+      "sha256": "bdf81ca09561d33a84dc65b53e6f0d5cbd6befc0693b4a801c155a6f45eb2046",
+      "copies": 2,
+      "bytesEach": 5506881,
+      "redundantBytes": 5506881,
+      "paths": [
+        "wp-content/uploads/2023/04/Intergard-251HS-letak-1.pdf",
+        "wp-content/uploads/2023/04/Intergard-251HS-letak.pdf"
+      ]
+    },
+    {
+      "sha256": "4d65b504b89965903621a02f650634165e09ff6242237db16d1843b88bd2e4e2",
+      "copies": 2,
+      "bytesEach": 5470029,
+      "redundantBytes": 5470029,
+      "paths": [
+        "wp-content/uploads/2023/04/Interthane-1070-letak-1.pdf",
+        "wp-content/uploads/2023/04/Interthane-1070-letak.pdf"
+      ]
+    },
+    {
+      "sha256": "ab534d146c6fa3d87313f2d451ec15f17327893c077c78b26c1b216da15d7f7e",
+      "copies": 2,
+      "bytesEach": 4574840,
+      "redundantBytes": 4574840,
+      "paths": [
+        "wp-content/uploads/2023/04/Interthane-870-letak-1.pdf",
+        "wp-content/uploads/2023/04/Interthane-870-letak.pdf"
+      ]
+    },
+    {
+      "sha256": "8142e5e3b8ed0eaa480d97699ac4d0340aedf84236dbc328f8b6cb845b3fb6a5",
+      "copies": 2,
+      "bytesEach": 4208106,
+      "redundantBytes": 4208106,
+      "paths": [
+        "wp-content/uploads/2023/04/Intergard-345-letak-1.pdf",
+        "wp-content/uploads/2023/04/Intergard-345-letak.pdf"
+      ]
+    },
+    {
+      "sha256": "eebb7af7e6fa183516524985ba0b5e3b8b2a7efd18aa51e6854dcec41bb19e61",
+      "copies": 2,
+      "bytesEach": 3440015,
+      "redundantBytes": 3440015,
+      "paths": [
+        "wp-content/uploads/2023/04/Letak-Pullex-impragniergrund-1.pdf",
+        "wp-content/uploads/2023/04/Letak-Pullex-impragniergrund.pdf"
+      ]
+    },
+    {
+      "sha256": "cdf381ea9da47a6056fd2b2942ff7fa891f7fecff3c1dd3f25bff78d9471fb65",
+      "copies": 2,
+      "bytesEach": 2587552,
+      "redundantBytes": 2587552,
+      "paths": [
+        "wp-content/uploads/2023/04/Letak-Pullex-plus-lasure-1.pdf",
+        "wp-content/uploads/2023/04/Letak-Pullex-plus-lasure.pdf"
+      ]
+    },
+    {
+      "sha256": "31e8a2343a960ccbc541535246e2fe8bef56a409e62f5de34b2db2c087afe782",
+      "copies": 2,
+      "bytesEach": 2378341,
+      "redundantBytes": 2378341,
+      "paths": [
+        "wp-content/uploads/2023/04/Puridur-holzeffekt-mattlack-2.pdf",
+        "wp-content/uploads/2023/04/Puridur-holzeffekt-mattlack-4.pdf"
+      ]
+    },
+    {
+      "sha256": "55a582f96a567f766a9c11fbdc47acefeef4049800c605f0ac3cd50d3dd455a8",
+      "copies": 2,
+      "bytesEach": 2152940,
+      "redundantBytes": 2152940,
+      "paths": [
+        "wp-content/uploads/2023/04/Letak-Lignovit-Plus-2.pdf",
+        "wp-content/uploads/2023/04/Letak-Lignovit-Plus-4.pdf"
+      ]
+    },
+    {
+      "sha256": "583b679904e72583c248355c58d63a28b07f5011e8e916235b8ed2d590ff2267",
+      "copies": 3,
+      "bytesEach": 680341,
+      "redundantBytes": 1360682,
+      "paths": [
+        "assets/wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-2048x1365.jpg",
+        "wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-2048x1365.jpg",
+        "wp-content/uploads/2025/12/Stare-avgust-2023-Foto-Ziga-Intihar-173-2048x1365.jpg"
+      ]
+    },
+    {
+      "sha256": "c543429c7f2fd174fa545090b34bce0b7e27fe6eb2213c94b192d71b560d8596",
+      "copies": 2,
+      "bytesEach": 1325386,
+      "redundantBytes": 1325386,
+      "paths": [
+        "wp-content/uploads/2023/04/Letak-Lignovit-Color-2.pdf",
+        "wp-content/uploads/2023/04/Letak-Lignovit-Color-4.pdf"
+      ]
+    },
+    {
+      "sha256": "46d7b2244963fe8b38d5d28792c9084aedca85442881c33552cd31b023bbbbf0",
+      "copies": 2,
+      "bytesEach": 1152181,
+      "redundantBytes": 1152181,
+      "paths": [
+        "wp-content/uploads/2023/04/Letak-Lignovit-Lasur-2.pdf",
+        "wp-content/uploads/2023/04/Letak-Lignovit-Lasur-4.pdf"
+      ]
+    },
+    {
+      "sha256": "5cf4b42e547e4d489cb386059021c07b5aa49136183320ac55bd790e4276ef42",
+      "copies": 2,
+      "bytesEach": 1018729,
+      "redundantBytes": 1018729,
+      "paths": [
+        "wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-scaled.jpg",
+        "wp-content/uploads/2025/12/Stare-avgust-2023-Foto-Ziga-Intihar-173-scaled.jpg"
+      ]
+    },
+    {
+      "sha256": "a5af8e4c513523613c56333ad3508c56db6ddce2837288a6a2fa5b6c05798783",
+      "copies": 2,
+      "bytesEach": 826339,
+      "redundantBytes": 826339,
+      "paths": [
+        "wp-content/uploads/2023/04/Letak-Lignovit-Terra-2.pdf",
+        "wp-content/uploads/2023/04/Letak-Lignovit-Terra-4.pdf"
+      ]
+    },
+    {
+      "sha256": "7e7e4ef0255c7b5ab8f22ef22566e7632c5431f6e221b2db056ba8f4fc814d1a",
+      "copies": 2,
+      "bytesEach": 784864,
+      "redundantBytes": 784864,
+      "paths": [
+        "wp-content/uploads/2023/04/Letak-Pullex-teakol-1.pdf",
+        "wp-content/uploads/2023/04/Letak-Pullex-teakol.pdf"
+      ]
+    },
+    {
+      "sha256": "ffc24d5a1008afcd6b3629c68c68c6db893b47d948fe3933563105d759edac61",
+      "copies": 3,
+      "bytesEach": 392104,
+      "redundantBytes": 784208,
+      "paths": [
+        "assets/wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-1536x1024.jpg",
+        "wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-1536x1024.jpg",
+        "wp-content/uploads/2025/12/Stare-avgust-2023-Foto-Ziga-Intihar-173-1536x1024.jpg"
+      ]
+    },
+    {
+      "sha256": "61a8be4d0e0827577cb833b6ad95cd7f71614990ba2be61bd9d1c79c8721a81e",
+      "copies": 2,
+      "bytesEach": 649734,
+      "redundantBytes": 649734,
+      "paths": [
+        "wp-content/uploads/2023/04/Letak-PURIDUR-SAPHIR-1.pdf",
+        "wp-content/uploads/2023/04/Letak-PURIDUR-SAPHIR.pdf"
+      ]
+    },
+    {
+      "sha256": "53985e8a577ce559bc8af847470ee01ded35ed60941a5f5e215f9f1223fdcbe2",
+      "copies": 2,
+      "bytesEach": 556154,
+      "redundantBytes": 556154,
+      "paths": [
+        "wp-content/uploads/2023/04/Letak-Pullex-holzol-1.pdf",
+        "wp-content/uploads/2023/04/Letak-Pullex-holzol.pdf"
+      ]
+    },
+    {
+      "sha256": "d65be0829cff4a9b6520d34e2f58f989493ad742b9d60c4d987b88a4355eaead",
+      "copies": 3,
+      "bytesEach": 178341,
+      "redundantBytes": 356682,
+      "paths": [
+        "assets/wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-1024x683.jpg",
+        "wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-1024x683.jpg",
+        "wp-content/uploads/2025/12/Stare-avgust-2023-Foto-Ziga-Intihar-173-1024x683.jpg"
+      ]
+    },
+    {
+      "sha256": "d6d4208d88a6c15233098133cab3466a4315d9f20f4d7dcb8c5ecd73e2637f86",
+      "copies": 3,
+      "bytesEach": 158804,
+      "redundantBytes": 317608,
+      "paths": [
+        "assets/wp-content/uploads/2023/04/naftna-industrija.jpg",
+        "media/naftna-industrija.jpg",
+        "wp-content/uploads/2023/04/naftna-industrija.jpg"
+      ]
+    },
+    {
+      "sha256": "113dd10372fc0de005d04faebfebc4d3e810f3a440c10fc1c52fab3b842c6daa",
+      "copies": 2,
+      "bytesEach": 312998,
+      "redundantBytes": 312998,
+      "paths": [
+        "wp-content/uploads/2023/04/Interseal-670HS-SLO-tehnicni-list-1.pdf",
+        "wp-content/uploads/2023/04/Interseal-670HS-SLO-tehnicni-list.pdf"
+      ]
+    },
+    {
+      "sha256": "f107c277d23b26aa306ae4a5785d090b8b0c3ac43bc7af4d74a0f4ca349c1742",
+      "copies": 3,
+      "bytesEach": 153734,
+      "redundantBytes": 307468,
+      "paths": [
+        "assets/wp-content/uploads/2023/03/zunanji-premazi.jpg",
+        "media/zunanji-premazi.jpg",
+        "wp-content/uploads/2023/03/zunanji-premazi.jpg"
+      ]
+    },
+    {
+      "sha256": "d4f0cd7fa751a008c1bd71723d8cad6e9d2320c23f3fddf4457bd734f89f4a6b",
+      "copies": 2,
+      "bytesEach": 288502,
+      "redundantBytes": 288502,
+      "paths": [
+        "assets/wp-content/uploads/2023/06/alder-logo_en.png",
+        "wp-content/uploads/2023/06/alder-logo_en.png"
+      ]
+    },
+    {
+      "sha256": "158531f878b708617e97e36ecba2eb8568e78c72f4bc2ac9b09d7fdf1b115071",
+      "copies": 2,
+      "bytesEach": 263500,
+      "redundantBytes": 263500,
+      "paths": [
+        "assets/wp-content/uploads/2023/04/mahle.jpg",
+        "wp-content/uploads/2023/04/mahle.jpg"
+      ]
+    },
+    {
+      "sha256": "ee791488da4ebd00af355ed17d0b95a40b16676a0c0c594a77f03bc14a9396ab",
+      "copies": 2,
+      "bytesEach": 233194,
+      "redundantBytes": 233194,
+      "paths": [
+        "assets/wp-content/uploads/2021/04/hotel-bohinj.jpg",
+        "wp-content/uploads/2021/04/hotel-bohinj.jpg"
+      ]
+    },
+    {
+      "sha256": "2cd23f4c0cfff441b19231be6e1afe5d44a3791c842935a737cba310d0c383e4",
+      "copies": 2,
+      "bytesEach": 213712,
+      "redundantBytes": 213712,
+      "paths": [
+        "assets/wp-content/uploads/2023/05/organs_katowice.jpg",
+        "wp-content/uploads/2023/05/organs_katowice.jpg"
+      ]
+    },
+    {
+      "sha256": "86780aa6972647fc725d1d1816523e5b7e455e3979ca845f6e9ed7dee67bff7a",
+      "copies": 2,
+      "bytesEach": 213430,
+      "redundantBytes": 213430,
+      "paths": [
+        "assets/wp-content/uploads/2020/01/terme_dobrna_prikazna.jpg",
+        "wp-content/uploads/2020/01/terme_dobrna_prikazna.jpg"
+      ]
+    },
+    {
+      "sha256": "23a9559b76231552200c005b7b9b498b09601321b3bc1841e3fd6898d258b47a",
+      "copies": 2,
+      "bytesEach": 208881,
+      "redundantBytes": 208881,
+      "paths": [
+        "assets/wp-content/uploads/2023/04/innofreight.jpg",
+        "wp-content/uploads/2023/04/innofreight.jpg"
+      ]
+    },
+    {
+      "sha256": "3d06af1f31cd83ace7a265a014b8fb5dee15770ecac8f7a55555190e627e03c2",
+      "copies": 2,
+      "bytesEach": 202744,
+      "redundantBytes": 202744,
+      "paths": [
+        "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.ttf",
+        "wp-content/themes/industrium/fonts/fa-solid-900.ttf"
+      ]
+    },
+    {
+      "sha256": "70ce853355f715332bc014f3400f593a2430adda90e47a2dabd2f55aa8a93c85",
+      "copies": 2,
+      "bytesEach": 202284,
+      "redundantBytes": 202284,
+      "paths": [
+        "assets/wp-content/uploads/2023/04/ljubljana-letalisce.jpg",
+        "wp-content/uploads/2023/04/ljubljana-letalisce.jpg"
+      ]
+    },
+    {
+      "sha256": "037a4d1e984a130b17dd73e2042d52c9205af5220cf04a7ef30659ab67d627b7",
+      "copies": 3,
+      "bytesEach": 100261,
+      "redundantBytes": 200522,
+      "paths": [
+        "assets/wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-768x512.jpg",
+        "wp-content/uploads/2025/08/Stare-avgust-2023-Foto-Ziga-Intihar-173-768x512.jpg",
+        "wp-content/uploads/2025/12/Stare-avgust-2023-Foto-Ziga-Intihar-173-768x512.jpg"
+      ]
+    },
+    {
+      "sha256": "b242c9455428908edf339bdd08a7ba609aa43f5b2c229ed748eba5c04f96db01",
+      "copies": 2,
+      "bytesEach": 200018,
+      "redundantBytes": 200018,
+      "paths": [
+        "wp-content/uploads/2023/04/Letak-VARIOPUR-BRILLIANT-1-1.pdf",
+        "wp-content/uploads/2023/04/Letak-VARIOPUR-BRILLIANT-1.pdf"
+      ]
+    },
+    {
+      "sha256": "79d11bbc2866ec33c14c2d26284a48572227cc6fa1c8c5c969b9911735d4fe26",
+      "copies": 2,
+      "bytesEach": 198976,
+      "redundantBytes": 198976,
+      "paths": [
+        "assets/wp-content/uploads/2023/04/kmetijska-meh.jpg",
+        "wp-content/uploads/2023/04/kmetijska-meh.jpg"
+      ]
+    },
+    {
+      "sha256": "a9a1bc212098cac83b91cd85b44ae866c070c33e8c3decbf4e3aec2080d22fef",
+      "copies": 2,
+      "bytesEach": 198499,
+      "redundantBytes": 198499,
+      "paths": [
+        "assets/wp-content/uploads/2020/04/Aquawood-Primo-A1_5451_100492__R10-600x533.png",
+        "wp-content/uploads/2020/04/Aquawood-Primo-A1_5451_100492__R10-600x533.png"
+      ]
+    },
+    {
+      "sha256": "90acf3654f3ce625dd722629cfa2908dd3f9eaa8c23b7257bb9f17205067bf60",
+      "copies": 2,
+      "bytesEach": 187487,
+      "redundantBytes": 187487,
+      "paths": [
+        "assets/wp-content/uploads/2023/05/hotel_soca.jpg",
+        "wp-content/uploads/2023/05/hotel_soca.jpg"
+      ]
+    },
+    {
+      "sha256": "1409eaa1beefbcb91593da6930c2399571aa411f990216b991d69e171acec839",
+      "copies": 2,
+      "bytesEach": 178386,
+      "redundantBytes": 178386,
+      "paths": [
+        "assets/wp-content/uploads/2022/09/sintal_referenca.jpg",
+        "wp-content/uploads/2022/09/sintal_referenca.jpg"
+      ]
+    },
+    {
+      "sha256": "bc8e8c232a13ed2c836c35d40c445358e2f0803b3aaa349a56de44499e3a843c",
+      "copies": 2,
+      "bytesEach": 167159,
+      "redundantBytes": 167159,
+      "paths": [
+        "wp-content/uploads/2023/04/IP0274-Intershield-300_UK_LR-1.pdf",
+        "wp-content/uploads/2023/04/IP0274-Intershield-300_UK_LR.pdf"
+      ]
+    },
+    {
+      "sha256": "b70cd0857d997ab19421c5ef2cc3a9fb4acdb275d583dfd7d79723fbc4ed8ee0",
+      "copies": 2,
+      "bytesEach": 166687,
+      "redundantBytes": 166687,
+      "paths": [
+        "assets/wp-content/uploads/2023/04/ventilacijski.jpg",
+        "wp-content/uploads/2023/04/ventilacijski.jpg"
+      ]
+    },
+    {
+      "sha256": "bcb9031c175d711c81a9875c687b267e35259f0b5e3a93b87337477223107f15",
+      "copies": 2,
+      "bytesEach": 154138,
+      "redundantBytes": 154138,
+      "paths": [
+        "assets/wp-content/uploads/2023/05/center_bled.jpg",
+        "wp-content/uploads/2023/05/center_bled.jpg"
+      ]
+    },
+    {
+      "sha256": "59330366ca8945a53163891b2a6718f4721e332b4a7bde9eab1e025b5cb61f15",
+      "copies": 2,
+      "bytesEach": 153565,
+      "redundantBytes": 153565,
+      "paths": [
+        "assets/wp-content/uploads/2023/04/naftna-industrija-768x693.jpg",
+        "wp-content/uploads/2023/04/naftna-industrija-768x693.jpg"
+      ]
+    },
+    {
+      "sha256": "95e6e7ce1422193bc9d8201b614213a1eb050e3ffdc190ae973faa6231cca097",
+      "copies": 2,
+      "bytesEach": 149105,
+      "redundantBytes": 149105,
+      "paths": [
+        "assets/wp-content/uploads/2023/05/bonboniera_kras.jpg",
+        "wp-content/uploads/2023/05/bonboniera_kras.jpg"
+      ]
+    },
+    {
+      "sha256": "ecb34b35853d1b5714be8ba2d28f02bf918c56d547294466b71629c51d630c0b",
+      "copies": 2,
+      "bytesEach": 148414,
+      "redundantBytes": 148414,
+      "paths": [
+        "wp-content/uploads/2023/04/VARIOPUR-PRIMO-33055-6-pigm-1.pdf",
+        "wp-content/uploads/2023/04/VARIOPUR-PRIMO-33055-6-pigm.pdf"
+      ]
+    },
+    {
+      "sha256": "a445608057074cb8b92f60f72d73b0b77a1b85d70dfe227e8365cec1940882b0",
+      "copies": 2,
+      "bytesEach": 139741,
+      "redundantBytes": 139741,
+      "paths": [
+        "assets/wp-content/uploads/2023/06/ladijski_program2.jpg",
+        "wp-content/uploads/2023/06/ladijski_program2.jpg"
+      ]
+    },
+    {
+      "sha256": "06f4d00923ea24697df5df0b92984175991d8bd25776a02d531bb401e393ec42",
+      "copies": 2,
+      "bytesEach": 134040,
+      "redundantBytes": 134040,
+      "paths": [
+        "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.ttf",
+        "wp-content/themes/industrium/fonts/fa-brands-400.ttf"
+      ]
+    },
+    {
+      "sha256": "137ef3aed2c4894df0bd3192fc4f5c722702de2205693a94e712b0d420c0c2eb",
+      "copies": 2,
+      "bytesEach": 130305,
+      "redundantBytes": 130305,
+      "paths": [
+        "assets/wp-content/uploads/2023/06/ladijski_program2-1024x924.jpg",
+        "wp-content/uploads/2023/06/ladijski_program2-1024x924.jpg"
+      ]
+    }
+  ],
+  "directReferenceCaveat": "A zero count does not prove an asset is unused; CSS, JavaScript, generated pages, or runtime code may reference it.",
+  "largestFiles": [
+    {
+      "path": "wp-content/uploads/2023/07/Farbfacher_NCS-Cascade_02.png",
+      "topLevelGroup": "wp-content",
+      "extension": ".png",
+      "bytes": 19429278,
+      "sha256": "7e07749c5a7ebd5d839f79ae71a1dce9802a524e394cdc51dd613c2b5b4ab1d7",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "media/doral-optimiziran.mp4",
+      "topLevelGroup": "media",
+      "extension": ".mp4",
+      "bytes": 16946031,
+      "sha256": "0f5a81d7cf0ea773ae68e740b5e64dd14dee8208b356603b955274e6c073674a",
+      "directHtmlReferenceCount": 0
+    },
+    {
+      "path": "wp-content/uploads/2023/04/BROSURA-premazi-Lignovit-in-Pullex-1.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 13798489,
+      "sha256": "9f6cc95b570c9d9b1ee5deb95ef4d3a8f8c4673a8188be466e87d2fad9f26752",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2023/04/BROSURA-ICRO-katalog-produktov.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 13310036,
+      "sha256": "0dfe2c2b364692e65f9f765a6b0a98b5d57a40921c37b97c9e70c7fb4d22b6ec",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2020/04/Pflegeset-Plus_Karton.png",
+      "topLevelGroup": "wp-content",
+      "extension": ".png",
+      "bytes": 12756031,
+      "sha256": "f9af6e288c12e547946afe7df879c1dee2d5583776ce8a0b0e50ede0d0ccbf94",
+      "directHtmlReferenceCount": 6
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Interchar-1260-letak-1.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 10014890,
+      "sha256": "f9267ba39f9a966b976aebeacd27a64b4e5eb18b240a402c2bea28555d722c53",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Interchar-1260-letak.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 10014890,
+      "sha256": "f9267ba39f9a966b976aebeacd27a64b4e5eb18b240a402c2bea28555d722c53",
+      "directHtmlReferenceCount": 3
+    },
+    {
+      "path": "documents/adler-crystalclear-technology-en.pdf",
+      "topLevelGroup": "documents",
+      "extension": ".pdf",
+      "bytes": 9186765,
+      "sha256": "05c8161a9af65936f7007af26a3efd5f72d36ec78fc988578aab7dad2870c0b3",
+      "directHtmlReferenceCount": 0
+    },
+    {
+      "path": "documents/adler-legno-smart-natural-en.pdf",
+      "topLevelGroup": "documents",
+      "extension": ".pdf",
+      "bytes": 9052580,
+      "sha256": "b06deb7bb9a9a080b26ecfdc49a8ae8279121a58d85983bfe1c3faa3e8072316",
+      "directHtmlReferenceCount": 0
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Interchar-404-letak-1.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 8426841,
+      "sha256": "5527a5bde5adf9935b9cb69cc7d8c93efebe69f1ddd91318e2c2c3898513de4c",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Interchar-404-letak.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 8426841,
+      "sha256": "5527a5bde5adf9935b9cb69cc7d8c93efebe69f1ddd91318e2c2c3898513de4c",
+      "directHtmlReferenceCount": 3
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Letak-Sistem-Lignovit-Protect-NG-2.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 7215916,
+      "sha256": "59648edd336beee049bb48ba222829a0c17ae27e2705f0b590b5a4b5b79feb1e",
+      "directHtmlReferenceCount": 3
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Letak-Sistem-Lignovit-Protect-NG-4.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 7215916,
+      "sha256": "59648edd336beee049bb48ba222829a0c17ae27e2705f0b590b5a4b5b79feb1e",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Brochure-Intershield300.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 6990868,
+      "sha256": "1169809691aca44b194802263d630d7a54c80897ced3dc29ad646d54c53ee080",
+      "directHtmlReferenceCount": 3
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Letak-Lignovit-Interior-UV-100-NG-2.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 6503071,
+      "sha256": "f23a1ff8138e0b42c3e0a3a1e78239d0d3c2c754a7d06a03bdcd2307b123224c",
+      "directHtmlReferenceCount": 3
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Letak-Lignovit-Interior-UV-100-NG-4.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 6503071,
+      "sha256": "f23a1ff8138e0b42c3e0a3a1e78239d0d3c2c754a7d06a03bdcd2307b123224c",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Interthane-990SG-letak-1.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 6309276,
+      "sha256": "a0d1e720dd2bc93e6596aa443af4d35e76aa7a206fdb718c90edc20997b565ba",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Interthane-990SG-letak.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 6309276,
+      "sha256": "a0d1e720dd2bc93e6596aa443af4d35e76aa7a206fdb718c90edc20997b565ba",
+      "directHtmlReferenceCount": 3
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Brosura_Referenzbuch_DACH_2017.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 6306559,
+      "sha256": "c4960021a946920d95f2c7bb7ac8cc637e79e98d71940ecb2c1da69d7f1409d7",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Interzone-954-letak.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 6075977,
+      "sha256": "3938d7c2c6eaef2749bfffe6f5d34ab75c86789d3001c7f5ad866dd8dae3a8e7",
+      "directHtmlReferenceCount": 3
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Akzo-Nobel-Construction-book-publication.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 5963195,
+      "sha256": "c106e3ed158e2db73373f2b8408b74459edfbb5f311b07ae0c9412a8df85588e",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Intergard-251HS-letak-1.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 5506881,
+      "sha256": "bdf81ca09561d33a84dc65b53e6f0d5cbd6befc0693b4a801c155a6f45eb2046",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Intergard-251HS-letak.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 5506881,
+      "sha256": "bdf81ca09561d33a84dc65b53e6f0d5cbd6befc0693b4a801c155a6f45eb2046",
+      "directHtmlReferenceCount": 3
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Interthane-1070-letak-1.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 5470029,
+      "sha256": "4d65b504b89965903621a02f650634165e09ff6242237db16d1843b88bd2e4e2",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Interthane-1070-letak.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 5470029,
+      "sha256": "4d65b504b89965903621a02f650634165e09ff6242237db16d1843b88bd2e4e2",
+      "directHtmlReferenceCount": 3
+    },
+    {
+      "path": "documents/adler-door-coatings-en.pdf",
+      "topLevelGroup": "documents",
+      "extension": ".pdf",
+      "bytes": 5051349,
+      "sha256": "9a2c85b892835587819b2c9e93e963b36dd9135ed8078bd4fd46a23172dfdaa1",
+      "directHtmlReferenceCount": 0
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Lignatur-Protect-Hartol-NG-1-1.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 4845863,
+      "sha256": "bc71a530a1a80ae60638839d33e9fed7cd5a6797a8c17d196029871b6dd19258",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Lignatur-Protect-Hartol-NG-1.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 4845863,
+      "sha256": "bc71a530a1a80ae60638839d33e9fed7cd5a6797a8c17d196029871b6dd19258",
+      "directHtmlReferenceCount": 3
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Lignatur-Protect-Hartol-NG.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 4845863,
+      "sha256": "bc71a530a1a80ae60638839d33e9fed7cd5a6797a8c17d196029871b6dd19258",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Interthane-870-letak-1.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 4574840,
+      "sha256": "ab534d146c6fa3d87313f2d451ec15f17327893c077c78b26c1b216da15d7f7e",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Interthane-870-letak.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 4574840,
+      "sha256": "ab534d146c6fa3d87313f2d451ec15f17327893c077c78b26c1b216da15d7f7e",
+      "directHtmlReferenceCount": 3
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Intergard-345-letak-1.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 4208106,
+      "sha256": "8142e5e3b8ed0eaa480d97699ac4d0340aedf84236dbc328f8b6cb845b3fb6a5",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Intergard-345-letak.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 4208106,
+      "sha256": "8142e5e3b8ed0eaa480d97699ac4d0340aedf84236dbc328f8b6cb845b3fb6a5",
+      "directHtmlReferenceCount": 3
+    },
+    {
+      "path": "wp-content/uploads/2023/04/BROSURA-Windows-Coating.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 4200107,
+      "sha256": "eed1bfe5d4847f00914638ba847f5b7112c0bc1e62ba700943cf4fec4697d9aa",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2020/04/Lignovit-Spritzfertig-NG_5353_100491__R10.png",
+      "topLevelGroup": "wp-content",
+      "extension": ".png",
+      "bytes": 4043047,
+      "sha256": "ee2c961da8fbcdbaad7b40c4713bae7284f1124dee1455b67005f24ec30422ce",
+      "directHtmlReferenceCount": 6
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Interseal-670HS-letak.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 3499475,
+      "sha256": "95414859ea27f4b108033ce9cc6be071cd40df36dd9bac7582dd1a93fbc006d1",
+      "directHtmlReferenceCount": 3
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Letak-Pullex-impragniergrund-1.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 3440015,
+      "sha256": "eebb7af7e6fa183516524985ba0b5e3b8b2a7efd18aa51e6854dcec41bb19e61",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Letak-Pullex-impragniergrund.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 3440015,
+      "sha256": "eebb7af7e6fa183516524985ba0b5e3b8b2a7efd18aa51e6854dcec41bb19e61",
+      "directHtmlReferenceCount": 3
+    },
+    {
+      "path": "wp-content/uploads/2020/04/Aquawood-Primo-A1_5451_100492__R10.png",
+      "topLevelGroup": "wp-content",
+      "extension": ".png",
+      "bytes": 3159701,
+      "sha256": "81596f9a220ed7226e9a664683c2f340f058f494ca1c498811384c2a3a6911c5",
+      "directHtmlReferenceCount": 6
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Brosura-Lignovit.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 3073533,
+      "sha256": "73c02eedc193b4cf216023233b3d97d4da5e96598a9c421acb1e0d464a54b923",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2020/04/Pflegeset-Plus_Karton-2048x2048.png",
+      "topLevelGroup": "wp-content",
+      "extension": ".png",
+      "bytes": 2788679,
+      "sha256": "dc2ce73df30c69fd5a4c1c18a73da4de6313c7056e0cd8543634fe782e700a06",
+      "directHtmlReferenceCount": 3
+    },
+    {
+      "path": "documents/adler-histo-en.pdf",
+      "topLevelGroup": "documents",
+      "extension": ".pdf",
+      "bytes": 2762136,
+      "sha256": "3829d72629beec2445cbd2864e289c113864413771eea3151a4983100934f24f",
+      "directHtmlReferenceCount": 0
+    },
+    {
+      "path": "documents/adler-aquawood-terra-en.pdf",
+      "topLevelGroup": "documents",
+      "extension": ".pdf",
+      "bytes": 2675255,
+      "sha256": "0487d0293cf9f6a394bfd3010aa6ae33276eb8d8c240cb8d1aaa8b4aa2ca8f85",
+      "directHtmlReferenceCount": 0
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Letak-Pullex-plus-lasure-1.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 2587552,
+      "sha256": "cdf381ea9da47a6056fd2b2942ff7fa891f7fecff3c1dd3f25bff78d9471fb65",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Letak-Pullex-plus-lasure.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 2587552,
+      "sha256": "cdf381ea9da47a6056fd2b2942ff7fa891f7fecff3c1dd3f25bff78d9471fb65",
+      "directHtmlReferenceCount": 3
+    },
+    {
+      "path": "media/home-video-poster-zgradba.png",
+      "topLevelGroup": "media",
+      "extension": ".png",
+      "bytes": 2403269,
+      "sha256": "b06a24ef39560d96234c96514794daf3bf997c3bfe21fe155005315e311c40d2",
+      "directHtmlReferenceCount": 0
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Puridur-holzeffekt-mattlack-2.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 2378341,
+      "sha256": "31e8a2343a960ccbc541535246e2fe8bef56a409e62f5de34b2db2c087afe782",
+      "directHtmlReferenceCount": 3
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Puridur-holzeffekt-mattlack-4.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 2378341,
+      "sha256": "31e8a2343a960ccbc541535246e2fe8bef56a409e62f5de34b2db2c087afe782",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Brosura_Wave-and-Tidal-brochure_UK_LR.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 2221477,
+      "sha256": "01adea4b78e3b46740b57a6a6ba4d3946d4875b7e485e4b1272dbd0ae69cad2d",
+      "directHtmlReferenceCount": 9
+    },
+    {
+      "path": "wp-content/uploads/2023/04/Letak-Lignovit-Plus-2.pdf",
+      "topLevelGroup": "wp-content",
+      "extension": ".pdf",
+      "bytes": 2152940,
+      "sha256": "55a582f96a567f766a9c11fbdc47acefeef4049800c605f0ac3cd50d3dd455a8",
+      "directHtmlReferenceCount": 3
+    }
+  ]
+}

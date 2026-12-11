@@ -1,0 +1,5183 @@
+[
+  {
+    "index": 0,
+    "route": "/",
+    "locale": "sl",
+    "family": "home",
+    "title": "Domov - DO-RAL d.o.o.",
+    "url": "https://doral.si/",
+    "mirrorFile": "home.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 1,
+    "route": "/brosure-in-letaki/",
+    "locale": "sl",
+    "family": "publication",
+    "title": "Brošure in letaki - DO-RAL d.o.o.",
+    "url": "https://doral.si/brosure-in-letaki/",
+    "mirrorFile": "brosure-in-letaki.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 2,
+    "route": "/industrium_portfolio_category/industrija/",
+    "locale": "sl",
+    "family": "reference-taxonomy",
+    "title": "Industrija Archives - DO-RAL d.o.o.",
+    "url": "https://doral.si/industrium_portfolio_category/industrija/",
+    "mirrorFile": "industrium_portfolio_category__industrija.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 3,
+    "route": "/industrium_portfolio_category/konstrukcije/",
+    "locale": "sl",
+    "family": "reference-taxonomy",
+    "title": "Konstrukcije Archives - DO-RAL d.o.o.",
+    "url": "https://doral.si/industrium_portfolio_category/konstrukcije/",
+    "mirrorFile": "industrium_portfolio_category__konstrukcije.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 4,
+    "route": "/industrium_portfolio_category/marine/",
+    "locale": "sl",
+    "family": "reference-taxonomy",
+    "title": "Marine Archives - DO-RAL d.o.o.",
+    "url": "https://doral.si/industrium_portfolio_category/marine/",
+    "mirrorFile": "industrium_portfolio_category__marine.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 5,
+    "route": "/industrium_portfolio_category/transport/",
+    "locale": "sl",
+    "family": "reference-taxonomy",
+    "title": "Transport Archives - DO-RAL d.o.o.",
+    "url": "https://doral.si/industrium_portfolio_category/transport/",
+    "mirrorFile": "industrium_portfolio_category__transport.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 6,
+    "route": "/izdelek/475-hs/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intergard 475 HS - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/475-hs/",
+    "mirrorFile": "izdelek__475-hs.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 7,
+    "route": "/izdelek/akrilni-beli-pokrivni-lak-pgsc5100-a/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Akrilni beli pokrivni lak PGSC5100-A - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/akrilni-beli-pokrivni-lak-pgsc5100-a/",
+    "mirrorFile": "izdelek__akrilni-beli-pokrivni-lak-pgsc5100-a.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 8,
+    "route": "/izdelek/akrilni-beli-temeljni-lak-pgfa3051/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Akrilni beli temeljni lak PGFA3051 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/akrilni-beli-temeljni-lak-pgfa3051/",
+    "mirrorFile": "izdelek__akrilni-beli-temeljni-lak-pgfa3051.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 9,
+    "route": "/izdelek/akrilni-koncni-lak-hq-vpac0166/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Akrilni končni lak - HQ VPAC0166 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/akrilni-koncni-lak-hq-vpac0166/",
+    "mirrorFile": "izdelek__akrilni-koncni-lak-hq-vpac0166.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 10,
+    "route": "/izdelek/akrilni-prozorni-temeljni-lak-fpac3055/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Akrilni prozorni temeljni lak FPAC3055 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/akrilni-prozorni-temeljni-lak-fpac3055/",
+    "mirrorFile": "izdelek__akrilni-prozorni-temeljni-lak-fpac3055.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 11,
+    "route": "/izdelek/akrilni-univerzalni-koncni-lak-hq-vpff3057/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Akrilni univerzalni/končni lak - HQ VPFF3057 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/akrilni-univerzalni-koncni-lak-hq-vpff3057/",
+    "mirrorFile": "izdelek__akrilni-univerzalni-koncni-lak-hq-vpff3057.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 12,
+    "route": "/izdelek/aouawood-fineline/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Fineline - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/aouawood-fineline/",
+    "mirrorFile": "izdelek__aouawood-fineline.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "known-typo-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 13,
+    "route": "/izdelek/aqauawood-primo/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Primo - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/aqauawood-primo/",
+    "mirrorFile": "izdelek__aqauawood-primo.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "known-typo-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 14,
+    "route": "/izdelek/aquawood-covapro/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Covapro - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/aquawood-covapro/",
+    "mirrorFile": "izdelek__aquawood-covapro.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 15,
+    "route": "/izdelek/aquawood-dsl-carat/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood DSL Carat - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/aquawood-dsl-carat/",
+    "mirrorFile": "izdelek__aquawood-dsl-carat.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 16,
+    "route": "/izdelek/aquawood-finapro/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Finapro - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/aquawood-finapro/",
+    "mirrorFile": "izdelek__aquawood-finapro.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 17,
+    "route": "/izdelek/aquawood-intercare-iso/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Intercare ISO - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/aquawood-intercare-iso/",
+    "mirrorFile": "izdelek__aquawood-intercare-iso.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 18,
+    "route": "/izdelek/aquawood-intermedio-iso-za-brizganje/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Intermedio ISO - za brizganje - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/aquawood-intermedio-iso-za-brizganje/",
+    "mirrorFile": "izdelek__aquawood-intermedio-iso-za-brizganje.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 19,
+    "route": "/izdelek/aquawood-intermedio-za-potapljanje/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Intermedio – za potapljanje - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/aquawood-intermedio-za-potapljanje/",
+    "mirrorFile": "izdelek__aquawood-intermedio-za-potapljanje.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 20,
+    "route": "/izdelek/aquawood-larchenol-sq-tq/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Lärchenöl SQ / TQ - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/aquawood-larchenol-sq-tq/",
+    "mirrorFile": "izdelek__aquawood-larchenol-sq-tq.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 21,
+    "route": "/izdelek/aquawood-nativa/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Nativa - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/aquawood-nativa/",
+    "mirrorFile": "izdelek__aquawood-nativa.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 22,
+    "route": "/izdelek/aquawood-primo/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Primo - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/aquawood-primo/",
+    "mirrorFile": "izdelek__aquawood-primo.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 23,
+    "route": "/izdelek/aquawood-protor-base-d-ng/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Protor - Base D NG - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/aquawood-protor-base-d-ng/",
+    "mirrorFile": "izdelek__aquawood-protor-base-d-ng.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 24,
+    "route": "/izdelek/aquawood-protor-base-l-ng/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Protor - Base L NG - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/aquawood-protor-base-l-ng/",
+    "mirrorFile": "izdelek__aquawood-protor-base-l-ng.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 25,
+    "route": "/izdelek/aquawood-protor-finish-d-ng/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Protor - Finish D NG - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/aquawood-protor-finish-d-ng/",
+    "mirrorFile": "izdelek__aquawood-protor-finish-d-ng.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 26,
+    "route": "/izdelek/aquawood-protor-finish-l-ng/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Protor - Finish L NG - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/aquawood-protor-finish-l-ng/",
+    "mirrorFile": "izdelek__aquawood-protor-finish-l-ng.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 27,
+    "route": "/izdelek/interbond-1202-upc/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interbond 1202 UPC - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interbond-1202-upc/",
+    "mirrorFile": "izdelek__interbond-1202-upc.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 28,
+    "route": "/izdelek/interbond-2340-upc/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interbond 2340 UPC - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interbond-2340-upc/",
+    "mirrorFile": "izdelek__interbond-2340-upc.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 29,
+    "route": "/izdelek/interchar-1120/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interchar 1120 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interchar-1120/",
+    "mirrorFile": "izdelek__interchar-1120.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 30,
+    "route": "/izdelek/interchar-1160/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interchar 1160 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interchar-1160/",
+    "mirrorFile": "izdelek__interchar-1160.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 31,
+    "route": "/izdelek/interchar-1260/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interchar 1260 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interchar-1260/",
+    "mirrorFile": "izdelek__interchar-1260.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 32,
+    "route": "/izdelek/interchar-404/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interchar 404 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interchar-404/",
+    "mirrorFile": "izdelek__interchar-404.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 33,
+    "route": "/izdelek/intercure-200-hs/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intercure 200 HS - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/intercure-200-hs/",
+    "mirrorFile": "izdelek__intercure-200-hs.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 34,
+    "route": "/izdelek/intercure-200/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intercure 200 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/intercure-200/",
+    "mirrorFile": "izdelek__intercure-200.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 35,
+    "route": "/izdelek/intercure-99/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intercure 99 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/intercure-99/",
+    "mirrorFile": "izdelek__intercure-99.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 36,
+    "route": "/izdelek/intergard-251-hs/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intergard 251 HS - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/intergard-251-hs/",
+    "mirrorFile": "izdelek__intergard-251-hs.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 37,
+    "route": "/izdelek/intergard-251/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intergard 251 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/intergard-251/",
+    "mirrorFile": "izdelek__intergard-251.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 38,
+    "route": "/izdelek/intergard-263/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intergard 263 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/intergard-263/",
+    "mirrorFile": "izdelek__intergard-263.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 39,
+    "route": "/izdelek/intergard-345/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intergard 345 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/intergard-345/",
+    "mirrorFile": "izdelek__intergard-345.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 40,
+    "route": "/izdelek/intergard-7600/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intergard 7600 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/intergard-7600/",
+    "mirrorFile": "izdelek__intergard-7600.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 41,
+    "route": "/izdelek/interplus-356/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interplus 356 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interplus-356/",
+    "mirrorFile": "izdelek__interplus-356.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 42,
+    "route": "/izdelek/interprime-198/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interprime 198 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interprime-198/",
+    "mirrorFile": "izdelek__interprime-198.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 43,
+    "route": "/izdelek/interseal-670-hs/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interseal 670 HS - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interseal-670-hs/",
+    "mirrorFile": "izdelek__interseal-670-hs.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 44,
+    "route": "/izdelek/intershield-300/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intershield 300 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/intershield-300/",
+    "mirrorFile": "izdelek__intershield-300.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 45,
+    "route": "/izdelek/intersmooth-7640-hs-spc-test/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intersmooth 7640 HS SPC Test - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/intersmooth-7640-hs-spc-test/",
+    "mirrorFile": "izdelek__intersmooth-7640-hs-spc-test.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "test-or-copy"
+    ],
+    "preliminaryDisposition": "exclude-candidate"
+  },
+  {
+    "index": 46,
+    "route": "/izdelek/intersmooth-7640-hs-spc/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intersmooth 7640 HS SPC - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/intersmooth-7640-hs-spc/",
+    "mirrorFile": "izdelek__intersmooth-7640-hs-spc.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 47,
+    "route": "/izdelek/interspeed-6400/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interspeed 6400 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interspeed-6400/",
+    "mirrorFile": "izdelek__interspeed-6400.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 48,
+    "route": "/izdelek/interswift-6800-hs/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interswift 6800 HS - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interswift-6800-hs/",
+    "mirrorFile": "izdelek__interswift-6800-hs.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 49,
+    "route": "/izdelek/interthane-1070/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interthane 1070 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interthane-1070/",
+    "mirrorFile": "izdelek__interthane-1070.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 50,
+    "route": "/izdelek/interthane-3230-sg/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interthane 3230 SG - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interthane-3230-sg/",
+    "mirrorFile": "izdelek__interthane-3230-sg.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 51,
+    "route": "/izdelek/interthane-870/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interthane 870 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interthane-870/",
+    "mirrorFile": "izdelek__interthane-870.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 52,
+    "route": "/izdelek/interthane-990-sg/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interthane 990 SG - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interthane-990-sg/",
+    "mirrorFile": "izdelek__interthane-990-sg.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 53,
+    "route": "/izdelek/interthane-990/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interthane 990 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interthane-990/",
+    "mirrorFile": "izdelek__interthane-990.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 54,
+    "route": "/izdelek/intertherm-50/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intertherm 50 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/intertherm-50/",
+    "mirrorFile": "izdelek__intertherm-50.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 55,
+    "route": "/izdelek/intertline-2981/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interline 2981 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/intertline-2981/",
+    "mirrorFile": "izdelek__intertline-2981.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 56,
+    "route": "/izdelek/intertline-850/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interline 850 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/intertline-850/",
+    "mirrorFile": "izdelek__intertline-850.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 57,
+    "route": "/izdelek/interzinc-22/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interzinc 22 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interzinc-22/",
+    "mirrorFile": "izdelek__interzinc-22.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 58,
+    "route": "/izdelek/interzinc-52/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interzinc 52 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interzinc-52/",
+    "mirrorFile": "izdelek__interzinc-52.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 59,
+    "route": "/izdelek/interzone-954/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interzone 954 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/interzone-954/",
+    "mirrorFile": "izdelek__interzone-954.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 60,
+    "route": "/izdelek/lignatur-high-solid-hartgrund-farblos/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignatur High-solid Hartgrund LN100GK9V005259 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/lignatur-high-solid-hartgrund-farblos/",
+    "mirrorFile": "izdelek__lignatur-high-solid-hartgrund-farblos.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 61,
+    "route": "/izdelek/lignatur-protect-hartol/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignatur Protect Hartol ON010MK-V004212 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/lignatur-protect-hartol/",
+    "mirrorFile": "izdelek__lignatur-protect-hartol.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 62,
+    "route": "/izdelek/lignatur-wachsol/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignatur Wachsol 75035-0-0000 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/lignatur-wachsol/",
+    "mirrorFile": "izdelek__lignatur-wachsol.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 63,
+    "route": "/izdelek/lignovit-color-stq-1/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Color STQ - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/lignovit-color-stq-1/",
+    "mirrorFile": "izdelek__lignovit-color-stq-1.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 64,
+    "route": "/izdelek/lignovit-interior-uv-100/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Interior UV 100 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/lignovit-interior-uv-100/",
+    "mirrorFile": "izdelek__lignovit-interior-uv-100.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 65,
+    "route": "/izdelek/lignovit-lasur/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Lasur - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/lignovit-lasur/",
+    "mirrorFile": "izdelek__lignovit-lasur.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 66,
+    "route": "/izdelek/lignovit-platin/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Platin - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/lignovit-platin/",
+    "mirrorFile": "izdelek__lignovit-platin.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 67,
+    "route": "/izdelek/lignovit-plus/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Plus - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/lignovit-plus/",
+    "mirrorFile": "izdelek__lignovit-plus.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 68,
+    "route": "/izdelek/lignovit-primo/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Primo - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/lignovit-primo/",
+    "mirrorFile": "izdelek__lignovit-primo.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 69,
+    "route": "/izdelek/lignovit-sperrgrund/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Sperrgrund - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/lignovit-sperrgrund/",
+    "mirrorFile": "izdelek__lignovit-sperrgrund.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 70,
+    "route": "/izdelek/lignovit-spritzfertig-ng/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Spritzfertig NG - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/lignovit-spritzfertig-ng/",
+    "mirrorFile": "izdelek__lignovit-spritzfertig-ng.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 71,
+    "route": "/izdelek/lignovit-terra/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Terra - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/lignovit-terra/",
+    "mirrorFile": "izdelek__lignovit-terra.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 72,
+    "route": "/izdelek/lignovit-ultramatt/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Ultramatt - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/lignovit-ultramatt/",
+    "mirrorFile": "izdelek__lignovit-ultramatt.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 73,
+    "route": "/izdelek/pflegenset-smart/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Pflegenset Smart - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/pflegenset-smart/",
+    "mirrorFile": "izdelek__pflegenset-smart.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 74,
+    "route": "/izdelek/pflegenset-vzdrzevalni-set-za-vhodna-vrata/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Pflegenset – vzdrževalni set za vhodna vrata - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/pflegenset-vzdrzevalni-set-za-vhodna-vrata/",
+    "mirrorFile": "izdelek__pflegenset-vzdrzevalni-set-za-vhodna-vrata.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 75,
+    "route": "/izdelek/pgsm-8400-soft-matt/",
+    "locale": "sl",
+    "family": "product",
+    "title": "PGSM 8400 - Soft matt - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/pgsm-8400-soft-matt/",
+    "mirrorFile": "izdelek__pgsm-8400-soft-matt.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 76,
+    "route": "/izdelek/poliuretanski-beli-koncni-lak-eco-pgsm525020a/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Poliuretanski beli končni lak - ECO PGSM525020A - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/poliuretanski-beli-koncni-lak-eco-pgsm525020a/",
+    "mirrorFile": "izdelek__poliuretanski-beli-koncni-lak-eco-pgsm525020a.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 77,
+    "route": "/izdelek/poliuretanski-beli-koncni-lak-hq-pgsm340130a/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Poliuretanski beli končni lak - HQ PGSM340130A - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/poliuretanski-beli-koncni-lak-hq-pgsm340130a/",
+    "mirrorFile": "izdelek__poliuretanski-beli-koncni-lak-hq-pgsm340130a.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 78,
+    "route": "/izdelek/poliuretanski-beli-koncni-lak-visoki-sijaj-pgsl0330-a/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Poliuretanski beli končni lak - visoki sijaj PGSL0330A - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/poliuretanski-beli-koncni-lak-visoki-sijaj-pgsl0330-a/",
+    "mirrorFile": "izdelek__poliuretanski-beli-koncni-lak-visoki-sijaj-pgsl0330-a.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 79,
+    "route": "/izdelek/poliuretanski-beli-temeljni-lak-pgfo456/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Poliuretanski beli temeljni lak PGFO456 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/poliuretanski-beli-temeljni-lak-pgfo456/",
+    "mirrorFile": "izdelek__poliuretanski-beli-temeljni-lak-pgfo456.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 80,
+    "route": "/izdelek/poliuretanski-prozorni-koncni-lak-vertikalni-vpur525020/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Poliuretanski prozorni končni lak - vertikalni VPUR525020 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/poliuretanski-prozorni-koncni-lak-vertikalni-vpur525020/",
+    "mirrorFile": "izdelek__poliuretanski-prozorni-koncni-lak-vertikalni-vpur525020.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 81,
+    "route": "/izdelek/poliuretanski-prozorni-temeljni-lak-fpur0012/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Poliuretanski prozorni temeljni lak FPUR0012 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/poliuretanski-prozorni-temeljni-lak-fpur0012/",
+    "mirrorFile": "izdelek__poliuretanski-prozorni-temeljni-lak-fpur0012.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 82,
+    "route": "/izdelek/protor-primo/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Protor Primo - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/protor-primo/",
+    "mirrorFile": "izdelek__protor-primo.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 83,
+    "route": "/izdelek/pullex-3-v-1-lasure/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Pullex 3 v 1 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/pullex-3-v-1-lasure/",
+    "mirrorFile": "izdelek__pullex-3-v-1-lasure.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 84,
+    "route": "/izdelek/pullex-bodenol/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Pullex Bodenöl - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/pullex-bodenol/",
+    "mirrorFile": "izdelek__pullex-bodenol.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 85,
+    "route": "/izdelek/pullex-holzol/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Pullex Holzöl - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/pullex-holzol/",
+    "mirrorFile": "izdelek__pullex-holzol.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 86,
+    "route": "/izdelek/pullex-impragnier-grund/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Pullex Imprägnier - Grund - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/pullex-impragnier-grund/",
+    "mirrorFile": "izdelek__pullex-impragnier-grund.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 87,
+    "route": "/izdelek/pullex-plus-lasur/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Pullex Plus - Lasur - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/pullex-plus-lasur/",
+    "mirrorFile": "izdelek__pullex-plus-lasur.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 88,
+    "route": "/izdelek/pullex-silverwood/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Pullex Silverwood - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/pullex-silverwood/",
+    "mirrorFile": "izdelek__pullex-silverwood.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 89,
+    "route": "/izdelek/pullex-teakol/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Pullex Teaköl - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/pullex-teakol/",
+    "mirrorFile": "izdelek__pullex-teakol.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 90,
+    "route": "/izdelek/puridur-feinschliffgrund-32075/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Puridur Feinschliffgrund 32075 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/puridur-feinschliffgrund-32075/",
+    "mirrorFile": "izdelek__puridur-feinschliffgrund-32075.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 91,
+    "route": "/izdelek/puridur-fundus-isolierfuller-31055-0-9100/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Puridur Fundus isolierfuller 31055-0-9100 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/puridur-fundus-isolierfuller-31055-0-9100/",
+    "mirrorFile": "izdelek__puridur-fundus-isolierfuller-31055-0-9100.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 92,
+    "route": "/izdelek/puridur-holzeffekt-mattlack-33079-9-vs-42370/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Puridur Holzeffekt Mattlack 33079-9-VS 42370 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/puridur-holzeffekt-mattlack-33079-9-vs-42370/",
+    "mirrorFile": "izdelek__puridur-holzeffekt-mattlack-33079-9-vs-42370.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 93,
+    "route": "/izdelek/puridur-isoliergrund-30507/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Puridur Isoliergrund 30507 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/puridur-isoliergrund-30507/",
+    "mirrorFile": "izdelek__puridur-isoliergrund-30507.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 94,
+    "route": "/izdelek/puridur-karat-33550/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Puridur Karat 33550 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/puridur-karat-33550/",
+    "mirrorFile": "izdelek__puridur-karat-33550.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 95,
+    "route": "/izdelek/puridur-lack-farblos-hochglanzed-33320-1-0000/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Puridur Lack farblos hochglanzed 33320-1-0000 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/puridur-lack-farblos-hochglanzed-33320-1-0000/",
+    "mirrorFile": "izdelek__puridur-lack-farblos-hochglanzed-33320-1-0000.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 96,
+    "route": "/izdelek/puridur-mehrschichtlack-33056/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Puridur Mehrschichtlack 33056 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/puridur-mehrschichtlack-33056/",
+    "mirrorFile": "izdelek__puridur-mehrschichtlack-33056.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 97,
+    "route": "/izdelek/puridur-saphir-33560/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Puridur Saphir 33560 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/puridur-saphir-33560/",
+    "mirrorFile": "izdelek__puridur-saphir-33560.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 98,
+    "route": "/izdelek/sistem-lignovit-protect/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Sistem Lignovit Protect - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/sistem-lignovit-protect/",
+    "mirrorFile": "izdelek__sistem-lignovit-protect.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 99,
+    "route": "/izdelek/upe-lack-mit-uv-absorber-53070-1-0000/",
+    "locale": "sl",
+    "family": "product",
+    "title": "UPE – lack mit UV absorber 53070-1-0000 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/upe-lack-mit-uv-absorber-53070-1-0000/",
+    "mirrorFile": "izdelek__upe-lack-mit-uv-absorber-53070-1-0000.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 100,
+    "route": "/izdelek/upe-zusatzlack-58400-0-0000/",
+    "locale": "sl",
+    "family": "product",
+    "title": "UPE Zusatzlack 58400-0-0000 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/upe-zusatzlack-58400-0-0000/",
+    "mirrorFile": "izdelek__upe-zusatzlack-58400-0-0000.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 101,
+    "route": "/izdelek/variopur-brilliant-pu820mp1-ral/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Variopur Brilliant PU820MP1-RAL - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/variopur-brilliant-pu820mp1-ral/",
+    "mirrorFile": "izdelek__variopur-brilliant-pu820mp1-ral.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 102,
+    "route": "/izdelek/variopur-plus-33800-6-pigm/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Variopur plus 33800-6-pigm - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/variopur-plus-33800-6-pigm/",
+    "mirrorFile": "izdelek__variopur-plus-33800-6-pigm.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 103,
+    "route": "/izdelek/variopur-primo-33055-6-pigm/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Variopur primo 33055-6-pigm - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/variopur-primo-33055-6-pigm/",
+    "mirrorFile": "izdelek__variopur-primo-33055-6-pigm.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 104,
+    "route": "/izdelek/vodni-premaz-wtve097e20/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Vodni premaz WTVE097E20 - DO-RAL d.o.o.",
+    "url": "https://doral.si/izdelek/vodni-premaz-wtve097e20/",
+    "mirrorFile": "izdelek__vodni-premaz-wtve097e20.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 105,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-kovino/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Barve in premazi za kovino - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-kovino/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-kovino.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 106,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-kovino/energetika/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Energetika - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-kovino/energetika/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-kovino__energetika.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 107,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-kovino/konstrukcije/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Konstrukcije - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-kovino/konstrukcije/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-kovino__konstrukcije.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 108,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-kovino/ladijski-program/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Ladijski program - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-kovino/ladijski-program/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-kovino__ladijski-program.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 109,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-kovino/naftna-industrija/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Naftna industrija - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-kovino/naftna-industrija/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-kovino__naftna-industrija.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 110,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-kovino/pasivna-protipozarna-zascita/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Pasivna protipožarna zaščita - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-kovino/pasivna-protipozarna-zascita/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-kovino__pasivna-protipozarna-zascita.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 111,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-kovino/transport-strojegradnja-rudarstvo/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Transport, strojegradnja, rudarstvo - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-kovino/transport-strojegradnja-rudarstvo/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-kovino__transport-strojegradnja-rudarstvo.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 112,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-les/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Barve in premazi za les - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-les.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 113,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Notranji premazi - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 114,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Splošna uporaba - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__splosna-uporaba.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 115,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/akrilni-premazi/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Akrilni premazi - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/akrilni-premazi/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__splosna-uporaba__akrilni-premazi.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 116,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/poliuretanski-premazi/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Poliuretanski premazi - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/poliuretanski-premazi/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__splosna-uporaba__poliuretanski-premazi.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 117,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/vodni-premazi/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Vodni premazi - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/vodni-premazi/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__splosna-uporaba__vodni-premazi.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 118,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Zahtevne površine - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__zahtevne-povrsine.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 119,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/olja/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Olja - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/olja/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__zahtevne-povrsine__olja.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 120,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/pu-akrilni-premazi/",
+    "locale": "sl",
+    "family": "category",
+    "title": "PU - akrilni premazi - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/pu-akrilni-premazi/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__zahtevne-povrsine__pu-akrilni-premazi.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 121,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/specialni-produkti/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Specialni produkti - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/specialni-produkti/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__zahtevne-povrsine__specialni-produkti.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 122,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Zunanji premazi - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-les__zunanji-premazi.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 123,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/lesene-hise-balkoni-nadstreski-vrtno-pohistvo/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Lesene hiše, balkoni, nadstreški, vrtno pohištvo,... - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/lesene-hise-balkoni-nadstreski-vrtno-pohistvo/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-les__zunanji-premazi__lesene-hise-balkoni-nadstreski-vrtno-pohistvo.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 124,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/lesene-hise-balkoni-nadstreski-vrtno-pohistvo/topilni-materiali-pullex/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Topilni materiali – Pullex - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/lesene-hise-balkoni-nadstreski-vrtno-pohistvo/topilni-materiali-pullex/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-les__zunanji-premazi__lesene-hise-balkoni-nadstreski-vrtno-pohistvo__topilni-materiali-pullex.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 125,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/lesene-hise-balkoni-nadstreski-vrtno-pohistvo/vodni-materiali-lignovit/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Vodni materiali – Lignovit - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/lesene-hise-balkoni-nadstreski-vrtno-pohistvo/vodni-materiali-lignovit/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-les__zunanji-premazi__lesene-hise-balkoni-nadstreski-vrtno-pohistvo__vodni-materiali-lignovit.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 126,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/okna/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Okna - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/okna/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-les__zunanji-premazi__okna.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 127,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/vrata/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Vrata - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/vrata/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-les__zunanji-premazi__vrata.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 128,
+    "route": "/kontakt/",
+    "locale": "sl",
+    "family": "contact",
+    "title": "Kontakt - DO-RAL d.o.o.",
+    "url": "https://doral.si/kontakt/",
+    "mirrorFile": "kontakt.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 129,
+    "route": "/portfolio/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Portfolios Archive - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/",
+    "mirrorFile": "portfolio.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 130,
+    "route": "/portfolio/hotel-bohinj-2/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Apartmaji Privillage-Stare - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/hotel-bohinj-2/",
+    "mirrorFile": "portfolio__hotel-bohinj-2.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 131,
+    "route": "/portfolio/hotel-bohinj/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Hotel Bohinj - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/hotel-bohinj/",
+    "mirrorFile": "portfolio__hotel-bohinj.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 132,
+    "route": "/portfolio/sportna-dvorana-rakican/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Športna dvorana Rakičan - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/sportna-dvorana-rakican/",
+    "mirrorFile": "portfolio__hotel-bohinj.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 133,
+    "route": "/portfolio/hotel-soca/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Hotel Soča - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/hotel-soca/",
+    "mirrorFile": "portfolio__hotel-soca.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 134,
+    "route": "/portfolio/kmetijska-mehanizacija/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Kmetijska mehanizacija - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/kmetijska-mehanizacija/",
+    "mirrorFile": "portfolio__kmetijska-mehanizacija.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 135,
+    "route": "/portfolio/letalisce-jozeta-pucnika/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Letališče Jožeta Pučnika - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/letalisce-jozeta-pucnika/",
+    "mirrorFile": "portfolio__letalisce-jozeta-pucnika.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 136,
+    "route": "/portfolio/mahle/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Mahle - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/mahle/",
+    "mirrorFile": "portfolio__mahle.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 137,
+    "route": "/portfolio/marine-premazi-tehnomont-pula/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Marine premazi: Tehnomont Pula - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/marine-premazi-tehnomont-pula/",
+    "mirrorFile": "portfolio__marine-premazi-tehnomont-pula.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 138,
+    "route": "/portfolio/medgeneracijski-center-bled/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Medgeneracijski center Bled - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/medgeneracijski-center-bled/",
+    "mirrorFile": "portfolio__medgeneracijski-center-bled.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 139,
+    "route": "/portfolio/okna-lesko/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Okna Lesko - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/okna-lesko/",
+    "mirrorFile": "portfolio__okna-lesko.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 140,
+    "route": "/portfolio/orgle-opus-400/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Orgle (Opus 400) - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/orgle-opus-400/",
+    "mirrorFile": "portfolio__orgle-opus-400.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 141,
+    "route": "/portfolio/salon-bonboniera-kras/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Salon &quot;Bonboniera Kraš&quot; - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/salon-bonboniera-kras/",
+    "mirrorFile": "portfolio__salon-bonboniera-kras.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 142,
+    "route": "/portfolio/sintal/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Sintal - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/sintal/",
+    "mirrorFile": "portfolio__sintal.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 143,
+    "route": "/portfolio/terme-dobrna/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Terme Dobrna - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/terme-dobrna/",
+    "mirrorFile": "portfolio__terme-dobrna.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 144,
+    "route": "/portfolio/transport/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Transport - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/transport/",
+    "mirrorFile": "portfolio__transport.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 145,
+    "route": "/portfolio/ventilacijski-sistemi/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Ventilacijski sistemi - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/ventilacijski-sistemi/",
+    "mirrorFile": "portfolio__ventilacijski-sistemi.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 146,
+    "route": "/portfolio/vila-pavlina/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Vila Pavlina - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/vila-pavlina/",
+    "mirrorFile": "portfolio__vila-pavlina.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 147,
+    "route": "/portfolio/vrata-doors/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Vrata Doors - DO-RAL d.o.o.",
+    "url": "https://doral.si/portfolio/vrata-doors/",
+    "mirrorFile": "portfolio__vrata-doors.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 148,
+    "route": "/product/475-hs/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intergard 475 HS - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/475-hs/",
+    "mirrorFile": "product__475-hs.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 149,
+    "route": "/product/akrilni-beli-pokrivni-lak-pgsc5100-a/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Akrilni beli pokrivni lak PGSC5100-A - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/akrilni-beli-pokrivni-lak-pgsc5100-a/",
+    "mirrorFile": "product__akrilni-beli-pokrivni-lak-pgsc5100-a.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 150,
+    "route": "/product/akrilni-beli-temeljni-lak-pgfa3051/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Akrilni beli temeljni lak PGFA3051 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/akrilni-beli-temeljni-lak-pgfa3051/",
+    "mirrorFile": "product__akrilni-beli-temeljni-lak-pgfa3051.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 151,
+    "route": "/product/akrilni-koncni-lak-hq-vpac0166/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Akrilni končni lak - HQ VPAC0166 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/akrilni-koncni-lak-hq-vpac0166/",
+    "mirrorFile": "product__akrilni-koncni-lak-hq-vpac0166.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 152,
+    "route": "/product/akrilni-prozorni-temeljni-lak-fpac3055/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Akrilni prozorni temeljni lak FPAC3055 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/akrilni-prozorni-temeljni-lak-fpac3055/",
+    "mirrorFile": "product__akrilni-prozorni-temeljni-lak-fpac3055.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 153,
+    "route": "/product/akrilni-univerzalni-koncni-lak-hq-vpff3057/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Akrilni univerzalni/končni lak - HQ VPFF3057 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/akrilni-univerzalni-koncni-lak-hq-vpff3057/",
+    "mirrorFile": "product__akrilni-univerzalni-koncni-lak-hq-vpff3057.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 154,
+    "route": "/product/aouawood-fineline/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Fineline - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/aouawood-fineline/",
+    "mirrorFile": "product__aouawood-fineline.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "known-typo-candidate",
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 155,
+    "route": "/product/aqauawood-primo/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Primo - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/aqauawood-primo/",
+    "mirrorFile": "product__aqauawood-primo.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "known-typo-candidate",
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 156,
+    "route": "/product/aquawood-covapro/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Covapro - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/aquawood-covapro/",
+    "mirrorFile": "product__aquawood-covapro.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 157,
+    "route": "/product/aquawood-dsl-carat/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood DSL Carat - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/aquawood-dsl-carat/",
+    "mirrorFile": "product__aquawood-dsl-carat.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 158,
+    "route": "/product/aquawood-finapro/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Finapro - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/aquawood-finapro/",
+    "mirrorFile": "product__aquawood-finapro.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 159,
+    "route": "/product/aquawood-intercare-iso/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Intercare ISO - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/aquawood-intercare-iso/",
+    "mirrorFile": "product__aquawood-intercare-iso.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 160,
+    "route": "/product/aquawood-intermedio-iso-za-brizganje/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Intermedio ISO - za brizganje - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/aquawood-intermedio-iso-za-brizganje/",
+    "mirrorFile": "product__aquawood-intermedio-iso-za-brizganje.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 161,
+    "route": "/product/aquawood-intermedio-za-potapljanje/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Intermedio – za potapljanje - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/aquawood-intermedio-za-potapljanje/",
+    "mirrorFile": "product__aquawood-intermedio-za-potapljanje.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 162,
+    "route": "/product/aquawood-larchenol-sq-tq/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Lärchenöl SQ / TQ - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/aquawood-larchenol-sq-tq/",
+    "mirrorFile": "product__aquawood-larchenol-sq-tq.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 163,
+    "route": "/product/aquawood-nativa/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Nativa - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/aquawood-nativa/",
+    "mirrorFile": "product__aquawood-nativa.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 164,
+    "route": "/product/aquawood-primo/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Primo - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/aquawood-primo/",
+    "mirrorFile": "product__aquawood-primo.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 165,
+    "route": "/product/aquawood-protor-base-d-ng/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Protor - Base D NG - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/aquawood-protor-base-d-ng/",
+    "mirrorFile": "product__aquawood-protor-base-d-ng.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 166,
+    "route": "/product/aquawood-protor-base-l-ng/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Protor - Base L NG - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/aquawood-protor-base-l-ng/",
+    "mirrorFile": "product__aquawood-protor-base-l-ng.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 167,
+    "route": "/product/aquawood-protor-finish-d-ng/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Protor - Finish D NG - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/aquawood-protor-finish-d-ng/",
+    "mirrorFile": "product__aquawood-protor-finish-d-ng.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 168,
+    "route": "/product/aquawood-protor-finish-l-ng/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Aquawood Protor - Finish L NG - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/aquawood-protor-finish-l-ng/",
+    "mirrorFile": "product__aquawood-protor-finish-l-ng.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 169,
+    "route": "/product/interbond-1202-upc/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interbond 1202 UPC - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interbond-1202-upc/",
+    "mirrorFile": "product__interbond-1202-upc.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 170,
+    "route": "/product/interbond-2340-upc/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interbond 2340 UPC - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interbond-2340-upc/",
+    "mirrorFile": "product__interbond-2340-upc.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 171,
+    "route": "/product/interchar-1120/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interchar 1120 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interchar-1120/",
+    "mirrorFile": "product__interchar-1120.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 172,
+    "route": "/product/interchar-1160/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interchar 1160 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interchar-1160/",
+    "mirrorFile": "product__interchar-1160.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 173,
+    "route": "/product/interchar-1260/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interchar 1260 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interchar-1260/",
+    "mirrorFile": "product__interchar-1260.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 174,
+    "route": "/product/interchar-404/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interchar 404 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interchar-404/",
+    "mirrorFile": "product__interchar-404.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 175,
+    "route": "/product/intercure-200-hs/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intercure 200 HS - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/intercure-200-hs/",
+    "mirrorFile": "product__intercure-200-hs.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 176,
+    "route": "/product/intercure-200/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intercure 200 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/intercure-200/",
+    "mirrorFile": "product__intercure-200.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 177,
+    "route": "/product/intercure-99/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intercure 99 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/intercure-99/",
+    "mirrorFile": "product__intercure-99.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 178,
+    "route": "/product/intergard-251-hs/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intergard 251 HS - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/intergard-251-hs/",
+    "mirrorFile": "product__intergard-251-hs.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 179,
+    "route": "/product/intergard-251/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intergard 251 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/intergard-251/",
+    "mirrorFile": "product__intergard-251.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 180,
+    "route": "/product/intergard-263/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intergard 263 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/intergard-263/",
+    "mirrorFile": "product__intergard-263.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 181,
+    "route": "/product/intergard-345/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intergard 345 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/intergard-345/",
+    "mirrorFile": "product__intergard-345.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 182,
+    "route": "/product/intergard-7600/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intergard 7600 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/intergard-7600/",
+    "mirrorFile": "product__intergard-7600.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 183,
+    "route": "/product/interplus-356/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interplus 356 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interplus-356/",
+    "mirrorFile": "product__interplus-356.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 184,
+    "route": "/product/interprime-198/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interprime 198 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interprime-198/",
+    "mirrorFile": "product__interprime-198.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 185,
+    "route": "/product/interseal-670-hs/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interseal 670 HS - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interseal-670-hs/",
+    "mirrorFile": "product__interseal-670-hs.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 186,
+    "route": "/product/intershield-300/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intershield 300 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/intershield-300/",
+    "mirrorFile": "product__intershield-300.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 187,
+    "route": "/product/intersmooth-7640-hs-spc-test/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intersmooth 7640 HS SPC Test - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/intersmooth-7640-hs-spc-test/",
+    "mirrorFile": "product__intersmooth-7640-hs-spc-test.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "test-or-copy",
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "exclude-candidate"
+  },
+  {
+    "index": 188,
+    "route": "/product/intersmooth-7640-hs-spc/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intersmooth 7640 HS SPC - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/intersmooth-7640-hs-spc/",
+    "mirrorFile": "product__intersmooth-7640-hs-spc.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 189,
+    "route": "/product/interspeed-6400/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interspeed 6400 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interspeed-6400/",
+    "mirrorFile": "product__interspeed-6400.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 190,
+    "route": "/product/interswift-6800-hs/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interswift 6800 HS - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interswift-6800-hs/",
+    "mirrorFile": "product__interswift-6800-hs.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 191,
+    "route": "/product/interthane-1070/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interthane 1070 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interthane-1070/",
+    "mirrorFile": "product__interthane-1070.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 192,
+    "route": "/product/interthane-3230-sg/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interthane 3230 SG - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interthane-3230-sg/",
+    "mirrorFile": "product__interthane-3230-sg.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 193,
+    "route": "/product/interthane-870/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interthane 870 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interthane-870/",
+    "mirrorFile": "product__interthane-870.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 194,
+    "route": "/product/interthane-990-sg/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interthane 990 SG - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interthane-990-sg/",
+    "mirrorFile": "product__interthane-990-sg.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 195,
+    "route": "/product/interthane-990/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interthane 990 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interthane-990/",
+    "mirrorFile": "product__interthane-990.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 196,
+    "route": "/product/intertherm-50/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Intertherm 50 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/intertherm-50/",
+    "mirrorFile": "product__intertherm-50.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 197,
+    "route": "/product/intertline-2981/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interline 2981 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/intertline-2981/",
+    "mirrorFile": "product__intertline-2981.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 198,
+    "route": "/product/intertline-850/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interline 850 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/intertline-850/",
+    "mirrorFile": "product__intertline-850.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 199,
+    "route": "/product/interzinc-22/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interzinc 22 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interzinc-22/",
+    "mirrorFile": "product__interzinc-22.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 200,
+    "route": "/product/interzinc-52/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interzinc 52 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interzinc-52/",
+    "mirrorFile": "product__interzinc-52.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 201,
+    "route": "/product/interzone-954/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Interzone 954 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/interzone-954/",
+    "mirrorFile": "product__interzone-954.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 202,
+    "route": "/product/lignatur-high-solid-hartgrund-farblos/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignatur High-solid Hartgrund LN100GK9V005259 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/lignatur-high-solid-hartgrund-farblos/",
+    "mirrorFile": "product__lignatur-high-solid-hartgrund-farblos.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 203,
+    "route": "/product/lignatur-protect-hartol/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignatur Protect Hartol ON010MK-V004212 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/lignatur-protect-hartol/",
+    "mirrorFile": "product__lignatur-protect-hartol.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 204,
+    "route": "/product/lignatur-wachsol/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignatur Wachsol 75035-0-0000 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/lignatur-wachsol/",
+    "mirrorFile": "product__lignatur-wachsol.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 205,
+    "route": "/product/lignovit-color-stq-1/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Color STQ - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/lignovit-color-stq-1/",
+    "mirrorFile": "product__lignovit-color-stq-1.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 206,
+    "route": "/product/lignovit-interior-uv-100/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Interior UV 100 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/lignovit-interior-uv-100/",
+    "mirrorFile": "product__lignovit-interior-uv-100.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 207,
+    "route": "/product/lignovit-lasur/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Lasur - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/lignovit-lasur/",
+    "mirrorFile": "product__lignovit-lasur.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 208,
+    "route": "/product/lignovit-platin/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Platin - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/lignovit-platin/",
+    "mirrorFile": "product__lignovit-platin.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 209,
+    "route": "/product/lignovit-plus/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Plus - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/lignovit-plus/",
+    "mirrorFile": "product__lignovit-plus.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 210,
+    "route": "/product/lignovit-primo/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Primo - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/lignovit-primo/",
+    "mirrorFile": "product__lignovit-primo.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 211,
+    "route": "/product/lignovit-sperrgrund/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Sperrgrund - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/lignovit-sperrgrund/",
+    "mirrorFile": "product__lignovit-sperrgrund.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 212,
+    "route": "/product/lignovit-spritzfertig-ng/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Spritzfertig NG - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/lignovit-spritzfertig-ng/",
+    "mirrorFile": "product__lignovit-spritzfertig-ng.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 213,
+    "route": "/product/lignovit-terra/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Terra - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/lignovit-terra/",
+    "mirrorFile": "product__lignovit-terra.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 214,
+    "route": "/product/lignovit-ultramatt/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Lignovit Ultramatt - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/lignovit-ultramatt/",
+    "mirrorFile": "product__lignovit-ultramatt.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 215,
+    "route": "/product/pflegenset-smart/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Pflegenset Smart - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/pflegenset-smart/",
+    "mirrorFile": "product__pflegenset-smart.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 216,
+    "route": "/product/pflegenset-vzdrzevalni-set-za-vhodna-vrata/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Pflegenset – vzdrževalni set za vhodna vrata - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/pflegenset-vzdrzevalni-set-za-vhodna-vrata/",
+    "mirrorFile": "product__pflegenset-vzdrzevalni-set-za-vhodna-vrata.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 217,
+    "route": "/product/pgsm-8400-soft-matt/",
+    "locale": "sl",
+    "family": "product",
+    "title": "PGSM 8400 - Soft matt - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/pgsm-8400-soft-matt/",
+    "mirrorFile": "product__pgsm-8400-soft-matt.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 218,
+    "route": "/product/poliuretanski-beli-koncni-lak-eco-pgsm525020a/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Poliuretanski beli končni lak - ECO PGSM525020A - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/poliuretanski-beli-koncni-lak-eco-pgsm525020a/",
+    "mirrorFile": "product__poliuretanski-beli-koncni-lak-eco-pgsm525020a.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 219,
+    "route": "/product/poliuretanski-beli-koncni-lak-hq-pgsm340130a/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Poliuretanski beli končni lak - HQ PGSM340130A - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/poliuretanski-beli-koncni-lak-hq-pgsm340130a/",
+    "mirrorFile": "product__poliuretanski-beli-koncni-lak-hq-pgsm340130a.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 220,
+    "route": "/product/poliuretanski-beli-koncni-lak-visoki-sijaj-pgsl0330-a/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Poliuretanski beli končni lak - visoki sijaj PGSL0330A - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/poliuretanski-beli-koncni-lak-visoki-sijaj-pgsl0330-a/",
+    "mirrorFile": "product__poliuretanski-beli-koncni-lak-visoki-sijaj-pgsl0330-a.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 221,
+    "route": "/product/poliuretanski-beli-temeljni-lak-pgfo456/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Poliuretanski beli temeljni lak PGFO456 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/poliuretanski-beli-temeljni-lak-pgfo456/",
+    "mirrorFile": "product__poliuretanski-beli-temeljni-lak-pgfo456.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 222,
+    "route": "/product/poliuretanski-prozorni-koncni-lak-vertikalni-vpur525020/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Poliuretanski prozorni končni lak - vertikalni VPUR525020 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/poliuretanski-prozorni-koncni-lak-vertikalni-vpur525020/",
+    "mirrorFile": "product__poliuretanski-prozorni-koncni-lak-vertikalni-vpur525020.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 223,
+    "route": "/product/poliuretanski-prozorni-temeljni-lak-fpur0012/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Poliuretanski prozorni temeljni lak FPUR0012 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/poliuretanski-prozorni-temeljni-lak-fpur0012/",
+    "mirrorFile": "product__poliuretanski-prozorni-temeljni-lak-fpur0012.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 224,
+    "route": "/product/protor-primo/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Protor Primo - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/protor-primo/",
+    "mirrorFile": "product__protor-primo.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 225,
+    "route": "/product/pullex-3-v-1-lasure/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Pullex 3 v 1 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/pullex-3-v-1-lasure/",
+    "mirrorFile": "product__pullex-3-v-1-lasure.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 226,
+    "route": "/product/pullex-bodenol/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Pullex Bodenöl - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/pullex-bodenol/",
+    "mirrorFile": "product__pullex-bodenol.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 227,
+    "route": "/product/pullex-holzol/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Pullex Holzöl - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/pullex-holzol/",
+    "mirrorFile": "product__pullex-holzol.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 228,
+    "route": "/product/pullex-impragnier-grund/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Pullex Imprägnier - Grund - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/pullex-impragnier-grund/",
+    "mirrorFile": "product__pullex-impragnier-grund.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 229,
+    "route": "/product/pullex-plus-lasur/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Pullex Plus - Lasur - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/pullex-plus-lasur/",
+    "mirrorFile": "product__pullex-plus-lasur.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 230,
+    "route": "/product/pullex-silverwood/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Pullex Silverwood - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/pullex-silverwood/",
+    "mirrorFile": "product__pullex-silverwood.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 231,
+    "route": "/product/pullex-teakol/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Pullex Teaköl - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/pullex-teakol/",
+    "mirrorFile": "product__pullex-teakol.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 232,
+    "route": "/product/puridur-feinschliffgrund-32075/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Puridur Feinschliffgrund 32075 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/puridur-feinschliffgrund-32075/",
+    "mirrorFile": "product__puridur-feinschliffgrund-32075.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 233,
+    "route": "/product/puridur-fundus-isolierfuller-31055-0-9100/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Puridur Fundus isolierfuller 31055-0-9100 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/puridur-fundus-isolierfuller-31055-0-9100/",
+    "mirrorFile": "product__puridur-fundus-isolierfuller-31055-0-9100.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 234,
+    "route": "/product/puridur-holzeffekt-mattlack-33079-9-vs-42370/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Puridur Holzeffekt Mattlack 33079-9-VS 42370 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/puridur-holzeffekt-mattlack-33079-9-vs-42370/",
+    "mirrorFile": "product__puridur-holzeffekt-mattlack-33079-9-vs-42370.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 235,
+    "route": "/product/puridur-isoliergrund-30507/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Puridur Isoliergrund 30507 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/puridur-isoliergrund-30507/",
+    "mirrorFile": "product__puridur-isoliergrund-30507.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 236,
+    "route": "/product/puridur-karat-33550/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Puridur Karat 33550 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/puridur-karat-33550/",
+    "mirrorFile": "product__puridur-karat-33550.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 237,
+    "route": "/product/puridur-lack-farblos-hochglanzed-33320-1-0000/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Puridur Lack farblos hochglanzed 33320-1-0000 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/puridur-lack-farblos-hochglanzed-33320-1-0000/",
+    "mirrorFile": "product__puridur-lack-farblos-hochglanzed-33320-1-0000.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 238,
+    "route": "/product/puridur-mehrschichtlack-33056/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Puridur Mehrschichtlack 33056 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/puridur-mehrschichtlack-33056/",
+    "mirrorFile": "product__puridur-mehrschichtlack-33056.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 239,
+    "route": "/product/puridur-saphir-33560/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Puridur Saphir 33560 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/puridur-saphir-33560/",
+    "mirrorFile": "product__puridur-saphir-33560.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 240,
+    "route": "/product/sistem-lignovit-protect/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Sistem Lignovit Protect - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/sistem-lignovit-protect/",
+    "mirrorFile": "product__sistem-lignovit-protect.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 241,
+    "route": "/product/upe-lack-mit-uv-absorber-53070-1-0000/",
+    "locale": "sl",
+    "family": "product",
+    "title": "UPE – lack mit UV absorber 53070-1-0000 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/upe-lack-mit-uv-absorber-53070-1-0000/",
+    "mirrorFile": "product__upe-lack-mit-uv-absorber-53070-1-0000.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 242,
+    "route": "/product/upe-zusatzlack-58400-0-0000/",
+    "locale": "sl",
+    "family": "product",
+    "title": "UPE Zusatzlack 58400-0-0000 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/upe-zusatzlack-58400-0-0000/",
+    "mirrorFile": "product__upe-zusatzlack-58400-0-0000.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 243,
+    "route": "/product/variopur-brilliant-pu820mp1-ral/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Variopur Brilliant PU820MP1-RAL - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/variopur-brilliant-pu820mp1-ral/",
+    "mirrorFile": "product__variopur-brilliant-pu820mp1-ral.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 244,
+    "route": "/product/variopur-plus-33800-6-pigm/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Variopur plus 33800-6-pigm - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/variopur-plus-33800-6-pigm/",
+    "mirrorFile": "product__variopur-plus-33800-6-pigm.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 245,
+    "route": "/product/variopur-primo-33055-6-pigm/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Variopur primo 33055-6-pigm - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/variopur-primo-33055-6-pigm/",
+    "mirrorFile": "product__variopur-primo-33055-6-pigm.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 246,
+    "route": "/product/vodni-premaz-wtve097e20/",
+    "locale": "sl",
+    "family": "product",
+    "title": "Vodni premaz WTVE097E20 - DO-RAL d.o.o.",
+    "url": "https://doral.si/product/vodni-premaz-wtve097e20/",
+    "mirrorFile": "product__vodni-premaz-wtve097e20.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "duplicate-product-prefix-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 247,
+    "route": "/reference/",
+    "locale": "sl",
+    "family": "reference",
+    "title": "Reference - DO-RAL d.o.o.",
+    "url": "https://doral.si/reference/",
+    "mirrorFile": "reference.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 248,
+    "route": "/shop/",
+    "locale": "sl",
+    "family": "shop",
+    "title": "- DO-RAL d.o.o.",
+    "url": "https://doral.si/shop/",
+    "mirrorFile": "shop.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 249,
+    "route": "/splosni-pogoji/",
+    "locale": "sl",
+    "family": "legal",
+    "title": "Splošni pogoji - DO-RAL d.o.o.",
+    "url": "https://doral.si/splosni-pogoji/",
+    "mirrorFile": "splosni-pogoji.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 250,
+    "route": "/en/",
+    "locale": "en",
+    "family": "home",
+    "title": "Home - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/",
+    "mirrorFile": "en.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 251,
+    "route": "/en/portfolio/vila-privillage-stare/",
+    "locale": "en",
+    "family": "reference",
+    "title": "Apartmaji Privillage - Stare - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/portfolio/vila-privillage-stare/",
+    "mirrorFile": "en__portfolio__vila-privillage-stare.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 252,
+    "route": "/en/shop/",
+    "locale": "en",
+    "family": "shop",
+    "title": "- DO-RAL d.o.o.",
+    "url": "https://doral.si/en/shop/",
+    "mirrorFile": "en__shop.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 253,
+    "route": "/en/product-category/paints-and-coatings-for-wood/",
+    "locale": "en",
+    "family": "category",
+    "title": "Paints and coatings for wood - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-wood/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-wood.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 254,
+    "route": "/en/product-category/paints-and-coatings-for-wood/internal-coatings/",
+    "locale": "en",
+    "family": "category",
+    "title": "Internal coatings - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-wood__internal-coatings.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 255,
+    "route": "/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/",
+    "locale": "en",
+    "family": "category",
+    "title": "General use - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-wood__internal-coatings__general-use.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 256,
+    "route": "/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/acrylic-coatings/",
+    "locale": "en",
+    "family": "category",
+    "title": "Acrylic coatings - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/acrylic-coatings/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-wood__internal-coatings__general-use__acrylic-coatings.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 257,
+    "route": "/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/water-based-coatings/",
+    "locale": "en",
+    "family": "category",
+    "title": "Water based coatings - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/water-based-coatings/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-wood__internal-coatings__general-use__water-based-coatings.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 258,
+    "route": "/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/polyurethane-coatings/",
+    "locale": "en",
+    "family": "category",
+    "title": "Polyurethane coatings - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/polyurethane-coatings/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-wood__internal-coatings__general-use__polyurethane-coatings.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 259,
+    "route": "/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/mix-system/",
+    "locale": "en",
+    "family": "category",
+    "title": "Mix system - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/mix-system/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-wood__internal-coatings__general-use__mix-system.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 260,
+    "route": "/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/solvents-and-additives/",
+    "locale": "en",
+    "family": "category",
+    "title": "Solvents and additives - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/solvents-and-additives/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-wood__internal-coatings__general-use__solvents-and-additives.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 261,
+    "route": "/en/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/",
+    "locale": "en",
+    "family": "category",
+    "title": "Challenging surfaces - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-wood__internal-coatings__challenging-surfaces.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 262,
+    "route": "/en/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/oils/",
+    "locale": "en",
+    "family": "category",
+    "title": "Oils - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/oils/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-wood__internal-coatings__challenging-surfaces__oils.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 263,
+    "route": "/en/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/polyurethane-acrylic-coatings/",
+    "locale": "en",
+    "family": "category",
+    "title": "Polyurethane acrylic coatings - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/polyurethane-acrylic-coatings/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-wood__internal-coatings__challenging-surfaces__polyurethane-acrylic-coatings.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 264,
+    "route": "/en/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/special-products/",
+    "locale": "en",
+    "family": "category",
+    "title": "Special products - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/special-products/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-wood__internal-coatings__challenging-surfaces__special-products.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 265,
+    "route": "/en/product-category/paints-and-coatings-for-wood/external-coatings/",
+    "locale": "en",
+    "family": "category",
+    "title": "External coatings - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-wood/external-coatings/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-wood__external-coatings.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 266,
+    "route": "/en/product-category/paints-and-coatings-for-wood/external-coatings/doors/",
+    "locale": "en",
+    "family": "category",
+    "title": "Doors - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-wood/external-coatings/doors/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-wood__external-coatings__doors.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 267,
+    "route": "/en/product-category/paints-and-coatings-for-wood/external-coatings/windows/",
+    "locale": "en",
+    "family": "category",
+    "title": "Windows - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-wood/external-coatings/windows/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-wood__external-coatings__windows.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 268,
+    "route": "/en/product-category/paints-and-coatings-for-wood/external-coatings/wooden-houses-balconies-canopies-and-garden-furniture/",
+    "locale": "en",
+    "family": "category",
+    "title": "Wooden houses, balconies, canopies and garden furniture - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-wood/external-coatings/wooden-houses-balconies-canopies-and-garden-furniture/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-wood__external-coatings__wooden-houses-balconies-canopies-and-garden-furniture.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 269,
+    "route": "/en/product-category/paints-and-coatings-for-wood/external-coatings/wooden-houses-balconies-canopies-and-garden-furniture/solvent-materials-pullex/",
+    "locale": "en",
+    "family": "category",
+    "title": "Solvent materials Pullex - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-wood/external-coatings/wooden-houses-balconies-canopies-and-garden-furniture/solvent-materials-pullex/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-wood__external-coatings__wooden-houses-balconies-canopies-and-garden-furniture__solvent-materials-pullex.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 270,
+    "route": "/en/product-category/paints-and-coatings-for-wood/external-coatings/wooden-houses-balconies-canopies-and-garden-furniture/water-materials-lignovit/",
+    "locale": "en",
+    "family": "category",
+    "title": "Water materials Lignovit - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-wood/external-coatings/wooden-houses-balconies-canopies-and-garden-furniture/water-materials-lignovit/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-wood__external-coatings__wooden-houses-balconies-canopies-and-garden-furniture__water-materials-lignovit.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 271,
+    "route": "/en/product-category/paints-and-coatings-for-metal/",
+    "locale": "en",
+    "family": "category",
+    "title": "Paints and coatings for metal - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-metal/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-metal.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 272,
+    "route": "/en/product-category/paints-and-coatings-for-metal/constructions/",
+    "locale": "en",
+    "family": "category",
+    "title": "Constructions - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-metal/constructions/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-metal__constructions.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 273,
+    "route": "/en/product-category/paints-and-coatings-for-metal/energetics/",
+    "locale": "en",
+    "family": "category",
+    "title": "Energetics - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-metal/energetics/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-metal__energetics.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 274,
+    "route": "/en/product-category/paints-and-coatings-for-metal/oil-industry/",
+    "locale": "en",
+    "family": "category",
+    "title": "Oil industry - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-metal/oil-industry/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-metal__oil-industry.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 275,
+    "route": "/en/product-category/paints-and-coatings-for-metal/passive-fire-protection/",
+    "locale": "en",
+    "family": "category",
+    "title": "Passive fire protection - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-metal/passive-fire-protection/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-metal__passive-fire-protection.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 276,
+    "route": "/en/product-category/paints-and-coatings-for-metal/ship-program/",
+    "locale": "en",
+    "family": "category",
+    "title": "Ship program - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-metal/ship-program/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-metal__ship-program.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 277,
+    "route": "/en/product-category/paints-and-coatings-for-metal/transport-mechanical-engineering-mining/",
+    "locale": "en",
+    "family": "category",
+    "title": "Transport, mechanical engineering, mining - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product-category/paints-and-coatings-for-metal/transport-mechanical-engineering-mining/",
+    "mirrorFile": "en__product-category__paints-and-coatings-for-metal__transport-mechanical-engineering-mining.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 278,
+    "route": "/en/brochures-and-flyers/",
+    "locale": "en",
+    "family": "publication",
+    "title": "Brochures and flyers - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/brochures-and-flyers/",
+    "mirrorFile": "en__brochures-and-flyers.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 279,
+    "route": "/en/references/",
+    "locale": "en",
+    "family": "reference",
+    "title": "References - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/references/",
+    "mirrorFile": "en__references.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 280,
+    "route": "/en/contact/",
+    "locale": "en",
+    "family": "contact",
+    "title": "Contact - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/contact/",
+    "mirrorFile": "en__contact.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 281,
+    "route": "/en/portfolio/hotel-bohinj/",
+    "locale": "en",
+    "family": "reference",
+    "title": "Hotel Bohinj - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/portfolio/hotel-bohinj/",
+    "mirrorFile": "en__portfolio__hotel-bohinj.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 282,
+    "route": "/en/portfolio/rakican-sports-hall/",
+    "locale": "en",
+    "family": "reference",
+    "title": "Rakičan Sports Hall - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/portfolio/rakican-sports-hall/",
+    "mirrorFile": "en__portfolio__hotel-bohinj.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 283,
+    "route": "/en/portfolio/hotel-soca/",
+    "locale": "en",
+    "family": "reference",
+    "title": "Hotel Soča - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/portfolio/hotel-soca/",
+    "mirrorFile": "en__portfolio__hotel-soca.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 284,
+    "route": "/en/portfolio/lesko-windows/",
+    "locale": "en",
+    "family": "reference",
+    "title": "Lesko Windows - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/portfolio/lesko-windows/",
+    "mirrorFile": "en__portfolio__lesko-windows.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 285,
+    "route": "/en/portfolio/intergenerational-center-bled/",
+    "locale": "en",
+    "family": "reference",
+    "title": "Intergenerational Center Bled - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/portfolio/intergenerational-center-bled/",
+    "mirrorFile": "en__portfolio__intergenerational-center-bled.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 286,
+    "route": "/en/portfolio/doors-doors/",
+    "locale": "en",
+    "family": "reference",
+    "title": "Doors &quot;Doors&quot; - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/portfolio/doors-doors/",
+    "mirrorFile": "en__portfolio__doors-doors.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 287,
+    "route": "/en/general-terms-and-conditions/",
+    "locale": "en",
+    "family": "legal",
+    "title": "General Terms and Conditions - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/general-terms-and-conditions/",
+    "mirrorFile": "en__general-terms-and-conditions.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 288,
+    "route": "/en/product/pullex-holzol/",
+    "locale": "en",
+    "family": "product",
+    "title": "Pullex Holzöl - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/pullex-holzol/",
+    "mirrorFile": "en__product__pullex-holzol.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 289,
+    "route": "/en/product/aquawood-intermedio-iso-for-spraying/",
+    "locale": "en",
+    "family": "product",
+    "title": "Aquawood Intermedio ISO – for spraying - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/aquawood-intermedio-iso-for-spraying/",
+    "mirrorFile": "en__product__aquawood-intermedio-iso-for-spraying.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 290,
+    "route": "/en/product/aquawood-intermedio-for-dipping/",
+    "locale": "en",
+    "family": "product",
+    "title": "Aquawood Intermedio – for dipping - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/aquawood-intermedio-for-dipping/",
+    "mirrorFile": "en__product__aquawood-intermedio-for-dipping.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 291,
+    "route": "/en/product/aquawood-intercare-iso/",
+    "locale": "en",
+    "family": "product",
+    "title": "Aquawood Intercare ISO - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/aquawood-intercare-iso/",
+    "mirrorFile": "en__product__aquawood-intercare-iso.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 292,
+    "route": "/en/product/acrylic-white-primer-pgfa3051/",
+    "locale": "en",
+    "family": "product",
+    "title": "Acrylic white primer PGFA3051 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/acrylic-white-primer-pgfa3051/",
+    "mirrorFile": "en__product__acrylic-white-primer-pgfa3051.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 293,
+    "route": "/en/product/aquawood-finapro/",
+    "locale": "en",
+    "family": "product",
+    "title": "Aquawood Finapro - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/aquawood-finapro/",
+    "mirrorFile": "en__product__aquawood-finapro.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 294,
+    "route": "/en/product/aquawood-covapro/",
+    "locale": "en",
+    "family": "product",
+    "title": "Aquawood Covapro - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/aquawood-covapro/",
+    "mirrorFile": "en__product__aquawood-covapro.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 295,
+    "route": "/en/product/acrylic-white-covering-coat-pgsc5100-a/",
+    "locale": "en",
+    "family": "product",
+    "title": "Acrylic white enamel PGSC5100-A - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/acrylic-white-covering-coat-pgsc5100-a/",
+    "mirrorFile": "en__product__acrylic-white-covering-coat-pgsc5100-a.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 296,
+    "route": "/en/product/aquawood-dsl-carat/",
+    "locale": "en",
+    "family": "product",
+    "title": "Aquawood DSL Carat - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/aquawood-dsl-carat/",
+    "mirrorFile": "en__product__aquawood-dsl-carat.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 297,
+    "route": "/en/product/akrilni-koncni-lak-hq-vpac0166/",
+    "locale": "en",
+    "family": "product",
+    "title": "Acrylic varnish - HQ VPAC0166 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/akrilni-koncni-lak-hq-vpac0166/",
+    "mirrorFile": "en__product__akrilni-koncni-lak-hq-vpac0166.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 298,
+    "route": "/en/product/acrylic-transparent-primer-fpac3055/",
+    "locale": "en",
+    "family": "product",
+    "title": "Acrylic transparent base coat FPAC3055 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/acrylic-transparent-primer-fpac3055/",
+    "mirrorFile": "en__product__acrylic-transparent-primer-fpac3055.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 299,
+    "route": "/en/product/acrylic-universal-coat-topcoat-hq-vpff3057/",
+    "locale": "en",
+    "family": "product",
+    "title": "Acrylic universal varnish – HQ VPFF3057 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/acrylic-universal-coat-topcoat-hq-vpff3057/",
+    "mirrorFile": "en__product__acrylic-universal-coat-topcoat-hq-vpff3057.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 300,
+    "route": "/en/product/aouawood-fineline/",
+    "locale": "en",
+    "family": "product",
+    "title": "Aquawood Fineline - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/aouawood-fineline/",
+    "mirrorFile": "en__product__aouawood-fineline.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "known-typo-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 301,
+    "route": "/en/product/aquawood-larchenol-sq-tq/",
+    "locale": "en",
+    "family": "product",
+    "title": "Aquawood Lärchenöl SQ / TQ - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/aquawood-larchenol-sq-tq/",
+    "mirrorFile": "en__product__aquawood-larchenol-sq-tq.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 302,
+    "route": "/en/product/aquawood-nativa/",
+    "locale": "en",
+    "family": "product",
+    "title": "Aquawood Nativa - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/aquawood-nativa/",
+    "mirrorFile": "en__product__aquawood-nativa.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 303,
+    "route": "/en/product/protor-primo/",
+    "locale": "en",
+    "family": "product",
+    "title": "Protor Primo - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/protor-primo/",
+    "mirrorFile": "en__product__protor-primo.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 304,
+    "route": "/en/product/aqauawood-primo/",
+    "locale": "en",
+    "family": "product",
+    "title": "Aquawood Primo - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/aqauawood-primo/",
+    "mirrorFile": "en__product__aqauawood-primo.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "known-typo-candidate"
+    ],
+    "preliminaryDisposition": "redirect-candidate"
+  },
+  {
+    "index": 305,
+    "route": "/en/product/aquawood-protor-base-l-ng/",
+    "locale": "en",
+    "family": "product",
+    "title": "Aquawood Protor - Base L NG - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/aquawood-protor-base-l-ng/",
+    "mirrorFile": "en__product__aquawood-protor-base-l-ng.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 306,
+    "route": "/en/product/aquawood-protor-base-d-ng/",
+    "locale": "en",
+    "family": "product",
+    "title": "Aquawood Protor - Base D NG - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/aquawood-protor-base-d-ng/",
+    "mirrorFile": "en__product__aquawood-protor-base-d-ng.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 307,
+    "route": "/en/shop/page/2/",
+    "locale": "en",
+    "family": "shop",
+    "title": "- Page 2 of 6 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/shop/page/2/",
+    "mirrorFile": "en__shop__page__2.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "pagination"
+    ],
+    "preliminaryDisposition": "exclude-candidate"
+  },
+  {
+    "index": 308,
+    "route": "/en/shop/page/3/",
+    "locale": "en",
+    "family": "shop",
+    "title": "- Page 3 of 6 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/shop/page/3/",
+    "mirrorFile": "en__shop__page__3.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "pagination"
+    ],
+    "preliminaryDisposition": "exclude-candidate"
+  },
+  {
+    "index": 309,
+    "route": "/en/shop/page/4/",
+    "locale": "en",
+    "family": "shop",
+    "title": "- Page 4 of 6 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/shop/page/4/",
+    "mirrorFile": "en__shop__page__4.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "pagination"
+    ],
+    "preliminaryDisposition": "exclude-candidate"
+  },
+  {
+    "index": 310,
+    "route": "/en/shop/page/5/",
+    "locale": "en",
+    "family": "shop",
+    "title": "- Page 5 of 6 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/shop/page/5/",
+    "mirrorFile": "en__shop__page__5.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "pagination"
+    ],
+    "preliminaryDisposition": "exclude-candidate"
+  },
+  {
+    "index": 311,
+    "route": "/en/shop/page/6/",
+    "locale": "en",
+    "family": "shop",
+    "title": "- Page 6 of 6 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/shop/page/6/",
+    "mirrorFile": "en__shop__page__6.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "pagination"
+    ],
+    "preliminaryDisposition": "exclude-candidate"
+  },
+  {
+    "index": 312,
+    "route": "/en/product/intersmooth-7640-hs-spc-copy/",
+    "locale": "en",
+    "family": "product",
+    "title": "Intersmooth 7640 HS SPC Copy - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/intersmooth-7640-hs-spc-copy/",
+    "mirrorFile": "en__product__intersmooth-7640-hs-spc-copy.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "test-or-copy"
+    ],
+    "preliminaryDisposition": "exclude-candidate"
+  },
+  {
+    "index": 313,
+    "route": "/en/product/intersmooth-7640-hs-spc/",
+    "locale": "en",
+    "family": "product",
+    "title": "Intersmooth 7640 HS SPC - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/intersmooth-7640-hs-spc/",
+    "mirrorFile": "en__product__intersmooth-7640-hs-spc.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 314,
+    "route": "/en/product/interswift-6800-hs/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interswift 6800 HS - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interswift-6800-hs/",
+    "mirrorFile": "en__product__interswift-6800-hs.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 315,
+    "route": "/en/product/aquawood-primo/",
+    "locale": "en",
+    "family": "product",
+    "title": "Aquawood Primo - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/aquawood-primo/",
+    "mirrorFile": "en__product__aquawood-primo.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 316,
+    "route": "/en/product/intergard-7600/",
+    "locale": "en",
+    "family": "product",
+    "title": "Intergard 7600 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/intergard-7600/",
+    "mirrorFile": "en__product__intergard-7600.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 317,
+    "route": "/en/product/intershield-300/",
+    "locale": "en",
+    "family": "product",
+    "title": "Intershield 300 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/intershield-300/",
+    "mirrorFile": "en__product__intershield-300.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 318,
+    "route": "/en/product/intergard-263/",
+    "locale": "en",
+    "family": "product",
+    "title": "Intergard 263 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/intergard-263/",
+    "mirrorFile": "en__product__intergard-263.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 319,
+    "route": "/en/product/interspeed-6400/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interspeed 6400 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interspeed-6400/",
+    "mirrorFile": "en__product__interspeed-6400.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 320,
+    "route": "/en/product/variopur-brilliant-pu820mp1-ral/",
+    "locale": "en",
+    "family": "product",
+    "title": "Variopur Brilliant PU820MP1-RAL - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/variopur-brilliant-pu820mp1-ral/",
+    "mirrorFile": "en__product__variopur-brilliant-pu820mp1-ral.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 321,
+    "route": "/en/product/puridur-lack-farblos-hochglanzed-33320-1-0000/",
+    "locale": "en",
+    "family": "product",
+    "title": "Puridur Lack farblos hochglanzed 33320-1-0000 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/puridur-lack-farblos-hochglanzed-33320-1-0000/",
+    "mirrorFile": "en__product__puridur-lack-farblos-hochglanzed-33320-1-0000.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 322,
+    "route": "/en/product/lignovit-interior-uv-100/",
+    "locale": "en",
+    "family": "product",
+    "title": "Lignovit Interior UV 100 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/lignovit-interior-uv-100/",
+    "mirrorFile": "en__product__lignovit-interior-uv-100.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 323,
+    "route": "/en/product/aqueous-coating-wtve097e20/",
+    "locale": "en",
+    "family": "product",
+    "title": "Aqueous coating WTVE097E20 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/aqueous-coating-wtve097e20/",
+    "mirrorFile": "en__product__aqueous-coating-wtve097e20.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 324,
+    "route": "/en/product/polyurethane-white-primer-pgfo456/",
+    "locale": "en",
+    "family": "product",
+    "title": "Polyurethane white base PGFO456 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/polyurethane-white-primer-pgfo456/",
+    "mirrorFile": "en__product__polyurethane-white-primer-pgfo456.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 325,
+    "route": "/en/product/polyurethane-transparent-primer-fpur0012/",
+    "locale": "en",
+    "family": "product",
+    "title": "Polyurethane transparent base coat FPUR0012 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/polyurethane-transparent-primer-fpur0012/",
+    "mirrorFile": "en__product__polyurethane-transparent-primer-fpur0012.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 326,
+    "route": "/en/product/polyurethane-white-topcoat-eco-pgsm525020a/",
+    "locale": "en",
+    "family": "product",
+    "title": "Polyurethane white enamel – ECO PGSM525020A - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/polyurethane-white-topcoat-eco-pgsm525020a/",
+    "mirrorFile": "en__product__polyurethane-white-topcoat-eco-pgsm525020a.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 327,
+    "route": "/en/product/polyurethane-transparent-topcoat-vertical-vpur525020/",
+    "locale": "en",
+    "family": "product",
+    "title": "Polyurethane transparent topcoat - vertical VPUR525020 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/polyurethane-transparent-topcoat-vertical-vpur525020/",
+    "mirrorFile": "en__product__polyurethane-transparent-topcoat-vertical-vpur525020.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 328,
+    "route": "/en/product/polyurethane-white-topcoat-hq-pgsm340130a/",
+    "locale": "en",
+    "family": "product",
+    "title": "Polyurethane white topcoat – HQ PGSM340120A - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/polyurethane-white-topcoat-hq-pgsm340130a/",
+    "mirrorFile": "en__product__polyurethane-white-topcoat-hq-pgsm340130a.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 329,
+    "route": "/en/product/polyurethane-white-topcoat-high-gloss-pgsl0330a/",
+    "locale": "en",
+    "family": "product",
+    "title": "Polyurethane white topcoat – high gloss PGSL0330A - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/polyurethane-white-topcoat-high-gloss-pgsl0330a/",
+    "mirrorFile": "en__product__polyurethane-white-topcoat-high-gloss-pgsl0330a.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 330,
+    "route": "/en/product/pgsm-8400-soft-matt/",
+    "locale": "en",
+    "family": "product",
+    "title": "PGSM 8400 - Soft matt - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/pgsm-8400-soft-matt/",
+    "mirrorFile": "en__product__pgsm-8400-soft-matt.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 331,
+    "route": "/en/product/lignatur-high-solid-hartgrund-farblos/",
+    "locale": "en",
+    "family": "product",
+    "title": "Lignatur High-solid Hartgrund LN100GK9V005259 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/lignatur-high-solid-hartgrund-farblos/",
+    "mirrorFile": "en__product__lignatur-high-solid-hartgrund-farblos.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 332,
+    "route": "/en/product/lignatur-protect-hartol/",
+    "locale": "en",
+    "family": "product",
+    "title": "Lignatur Protect Hartol ON010MK-V004212 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/lignatur-protect-hartol/",
+    "mirrorFile": "en__product__lignatur-protect-hartol.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 333,
+    "route": "/en/product/lignatur-wachsol/",
+    "locale": "en",
+    "family": "product",
+    "title": "Lignatur Wachsol 75035-0-0000 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/lignatur-wachsol/",
+    "mirrorFile": "en__product__lignatur-wachsol.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 334,
+    "route": "/en/product/puridur-fundus-isolierfuller-31055-0-9100/",
+    "locale": "en",
+    "family": "product",
+    "title": "Puridur Fundus isolierfuller 31055-0-9100 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/puridur-fundus-isolierfuller-31055-0-9100/",
+    "mirrorFile": "en__product__puridur-fundus-isolierfuller-31055-0-9100.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 335,
+    "route": "/en/product/puridur-holzeffekt-mattlack-33079-9-vs-42370/",
+    "locale": "en",
+    "family": "product",
+    "title": "Puridur Holzeffekt Mattlack 33079-9-VS 42370 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/puridur-holzeffekt-mattlack-33079-9-vs-42370/",
+    "mirrorFile": "en__product__puridur-holzeffekt-mattlack-33079-9-vs-42370.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 336,
+    "route": "/en/product/puridur-mehrschichtlack-33056/",
+    "locale": "en",
+    "family": "product",
+    "title": "Puridur Mehrschichtlack 33056 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/puridur-mehrschichtlack-33056/",
+    "mirrorFile": "en__product__puridur-mehrschichtlack-33056.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 337,
+    "route": "/en/product/puridur-saphir-33560/",
+    "locale": "en",
+    "family": "product",
+    "title": "Puridur Saphir 33560 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/puridur-saphir-33560/",
+    "mirrorFile": "en__product__puridur-saphir-33560.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 338,
+    "route": "/en/product/variopur-plus-33800-6-pigm/",
+    "locale": "en",
+    "family": "product",
+    "title": "Variopur plus 33800-6-pigm - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/variopur-plus-33800-6-pigm/",
+    "mirrorFile": "en__product__variopur-plus-33800-6-pigm.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 339,
+    "route": "/en/product/variopur-primo-33055-6-pigm/",
+    "locale": "en",
+    "family": "product",
+    "title": "Variopur primo 33055-6-pigm - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/variopur-primo-33055-6-pigm/",
+    "mirrorFile": "en__product__variopur-primo-33055-6-pigm.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 340,
+    "route": "/en/product/puridur-karat-33550/",
+    "locale": "en",
+    "family": "product",
+    "title": "Puridur Karat 33550 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/puridur-karat-33550/",
+    "mirrorFile": "en__product__puridur-karat-33550.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 341,
+    "route": "/en/product/puridur-feinschliffgrund-32075/",
+    "locale": "en",
+    "family": "product",
+    "title": "Puridur Feinschliffgrund 32075 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/puridur-feinschliffgrund-32075/",
+    "mirrorFile": "en__product__puridur-feinschliffgrund-32075.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 342,
+    "route": "/en/product/puridur-isoliergrund-30507/",
+    "locale": "en",
+    "family": "product",
+    "title": "Puridur Isoliergrund 30507 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/puridur-isoliergrund-30507/",
+    "mirrorFile": "en__product__puridur-isoliergrund-30507.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 343,
+    "route": "/en/product/upe-lack-mit-uv-absorber-53070-1-0000/",
+    "locale": "en",
+    "family": "product",
+    "title": "UPE - lack mit UV absorber 53070-1-0000 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/upe-lack-mit-uv-absorber-53070-1-0000/",
+    "mirrorFile": "en__product__upe-lack-mit-uv-absorber-53070-1-0000.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 344,
+    "route": "/en/product/upe-zusatzlack-58400-0-0000/",
+    "locale": "en",
+    "family": "product",
+    "title": "UPE Zusatzlack 58400-0-0000 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/upe-zusatzlack-58400-0-0000/",
+    "mirrorFile": "en__product__upe-zusatzlack-58400-0-0000.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 345,
+    "route": "/en/product/aquawood-protor-finish-l-ng/",
+    "locale": "en",
+    "family": "product",
+    "title": "Aquawood Protor - Finish L NG - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/aquawood-protor-finish-l-ng/",
+    "mirrorFile": "en__product__aquawood-protor-finish-l-ng.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 346,
+    "route": "/en/product/aquawood-protor-finish-d-ng/",
+    "locale": "en",
+    "family": "product",
+    "title": "Aquawood Protor - Finish D NG - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/aquawood-protor-finish-d-ng/",
+    "mirrorFile": "en__product__aquawood-protor-finish-d-ng.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 347,
+    "route": "/en/product/pflegenset-maintenance-set-for-the-front-door/",
+    "locale": "en",
+    "family": "product",
+    "title": "Pflegenset – maintenance set for the front door - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/pflegenset-maintenance-set-for-the-front-door/",
+    "mirrorFile": "en__product__pflegenset-maintenance-set-for-the-front-door.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 348,
+    "route": "/en/product/pflegenset-smart/",
+    "locale": "en",
+    "family": "product",
+    "title": "Pflegenset Smart - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/pflegenset-smart/",
+    "mirrorFile": "en__product__pflegenset-smart.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 349,
+    "route": "/en/product/pullex-impragnier-grund/",
+    "locale": "en",
+    "family": "product",
+    "title": "Pullex Imprägnier - Grund - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/pullex-impragnier-grund/",
+    "mirrorFile": "en__product__pullex-impragnier-grund.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 350,
+    "route": "/en/product/pullex-plus-lasur/",
+    "locale": "en",
+    "family": "product",
+    "title": "Pullex Plus - Lasur - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/pullex-plus-lasur/",
+    "mirrorFile": "en__product__pullex-plus-lasur.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 351,
+    "route": "/en/product/pullex-3-in-1/",
+    "locale": "en",
+    "family": "product",
+    "title": "Pullex 3 in 1 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/pullex-3-in-1/",
+    "mirrorFile": "en__product__pullex-3-in-1.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 352,
+    "route": "/en/product/pullex-silverwood/",
+    "locale": "en",
+    "family": "product",
+    "title": "Pullex Silverwood - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/pullex-silverwood/",
+    "mirrorFile": "en__product__pullex-silverwood.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 353,
+    "route": "/en/product/pullex-bodenol/",
+    "locale": "en",
+    "family": "product",
+    "title": "Pullex Bodenöl - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/pullex-bodenol/",
+    "mirrorFile": "en__product__pullex-bodenol.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 354,
+    "route": "/en/product/pullex-teakol/",
+    "locale": "en",
+    "family": "product",
+    "title": "Pullex Teaköl - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/pullex-teakol/",
+    "mirrorFile": "en__product__pullex-teakol.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 355,
+    "route": "/en/product/lignovit-primo/",
+    "locale": "en",
+    "family": "product",
+    "title": "Lignovit Primo - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/lignovit-primo/",
+    "mirrorFile": "en__product__lignovit-primo.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 356,
+    "route": "/en/product/lignovit-lasur/",
+    "locale": "en",
+    "family": "product",
+    "title": "Lignovit Lasur - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/lignovit-lasur/",
+    "mirrorFile": "en__product__lignovit-lasur.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 357,
+    "route": "/en/product/lignovit-plus/",
+    "locale": "en",
+    "family": "product",
+    "title": "Lignovit Plus - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/lignovit-plus/",
+    "mirrorFile": "en__product__lignovit-plus.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 358,
+    "route": "/en/product/lignovit-spritzfertig-ng/",
+    "locale": "en",
+    "family": "product",
+    "title": "Lignovit Spritzfertig NG - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/lignovit-spritzfertig-ng/",
+    "mirrorFile": "en__product__lignovit-spritzfertig-ng.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 359,
+    "route": "/en/product/lignovit-sperrgrund/",
+    "locale": "en",
+    "family": "product",
+    "title": "Lignovit Sperrgrund - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/lignovit-sperrgrund/",
+    "mirrorFile": "en__product__lignovit-sperrgrund.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 360,
+    "route": "/en/product/lignovit-color-stq-1/",
+    "locale": "en",
+    "family": "product",
+    "title": "Lignovit Color STQ - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/lignovit-color-stq-1/",
+    "mirrorFile": "en__product__lignovit-color-stq-1.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 361,
+    "route": "/en/product/lignovit-ultramatt/",
+    "locale": "en",
+    "family": "product",
+    "title": "Lignovit Ultramatt - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/lignovit-ultramatt/",
+    "mirrorFile": "en__product__lignovit-ultramatt.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 362,
+    "route": "/en/product/lignovit-platin/",
+    "locale": "en",
+    "family": "product",
+    "title": "Lignovit Platin - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/lignovit-platin/",
+    "mirrorFile": "en__product__lignovit-platin.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 363,
+    "route": "/en/product/lignovit-terra/",
+    "locale": "en",
+    "family": "product",
+    "title": "Lignovit Terra - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/lignovit-terra/",
+    "mirrorFile": "en__product__lignovit-terra.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 364,
+    "route": "/en/product/lignovit-protect-system/",
+    "locale": "en",
+    "family": "product",
+    "title": "Lignovit Protect System - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/lignovit-protect-system/",
+    "mirrorFile": "en__product__lignovit-protect-system.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 365,
+    "route": "/en/product/intergard-251/",
+    "locale": "en",
+    "family": "product",
+    "title": "Intergard 251 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/intergard-251/",
+    "mirrorFile": "en__product__intergard-251.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 366,
+    "route": "/en/product/intergard-251-hs/",
+    "locale": "en",
+    "family": "product",
+    "title": "Intergard 251 HS - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/intergard-251-hs/",
+    "mirrorFile": "en__product__intergard-251-hs.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 367,
+    "route": "/en/product/intergard-345/",
+    "locale": "en",
+    "family": "product",
+    "title": "Intergard 345 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/intergard-345/",
+    "mirrorFile": "en__product__intergard-345.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 368,
+    "route": "/en/product/475-hs/",
+    "locale": "en",
+    "family": "product",
+    "title": "Intergard 475 HS - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/475-hs/",
+    "mirrorFile": "en__product__475-hs.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 369,
+    "route": "/en/product/interprime-198/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interprime 198 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interprime-198/",
+    "mirrorFile": "en__product__interprime-198.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 370,
+    "route": "/en/product/interthane-870/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interthane 870 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interthane-870/",
+    "mirrorFile": "en__product__interthane-870.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 371,
+    "route": "/en/product/interthane-990/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interthane 990 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interthane-990/",
+    "mirrorFile": "en__product__interthane-990.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 372,
+    "route": "/en/product/interthane-990-sg/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interthane 990 SG - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interthane-990-sg/",
+    "mirrorFile": "en__product__interthane-990-sg.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 373,
+    "route": "/en/product/interzinc-52/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interzinc 52 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interzinc-52/",
+    "mirrorFile": "en__product__interzinc-52.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 374,
+    "route": "/en/product/intercure-200/",
+    "locale": "en",
+    "family": "product",
+    "title": "Intercure 200 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/intercure-200/",
+    "mirrorFile": "en__product__intercure-200.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 375,
+    "route": "/en/product/intercure-200-hs/",
+    "locale": "en",
+    "family": "product",
+    "title": "Intercure 200 HS - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/intercure-200-hs/",
+    "mirrorFile": "en__product__intercure-200-hs.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 376,
+    "route": "/en/product/interplus-356/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interplus 356 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interplus-356/",
+    "mirrorFile": "en__product__interplus-356.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 377,
+    "route": "/en/product/interseal-670-hs/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interseal 670 HS - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interseal-670-hs/",
+    "mirrorFile": "en__product__interseal-670-hs.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 378,
+    "route": "/en/product/interzone-954/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interzone 954 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interzone-954/",
+    "mirrorFile": "en__product__interzone-954.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 379,
+    "route": "/en/product/interbond-1202-upc/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interbond 1202 UPC - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interbond-1202-upc/",
+    "mirrorFile": "en__product__interbond-1202-upc.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 380,
+    "route": "/en/product/interbond-2340-upc/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interbond 2340 UPC - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interbond-2340-upc/",
+    "mirrorFile": "en__product__interbond-2340-upc.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 381,
+    "route": "/en/product/intertherm-50/",
+    "locale": "en",
+    "family": "product",
+    "title": "Intertherm 50 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/intertherm-50/",
+    "mirrorFile": "en__product__intertherm-50.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 382,
+    "route": "/en/product/intertline-2981/",
+    "locale": "en",
+    "family": "product",
+    "title": "Intertline 2981 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/intertline-2981/",
+    "mirrorFile": "en__product__intertline-2981.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 383,
+    "route": "/en/product/intertline-850/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interline 850 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/intertline-850/",
+    "mirrorFile": "en__product__intertline-850.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 384,
+    "route": "/en/product/interzinc-22/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interzinc 22 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interzinc-22/",
+    "mirrorFile": "en__product__interzinc-22.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 385,
+    "route": "/en/product/interchar-1120/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interchar 1120 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interchar-1120/",
+    "mirrorFile": "en__product__interchar-1120.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 386,
+    "route": "/en/product/interchar-1160/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interchar 1160 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interchar-1160/",
+    "mirrorFile": "en__product__interchar-1160.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 387,
+    "route": "/en/product/interchar-1260/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interchar 1260 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interchar-1260/",
+    "mirrorFile": "en__product__interchar-1260.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 388,
+    "route": "/en/product/interchar-404/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interchar 404 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interchar-404/",
+    "mirrorFile": "en__product__interchar-404.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 389,
+    "route": "/en/product/intercure-99/",
+    "locale": "en",
+    "family": "product",
+    "title": "Intercure 99 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/intercure-99/",
+    "mirrorFile": "en__product__intercure-99.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 390,
+    "route": "/en/product/interthane-1070/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interthane 1070 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interthane-1070/",
+    "mirrorFile": "en__product__interthane-1070.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 391,
+    "route": "/en/product/interthane-3230-sg/",
+    "locale": "en",
+    "family": "product",
+    "title": "Interthane 3230 SG - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/product/interthane-3230-sg/",
+    "mirrorFile": "en__product__interthane-3230-sg.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 392,
+    "route": "/en/portfolio/terme-dobrna-spa/",
+    "locale": "en",
+    "family": "reference",
+    "title": "Terme Dobrna Spa - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/portfolio/terme-dobrna-spa/",
+    "mirrorFile": "en__portfolio__terme-dobrna-spa.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 393,
+    "route": "/en/portfolio/vila-pavlina/",
+    "locale": "en",
+    "family": "reference",
+    "title": "Vila Pavlina - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/portfolio/vila-pavlina/",
+    "mirrorFile": "en__portfolio__vila-pavlina.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 394,
+    "route": "/en/portfolio/organs-katowice-opus-400/",
+    "locale": "en",
+    "family": "reference",
+    "title": "Organs Katowice – Opus 400 - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/portfolio/organs-katowice-opus-400/",
+    "mirrorFile": "en__portfolio__organs-katowice-opus-400.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 395,
+    "route": "/en/portfolio/salon-bonboniera-kras/",
+    "locale": "en",
+    "family": "reference",
+    "title": "Salon &quot;Bonboniera Kraš&quot; - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/portfolio/salon-bonboniera-kras/",
+    "mirrorFile": "en__portfolio__salon-bonboniera-kras.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 396,
+    "route": "/en/portfolio/joze-pucnik-airport/",
+    "locale": "en",
+    "family": "reference",
+    "title": "Jože Pučnik Airport - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/portfolio/joze-pucnik-airport/",
+    "mirrorFile": "en__portfolio__joze-pucnik-airport.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 397,
+    "route": "/en/portfolio/mahle/",
+    "locale": "en",
+    "family": "reference",
+    "title": "Mahle - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/portfolio/mahle/",
+    "mirrorFile": "en__portfolio__mahle.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 398,
+    "route": "/en/portfolio/transportation/",
+    "locale": "en",
+    "family": "reference",
+    "title": "Transportation - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/portfolio/transportation/",
+    "mirrorFile": "en__portfolio__transportation.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 399,
+    "route": "/en/portfolio/agricultural-machinery/",
+    "locale": "en",
+    "family": "reference",
+    "title": "Agricultural machinery - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/portfolio/agricultural-machinery/",
+    "mirrorFile": "en__portfolio__agricultural-machinery.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 400,
+    "route": "/en/portfolio/ventilation-systems/",
+    "locale": "en",
+    "family": "reference",
+    "title": "Ventilation systems - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/portfolio/ventilation-systems/",
+    "mirrorFile": "en__portfolio__ventilation-systems.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 401,
+    "route": "/en/portfolio/marine-coatings-tehnomont-pula/",
+    "locale": "en",
+    "family": "reference",
+    "title": "Marine coatings: Tehnomont Pula - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/portfolio/marine-coatings-tehnomont-pula/",
+    "mirrorFile": "en__portfolio__marine-coatings-tehnomont-pula.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 402,
+    "route": "/en/portfolio/sintal/",
+    "locale": "en",
+    "family": "reference",
+    "title": "Sintal - DO-RAL d.o.o.",
+    "url": "https://doral.si/en/portfolio/sintal/",
+    "mirrorFile": "en__portfolio__sintal.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 403,
+    "route": "/en/shop/page/1/",
+    "locale": "en",
+    "family": "shop",
+    "title": "- DO-RAL d.o.o.",
+    "url": "https://doral.si/en/shop/page/1/",
+    "mirrorFile": "en__shop__page__1.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "pagination"
+    ],
+    "preliminaryDisposition": "exclude-candidate"
+  },
+  {
+    "index": 404,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/topila-in-dodatki/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Topila in dodatki - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/topila-in-dodatki/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__splosna-uporaba__topila-in-dodatki.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 405,
+    "route": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/mix-sistem/",
+    "locale": "sl",
+    "family": "category",
+    "title": "Mix sistem - DO-RAL d.o.o.",
+    "url": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/mix-sistem/",
+    "mirrorFile": "kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__splosna-uporaba__mix-sistem.html",
+    "mirrorFileExists": true,
+    "flags": [],
+    "preliminaryDisposition": "canonical-review-required"
+  },
+  {
+    "index": 406,
+    "route": "/industrium_portfolio_category/konstrukcije/page/2/",
+    "locale": "sl",
+    "family": "reference-taxonomy",
+    "title": "Konstrukcije Archives - Page 2 of 2 - DO-RAL d.o.o.",
+    "url": "https://doral.si/industrium_portfolio_category/konstrukcije/page/2/",
+    "mirrorFile": "industrium_portfolio_category__konstrukcije__page__2.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "pagination"
+    ],
+    "preliminaryDisposition": "exclude-candidate"
+  },
+  {
+    "index": 407,
+    "route": "/shop/page/2/",
+    "locale": "sl",
+    "family": "shop",
+    "title": "- Page 2 of 6 - DO-RAL d.o.o.",
+    "url": "https://doral.si/shop/page/2/",
+    "mirrorFile": "shop__page__2.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "pagination"
+    ],
+    "preliminaryDisposition": "exclude-candidate"
+  },
+  {
+    "index": 408,
+    "route": "/shop/page/3/",
+    "locale": "sl",
+    "family": "shop",
+    "title": "- Page 3 of 6 - DO-RAL d.o.o.",
+    "url": "https://doral.si/shop/page/3/",
+    "mirrorFile": "shop__page__3.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "pagination"
+    ],
+    "preliminaryDisposition": "exclude-candidate"
+  },
+  {
+    "index": 409,
+    "route": "/shop/page/4/",
+    "locale": "sl",
+    "family": "shop",
+    "title": "- Page 4 of 6 - DO-RAL d.o.o.",
+    "url": "https://doral.si/shop/page/4/",
+    "mirrorFile": "shop__page__4.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "pagination"
+    ],
+    "preliminaryDisposition": "exclude-candidate"
+  },
+  {
+    "index": 410,
+    "route": "/shop/page/5/",
+    "locale": "sl",
+    "family": "shop",
+    "title": "- Page 5 of 6 - DO-RAL d.o.o.",
+    "url": "https://doral.si/shop/page/5/",
+    "mirrorFile": "shop__page__5.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "pagination"
+    ],
+    "preliminaryDisposition": "exclude-candidate"
+  },
+  {
+    "index": 411,
+    "route": "/shop/page/6/",
+    "locale": "sl",
+    "family": "shop",
+    "title": "- Page 6 of 6 - DO-RAL d.o.o.",
+    "url": "https://doral.si/shop/page/6/",
+    "mirrorFile": "shop__page__6.html",
+    "mirrorFileExists": true,
+    "flags": [
+      "pagination"
+    ],
+    "preliminaryDisposition": "exclude-candidate"
+  }
+]

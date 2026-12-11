@@ -1,0 +1,27 @@
+{
+  "manifestPageRows": 412,
+  "uniqueManifestRoutes": 412,
+  "duplicateManifestRoutes": [],
+  "mirroredHtmlFiles": 410,
+  "mirroredHtmlBytes": 183731640,
+  "missingMirrorFiles": [],
+  "multiplyReferencedMirrorFiles": [
+    {
+      "file": "portfolio__hotel-bohinj.html",
+      "count": 2,
+      "routes": [
+        "/portfolio/hotel-bohinj/",
+        "/portfolio/sportna-dvorana-rakican/"
+      ]
+    },
+    {
+      "file": "en__portfolio__hotel-bohinj.html",
+      "count": 2,
+      "routes": [
+        "/en/portfolio/hotel-bohinj/",
+        "/en/portfolio/rakican-sports-hall/"
+      ]
+    }
+  ],
+  "orphanMirrorFiles": []
+}

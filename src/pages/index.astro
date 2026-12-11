@@ -1,0 +1,22 @@
+---
+import HomePage from "@/components/pages/HomePage.astro";
+import { ui } from "@/i18n/translations";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+
+const locale = "sl";
+---
+
+<BaseLayout
+  locale={locale}
+  title={ui[locale].foundationLabel}
+  description={ui[locale].intro}
+  canonicalPath="/"
+  alternates={[
+    { locale: "sl", href: "/" },
+    { locale: "en", href: "/en/" },
+    { locale: "hr", href: "/hr/" },
+  ]}
+  noindex
+>
+  <HomePage locale={locale} />
+</BaseLayout>
