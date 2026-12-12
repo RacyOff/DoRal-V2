@@ -1,0 +1,66 @@
+{
+  "entityId": "product:pgfa3051:en",
+  "translationKey": "product:pgfa3051",
+  "locale": "en",
+  "status": "review",
+  "title": "Acrylic white primer PGFA3051",
+  "slug": "acrylic-white-primer-pgfa3051",
+  "description": "White acrylic primer for spray or veil applications. Fast drying, excellent resistance to light and yellowing, suitable for open-pore cycles. Can also be used as primer/finish.",
+  "seo": {
+    "title": "Acrylic white primer PGFA3051",
+    "description": "White acrylic primer for spray or veil applications. Fast drying, excellent resistance to light and yellowing, suitable for open-pore cycles. Can also be used as primer/finish.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "First vertical migration slice (acrylic-coatings); requires human content and route approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "summary",
+        "code",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__acrylic-white-primer-pgfa3051.html",
+      "sourceUrl": "https://doral.si/en/product/acrylic-white-primer-pgfa3051/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/acrylic-white-primer-pgfa3051/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "PGFA3051",
+  "categoryKeys": [
+    "category:acrylic-coatings"
+  ],
+  "summary": "Acrylic white base coat",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "5 l; 25 l"
+    },
+    {
+      "label": "Diluent",
+      "value": "70 % DILL0002"
+    },
+    {
+      "label": "Mixing ratio",
+      "value": "10 % INUR3051"
+    }
+  ],
+  "specifications": [],
+  "images": [],
+  "documents": [],
+  "relatedProductKeys": []
+}

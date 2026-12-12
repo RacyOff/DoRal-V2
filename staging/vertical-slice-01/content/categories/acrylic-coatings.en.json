@@ -1,0 +1,43 @@
+{
+  "entityId": "category:acrylic-coatings:en",
+  "translationKey": "category:acrylic-coatings",
+  "locale": "en",
+  "status": "review",
+  "title": "Acrylic coatings",
+  "slug": "acrylic-coatings",
+  "description": "Acrylic coatings are used in the furniture industry, especially for types of wood with open pores (oak, ash).",
+  "seo": {
+    "title": "Acrylic coatings",
+    "description": "Acrylic coatings are used in the furniture industry, especially for types of wood with open pores (oak, ash).",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "First vertical migration slice (acrylic-coatings); requires human content and route approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "parentKey",
+        "order",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product-category__paints-and-coatings-for-wood__internal-coatings__general-use__acrylic-coatings.html",
+      "sourceUrl": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/acrylic-coatings/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/acrylic-coatings/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:general-use",
+  "order": 10
+}

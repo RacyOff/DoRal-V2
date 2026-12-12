@@ -16,6 +16,12 @@ npm run dev
 Useful commands:
 
 ```bash
+npm run inventory:v1
+npm run extract:vertical-slice
+npm run test:content-model
+npm run test:vertical-slice
+npm run validate:content
+npm run validate:vertical-slice
 npm run check
 npm run build
 npm run preview
@@ -25,10 +31,12 @@ npm run preview
 
 - [Rebuild plan](docs/REBUILD_PLAN.md)
 - [Architecture](docs/ARCHITECTURE.md)
+- [Structured content model](docs/CONTENT_MODEL.md)
 
 ## Current scope
 
-This repository currently contains only the V2 foundation: shared layout,
-responsive shell, language routing for SL/EN/HR, content collection schemas,
-design tokens, and starter pages. Content extraction and production page
-templates intentionally come later in the plan.
+This repository contains the V2 foundation, the completed V1 read-only
+inventory, the stage 2 structured content contract, and the first stage 3
+vertical slice in a review-only staging area. Production content collections
+remain empty. Asset migration and production page templates intentionally come
+later in the plan.

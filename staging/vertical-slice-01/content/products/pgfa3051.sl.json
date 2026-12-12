@@ -1,0 +1,69 @@
+{
+  "entityId": "product:pgfa3051:sl",
+  "translationKey": "product:pgfa3051",
+  "locale": "sl",
+  "status": "review",
+  "title": "Akrilni beli temeljni lak PGFA3051",
+  "slug": "akrilni-beli-temeljni-lak-pgfa3051",
+  "description": "Temeljni lak PGFA3051 je narejen na osnovi akrilno vinilnih smol. Uporabljamo ga za premazovanje vseh vrst pohištva (vrata, stoli, omare …) in predvsem za les z odprtimi porami (hrast, brest …).",
+  "seo": {
+    "title": "Akrilni beli temeljni lak PGFA3051",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "First vertical migration slice (acrylic-coatings); requires human content and route approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "summary",
+        "code",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__akrilni-beli-temeljni-lak-pgfa3051.html",
+      "sourceUrl": "https://doral.si/izdelek/akrilni-beli-temeljni-lak-pgfa3051/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/akrilni-beli-temeljni-lak-pgfa3051/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/akrilni-beli-temeljni-lak-pgfa3051/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "PGFA3051",
+  "categoryKeys": [
+    "category:acrylic-coatings"
+  ],
+  "summary": "Akrilni beli temeljni lak",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "5 l; 25 l"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "70 % DILL0002"
+    },
+    {
+      "label": "Razmerje mešanja",
+      "value": "10 % INUR3051"
+    }
+  ],
+  "specifications": [],
+  "images": [],
+  "documents": [],
+  "relatedProductKeys": []
+}

@@ -1,0 +1,105 @@
+{
+  "entityId": "product:pgsc5100-a:hr",
+  "translationKey": "product:pgsc5100-a",
+  "locale": "hr",
+  "status": "review",
+  "title": "Akrilni bijeli emajl PGSC5100-A",
+  "slug": "acrylic-white-covering-coat-pgsc5100-a",
+  "description": "Visokokvalitetni bijeli akrilni emajl za nanošenje sprejom. Brzo sušenje s izvrsnom otpornošću na žućenje, dobro rastezanje i otpornost na hladne tekućine i metalne tragove, izvrsno rezanje pora u sustavima s otvorenim porama. Emajl je kompatibilan sa sustavom za nijansiranje ICROMIX.",
+  "seo": {
+    "title": "Akrilni bijeli emajl PGSC5100-A",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "First vertical migration slice (acrylic-coatings); requires human content and route approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": [
+        "title"
+      ],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Imported from V1's generated Croatian mapping; human review required."
+    },
+    {
+      "kind": "translation",
+      "fields": [
+        "summary"
+      ],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Imported from V1's generated Croatian mapping; human review required."
+    },
+    {
+      "kind": "translation",
+      "fields": [
+        "description"
+      ],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Imported from V1's generated Croatian mapping; human review required."
+    },
+    {
+      "kind": "translation",
+      "fields": [
+        "features"
+      ],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Feature labels and translatable values came from V1 mappings; human review required."
+    },
+    {
+      "kind": "v1",
+      "fields": [
+        "features"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__acrylic-white-covering-coat-pgsc5100-a.html",
+      "sourceUrl": "https://doral.si/en/product/acrylic-white-covering-coat-pgsc5100-a/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Language-neutral numeric measure values are retained unchanged."
+    },
+    {
+      "kind": "v1",
+      "fields": [
+        "slug",
+        "code",
+        "categoryKeys",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/pages/[...slug].astro",
+      "sourceUrl": "https://doral.si/hr/product/acrylic-white-covering-coat-pgsc5100-a/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "V1 generates Croatian paths and content from the English route."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/acrylic-white-covering-coat-pgsc5100-a/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "PGSC5100-A",
+  "categoryKeys": [
+    "category:acrylic-coatings"
+  ],
+  "summary": "Akrilni bijeli emajl",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "5 l; 25 l"
+    }
+  ],
+  "specifications": [],
+  "images": [],
+  "documents": [],
+  "relatedProductKeys": []
+}

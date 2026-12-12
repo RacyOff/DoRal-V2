@@ -1,0 +1,62 @@
+{
+  "entityId": "category:acrylic-coatings:hr",
+  "translationKey": "category:acrylic-coatings",
+  "locale": "hr",
+  "status": "review",
+  "title": "Akrilni premazi",
+  "slug": "acrylic-coatings",
+  "description": "Akrilni premazi se koriste u industriji namještaja, posebno za vrste drva s otvorenim porama (hrast, jasen).",
+  "seo": {
+    "title": "Akrilni premazi",
+    "description": "Akrilni premazi se koriste u industriji namještaja, posebno za vrste drva s otvorenim porama (hrast, jasen).",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "First vertical migration slice (acrylic-coatings); requires human content and route approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": [
+        "title"
+      ],
+      "sourcePath": "src/lib/internationalization.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Imported from V1's generated Croatian mapping; human review required."
+    },
+    {
+      "kind": "translation",
+      "fields": [
+        "description"
+      ],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Imported from V1's generated Croatian mapping; human review required."
+    },
+    {
+      "kind": "v1",
+      "fields": [
+        "slug",
+        "parentKey",
+        "order",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/pages/[...slug].astro",
+      "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/acrylic-coatings/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "V1 generates Croatian paths by replacing the /en/ prefix with /hr/."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/acrylic-coatings/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:general-use",
+  "order": 10
+}

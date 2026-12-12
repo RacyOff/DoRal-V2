@@ -1,6 +1,6 @@
 # V1 read-only inventory
 
-Generated: 2026-12-11T20:05:00.200Z
+Generated: 2026-12-12T16:35:32.241Z
 
 This directory is an evidence inventory of V1. It is not migrated content and
 does not contain final canonical, redirect, or deletion decisions.

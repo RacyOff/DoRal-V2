@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "copied": false,
+  "note": "Stage 3 records candidates only. Copying is deferred to the approved asset stage.",
+  "assets": [
+    {
+      "kind": "image",
+      "source": "/wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-1-1.jpg",
+      "sourceFile": "public/wp-content/uploads/2020/05/icro-koncni-lak-1024x1024-1-1-1.jpg",
+      "referencedBy": [
+        "product:pgfa3051:sl",
+        "product:pgfa3051:en",
+        "product:pgsc5100-a:sl",
+        "product:pgsc5100-a:en"
+      ],
+      "exists": true,
+      "bytes": 47825,
+      "sha256": "a1ee2e74b514a3ffba3591489582f7eca8b8748f19c6ae1022ebae3292f27e00"
+    }
+  ]
+}

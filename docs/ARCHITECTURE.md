@@ -16,14 +16,26 @@ content must never import UI components.
 
 Every translatable entity has:
 
-- one stable internal ID;
+- one globally unique localized `entityId` (`<translationKey>:<locale>`);
 - a `translationKey` shared by all language variants;
 - explicit `locale`, `slug`, title, and description fields;
-- relationships by stable IDs, never by display titles;
-- optional legacy URLs handled by the redirect map, not page components.
+- relationships by stable translation keys, never by display titles;
+- migration state and auditable V1 provenance;
+- legacy routes with an explicit, reviewable disposition.
 
 Each locale is a separate content record. This makes missing translations
 visible and lets editors review a language without changing another language.
+There is no implicit locale fallback for production content.
+
+The supported collections are `products`, `categories`, `references`,
+`publications`, `team`, and `pages`. Astro/Zod validates each record; the
+semantic validator checks relationships across records:
+
+```sh
+npm run validate:content
+```
+
+The complete contract and examples live in `docs/CONTENT_MODEL.md`.
 
 ## Routing
 
@@ -31,8 +43,9 @@ Route generation will use the content record's locale and slug. Central route
 helpers own language prefixes. No component should concatenate `/en` or `/hr`
 manually.
 
-The eventual route map is a data artifact with these statuses: `canonical`,
-`redirect`, `retired`, or `excluded`.
+The eventual route map is a data artifact with these statuses: `pending`,
+`canonical`, `redirect`, `retired`, or `excluded`. Inventory candidates remain
+`pending` until a reviewed decision is recorded.
 
 ## SEO
 

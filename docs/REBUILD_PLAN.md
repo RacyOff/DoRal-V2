@@ -56,22 +56,62 @@ links and never redirects visitors or crawlers based on browser language.
 
 Exit check: `npm run check` and `npm run build` pass with no V1 dependency.
 
-### Phase 1 — inventory and extraction
+### Phase 1 — read-only V1 inventory (complete)
 
-1. Export a route inventory from V1's mirror manifest.
-2. Classify every route as canonical, redirect, duplicate, test, pagination,
-   or retired.
-3. Extract products, categories, references, publications, team members, and
-   shared company data into intermediate JSON.
-4. Record provenance for every field (`source file`, `source URL`, language,
-   extraction date) so migrated content can be audited.
-5. Generate a report for missing or suspicious translations. Never silently
-   fall back from HR to EN in production content.
+- Reproducible inventory scripts run from V2 and write only to V2.
+- The V1 Git commit, worktree state, and tracked-file count are captured before
+  and after each run.
+- Routes, mirror integrity, assets, duplicates, direct references, runtime
+  coupling, and source patching signals are recorded under
+  `reports/v1-inventory/`.
+- Route labels remain review candidates; the inventory does not make canonical,
+  redirect, retirement, or deletion decisions.
 
-Exit check: data counts and route inventory are reviewed before content is
-copied into V2 collections.
+Exit check passed on 2026-12-12: V1 stayed clean at commit
+`427259fae3edb5f5389ed8fa8f0b5756db509bc3`; 412 routes, 410 mirrored HTML
+files, and 2,032 public files were accounted for.
 
-### Phase 2 — asset migration
+### Phase 2 — structured data model (implemented, awaiting content review)
+
+- Typed collections exist for products, categories, references, publications,
+  team members, and structured pages.
+- Every localized record has a locale-specific `entityId` and a shared
+  `translationKey`; relationships use translation keys, never display titles.
+- Migration state, source provenance, SEO, legacy route disposition, media, and
+  document metadata are explicit fields.
+- Cross-record validation checks duplicate IDs/slugs/routes, missing relation
+  targets, category cycles, missing locale variants, and approval without
+  provenance.
+- Production collections remain empty. No V1 content or assets are migrated in
+  this phase.
+
+Exit check: `npm run test:content-model`, `npm run validate:content`,
+`npm run check`, and `npm run build` pass. The model contract is documented in
+`docs/CONTENT_MODEL.md`.
+
+### Phase 3 — first vertical migration slice (staged; review gate open)
+
+1. Extract products, categories, references, publications, team members, and
+   shared page data into a staging area in V2.
+2. Record source file, source URL, observed language, and extraction date for
+   every migrated entity.
+3. Review the two known mirror-file collisions before using their reference
+   content.
+4. Review canonical, redirect, excluded, and retired outcomes separately from
+   content extraction.
+5. Create explicit SL, EN, and HR records; never synthesize HR by silently
+   falling back to EN.
+
+Exit check: staged counts, provenance, relationships, and translation warnings
+are reviewed before records enter production collections.
+
+The first slice is staged under `staging/vertical-slice-01/`: one four-level
+category chain, two products, and explicit SL/EN/HR variants (18 records). It
+passes structural validation without errors. Known missing category copy,
+Croatian feature translations, route decisions, and asset approval remain
+visible review items; see `docs/VERTICAL_SLICE_01.md`.
+
+### Phase 4 — asset migration
 
 1. Build a reference list from approved structured content.
 2. Copy only referenced originals from V1.
@@ -82,7 +122,7 @@ copied into V2 collections.
 Exit check: no WordPress plugin/theme folders and no unreferenced thumbnail
 families exist in V2.
 
-### Phase 3 — core shell and design system
+### Phase 5 — core shell and design system
 
 - confirm brand colors, font licensing, spacing, and breakpoint rules;
 - finish header/mega-menu, search entry point, footer, cookie consent, and
@@ -95,7 +135,7 @@ families exist in V2.
 Decision gate: form backend and consent/analytics policy require owner approval
 before implementation.
 
-### Phase 4 — page templates
+### Phase 6 — page templates
 
 Implement in this order so the most reused patterns arrive first:
 
@@ -110,7 +150,7 @@ Implement in this order so the most reused patterns arrive first:
 Route files stay thin. Layout and domain components own rendering; collections
 own content.
 
-### Phase 5 — generated outputs and legacy compatibility
+### Phase 7 — generated outputs and legacy compatibility
 
 - generate canonical sitemap entries from approved routes only;
 - generate reciprocal SL/EN/HR hreflang links from translation groups;
@@ -121,7 +161,7 @@ own content.
 No test/copy URLs, shop pagination snapshots, or duplicate `/product/` and
 `/izdelek/` pages belong in the sitemap.
 
-### Phase 6 — QA and cutover
+### Phase 8 — QA and cutover
 
 - schema validation and translation completeness checks;
 - link, canonical, hreflang, sitemap, redirect, and structured-data tests;
