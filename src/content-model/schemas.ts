@@ -155,6 +155,7 @@ const addIdentityCheck = <T extends z.ZodRawShape>(kind: string, shape: T) =>
 export const productSchema = addIdentityCheck("product", {
   ...localizedShape("product"),
   code: z.string().min(1).optional(),
+  eyebrow: z.string().min(1).optional(),
   categoryKeys: z
     .array(z.string().regex(new RegExp(`^category:${keyPart}$`)))
     .min(1),
@@ -179,6 +180,12 @@ export const productSchema = addIdentityCheck("product", {
     .default([]),
   images: z.array(imageSchema).default([]),
   documents: z.array(documentSchema).default([]),
+  externalLink: z
+    .object({
+      label: z.string().min(1),
+      href: z.url(),
+    })
+    .optional(),
   uses: z.array(z.string().min(1)).default([]),
   detailSections: z
     .array(

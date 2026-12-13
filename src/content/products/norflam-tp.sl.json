@@ -42,6 +42,7 @@
     }
   ],
   "code": "NORFLAM TP",
+  "eyebrow": "Protipožarna zaščita za notranje lesene površine",
   "categoryKeys": ["category:internal-fire-protection-for-wood"],
   "summary": "Brezbarvna transparentna zaščita za notranje lesene površine",
   "features": [
@@ -78,6 +79,10 @@
       "fileSizeBytes": 113905
     }
   ],
+  "externalLink": {
+    "label": "TREET",
+    "href": "https://www.treet.solutions/"
+  },
   "uses": ["notranje lesene površine", "protipožarna lesna zaščita"],
   "detailSections": [
     {

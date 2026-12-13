@@ -42,6 +42,7 @@
     }
   ],
   "code": "NORFLAM W310",
+  "eyebrow": "Protipožarni premaz za les",
   "categoryKeys": [
     "category:internal-fire-protection-for-wood",
     "category:external-fire-protection-for-wood"
@@ -77,7 +78,7 @@
   "documents": [
     {
       "id": "document:norflam-w310-brochure",
-      "label": "Brošura NORFLAM W310 (EN, PDF)",
+      "label": "Brošura (EN, PDF)",
       "href": "/documents/norflam-w310-brosura-en.pdf",
       "kind": "brochure",
       "language": "en",
@@ -86,7 +87,7 @@
     },
     {
       "id": "document:norflam-w310-tds",
-      "label": "Tehnični list NORFLAM W310 v3.0 (EN, PDF)",
+      "label": "Tehnični list v3.0 (EN, PDF)",
       "href": "/documents/norflam-w310-nt-deco-tds-v3-0-en.pdf",
       "kind": "datasheet",
       "language": "en",
@@ -94,6 +95,10 @@
       "fileSizeBytes": 126624
     }
   ],
+  "externalLink": {
+    "label": "TREET",
+    "href": "https://www.treet.solutions/"
+  },
   "uses": [
     "Zunanje fasadne obloge in notranje lesene obloge",
     "Notranji CLT, lesne plošče in lepljen les",

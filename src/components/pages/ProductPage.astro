@@ -21,11 +21,14 @@ const { locale, product, categories, breadcrumbs, relatedProducts } =
 const t = ui[locale];
 const images = resolveProductImages(product);
 const primaryImage = images[0];
+const eyebrow = product.data.eyebrow ?? categories[0]?.data.title;
+const lead = product.data.description || product.data.summary;
 const rawDetailSections = product.data.detailSections ?? [];
 const rawUses = product.data.uses ?? [];
 const features = product.data.features ?? [];
 const specifications = product.data.specifications ?? [];
 const documents = product.data.documents ?? [];
+const externalLink = product.data.externalLink;
 const detailSections =
   rawDetailSections.length > 0
     ? rawDetailSections
@@ -50,7 +53,7 @@ const detailSections =
       </ol>
     </nav>
 
-    <div class="product-layout">
+    <section class="product-card" aria-labelledby="product-title">
       <div class="product-media">
         {primaryImage && (
           <img
@@ -63,41 +66,48 @@ const detailSections =
       </div>
 
       <div class="product-main">
-        <div class="product-badges">
-          {product.data.code && (
-            <span class="badge">
-              {t.catalog.codeLabel}: {product.data.code}
-            </span>
-          )}
-          {product.data.status === "review" && (
-            <span class="badge badge--review">{t.v2PreviewBadge}</span>
-          )}
-        </div>
+        {eyebrow && <p class="product-eyebrow">{eyebrow}</p>}
+        <h1 id="product-title">{product.data.title}</h1>
+        <p class="product-lead">{lead}</p>
 
-        <h1>{product.data.title}</h1>
-        <p class="product-summary">{product.data.summary}</p>
-        <span class="accent-bar" aria-hidden="true"></span>
-
-        <div class="product-description">
-          <h2>{t.catalog.descriptionTitle}</h2>
-          <p>{product.data.description}</p>
-        </div>
-
-        {categories.length > 0 && (
-          <div class="product-categories">
-            <span class="meta-label">{t.catalog.categoriesLabel}:</span>
-            {categories.map((cat) => (
-              <a class="category-chip" href={cat.href}>
-                {cat.data.title}
-              </a>
+        {features.length > 0 && (
+          <dl class="product-facts">
+            {features.map((feature) => (
+              <div class="product-fact">
+                <dt>{feature.label}</dt>
+                <dd>{feature.value ?? "—"}</dd>
+              </div>
             ))}
-          </div>
+          </dl>
         )}
 
         <div class="product-actions">
-          <a class="button button--primary" href={inquiryAnchorPath(locale)}>
+          <a
+            class="button button--navy product-inquiry-btn"
+            href={inquiryAnchorPath(locale)}
+          >
             {t.catalog.inquiryCta}
           </a>
+          {documents.map((doc) => (
+            <a
+              class="product-action-link"
+              href={doc.href}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {doc.label}
+            </a>
+          ))}
+          {externalLink && (
+            <a
+              class="product-action-link"
+              href={externalLink.href}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {externalLink.label}
+            </a>
+          )}
         </div>
 
         {product.isStaged && (
@@ -107,7 +117,7 @@ const detailSections =
           </p>
         )}
       </div>
-    </div>
+    </section>
 
     {detailSections.length > 0 && (
       <div class="detail-sections">
@@ -132,56 +142,25 @@ const detailSections =
   </div>
 </section>
 
-{(features.length > 0 || specifications.length > 0 || documents.length > 0) && (
+{specifications.length > 0 && (
   <section class="section section--surface">
-    <div class="container details-grid">
-      {features.length > 0 && (
-        <div class="detail-panel">
-          <h2>{t.catalog.featuresTitle}</h2>
-          <dl class="feature-list">
-            {features.map((feature) => (
-              <div class="feature-row">
-                <dt>{feature.label}</dt>
-                <dd>{feature.value ?? "—"}</dd>
-              </div>
+    <div class="container">
+      <div class="detail-panel">
+        <h2>{t.catalog.specsTitle}</h2>
+        <table class="spec-table">
+          <tbody>
+            {specifications.map((spec) => (
+              <tr>
+                <th scope="row">{spec.label}</th>
+                <td>
+                  {spec.value}
+                  {spec.unit ? ` ${spec.unit}` : ""}
+                </td>
+              </tr>
             ))}
-          </dl>
-        </div>
-      )}
-
-      {specifications.length > 0 && (
-        <div class="detail-panel">
-          <h2>{t.catalog.specsTitle}</h2>
-          <table class="spec-table">
-            <tbody>
-              {specifications.map((spec) => (
-                <tr>
-                  <th scope="row">{spec.label}</th>
-                  <td>
-                    {spec.value}
-                    {spec.unit ? ` ${spec.unit}` : ""}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      )}
-
-      {documents.length > 0 && (
-        <div class="detail-panel">
-          <h2>{t.catalog.documentsTitle}</h2>
-          <ul class="document-list">
-            {documents.map((doc) => (
-              <li>
-                <a href={doc.href} target="_blank" rel="noopener noreferrer">
-                  {doc.label}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 )}
@@ -209,94 +188,123 @@ const detailSections =
 
 <style>
   .product-section {
-    padding-block: clamp(2.5rem, 5vw, 4.25rem);
+    padding-block: clamp(2.5rem, 5vw, 4.0625rem) clamp(3.5rem, 6vw, 6.5625rem);
   }
 
-  .product-layout {
-    align-items: start;
+  .breadcrumbs {
+    margin-bottom: 1.75rem;
+  }
+
+  .product-card {
+    background: #ffffff;
+    box-shadow: 2px 0 20px rgb(128 128 128 / 0.25);
     display: grid;
-    gap: clamp(2rem, 5vw, 3.75rem);
-    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    grid-template-columns: minmax(320px, 0.8fr) minmax(0, 1.3fr);
+    min-height: 610px;
   }
 
   .product-media {
-    background: var(--color-surface-soft);
-    border: 1px solid var(--color-border);
-    padding: clamp(1.5rem, 4vw, 2.5rem);
+    background: #ffffff;
+    display: grid;
+    min-height: 610px;
+    overflow: hidden;
+    padding: clamp(2.25rem, 5vw, 4.5rem);
+    place-items: center;
   }
 
   .product-media img {
-    aspect-ratio: 1 / 1;
-    margin-inline: auto;
-    max-height: 24rem;
+    height: auto;
+    max-height: 28rem;
     object-fit: contain;
-    width: auto;
+    object-position: center;
+    width: 100%;
   }
 
-  .product-badges {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-bottom: 0.9rem;
+  .product-main {
+    align-self: center;
+    padding: clamp(2.25rem, 4.2vw, 3.4375rem) clamp(1.75rem, 4.5vw, 3.625rem);
+  }
+
+  .product-eyebrow {
+    color: var(--color-red);
+    font-family: var(--font-display);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    margin: 0 0 0.5rem;
+    text-transform: uppercase;
   }
 
   h1 {
-    font-size: clamp(1.9rem, 3.6vw, 2.75rem);
-    margin: 0;
+    color: var(--color-navy-deep);
+    font-size: clamp(2.1875rem, 3.5vw, 3.25rem);
+    line-height: 1.12;
+    margin: 0 0 1.375rem;
+    overflow-wrap: anywhere;
   }
 
-  .product-summary {
-    color: var(--color-text-muted);
-    font-size: 1.15rem;
-    font-weight: 600;
-    margin: 0.65rem 0 0;
-  }
-
-  .product-description {
-    margin-top: 1.5rem;
-  }
-
-  .product-description h2 {
-    font-size: 1.1rem;
-    margin: 0 0 0.5rem;
-  }
-
-  .product-description p {
-    margin: 0;
-    max-width: 44rem;
+  .product-lead {
+    color: #344650;
+    font-size: 1.125rem;
+    line-height: 1.75;
+    margin: 0 0 2rem;
     white-space: pre-line;
   }
 
-  .product-categories {
-    align-items: center;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-top: 1.4rem;
+  .product-facts {
+    display: grid;
+    gap: 1.375rem 1.875rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 0 0 2.1875rem;
   }
 
-  .meta-label {
-    color: var(--color-text-muted);
-    font-size: 0.9rem;
+  .product-fact {
+    border-left: 3px solid var(--color-red);
+    padding-left: 1.125rem;
+  }
+
+  .product-facts dt {
+    color: var(--color-navy-deep);
     font-weight: 700;
+    margin-bottom: 0.25rem;
   }
 
-  .category-chip {
-    background: var(--color-surface-soft);
-    border: 1px solid var(--color-border);
-    color: var(--color-navy);
-    font-size: 0.875rem;
-    font-weight: 700;
-    padding: 0.3rem 0.85rem;
-    text-decoration: none;
-  }
-
-  .category-chip:hover {
-    border-color: var(--color-navy);
+  .product-facts dd {
+    color: #627079;
+    line-height: 1.45;
+    margin: 0;
   }
 
   .product-actions {
-    margin-top: 1.75rem;
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.875rem 1.25rem;
+  }
+
+  .product-inquiry-btn {
+    border-width: 0;
+    letter-spacing: 0.04em;
+    min-height: 3rem;
+    padding: 0.8125rem 1.5rem;
+  }
+
+  .product-action-link {
+    border-bottom: 1px solid var(--color-navy-deep);
+    color: var(--color-navy-deep);
+    font-size: 0.875rem;
+    font-weight: 600;
+    padding-bottom: 1px;
+    text-decoration: none;
+    transition:
+      border-color 160ms ease,
+      color 160ms ease;
+  }
+
+  .product-action-link:hover,
+  .product-action-link:focus-visible {
+    border-color: var(--color-red);
+    color: var(--color-red);
   }
 
   .staging-note {
@@ -310,21 +318,21 @@ const detailSections =
 
   .detail-sections {
     display: grid;
-    gap: 1.5rem;
+    gap: 1.75rem;
     grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
-    margin-top: 2.5rem;
+    margin-top: 2.375rem;
   }
 
   .detail-card {
-    background: var(--color-surface-soft);
-    border: 1px solid var(--color-border);
-    padding: 1.75rem 1.65rem;
+    background: #eef2f4;
+    padding: 1.9375rem 1.875rem 2.125rem;
   }
 
   .detail-card h2 {
     color: var(--color-navy-deep);
-    font-size: 1.3rem;
-    margin: 0 0 1rem;
+    font-size: 1.375rem;
+    line-height: 1.3;
+    margin: 0 0 1.125rem;
   }
 
   .detail-card ul {
@@ -334,11 +342,11 @@ const detailSections =
   }
 
   .detail-card li {
-    color: var(--color-text-muted);
-    font-size: 0.95rem;
+    color: #4e5d66;
+    font-size: 0.9375rem;
     line-height: 1.6;
-    margin: 0.55rem 0;
-    padding-left: 1.25rem;
+    margin: 0.5625rem 0;
+    padding-left: 1.3125rem;
     position: relative;
   }
 
@@ -347,30 +355,23 @@ const detailSections =
     content: "›";
     font-size: 1.25rem;
     left: 0;
-    line-height: 1.2;
+    line-height: 1.25;
     position: absolute;
   }
 
   .important-note {
     background: #ffffff;
-    border: 1px solid var(--color-border);
     border-left: 4px solid var(--color-red);
-    box-shadow: var(--shadow-sm);
-    color: var(--color-text-muted);
-    font-size: 0.95rem;
+    box-shadow: 2px 4px 16px rgb(0 43 69 / 0.07);
+    color: #45545d;
+    font-size: 0.9375rem;
     line-height: 1.65;
     margin-top: 1.75rem;
-    padding: 1.35rem 1.6rem;
+    padding: 1.375rem 1.625rem;
   }
 
   .important-note strong {
     color: var(--color-navy-deep);
-  }
-
-  .details-grid {
-    display: grid;
-    gap: 1.5rem;
-    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
   }
 
   .detail-panel {
@@ -382,34 +383,6 @@ const detailSections =
   .detail-panel h2 {
     font-size: 1.25rem;
     margin: 0 0 1rem;
-  }
-
-  .feature-list {
-    margin: 0;
-  }
-
-  .feature-row {
-    border-top: 1px solid var(--color-border);
-    display: flex;
-    gap: 1rem;
-    justify-content: space-between;
-    padding-block: 0.75rem;
-  }
-
-  .feature-row:last-child {
-    border-bottom: 1px solid var(--color-border);
-  }
-
-  dt {
-    color: var(--color-text-muted);
-    font-weight: 700;
-  }
-
-  dd {
-    color: var(--color-navy);
-    font-weight: 700;
-    margin: 0;
-    text-align: right;
   }
 
   .spec-table {
@@ -427,13 +400,6 @@ const detailSections =
   .spec-table th {
     color: var(--color-text-muted);
     font-weight: 700;
-  }
-
-  .document-list {
-    display: grid;
-    gap: 0.6rem;
-    margin: 0;
-    padding-left: 1.25rem;
   }
 
   .related-heading {
@@ -467,8 +433,25 @@ const detailSections =
     margin: 0 0 1rem;
   }
 
-  @media (max-width: 56rem) {
-    .product-layout {
+  @media (max-width: 60rem) {
+    .product-card {
+      grid-template-columns: 1fr;
+      min-height: 0;
+    }
+
+    .product-media {
+      max-height: 30rem;
+      min-height: 22rem;
+    }
+
+    .detail-sections {
+      gap: 1.25rem;
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 38rem) {
+    .product-facts {
       grid-template-columns: 1fr;
     }
   }

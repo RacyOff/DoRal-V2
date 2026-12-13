@@ -42,6 +42,7 @@
     }
   ],
   "code": "NORFLAM W212",
+  "eyebrow": "Fire-retardant system for interior wood surfaces",
   "categoryKeys": ["category:internal-fire-protection-for-wood"],
   "summary": "Fire-retardant system for interior wood surfaces (B-s1, d0)",
   "features": [
@@ -72,6 +73,10 @@
     }
   ],
   "documents": [],
+  "externalLink": {
+    "label": "TREET",
+    "href": "https://www.treet.solutions/"
+  },
   "uses": [
     "interior wall and ceiling linings",
     "plywood, OSB, MDF and other wood-based panels",

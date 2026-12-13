@@ -456,12 +456,16 @@ const customProducts = [
       "category:external-fire-protection-for-wood",
     ],
     imageSource: "/media/norflam-w310-package-white.png",
+    externalLink: {
+      sl: { label: "TREET", href: "https://www.treet.solutions/" },
+      en: { label: "TREET", href: "https://www.treet.solutions/" },
+    },
     documents: [
       {
         id: "document:norflam-w310-brochure",
         label: {
-          sl: "Brošura NORFLAM W310 (EN, PDF)",
-          en: "NORFLAM W310 Brochure (PDF)",
+          sl: "Brošura (EN, PDF)",
+          en: "Brochure (PDF)",
         },
         source: "/documents/NORFLAM-W310-brosura-EN.pdf",
         kind: "brochure",
@@ -469,8 +473,8 @@ const customProducts = [
       {
         id: "document:norflam-w310-tds",
         label: {
-          sl: "Tehnični list NORFLAM W310 v3.0 (EN, PDF)",
-          en: "NORFLAM W310 Technical data sheet v3.0 (PDF)",
+          sl: "Tehnični list v3.0 (EN, PDF)",
+          en: "Technical data sheet v3.0 (PDF)",
         },
         source: "/documents/NORFLAM-W310-NT-Deco-TDS-v3.0-EN.pdf",
         kind: "datasheet",
@@ -478,6 +482,7 @@ const customProducts = [
     ],
     sl: {
       route: "/izdelek/norflam-w310-nt-deco/",
+      eyebrow: "Protipožarni premaz za les",
       title: "NORFLAM® W310 (NT Deco)",
       slug: "norflam-w310-nt-deco",
       summary:
@@ -532,6 +537,7 @@ const customProducts = [
     },
     en: {
       route: "/en/product/norflam-w310-nt-deco/",
+      eyebrow: "Flame retardant for wood",
       title: "NORFLAM® W310 (NT Deco)",
       slug: "norflam-w310-nt-deco",
       summary:
@@ -593,6 +599,10 @@ const customProducts = [
     code: "NORFLAM W313",
     categoryKeys: ["category:external-fire-protection-for-wood"],
     imageSource: "/media/norflam-w313-package.png",
+    externalLink: {
+      sl: { label: "TREET", href: "https://www.treet.solutions/" },
+      en: { label: "TREET", href: "https://www.treet.solutions/" },
+    },
     documents: [
       {
         id: "document:norflam-timber-brochure",
@@ -607,6 +617,7 @@ const customProducts = [
     ],
     sl: {
       route: "/izdelek/norflam-w313/",
+      eyebrow: "Protipožarni premaz za termično modificiran les",
       title: "NORFLAM® W313",
       slug: "norflam-w313",
       summary: "Protipožarni premaz za termično modificiran les",
@@ -654,6 +665,7 @@ const customProducts = [
     },
     en: {
       route: "/en/product/norflam-w313/",
+      eyebrow: "Flame retardant for thermally modified timber",
       title: "NORFLAM® W313",
       slug: "norflam-w313",
       summary: "Flame retardant for thermally modified timber",
@@ -708,9 +720,14 @@ const customProducts = [
     code: "NORFLAM W212",
     categoryKeys: ["category:internal-fire-protection-for-wood"],
     imageSource: "/media/norflam-w212-package.png",
+    externalLink: {
+      sl: { label: "TREET", href: "https://www.treet.solutions/" },
+      en: { label: "TREET", href: "https://www.treet.solutions/" },
+    },
     documents: [],
     sl: {
       route: "/izdelek/norflam-w212/",
+      eyebrow: "Protipožarni sistem za notranje lesene površine",
       title: "NORFLAM® W212",
       slug: "norflam-w212",
       summary: "Protipožarni sistem za notranje lesene površine (B-s1, d0)",
@@ -763,6 +780,7 @@ const customProducts = [
     },
     en: {
       route: "/en/product/norflam-w212/",
+      eyebrow: "Fire-retardant system for interior wood surfaces",
       title: "NORFLAM® W212",
       slug: "norflam-w212",
       summary: "Fire-retardant system for interior wood surfaces (B-s1, d0)",
@@ -819,6 +837,10 @@ const customProducts = [
     code: "NORFLAM TP",
     categoryKeys: ["category:internal-fire-protection-for-wood"],
     imageSource: "/media/treet-logo-transparent.png",
+    externalLink: {
+      sl: { label: "TREET", href: "https://www.treet.solutions/" },
+      en: { label: "TREET", href: "https://www.treet.solutions/" },
+    },
     documents: [
       {
         id: "document:norflam-tp-tds",
@@ -832,6 +854,7 @@ const customProducts = [
     ],
     sl: {
       route: "/izdelek/norflam-tp/",
+      eyebrow: "Protipožarna zaščita za notranje lesene površine",
       title: "NORFLAM® TP",
       slug: "norflam-tp",
       summary: "Brezbarvna transparentna zaščita za notranje lesene površine",
@@ -865,6 +888,7 @@ const customProducts = [
     },
     en: {
       route: "/en/product/norflam-tp/",
+      eyebrow: "Fire protection for interior wooden surfaces",
       title: "NORFLAM® TP",
       slug: "norflam-tp",
       summary: "Colourless transparent protection for interior wooden surfaces",
@@ -902,6 +926,10 @@ const customProducts = [
     code: "NORFLAM W101",
     categoryKeys: ["category:internal-fire-protection-for-wood"],
     imageSource: "/media/norflam-w101-package-white.png",
+    externalLink: {
+      sl: { label: "TREET", href: "https://www.treet.solutions/" },
+      en: { label: "TREET", href: "https://www.treet.solutions/" },
+    },
     documents: [
       {
         id: "document:norflam-w101-brochure",
@@ -924,6 +952,7 @@ const customProducts = [
     ],
     sl: {
       route: "/izdelek/norflam-w101/",
+      eyebrow: "Protipožarna zaščita za notranje lesene površine",
       title: "NORFLAM® W101",
       slug: "norflam-w101",
       summary: "Brezbarvna transparentna zaščita za notranje lesene površine",
@@ -957,6 +986,7 @@ const customProducts = [
     },
     en: {
       route: "/en/product/norflam-w101/",
+      eyebrow: "Fire protection for interior wooden surfaces",
       title: "NORFLAM® W101",
       slug: "norflam-w101",
       summary: "Colourless transparent protection for interior wooden surfaces",
@@ -994,6 +1024,16 @@ const customProducts = [
     code: "ADLER Pyrolan",
     categoryKeys: ["category:internal-fire-protection-for-wood"],
     imageSource: "/media/adler-pyrolan-expand-top-white.png",
+    externalLink: {
+      sl: {
+        label: "ADLER – protipožarni premazi",
+        href: "https://www.adler-coatings.com/products/special-coating/fire-resistant-coatings~c759",
+      },
+      en: {
+        label: "ADLER – fire-resistant coatings",
+        href: "https://www.adler-coatings.com/products/special-coating/fire-resistant-coatings~c759",
+      },
+    },
     documents: [
       {
         id: "document:adler-pyrolan-base-d-tds",
@@ -1016,6 +1056,7 @@ const customProducts = [
     ],
     sl: {
       route: "/izdelek/adler-pyrolan/",
+      eyebrow: "Protipožarni sistemi za les",
       title: "ADLER Pyrolan",
       slug: "adler-pyrolan",
       summary: "Vodni protipožarni sistemi Pyrolan Ionic KDI in Expand",
@@ -1072,6 +1113,7 @@ const customProducts = [
     },
     en: {
       route: "/en/product/adler-pyrolan/",
+      eyebrow: "Fire-protection systems for wood",
       title: "ADLER Pyrolan",
       slug: "adler-pyrolan",
       summary:
@@ -2023,6 +2065,7 @@ for (const custom of customProducts) {
       slug: v.slug,
       description: v.description,
       code: custom.code,
+      ...(v.eyebrow ? { eyebrow: v.eyebrow } : {}),
       categoryKeys: custom.categoryKeys,
       summary: v.summary,
       features: v.features,
@@ -2038,6 +2081,9 @@ for (const custom of customProducts) {
           ]
         : [],
       documents: docsByLocale[locale],
+      ...(custom.externalLink?.[locale]
+        ? { externalLink: custom.externalLink[locale] }
+        : {}),
       ...(v.uses?.length ? { uses: v.uses } : {}),
       ...(v.detailSections?.length ? { detailSections: v.detailSections } : {}),
       ...(v.importantNote ? { importantNote: v.importantNote } : {}),

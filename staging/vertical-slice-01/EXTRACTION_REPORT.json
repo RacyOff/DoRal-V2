@@ -84,19 +84,14 @@
     "SL and EN product descriptions differ in meaning and require owner review.",
     "Images and documents are candidates only; no asset was copied."
   ],
-  "languageNeutralValues": [
-    "5 l; 25 l"
-  ],
+  "languageNeutralValues": ["5 l; 25 l"],
   "translationGaps": [
     {
       "entityId": "product:pgfa3051:hr",
       "field": "features.1",
       "label": "Diluent",
       "value": "70 % DILL0002",
-      "missing": [
-        "label",
-        "value"
-      ],
+      "missing": ["label", "value"],
       "action": "Feature omitted from HR staging record; human translation required."
     },
     {
@@ -104,9 +99,7 @@
       "field": "features.2",
       "label": "Mixing ratio",
       "value": "10 % INUR3051",
-      "missing": [
-        "value"
-      ],
+      "missing": ["value"],
       "action": "Feature omitted from HR staging record; human translation required."
     },
     {
@@ -114,10 +107,7 @@
       "field": "features.1",
       "label": "Diluent",
       "value": "30 % DILLS00N",
-      "missing": [
-        "label",
-        "value"
-      ],
+      "missing": ["label", "value"],
       "action": "Feature omitted from HR staging record; human translation required."
     },
     {
@@ -125,9 +115,7 @@
       "field": "features.2",
       "label": "Mixing ratio",
       "value": "20 % INUR3051",
-      "missing": [
-        "value"
-      ],
+      "missing": ["value"],
       "action": "Feature omitted from HR staging record; human translation required."
     }
   ]

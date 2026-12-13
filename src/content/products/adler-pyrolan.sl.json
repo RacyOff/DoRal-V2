@@ -42,6 +42,7 @@
     }
   ],
   "code": "ADLER Pyrolan",
+  "eyebrow": "Protipožarni sistemi za les",
   "categoryKeys": ["category:internal-fire-protection-for-wood"],
   "summary": "Vodni protipožarni sistemi Pyrolan Ionic KDI in Expand",
   "features": [
@@ -91,6 +92,10 @@
       "fileSizeBytes": 131523
     }
   ],
+  "externalLink": {
+    "label": "ADLER – protipožarni premazi",
+    "href": "https://www.adler-coatings.com/products/special-coating/fire-resistant-coatings~c759"
+  },
   "uses": [
     "stenske in stropne obloge ter ostrešja",
     "masivni les in lesne plošče v potrjenih sestavah",

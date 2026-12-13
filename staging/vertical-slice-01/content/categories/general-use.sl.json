@@ -17,13 +17,7 @@
   "provenance": [
     {
       "kind": "v1",
-      "fields": [
-        "title",
-        "slug",
-        "parentKey",
-        "order",
-        "legacyRoutes"
-      ],
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
       "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__splosna-uporaba.html",
       "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/",
       "sourceLocale": "sl",

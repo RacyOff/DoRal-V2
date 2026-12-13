@@ -42,6 +42,7 @@
     }
   ],
   "code": "NORFLAM W313",
+  "eyebrow": "Protipožarni premaz za termično modificiran les",
   "categoryKeys": ["category:external-fire-protection-for-wood"],
   "summary": "Protipožarni premaz za termično modificiran les",
   "features": [
@@ -82,6 +83,10 @@
       "fileSizeBytes": 1607767
     }
   ],
+  "externalLink": {
+    "label": "TREET",
+    "href": "https://www.treet.solutions/"
+  },
   "uses": [
     "Notranje in zunanje obloge, paneli in letvice",
     "Termično modificirana smreka in bor"

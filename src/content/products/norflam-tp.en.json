@@ -42,6 +42,7 @@
     }
   ],
   "code": "NORFLAM TP",
+  "eyebrow": "Fire protection for interior wooden surfaces",
   "categoryKeys": ["category:internal-fire-protection-for-wood"],
   "summary": "Colourless transparent protection for interior wooden surfaces",
   "features": [
@@ -78,6 +79,10 @@
       "fileSizeBytes": 113905
     }
   ],
+  "externalLink": {
+    "label": "TREET",
+    "href": "https://www.treet.solutions/"
+  },
   "uses": ["interior wooden surfaces", "fire protection for wood"],
   "detailSections": [
     {

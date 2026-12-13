@@ -17,13 +17,7 @@
   "provenance": [
     {
       "kind": "v1",
-      "fields": [
-        "title",
-        "slug",
-        "parentKey",
-        "order",
-        "legacyRoutes"
-      ],
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
       "sourcePath": "src/data/mirrored/en__product-category__paints-and-coatings-for-wood__internal-coatings.html",
       "sourceUrl": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/",
       "sourceLocale": "en",

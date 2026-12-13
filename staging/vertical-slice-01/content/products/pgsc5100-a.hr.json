@@ -17,9 +17,7 @@
   "provenance": [
     {
       "kind": "translation",
-      "fields": [
-        "title"
-      ],
+      "fields": ["title"],
       "sourcePath": "src/lib/hr-generated-translations.mjs",
       "sourceLocale": "en",
       "observedAt": "2026-09-17T15:30:56.323Z",
@@ -27,9 +25,7 @@
     },
     {
       "kind": "translation",
-      "fields": [
-        "summary"
-      ],
+      "fields": ["summary"],
       "sourcePath": "src/lib/hr-generated-translations.mjs",
       "sourceLocale": "en",
       "observedAt": "2026-09-17T15:30:56.323Z",
@@ -37,9 +33,7 @@
     },
     {
       "kind": "translation",
-      "fields": [
-        "description"
-      ],
+      "fields": ["description"],
       "sourcePath": "src/lib/hr-generated-translations.mjs",
       "sourceLocale": "en",
       "observedAt": "2026-09-17T15:30:56.323Z",
@@ -47,9 +41,7 @@
     },
     {
       "kind": "translation",
-      "fields": [
-        "features"
-      ],
+      "fields": ["features"],
       "sourcePath": "src/lib/hr-generated-translations.mjs",
       "sourceLocale": "en",
       "observedAt": "2026-09-17T15:30:56.323Z",
@@ -57,9 +49,7 @@
     },
     {
       "kind": "v1",
-      "fields": [
-        "features"
-      ],
+      "fields": ["features"],
       "sourcePath": "src/data/mirrored/en__product__acrylic-white-covering-coat-pgsc5100-a.html",
       "sourceUrl": "https://doral.si/en/product/acrylic-white-covering-coat-pgsc5100-a/",
       "sourceLocale": "en",
@@ -68,12 +58,7 @@
     },
     {
       "kind": "v1",
-      "fields": [
-        "slug",
-        "code",
-        "categoryKeys",
-        "legacyRoutes"
-      ],
+      "fields": ["slug", "code", "categoryKeys", "legacyRoutes"],
       "sourcePath": "src/pages/[...slug].astro",
       "sourceUrl": "https://doral.si/hr/product/acrylic-white-covering-coat-pgsc5100-a/",
       "sourceLocale": "en",
@@ -88,9 +73,7 @@
     }
   ],
   "code": "PGSC5100-A",
-  "categoryKeys": [
-    "category:acrylic-coatings"
-  ],
+  "categoryKeys": ["category:acrylic-coatings"],
   "summary": "Akrilni bijeli emajl",
   "features": [
     {

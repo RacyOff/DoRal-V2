@@ -42,6 +42,7 @@
     }
   ],
   "code": "NORFLAM W101",
+  "eyebrow": "Protipožarna zaščita za notranje lesene površine",
   "categoryKeys": ["category:internal-fire-protection-for-wood"],
   "summary": "Brezbarvna transparentna zaščita za notranje lesene površine",
   "features": [
@@ -87,6 +88,10 @@
       "fileSizeBytes": 111766
     }
   ],
+  "externalLink": {
+    "label": "TREET",
+    "href": "https://www.treet.solutions/"
+  },
   "uses": ["notranje lesene površine", "protipožarna lesna zaščita"],
   "detailSections": [
     {

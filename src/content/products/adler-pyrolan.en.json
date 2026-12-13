@@ -42,6 +42,7 @@
     }
   ],
   "code": "ADLER Pyrolan",
+  "eyebrow": "Fire-protection systems for wood",
   "categoryKeys": ["category:internal-fire-protection-for-wood"],
   "summary": "Water-borne fire-protection systems Pyrolan Ionic KDI and Expand",
   "features": [
@@ -91,6 +92,10 @@
       "fileSizeBytes": 131523
     }
   ],
+  "externalLink": {
+    "label": "ADLER – fire-resistant coatings",
+    "href": "https://www.adler-coatings.com/products/special-coating/fire-resistant-coatings~c759"
+  },
   "uses": [
     "wall and ceiling linings and roof structures",
     "solid timber and wood-based panels in approved build-ups",

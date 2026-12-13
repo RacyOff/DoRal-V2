@@ -42,6 +42,7 @@
     }
   ],
   "code": "NORFLAM W313",
+  "eyebrow": "Flame retardant for thermally modified timber",
   "categoryKeys": ["category:external-fire-protection-for-wood"],
   "summary": "Flame retardant for thermally modified timber",
   "features": [
@@ -82,6 +83,10 @@
       "fileSizeBytes": 1607767
     }
   ],
+  "externalLink": {
+    "label": "TREET",
+    "href": "https://www.treet.solutions/"
+  },
   "uses": [
     "Interior and exterior cladding, panelling and slats",
     "Thermally modified spruce and pine"

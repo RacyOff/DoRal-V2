@@ -152,9 +152,7 @@
     "url": "https://doral.si/izdelek/aouawood-fineline/",
     "mirrorFile": "izdelek__aouawood-fineline.html",
     "mirrorFileExists": true,
-    "flags": [
-      "known-typo-candidate"
-    ],
+    "flags": ["known-typo-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -166,9 +164,7 @@
     "url": "https://doral.si/izdelek/aqauawood-primo/",
     "mirrorFile": "izdelek__aqauawood-primo.html",
     "mirrorFileExists": true,
-    "flags": [
-      "known-typo-candidate"
-    ],
+    "flags": ["known-typo-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -552,9 +548,7 @@
     "url": "https://doral.si/izdelek/intersmooth-7640-hs-spc-test/",
     "mirrorFile": "izdelek__intersmooth-7640-hs-spc-test.html",
     "mirrorFileExists": true,
-    "flags": [
-      "test-or-copy"
-    ],
+    "flags": ["test-or-copy"],
     "preliminaryDisposition": "exclude-candidate"
   },
   {
@@ -1790,9 +1784,7 @@
     "url": "https://doral.si/product/475-hs/",
     "mirrorFile": "product__475-hs.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -1804,9 +1796,7 @@
     "url": "https://doral.si/product/akrilni-beli-pokrivni-lak-pgsc5100-a/",
     "mirrorFile": "product__akrilni-beli-pokrivni-lak-pgsc5100-a.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -1818,9 +1808,7 @@
     "url": "https://doral.si/product/akrilni-beli-temeljni-lak-pgfa3051/",
     "mirrorFile": "product__akrilni-beli-temeljni-lak-pgfa3051.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -1832,9 +1820,7 @@
     "url": "https://doral.si/product/akrilni-koncni-lak-hq-vpac0166/",
     "mirrorFile": "product__akrilni-koncni-lak-hq-vpac0166.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -1846,9 +1832,7 @@
     "url": "https://doral.si/product/akrilni-prozorni-temeljni-lak-fpac3055/",
     "mirrorFile": "product__akrilni-prozorni-temeljni-lak-fpac3055.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -1860,9 +1844,7 @@
     "url": "https://doral.si/product/akrilni-univerzalni-koncni-lak-hq-vpff3057/",
     "mirrorFile": "product__akrilni-univerzalni-koncni-lak-hq-vpff3057.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -1874,10 +1856,7 @@
     "url": "https://doral.si/product/aouawood-fineline/",
     "mirrorFile": "product__aouawood-fineline.html",
     "mirrorFileExists": true,
-    "flags": [
-      "known-typo-candidate",
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["known-typo-candidate", "duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -1889,10 +1868,7 @@
     "url": "https://doral.si/product/aqauawood-primo/",
     "mirrorFile": "product__aqauawood-primo.html",
     "mirrorFileExists": true,
-    "flags": [
-      "known-typo-candidate",
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["known-typo-candidate", "duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -1904,9 +1880,7 @@
     "url": "https://doral.si/product/aquawood-covapro/",
     "mirrorFile": "product__aquawood-covapro.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -1918,9 +1892,7 @@
     "url": "https://doral.si/product/aquawood-dsl-carat/",
     "mirrorFile": "product__aquawood-dsl-carat.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -1932,9 +1904,7 @@
     "url": "https://doral.si/product/aquawood-finapro/",
     "mirrorFile": "product__aquawood-finapro.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -1946,9 +1916,7 @@
     "url": "https://doral.si/product/aquawood-intercare-iso/",
     "mirrorFile": "product__aquawood-intercare-iso.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -1960,9 +1928,7 @@
     "url": "https://doral.si/product/aquawood-intermedio-iso-za-brizganje/",
     "mirrorFile": "product__aquawood-intermedio-iso-za-brizganje.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -1974,9 +1940,7 @@
     "url": "https://doral.si/product/aquawood-intermedio-za-potapljanje/",
     "mirrorFile": "product__aquawood-intermedio-za-potapljanje.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -1988,9 +1952,7 @@
     "url": "https://doral.si/product/aquawood-larchenol-sq-tq/",
     "mirrorFile": "product__aquawood-larchenol-sq-tq.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2002,9 +1964,7 @@
     "url": "https://doral.si/product/aquawood-nativa/",
     "mirrorFile": "product__aquawood-nativa.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2016,9 +1976,7 @@
     "url": "https://doral.si/product/aquawood-primo/",
     "mirrorFile": "product__aquawood-primo.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2030,9 +1988,7 @@
     "url": "https://doral.si/product/aquawood-protor-base-d-ng/",
     "mirrorFile": "product__aquawood-protor-base-d-ng.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2044,9 +2000,7 @@
     "url": "https://doral.si/product/aquawood-protor-base-l-ng/",
     "mirrorFile": "product__aquawood-protor-base-l-ng.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2058,9 +2012,7 @@
     "url": "https://doral.si/product/aquawood-protor-finish-d-ng/",
     "mirrorFile": "product__aquawood-protor-finish-d-ng.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2072,9 +2024,7 @@
     "url": "https://doral.si/product/aquawood-protor-finish-l-ng/",
     "mirrorFile": "product__aquawood-protor-finish-l-ng.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2086,9 +2036,7 @@
     "url": "https://doral.si/product/interbond-1202-upc/",
     "mirrorFile": "product__interbond-1202-upc.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2100,9 +2048,7 @@
     "url": "https://doral.si/product/interbond-2340-upc/",
     "mirrorFile": "product__interbond-2340-upc.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2114,9 +2060,7 @@
     "url": "https://doral.si/product/interchar-1120/",
     "mirrorFile": "product__interchar-1120.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2128,9 +2072,7 @@
     "url": "https://doral.si/product/interchar-1160/",
     "mirrorFile": "product__interchar-1160.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2142,9 +2084,7 @@
     "url": "https://doral.si/product/interchar-1260/",
     "mirrorFile": "product__interchar-1260.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2156,9 +2096,7 @@
     "url": "https://doral.si/product/interchar-404/",
     "mirrorFile": "product__interchar-404.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2170,9 +2108,7 @@
     "url": "https://doral.si/product/intercure-200-hs/",
     "mirrorFile": "product__intercure-200-hs.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2184,9 +2120,7 @@
     "url": "https://doral.si/product/intercure-200/",
     "mirrorFile": "product__intercure-200.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2198,9 +2132,7 @@
     "url": "https://doral.si/product/intercure-99/",
     "mirrorFile": "product__intercure-99.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2212,9 +2144,7 @@
     "url": "https://doral.si/product/intergard-251-hs/",
     "mirrorFile": "product__intergard-251-hs.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2226,9 +2156,7 @@
     "url": "https://doral.si/product/intergard-251/",
     "mirrorFile": "product__intergard-251.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2240,9 +2168,7 @@
     "url": "https://doral.si/product/intergard-263/",
     "mirrorFile": "product__intergard-263.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2254,9 +2180,7 @@
     "url": "https://doral.si/product/intergard-345/",
     "mirrorFile": "product__intergard-345.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2268,9 +2192,7 @@
     "url": "https://doral.si/product/intergard-7600/",
     "mirrorFile": "product__intergard-7600.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2282,9 +2204,7 @@
     "url": "https://doral.si/product/interplus-356/",
     "mirrorFile": "product__interplus-356.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2296,9 +2216,7 @@
     "url": "https://doral.si/product/interprime-198/",
     "mirrorFile": "product__interprime-198.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2310,9 +2228,7 @@
     "url": "https://doral.si/product/interseal-670-hs/",
     "mirrorFile": "product__interseal-670-hs.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2324,9 +2240,7 @@
     "url": "https://doral.si/product/intershield-300/",
     "mirrorFile": "product__intershield-300.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2338,10 +2252,7 @@
     "url": "https://doral.si/product/intersmooth-7640-hs-spc-test/",
     "mirrorFile": "product__intersmooth-7640-hs-spc-test.html",
     "mirrorFileExists": true,
-    "flags": [
-      "test-or-copy",
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["test-or-copy", "duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "exclude-candidate"
   },
   {
@@ -2353,9 +2264,7 @@
     "url": "https://doral.si/product/intersmooth-7640-hs-spc/",
     "mirrorFile": "product__intersmooth-7640-hs-spc.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2367,9 +2276,7 @@
     "url": "https://doral.si/product/interspeed-6400/",
     "mirrorFile": "product__interspeed-6400.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2381,9 +2288,7 @@
     "url": "https://doral.si/product/interswift-6800-hs/",
     "mirrorFile": "product__interswift-6800-hs.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2395,9 +2300,7 @@
     "url": "https://doral.si/product/interthane-1070/",
     "mirrorFile": "product__interthane-1070.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2409,9 +2312,7 @@
     "url": "https://doral.si/product/interthane-3230-sg/",
     "mirrorFile": "product__interthane-3230-sg.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2423,9 +2324,7 @@
     "url": "https://doral.si/product/interthane-870/",
     "mirrorFile": "product__interthane-870.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2437,9 +2336,7 @@
     "url": "https://doral.si/product/interthane-990-sg/",
     "mirrorFile": "product__interthane-990-sg.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2451,9 +2348,7 @@
     "url": "https://doral.si/product/interthane-990/",
     "mirrorFile": "product__interthane-990.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2465,9 +2360,7 @@
     "url": "https://doral.si/product/intertherm-50/",
     "mirrorFile": "product__intertherm-50.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2479,9 +2372,7 @@
     "url": "https://doral.si/product/intertline-2981/",
     "mirrorFile": "product__intertline-2981.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2493,9 +2384,7 @@
     "url": "https://doral.si/product/intertline-850/",
     "mirrorFile": "product__intertline-850.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2507,9 +2396,7 @@
     "url": "https://doral.si/product/interzinc-22/",
     "mirrorFile": "product__interzinc-22.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2521,9 +2408,7 @@
     "url": "https://doral.si/product/interzinc-52/",
     "mirrorFile": "product__interzinc-52.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2535,9 +2420,7 @@
     "url": "https://doral.si/product/interzone-954/",
     "mirrorFile": "product__interzone-954.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2549,9 +2432,7 @@
     "url": "https://doral.si/product/lignatur-high-solid-hartgrund-farblos/",
     "mirrorFile": "product__lignatur-high-solid-hartgrund-farblos.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2563,9 +2444,7 @@
     "url": "https://doral.si/product/lignatur-protect-hartol/",
     "mirrorFile": "product__lignatur-protect-hartol.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2577,9 +2456,7 @@
     "url": "https://doral.si/product/lignatur-wachsol/",
     "mirrorFile": "product__lignatur-wachsol.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2591,9 +2468,7 @@
     "url": "https://doral.si/product/lignovit-color-stq-1/",
     "mirrorFile": "product__lignovit-color-stq-1.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2605,9 +2480,7 @@
     "url": "https://doral.si/product/lignovit-interior-uv-100/",
     "mirrorFile": "product__lignovit-interior-uv-100.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2619,9 +2492,7 @@
     "url": "https://doral.si/product/lignovit-lasur/",
     "mirrorFile": "product__lignovit-lasur.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2633,9 +2504,7 @@
     "url": "https://doral.si/product/lignovit-platin/",
     "mirrorFile": "product__lignovit-platin.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2647,9 +2516,7 @@
     "url": "https://doral.si/product/lignovit-plus/",
     "mirrorFile": "product__lignovit-plus.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2661,9 +2528,7 @@
     "url": "https://doral.si/product/lignovit-primo/",
     "mirrorFile": "product__lignovit-primo.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2675,9 +2540,7 @@
     "url": "https://doral.si/product/lignovit-sperrgrund/",
     "mirrorFile": "product__lignovit-sperrgrund.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2689,9 +2552,7 @@
     "url": "https://doral.si/product/lignovit-spritzfertig-ng/",
     "mirrorFile": "product__lignovit-spritzfertig-ng.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2703,9 +2564,7 @@
     "url": "https://doral.si/product/lignovit-terra/",
     "mirrorFile": "product__lignovit-terra.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2717,9 +2576,7 @@
     "url": "https://doral.si/product/lignovit-ultramatt/",
     "mirrorFile": "product__lignovit-ultramatt.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2731,9 +2588,7 @@
     "url": "https://doral.si/product/pflegenset-smart/",
     "mirrorFile": "product__pflegenset-smart.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2745,9 +2600,7 @@
     "url": "https://doral.si/product/pflegenset-vzdrzevalni-set-za-vhodna-vrata/",
     "mirrorFile": "product__pflegenset-vzdrzevalni-set-za-vhodna-vrata.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2759,9 +2612,7 @@
     "url": "https://doral.si/product/pgsm-8400-soft-matt/",
     "mirrorFile": "product__pgsm-8400-soft-matt.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2773,9 +2624,7 @@
     "url": "https://doral.si/product/poliuretanski-beli-koncni-lak-eco-pgsm525020a/",
     "mirrorFile": "product__poliuretanski-beli-koncni-lak-eco-pgsm525020a.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2787,9 +2636,7 @@
     "url": "https://doral.si/product/poliuretanski-beli-koncni-lak-hq-pgsm340130a/",
     "mirrorFile": "product__poliuretanski-beli-koncni-lak-hq-pgsm340130a.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2801,9 +2648,7 @@
     "url": "https://doral.si/product/poliuretanski-beli-koncni-lak-visoki-sijaj-pgsl0330-a/",
     "mirrorFile": "product__poliuretanski-beli-koncni-lak-visoki-sijaj-pgsl0330-a.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2815,9 +2660,7 @@
     "url": "https://doral.si/product/poliuretanski-beli-temeljni-lak-pgfo456/",
     "mirrorFile": "product__poliuretanski-beli-temeljni-lak-pgfo456.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2829,9 +2672,7 @@
     "url": "https://doral.si/product/poliuretanski-prozorni-koncni-lak-vertikalni-vpur525020/",
     "mirrorFile": "product__poliuretanski-prozorni-koncni-lak-vertikalni-vpur525020.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2843,9 +2684,7 @@
     "url": "https://doral.si/product/poliuretanski-prozorni-temeljni-lak-fpur0012/",
     "mirrorFile": "product__poliuretanski-prozorni-temeljni-lak-fpur0012.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2857,9 +2696,7 @@
     "url": "https://doral.si/product/protor-primo/",
     "mirrorFile": "product__protor-primo.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2871,9 +2708,7 @@
     "url": "https://doral.si/product/pullex-3-v-1-lasure/",
     "mirrorFile": "product__pullex-3-v-1-lasure.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2885,9 +2720,7 @@
     "url": "https://doral.si/product/pullex-bodenol/",
     "mirrorFile": "product__pullex-bodenol.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2899,9 +2732,7 @@
     "url": "https://doral.si/product/pullex-holzol/",
     "mirrorFile": "product__pullex-holzol.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2913,9 +2744,7 @@
     "url": "https://doral.si/product/pullex-impragnier-grund/",
     "mirrorFile": "product__pullex-impragnier-grund.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2927,9 +2756,7 @@
     "url": "https://doral.si/product/pullex-plus-lasur/",
     "mirrorFile": "product__pullex-plus-lasur.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2941,9 +2768,7 @@
     "url": "https://doral.si/product/pullex-silverwood/",
     "mirrorFile": "product__pullex-silverwood.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2955,9 +2780,7 @@
     "url": "https://doral.si/product/pullex-teakol/",
     "mirrorFile": "product__pullex-teakol.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2969,9 +2792,7 @@
     "url": "https://doral.si/product/puridur-feinschliffgrund-32075/",
     "mirrorFile": "product__puridur-feinschliffgrund-32075.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2983,9 +2804,7 @@
     "url": "https://doral.si/product/puridur-fundus-isolierfuller-31055-0-9100/",
     "mirrorFile": "product__puridur-fundus-isolierfuller-31055-0-9100.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -2997,9 +2816,7 @@
     "url": "https://doral.si/product/puridur-holzeffekt-mattlack-33079-9-vs-42370/",
     "mirrorFile": "product__puridur-holzeffekt-mattlack-33079-9-vs-42370.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -3011,9 +2828,7 @@
     "url": "https://doral.si/product/puridur-isoliergrund-30507/",
     "mirrorFile": "product__puridur-isoliergrund-30507.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -3025,9 +2840,7 @@
     "url": "https://doral.si/product/puridur-karat-33550/",
     "mirrorFile": "product__puridur-karat-33550.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -3039,9 +2852,7 @@
     "url": "https://doral.si/product/puridur-lack-farblos-hochglanzed-33320-1-0000/",
     "mirrorFile": "product__puridur-lack-farblos-hochglanzed-33320-1-0000.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -3053,9 +2864,7 @@
     "url": "https://doral.si/product/puridur-mehrschichtlack-33056/",
     "mirrorFile": "product__puridur-mehrschichtlack-33056.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -3067,9 +2876,7 @@
     "url": "https://doral.si/product/puridur-saphir-33560/",
     "mirrorFile": "product__puridur-saphir-33560.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -3081,9 +2888,7 @@
     "url": "https://doral.si/product/sistem-lignovit-protect/",
     "mirrorFile": "product__sistem-lignovit-protect.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -3095,9 +2900,7 @@
     "url": "https://doral.si/product/upe-lack-mit-uv-absorber-53070-1-0000/",
     "mirrorFile": "product__upe-lack-mit-uv-absorber-53070-1-0000.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -3109,9 +2912,7 @@
     "url": "https://doral.si/product/upe-zusatzlack-58400-0-0000/",
     "mirrorFile": "product__upe-zusatzlack-58400-0-0000.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -3123,9 +2924,7 @@
     "url": "https://doral.si/product/variopur-brilliant-pu820mp1-ral/",
     "mirrorFile": "product__variopur-brilliant-pu820mp1-ral.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -3137,9 +2936,7 @@
     "url": "https://doral.si/product/variopur-plus-33800-6-pigm/",
     "mirrorFile": "product__variopur-plus-33800-6-pigm.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -3151,9 +2948,7 @@
     "url": "https://doral.si/product/variopur-primo-33055-6-pigm/",
     "mirrorFile": "product__variopur-primo-33055-6-pigm.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -3165,9 +2960,7 @@
     "url": "https://doral.si/product/vodni-premaz-wtve097e20/",
     "mirrorFile": "product__vodni-premaz-wtve097e20.html",
     "mirrorFileExists": true,
-    "flags": [
-      "duplicate-product-prefix-candidate"
-    ],
+    "flags": ["duplicate-product-prefix-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -3815,9 +3608,7 @@
     "url": "https://doral.si/en/product/aouawood-fineline/",
     "mirrorFile": "en__product__aouawood-fineline.html",
     "mirrorFileExists": true,
-    "flags": [
-      "known-typo-candidate"
-    ],
+    "flags": ["known-typo-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -3865,9 +3656,7 @@
     "url": "https://doral.si/en/product/aqauawood-primo/",
     "mirrorFile": "en__product__aqauawood-primo.html",
     "mirrorFileExists": true,
-    "flags": [
-      "known-typo-candidate"
-    ],
+    "flags": ["known-typo-candidate"],
     "preliminaryDisposition": "redirect-candidate"
   },
   {
@@ -3903,9 +3692,7 @@
     "url": "https://doral.si/en/shop/page/2/",
     "mirrorFile": "en__shop__page__2.html",
     "mirrorFileExists": true,
-    "flags": [
-      "pagination"
-    ],
+    "flags": ["pagination"],
     "preliminaryDisposition": "exclude-candidate"
   },
   {
@@ -3917,9 +3704,7 @@
     "url": "https://doral.si/en/shop/page/3/",
     "mirrorFile": "en__shop__page__3.html",
     "mirrorFileExists": true,
-    "flags": [
-      "pagination"
-    ],
+    "flags": ["pagination"],
     "preliminaryDisposition": "exclude-candidate"
   },
   {
@@ -3931,9 +3716,7 @@
     "url": "https://doral.si/en/shop/page/4/",
     "mirrorFile": "en__shop__page__4.html",
     "mirrorFileExists": true,
-    "flags": [
-      "pagination"
-    ],
+    "flags": ["pagination"],
     "preliminaryDisposition": "exclude-candidate"
   },
   {
@@ -3945,9 +3728,7 @@
     "url": "https://doral.si/en/shop/page/5/",
     "mirrorFile": "en__shop__page__5.html",
     "mirrorFileExists": true,
-    "flags": [
-      "pagination"
-    ],
+    "flags": ["pagination"],
     "preliminaryDisposition": "exclude-candidate"
   },
   {
@@ -3959,9 +3740,7 @@
     "url": "https://doral.si/en/shop/page/6/",
     "mirrorFile": "en__shop__page__6.html",
     "mirrorFileExists": true,
-    "flags": [
-      "pagination"
-    ],
+    "flags": ["pagination"],
     "preliminaryDisposition": "exclude-candidate"
   },
   {
@@ -3973,9 +3752,7 @@
     "url": "https://doral.si/en/product/intersmooth-7640-hs-spc-copy/",
     "mirrorFile": "en__product__intersmooth-7640-hs-spc-copy.html",
     "mirrorFileExists": true,
-    "flags": [
-      "test-or-copy"
-    ],
+    "flags": ["test-or-copy"],
     "preliminaryDisposition": "exclude-candidate"
   },
   {
@@ -5067,9 +4844,7 @@
     "url": "https://doral.si/en/shop/page/1/",
     "mirrorFile": "en__shop__page__1.html",
     "mirrorFileExists": true,
-    "flags": [
-      "pagination"
-    ],
+    "flags": ["pagination"],
     "preliminaryDisposition": "exclude-candidate"
   },
   {
@@ -5105,9 +4880,7 @@
     "url": "https://doral.si/industrium_portfolio_category/konstrukcije/page/2/",
     "mirrorFile": "industrium_portfolio_category__konstrukcije__page__2.html",
     "mirrorFileExists": true,
-    "flags": [
-      "pagination"
-    ],
+    "flags": ["pagination"],
     "preliminaryDisposition": "exclude-candidate"
   },
   {
@@ -5119,9 +4892,7 @@
     "url": "https://doral.si/shop/page/2/",
     "mirrorFile": "shop__page__2.html",
     "mirrorFileExists": true,
-    "flags": [
-      "pagination"
-    ],
+    "flags": ["pagination"],
     "preliminaryDisposition": "exclude-candidate"
   },
   {
@@ -5133,9 +4904,7 @@
     "url": "https://doral.si/shop/page/3/",
     "mirrorFile": "shop__page__3.html",
     "mirrorFileExists": true,
-    "flags": [
-      "pagination"
-    ],
+    "flags": ["pagination"],
     "preliminaryDisposition": "exclude-candidate"
   },
   {
@@ -5147,9 +4916,7 @@
     "url": "https://doral.si/shop/page/4/",
     "mirrorFile": "shop__page__4.html",
     "mirrorFileExists": true,
-    "flags": [
-      "pagination"
-    ],
+    "flags": ["pagination"],
     "preliminaryDisposition": "exclude-candidate"
   },
   {
@@ -5161,9 +4928,7 @@
     "url": "https://doral.si/shop/page/5/",
     "mirrorFile": "shop__page__5.html",
     "mirrorFileExists": true,
-    "flags": [
-      "pagination"
-    ],
+    "flags": ["pagination"],
     "preliminaryDisposition": "exclude-candidate"
   },
   {
@@ -5175,9 +4940,7 @@
     "url": "https://doral.si/shop/page/6/",
     "mirrorFile": "shop__page__6.html",
     "mirrorFileExists": true,
-    "flags": [
-      "pagination"
-    ],
+    "flags": ["pagination"],
     "preliminaryDisposition": "exclude-candidate"
   }
 ]

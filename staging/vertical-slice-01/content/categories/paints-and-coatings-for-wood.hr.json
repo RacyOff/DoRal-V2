@@ -17,9 +17,7 @@
   "provenance": [
     {
       "kind": "translation",
-      "fields": [
-        "title"
-      ],
+      "fields": ["title"],
       "sourcePath": "src/lib/internationalization.mjs",
       "sourceLocale": "en",
       "observedAt": "2026-09-17T15:30:56.323Z",
@@ -27,12 +25,7 @@
     },
     {
       "kind": "v1",
-      "fields": [
-        "slug",
-        "parentKey",
-        "order",
-        "legacyRoutes"
-      ],
+      "fields": ["slug", "parentKey", "order", "legacyRoutes"],
       "sourcePath": "src/pages/[...slug].astro",
       "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-wood/",
       "sourceLocale": "en",
