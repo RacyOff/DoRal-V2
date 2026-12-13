@@ -16,3 +16,23 @@ export function homePath(locale: Locale): string {
 export function htmlLanguage(locale: Locale): string {
   return locale === "sl" ? "sl-SI" : locale === "hr" ? "hr-HR" : "en";
 }
+
+export function categoryBasePath(locale: Locale): string {
+  if (locale === "sl") return "/kategorija-izdelka";
+  return `/${locale}/product-category`;
+}
+
+export function productBasePath(locale: Locale): string {
+  if (locale === "sl") return "/izdelek";
+  return `/${locale}/product`;
+}
+
+export function categoryUrl(locale: Locale, slugPath: string): string {
+  const normalized = slugPath.replace(/^\/+|\/+$/g, "");
+  return `${categoryBasePath(locale)}/${normalized}/`;
+}
+
+export function productUrl(locale: Locale, slug: string): string {
+  const normalized = slug.replace(/^\/+|\/+$/g, "");
+  return `${productBasePath(locale)}/${normalized}/`;
+}

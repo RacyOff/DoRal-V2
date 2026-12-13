@@ -1,5 +1,5 @@
 ---
-import { site } from "@/config/site";
+import { navigation, site } from "@/config/site";
 import { ui } from "@/i18n/translations";
 import type { Locale } from "@/types/site";
 
@@ -8,36 +8,271 @@ interface Props {
 }
 
 const { locale } = Astro.props;
+const t = ui[locale];
 const year = new Date().getFullYear();
 ---
 
 <footer class="site-footer">
-  <div class="container footer-inner">
-    <p>
-      <strong>{site.name}</strong> · {ui[locale].footer}
-    </p>
-    <p>
-      © {year} {site.name}
-    </p>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img
+          src="/media/brand/doral-logo.svg"
+          alt={site.legalName}
+          width="160"
+          height="54"
+          loading="lazy"
+        />
+        <p class="footer-address">
+          {site.legalName}
+          <br />
+          {site.contact.street}, {site.contact.postalCity}
+        </p>
+        <p class="footer-tagline">{t.footerTagline}</p>
+      </div>
+
+      <div>
+        <h3>{t.quickLinksTitle}</h3>
+        <ul class="footer-list">
+          {navigation.map((item) => (
+            <li>
+              <a href={item.href[locale]}>{item.label[locale]}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div>
+        <h3>{t.contactTitle}</h3>
+        <ul class="footer-list">
+          <li>
+            <a href={site.contact.phoneHref}>{site.contact.phoneDisplay}</a>
+          </li>
+          <li>
+            <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>{t.followUsTitle}</h3>
+        <ul class="footer-list">
+          <li>
+            <a
+              href={site.contact.facebookUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Facebook
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="certifications-strip" aria-label={t.certificationsLabel}>
+      <div class="cert-card cert-card--sprite-left">
+        <img
+          src="/media/brand/silver-aaa-2021-2022.png"
+          alt={t.certificationAlts[0]}
+          width="400"
+          height="123"
+          loading="lazy"
+        />
+      </div>
+      <div class="cert-card cert-card--sprite-right">
+        <img
+          src="/media/brand/silver-aaa-2021-2022.png"
+          alt={t.certificationAlts[1]}
+          width="400"
+          height="123"
+          loading="lazy"
+        />
+      </div>
+      <div class="cert-card cert-card--light">
+        <img
+          src="/media/brand/gold-aaa-2023.png"
+          alt={t.certificationAlts[2]}
+          width="200"
+          height="123"
+          loading="lazy"
+        />
+      </div>
+      <div class="cert-card cert-card--light">
+        <img
+          src="/media/brand/gold-aaa-2024.png"
+          alt={t.certificationAlts[3]}
+          width="200"
+          height="123"
+          loading="lazy"
+        />
+      </div>
+      <div class="cert-card cert-card--light">
+        <img
+          src="/media/brand/platinum-aaa-2025.png"
+          alt={t.certificationAlts[4]}
+          width="1536"
+          height="1024"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container bottom-inner">
+      <p>
+        DO-RAL © {year}. {t.rightsReserved}
+      </p>
+      <span class="badge">{t.v2PreviewBadge}</span>
+    </div>
   </div>
 </footer>
 
 <style>
   .site-footer {
-    border-top: 1px solid var(--color-border);
-    color: var(--color-text-muted);
+    background: var(--color-navy-deep);
+    color: #d4e0e8;
     margin-top: auto;
   }
 
-  .footer-inner {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1rem 2rem;
-    justify-content: space-between;
-    padding-block: 2rem;
+  .footer-grid {
+    display: grid;
+    gap: 2.5rem;
+    grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr));
+    padding-top: clamp(3rem, 5vw, 4.25rem);
+    padding-bottom: 2.5rem;
   }
 
-  p {
+  .footer-brand img {
+    background: #ffffff;
+    height: 3.1rem;
+    margin-bottom: 1.15rem;
+    padding: 0.35rem 0.65rem;
+    width: auto;
+  }
+
+  .footer-address {
+    color: #ffffff;
+    font-weight: 700;
+    margin: 0 0 0.6rem;
+  }
+
+  .footer-tagline {
+    color: #b7c8d4;
+    font-size: 0.9375rem;
     margin: 0;
+    max-width: 22rem;
+  }
+
+  h3 {
+    color: #ffffff;
+    font-size: 0.875rem;
+    letter-spacing: 0.1em;
+    margin: 0 0 1rem;
+    text-transform: uppercase;
+  }
+
+  .footer-list {
+    display: grid;
+    gap: 0.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .footer-list a {
+    color: #e9f0f5;
+    text-decoration: none;
+  }
+
+  .footer-list a:hover {
+    color: var(--color-red);
+    text-decoration: underline;
+  }
+
+  .certifications-strip {
+    display: grid;
+    gap: clamp(0.6rem, 1.5vw, 1.25rem);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    margin-inline: auto;
+    max-width: 50rem;
+    padding-bottom: 2.75rem;
+  }
+
+  .cert-card {
+    aspect-ratio: 200 / 123;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .cert-card--light {
+    background: #ffffff;
+    padding: 0.35rem;
+  }
+
+  .cert-card img {
+    height: 100%;
+    object-fit: contain;
+    width: 100%;
+  }
+
+  .cert-card--sprite-left img,
+  .cert-card--sprite-right img {
+    height: 100%;
+    left: 0;
+    max-width: none;
+    object-fit: fill;
+    position: absolute;
+    top: 0;
+    width: 200%;
+  }
+
+  .cert-card--sprite-right img {
+    left: -100%;
+  }
+
+  .footer-bottom {
+    border-top: 1px solid rgb(255 255 255 / 0.12);
+    font-size: 0.875rem;
+    padding-block: 1.25rem;
+  }
+
+  .bottom-inner {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.5rem;
+    justify-content: space-between;
+  }
+
+  .bottom-inner p {
+    margin: 0;
+  }
+
+  .footer-bottom .badge {
+    background: rgb(255 255 255 / 0.08);
+    border-color: rgb(255 255 255 / 0.22);
+    color: #e9f0f5;
+  }
+
+  @media (max-width: 58rem) {
+    .footer-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .certifications-strip {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 34rem) {
+    .footer-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .certifications-strip {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
   }
 </style>

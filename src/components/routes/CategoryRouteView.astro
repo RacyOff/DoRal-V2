@@ -1,0 +1,64 @@
+---
+import CategoryPage from "@/components/pages/CategoryPage.astro";
+import { site } from "@/config/site";
+import { ui } from "@/i18n/translations";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import {
+  getCategoryBreadcrumbs,
+  type CatalogCategory,
+  type CatalogProduct,
+} from "@/lib/catalog";
+import type { AlternateLink, Locale } from "@/types/site";
+
+interface Props {
+  locale: Locale;
+  category: CatalogCategory;
+  subcategories: CatalogCategory[];
+  products: CatalogProduct[];
+  alternates: AlternateLink[];
+  allCategories: CatalogCategory[];
+}
+
+const { locale, category, subcategories, products, alternates, allCategories } =
+  Astro.props;
+const t = ui[locale];
+const breadcrumbs = getCategoryBreadcrumbs(
+  allCategories,
+  category,
+  t.catalog.home,
+);
+const seoTitle = category.data.seo.title ?? category.data.title;
+const seoDescription =
+  category.data.seo.description ??
+  category.data.description ??
+  t.catalog.missingCopyNotice;
+
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: breadcrumbs.map((crumb, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: crumb.label,
+    item: new URL(crumb.href, site.url).toString(),
+  })),
+};
+---
+
+<BaseLayout
+  locale={locale}
+  title={seoTitle}
+  description={seoDescription}
+  canonicalPath={category.href}
+  alternates={alternates}
+  noindex={category.data.seo.noindex || category.isStaged}
+  jsonLd={breadcrumbJsonLd}
+>
+  <CategoryPage
+    locale={locale}
+    category={category}
+    breadcrumbs={breadcrumbs}
+    subcategories={subcategories}
+    products={products}
+  />
+</BaseLayout>

@@ -1,112 +1,223 @@
 ---
-import { navigation, site } from "@/config/site";
+import { mainMenuByLocale, site, type MenuNode } from "@/config/site";
 import { ui } from "@/i18n/translations";
 import { homePath } from "@/i18n/utils";
-import type { Locale } from "@/types/site";
+import type { AlternateLink, Locale } from "@/types/site";
+import HeaderMenu from "./HeaderMenu.astro";
 import LanguageSwitcher from "./LanguageSwitcher.astro";
 
 interface Props {
   locale: Locale;
+  alternates?: AlternateLink[];
 }
 
-const { locale } = Astro.props;
+const { locale, alternates = [] } = Astro.props;
 const t = ui[locale];
+const menuItems = mainMenuByLocale[locale];
+const searchLabel: Record<Locale, string> = {
+  sl: "Iskanje izdelkov",
+  en: "Products search",
+  hr: "Pretraživanje proizvoda",
+};
+const searchTarget: Record<Locale, string> = {
+  sl: "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/akrilni-premazi/",
+  en: "/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/acrylic-coatings/",
+  hr: "/hr/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/acrylic-coatings/",
+};
+
+function renderMobileItems(items: readonly MenuNode[]): MenuNode[] {
+  return [...items];
+}
+const mobileItems = renderMobileItems(menuItems);
 ---
 
 <header class="site-header">
+  <div class="header-topbar">
+    <div class="container topbar-inner">
+      <a class="topbar-link" href={site.contact.phoneHref}>
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.56 2.81.69A2 2 0 0 1 22 16.92z" />
+        </svg>
+        <span>{site.contact.phoneDisplay}</span>
+      </a>
+
+      <a class="topbar-link" href={`mailto:${site.contact.email}`}>
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+          <polyline points="22,6 12,13 2,6" />
+        </svg>
+        <span>{site.contact.email}</span>
+      </a>
+    </div>
+  </div>
+
   <div class="container header-inner">
     <a
       class="brand"
       href={homePath(locale)}
-      aria-label={`${site.name} — domov`}
+      aria-label={`${site.legalName} — ${t.homeLabel}`}
     >
-      <span class="brand-mark" aria-hidden="true"></span>
-      <span>{site.name}</span>
+      <img
+        src="/media/brand/doral-logo.svg"
+        alt={site.legalName}
+        width="180"
+        height="61"
+      />
     </a>
 
-    {navigation.length > 0 && (
-      <nav class="desktop-nav" aria-label={t.menu}>
-        {navigation.map((item) => (
-          <a href={item.href[locale]}>{item.label[locale]}</a>
-        ))}
-      </nav>
-    )}
+    <nav class="desktop-nav" aria-label={t.menu}>
+      <HeaderMenu items={menuItems} />
+    </nav>
 
-    <LanguageSwitcher locale={locale} label={t.languages} />
+    <div class="header-actions">
+      <a
+        class="search-trigger"
+        href={searchTarget[locale]}
+        aria-label={searchLabel[locale]}
+        title={searchLabel[locale]}
+      >
+        <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true">
+          <circle cx="11" cy="11" r="7.5" />
+          <line x1="16.5" y1="16.5" x2="21.5" y2="21.5" />
+        </svg>
+      </a>
 
-    {navigation.length > 0 && (
+      <LanguageSwitcher
+        locale={locale}
+        label={t.languages}
+        alternates={alternates}
+      />
+
       <details class="mobile-nav">
         <summary>{t.menu}</summary>
         <nav aria-label={t.menu}>
-          {navigation.map((item) => (
-            <a href={item.href[locale]}>{item.label[locale]}</a>
-          ))}
+          <ul class="mobile-tree">
+            {mobileItems.map((item) => (
+              <li>
+                <a href={item.href}>{item.label}</a>
+                {item.children && item.children.length > 0 && (
+                  <ul>
+                    {item.children.map((child) => (
+                      <li>
+                        <a href={child.href}>{child.label}</a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </li>
+            ))}
+          </ul>
         </nav>
       </details>
-    )}
+    </div>
   </div>
 </header>
 
 <style>
   .site-header {
-    backdrop-filter: blur(1rem);
-    background: color-mix(in srgb, var(--color-background) 92%, transparent);
+    background: #ffffff;
     border-bottom: 1px solid var(--color-border);
     position: sticky;
     top: 0;
-    z-index: 20;
+    z-index: 30;
+  }
+
+  .header-topbar {
+    background: #051c2c;
+    color: #ffffff;
+    padding-block: 0.45rem;
+  }
+
+  .topbar-inner {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 2.5rem;
+    justify-content: flex-end;
+  }
+
+  .topbar-link {
+    align-items: center;
+    color: #ffffff;
+    display: inline-flex;
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 500;
+    gap: 0.5rem;
+    text-decoration: none;
+    transition: color 160ms ease;
+  }
+
+  .topbar-link svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.9;
+  }
+
+  .topbar-link:hover {
+    color: #ffd700;
   }
 
   .header-inner {
     align-items: center;
     display: flex;
     gap: 1.5rem;
-    min-height: 4.5rem;
+    justify-content: space-between;
+    min-height: 5.25rem;
+    padding-block: 0.65rem;
   }
 
   .brand {
-    align-items: center;
-    color: var(--color-text);
     display: inline-flex;
-    font-size: 1.25rem;
-    font-weight: 800;
-    gap: 0.65rem;
-    letter-spacing: -0.02em;
-    margin-right: auto;
+    flex-shrink: 0;
     text-decoration: none;
   }
 
-  .brand-mark {
-    background: var(--color-accent);
-    border-radius: 0.25rem 0.8rem 0.25rem 0.8rem;
-    display: block;
-    height: 1.75rem;
-    transform: rotate(-8deg);
-    width: 1.25rem;
+  .brand img {
+    height: auto;
+    width: clamp(8.5rem, 13vw, 11.25rem);
   }
 
   .desktop-nav {
     display: flex;
-    gap: 1.25rem;
+    justify-content: center;
   }
 
-  .desktop-nav a,
-  .mobile-nav a {
-    color: var(--color-text-muted);
-    font-weight: 650;
+  .header-actions {
+    align-items: center;
+    display: flex;
+    gap: 0.85rem;
+  }
+
+  .search-trigger {
+    align-items: center;
+    color: #000000;
+    display: inline-flex;
+    height: 2.35rem;
+    justify-content: center;
     text-decoration: none;
+    transition: color 150ms ease;
+    width: 2.35rem;
   }
 
-  .desktop-nav a:hover,
-  .mobile-nav a:hover {
-    color: var(--color-accent-dark);
+  .search-trigger svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-width: 2;
+  }
+
+  .search-trigger:hover {
+    color: var(--color-red);
   }
 
   .mobile-nav {
     display: none;
   }
 
-  @media (max-width: 52rem) {
+  @media (max-width: 64rem) {
     .desktop-nav {
       display: none;
     }
@@ -117,23 +228,57 @@ const t = ui[locale];
     }
 
     summary {
+      background: #051c2c;
+      color: #ffd700;
       cursor: pointer;
+      font-family: var(--font-display);
+      font-size: 0.875rem;
       font-weight: 700;
       list-style: none;
+      padding: 0.5rem 0.9rem;
     }
 
     .mobile-nav nav {
-      background: var(--color-background);
+      background: #ffffff;
       border: 1px solid var(--color-border);
-      border-radius: var(--radius-md);
       box-shadow: var(--shadow-md);
-      display: grid;
-      gap: 1rem;
-      padding: 1rem;
+      padding: 1rem 1.15rem;
       position: absolute;
       right: 0;
-      top: 2rem;
-      width: min(17rem, 80vw);
+      top: 2.8rem;
+      width: min(19rem, 84vw);
+    }
+
+    .mobile-tree,
+    .mobile-tree ul {
+      display: grid;
+      gap: 0.5rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .mobile-tree ul {
+      border-left: 2px solid var(--color-border);
+      margin-top: 0.4rem;
+      padding-left: 0.85rem;
+    }
+
+    .mobile-tree a {
+      color: #000000;
+      display: block;
+      font-family: var(--font-display);
+      font-weight: 600;
+      padding-block: 0.25rem;
+      text-decoration: none;
+    }
+
+    .mobile-tree > li > a {
+      font-weight: 700;
+    }
+
+    .mobile-tree a:hover {
+      color: var(--color-red);
     }
   }
 </style>

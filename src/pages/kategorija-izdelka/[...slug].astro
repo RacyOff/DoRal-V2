@@ -1,0 +1,10 @@
+---
+import CategoryRouteView from "@/components/routes/CategoryRouteView.astro";
+import { getCategoryStaticPathsForLocale } from "@/lib/catalog";
+
+export async function getStaticPaths() {
+  return getCategoryStaticPathsForLocale("sl");
+}
+---
+
+<CategoryRouteView locale="sl" {...Astro.props} />

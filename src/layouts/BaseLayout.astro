@@ -14,6 +14,8 @@ interface Props {
   canonicalPath: string;
   alternates?: AlternateLink[];
   noindex?: boolean;
+  ogImage?: string;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
 const {
@@ -23,16 +25,25 @@ const {
   canonicalPath,
   alternates = [],
   noindex = false,
+  ogImage,
+  jsonLd,
 } = Astro.props;
-const canonical = new URL(canonicalPath, Astro.site ?? Astro.url.origin);
-const fullTitle = title === site.name ? title : `${title} | ${site.name}`;
+const baseUrl = Astro.site ?? Astro.url.origin;
+const canonical = new URL(canonicalPath, baseUrl);
+const fullTitle = title.includes(site.name)
+  ? title
+  : `${title} | ${site.legalName}`;
+const resolvedOgImage = ogImage
+  ? new URL(ogImage, baseUrl).toString()
+  : undefined;
+const jsonLdPayload = Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [];
 ---
 
 <!doctype html>
 <html lang={htmlLanguage(locale)}>
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
@@ -42,20 +53,35 @@ const fullTitle = title === site.name ? title : `${title} | ${site.name}`;
       <link
         rel="alternate"
         hreflang={item.locale}
-        href={new URL(item.href, Astro.site ?? Astro.url.origin)}
+        href={new URL(item.href, baseUrl)}
       />
     ))}
+    <link rel="alternate" hreflang="x-default" href={new URL("/", baseUrl)} />
+    <meta property="og:site_name" content={site.legalName} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    {resolvedOgImage && <meta property="og:image" content={resolvedOgImage} />}
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      rel="alternate"
-      hreflang="x-default"
-      href={new URL("/", Astro.site ?? Astro.url.origin)}
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700;800&family=Nunito+Sans:wght@400;600;700&display=swap"
     />
+    {jsonLdPayload.map((entry) => (
+      <script
+        is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(entry)}
+      />
+    ))}
   </head>
   <body>
     <a class="skip-link" href="#main">
       {ui[locale].skipToContent}
     </a>
-    <Header locale={locale} />
+    <Header locale={locale} alternates={alternates} />
     <main id="main">
       <slot />
     </main>

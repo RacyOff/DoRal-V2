@@ -1,21 +1,40 @@
 ---
 import HomePage from "@/components/pages/HomePage.astro";
-import { ui } from "@/i18n/translations";
+import { site } from "@/config/site";
+import { homepageContent } from "@/data/homepage";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 
 const locale = "hr";
+const content = homepageContent[locale];
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: site.legalName,
+  url: `${site.url}/hr/`,
+  email: site.contact.email,
+  telephone: "+386 59 335 340",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: site.contact.street,
+    postalCode: "4220",
+    addressLocality: "Škofja Loka",
+    addressCountry: "SI",
+  },
+};
 ---
 
 <BaseLayout
   locale={locale}
-  title={ui[locale].foundationLabel}
-  description={ui[locale].intro}
+  title={content.seoTitle}
+  description={content.seoDescription}
   canonicalPath="/hr/"
   alternates={[
     { locale: "sl", href: "/" },
     { locale: "en", href: "/en/" },
     { locale: "hr", href: "/hr/" },
   ]}
+  ogImage={content.hero.poster}
+  jsonLd={organizationSchema}
   noindex
 >
   <HomePage locale={locale} />

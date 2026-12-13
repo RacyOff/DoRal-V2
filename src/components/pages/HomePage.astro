@@ -1,5 +1,7 @@
 ---
-import { ui } from "@/i18n/translations";
+import PartnersCarousel from "@/components/PartnersCarousel.astro";
+import { site } from "@/config/site";
+import { homepageContent } from "@/data/homepage";
 import type { Locale } from "@/types/site";
 
 interface Props {
@@ -7,170 +9,801 @@ interface Props {
 }
 
 const { locale } = Astro.props;
-const t = ui[locale];
+const content = homepageContent[locale];
+const topSectors = content.metalSection.sectors.slice(0, 3);
+const bottomSectors = content.metalSection.sectors.slice(3);
 ---
 
 <section class="hero">
-  <div class="container hero-grid">
-    <div>
-      <p class="eyebrow">{t.foundationLabel}</p>
-      <h1>{t.title}</h1>
-      <p class="lead">{t.intro}</p>
-      <a class="button" href="#principles">
-        {t.planLink}
-      </a>
-    </div>
+  <video
+    class="hero-video"
+    autoplay
+    muted
+    loop
+    playsinline
+    poster={content.hero.poster}
+    aria-hidden="true"
+  >
+    <source src={content.hero.video} type="video/mp4" />
+  </video>
+  <div class="hero-scrim" aria-hidden="true"></div>
 
-    <div class="architecture-card" aria-label="Astro foundation">
-      <div class="card-header">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-      <pre><code>src/
-├── content/
-├── layouts/
-├── components/
-├── i18n/
-└── pages/</code></pre>
-    </div>
+  <div class="container hero-overlay">
+    <a
+      class="hero-branch hero-branch--left"
+      href={content.hero.leftAction.href}
+    >
+      <span>{content.hero.leftAction.label}</span>
+      <svg viewBox="0 0 13 20" aria-hidden="true">
+        <polyline points="0.5 19.5 3 19.5 12.5 10 3 0.5" />
+      </svg>
+    </a>
+
+    <h1 class="hero-title">{content.hero.title}</h1>
+
+    <a
+      class="hero-branch hero-branch--right"
+      href={content.hero.rightAction.href}
+    >
+      <span>{content.hero.rightAction.label}</span>
+      <svg viewBox="0 0 13 20" aria-hidden="true">
+        <polyline points="0.5 19.5 3 19.5 12.5 10 3 0.5" />
+      </svg>
+    </a>
   </div>
 </section>
 
-<section
-  id="principles"
-  class="principles"
-  aria-label="Architecture principles"
->
-  <div class="container principle-grid">
-    {t.pillars.map((pillar, index) => (
-      <article>
-        <span>0{index + 1}</span>
-        <h2>{pillar}</h2>
+<section class="pillars-band" aria-label={content.hero.title}>
+  <div class="container pillars-grid">
+    {content.pillars.map((pillar, index) => (
+      <div class="pillar-item">
+        <span class="pillar-index" aria-hidden="true">
+          0{index + 1}
+        </span>
+        <span>{pillar}</span>
+      </div>
+    ))}
+  </div>
+</section>
+
+<PartnersCarousel
+  id={content.anchorPartners}
+  locale={locale}
+  eyebrow={content.partnersSection.eyebrow}
+  title={content.partnersSection.title}
+  items={content.partnersSection.items}
+/>
+
+<section class="section wood-section">
+  <div class="container wood-rows">
+    {content.woodRows.map((row, index) => (
+      <article
+        class:list={["wood-row", index % 2 === 1 && "wood-row--reverse"]}
+      >
+        <div class="wood-row__copy">
+          <p class="eyebrow">{row.eyebrow}</p>
+          <h2>{row.title}</h2>
+          <span class="accent-bar" aria-hidden="true"></span>
+          <p class="wood-row__text">{row.description}</p>
+          <a class="button button--navy" href={row.ctaHref}>
+            {row.ctaLabel}
+            <svg viewBox="0 0 13 20" width="11" height="16" aria-hidden="true">
+              <polyline
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                points="0.5 19.5 3 19.5 12.5 10 3 0.5"
+              />
+            </svg>
+          </a>
+        </div>
+
+        <div class="wood-row__media">
+          <img
+            src={row.image}
+            alt={row.imageAlt}
+            width="640"
+            height="430"
+            loading="lazy"
+          />
+        </div>
       </article>
     ))}
   </div>
 </section>
 
+<section id={content.anchorMetal} class="section section--dark">
+  <div class="container">
+    <header class="section-header section-header--split">
+      <div>
+        <p class="eyebrow">{content.metalSection.eyebrow}</p>
+        <h2>{content.metalSection.title}</h2>
+      </div>
+      <p class="metal-lead">{content.metalSection.description}</p>
+    </header>
+
+    <div class="metal-row-top">
+      {topSectors.map((sector) => (
+        <article class="metal-card">
+          <div class="metal-card__media">
+            <img
+              src={sector.image}
+              alt={sector.imageAlt}
+              width="800"
+              height="722"
+              loading="lazy"
+            />
+          </div>
+          <h3>{sector.title}</h3>
+          <a class="metal-card__link" href={`#${content.anchorInquiry}`}>
+            {sector.ctaLabel}
+            <svg viewBox="0 0 13 20" width="10" height="15" aria-hidden="true">
+              <polyline
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                points="0.5 19.5 3 19.5 12.5 10 3 0.5"
+              />
+            </svg>
+          </a>
+        </article>
+      ))}
+    </div>
+
+    <div class="metal-row-bottom">
+      {bottomSectors.map((sector) => (
+        <article class="metal-card">
+          <div class="metal-card__media">
+            <img
+              src={sector.image}
+              alt={sector.imageAlt}
+              width="800"
+              height="722"
+              loading="lazy"
+            />
+          </div>
+          <h3>{sector.title}</h3>
+          <a class="metal-card__link" href={`#${content.anchorInquiry}`}>
+            {sector.ctaLabel}
+            <svg viewBox="0 0 13 20" width="10" height="15" aria-hidden="true">
+              <polyline
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                points="0.5 19.5 3 19.5 12.5 10 3 0.5"
+              />
+            </svg>
+          </a>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section section--surface about-section">
+  <div class="container">
+    <div class="about-top">
+      <div>
+        <p class="eyebrow">{content.aboutSection.eyebrow}</p>
+        <h2>{content.aboutSection.title}</h2>
+        <span class="accent-bar" aria-hidden="true"></span>
+      </div>
+      <div class="about-copy">
+        {content.aboutSection.paragraphs.map((paragraph) => (
+          <p>{paragraph}</p>
+        ))}
+      </div>
+    </div>
+
+    <p
+      class:list={[
+        "anniversary-stroke",
+        locale === "hr" && "anniversary-stroke--hr",
+      ]}
+      aria-label={content.aboutSection.anniversaryDisplay}
+    >
+      {content.aboutSection.anniversaryDisplay}
+    </p>
+  </div>
+</section>
+
+<section id={content.anchorReferences} class="section">
+  <div class="container">
+    <header class="section-header">
+      <p class="eyebrow">{content.referencesSection.eyebrow}</p>
+      <h2>{content.referencesSection.title}</h2>
+      <span class="accent-bar" aria-hidden="true"></span>
+    </header>
+
+    <div class="references-grid">
+      {content.referencesSection.items.map((ref) => (
+        <article class="reference-card">
+          <img
+            src={ref.image}
+            alt={ref.imageAlt}
+            width="600"
+            height="420"
+            loading="lazy"
+          />
+          <div class="reference-card__body">
+            <h3>{ref.title}</h3>
+            <span class="reference-card__meta">{ref.ctaLabel}</span>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section section--surface">
+  <div class="container turnkey-grid">
+    <div>
+      <p class="eyebrow">{content.turnkeySection.eyebrow}</p>
+      <h2>{content.turnkeySection.title}</h2>
+      <span class="accent-bar" aria-hidden="true"></span>
+    </div>
+
+    <div>
+      <p class="turnkey-text">{content.turnkeySection.description}</p>
+      <ul class="turnkey-list">
+        {content.turnkeySection.capabilities.map((item) => (
+          <li>{item}</li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="stats-band" aria-label={content.turnkeySection.title}>
+  <div class="container stats-grid">
+    {content.stats.map((stat) => (
+      <div class="stat-item">
+        <strong class="stat-value">{stat.value}</strong>
+        <span class="stat-label">{stat.label}</span>
+      </div>
+    ))}
+  </div>
+</section>
+
+<section id={content.anchorInquiry} class="section section--soft">
+  <div class="container inquiry-box">
+    <div>
+      <p class="eyebrow">{content.inquirySection.eyebrow}</p>
+      <h2>{content.inquirySection.title}</h2>
+      <span class="accent-bar" aria-hidden="true"></span>
+      <p class="inquiry-copy">{content.inquirySection.description}</p>
+    </div>
+
+    <div class="inquiry-cards">
+      <article class="contact-card">
+        <h3>{content.inquirySection.phoneLabel}</h3>
+        <a href={site.contact.phoneHref}>{site.contact.phoneDisplay}</a>
+      </article>
+
+      <article class="contact-card">
+        <h3>{content.inquirySection.emailLabel}</h3>
+        <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>
+      </article>
+
+      <article class="contact-card">
+        <h3>{content.inquirySection.addressLabel}</h3>
+        <p>
+          {site.contact.street}
+          <br />
+          {site.contact.postalCity}
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <style>
   .hero {
-    padding-block: clamp(5rem, 12vw, 9rem);
+    background: var(--color-navy-deep);
+    color: #ffffff;
+    min-height: clamp(24rem, 62vh, 42rem);
+    overflow: hidden;
+    position: relative;
+    display: grid;
+    place-items: center;
   }
 
-  .hero-grid {
+  .hero-video {
+    height: 100%;
+    inset: 0;
+    object-fit: cover;
+    object-position: center;
+    position: absolute;
+    width: 100%;
+  }
+
+  .hero-scrim {
+    background: linear-gradient(
+      180deg,
+      rgb(4 28 44 / 0.56) 0%,
+      rgb(4 28 44 / 0.68) 100%
+    );
+    inset: 0;
+    position: absolute;
+  }
+
+  .hero-overlay {
     align-items: center;
     display: grid;
-    gap: clamp(3rem, 8vw, 7rem);
-    grid-template-columns: minmax(0, 1.15fr) minmax(18rem, 0.85fr);
+    gap: 1.5rem 2rem;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    padding-block: 4rem;
+    position: relative;
+    text-align: center;
+    z-index: 1;
   }
 
-  .eyebrow {
-    color: var(--color-accent-dark);
-    font-size: 0.875rem;
+  .hero-title {
+    color: #ffffff;
+    font-size: clamp(2rem, 5vw, 4.15rem);
     font-weight: 800;
-    letter-spacing: 0.12em;
-    margin: 0 0 1rem;
+    letter-spacing: -0.025em;
+    margin: 0;
     text-transform: uppercase;
   }
 
-  h1 {
-    font-size: clamp(2.75rem, 7vw, 5.75rem);
-    letter-spacing: -0.06em;
-    line-height: 0.98;
-    margin: 0;
-    max-width: 12ch;
-  }
-
-  .lead {
-    color: var(--color-text-muted);
-    font-size: clamp(1.125rem, 2vw, 1.35rem);
-    line-height: 1.65;
-    margin: 1.75rem 0 2rem;
-    max-width: 42rem;
-  }
-
-  .button {
-    background: var(--color-text);
-    border-radius: 999px;
-    color: white;
+  .hero-branch {
+    align-items: center;
+    border-bottom: 2px solid rgb(255 255 255 / 0.45);
+    color: #ffffff;
     display: inline-flex;
-    font-weight: 750;
-    padding: 0.85rem 1.25rem;
+    font-family: var(--font-display);
+    font-size: clamp(0.95rem, 1.4vw, 1.15rem);
+    font-weight: 700;
+    gap: 0.6rem;
+    letter-spacing: 0.14em;
+    padding-bottom: 0.45rem;
     text-decoration: none;
+    text-transform: uppercase;
+    transition:
+      border-color 160ms ease,
+      color 160ms ease;
   }
 
-  .button:hover {
-    background: var(--color-accent-dark);
+  .hero-branch svg {
+    fill: none;
+    height: 0.9rem;
+    stroke: currentColor;
+    stroke-width: 2;
+    width: 0.65rem;
   }
 
-  .architecture-card {
-    background: var(--color-ink);
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-lg);
-    color: #d7e5df;
-    overflow: hidden;
-    transform: rotate(1.5deg);
+  .hero-branch:hover {
+    border-color: var(--color-red);
+    color: #ffffff;
   }
 
-  .card-header {
-    border-bottom: 1px solid #ffffff1a;
-    display: flex;
-    gap: 0.45rem;
-    padding: 1rem;
+  .pillars-band {
+    background: var(--color-background);
+    border-bottom: 1px solid var(--color-border);
+    padding-block: 2rem;
   }
 
-  .card-header span {
-    background: #ffffff3d;
-    border-radius: 50%;
-    height: 0.6rem;
-    width: 0.6rem;
-  }
-
-  pre {
-    font-size: clamp(1rem, 2vw, 1.25rem);
-    line-height: 1.8;
-    margin: 0;
-    padding: clamp(1.5rem, 5vw, 3rem);
-  }
-
-  .principles {
-    background: var(--color-surface);
-    border-block: 1px solid var(--color-border);
-    padding-block: 3rem;
-  }
-
-  .principle-grid {
+  .pillars-grid {
     display: grid;
-    gap: 1rem;
-    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
-  article {
+  .pillar-item {
+    align-items: center;
+    color: var(--color-navy-deep);
+    display: flex;
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 700;
+    gap: 0.85rem;
+  }
+
+  .pillar-index {
+    align-items: center;
+    border: 1px solid var(--color-border);
+    color: var(--color-red);
+    display: inline-flex;
+    flex-shrink: 0;
+    font-size: 0.8125rem;
+    font-weight: 800;
+    height: 2.35rem;
+    justify-content: center;
+    width: 2.35rem;
+  }
+
+  .section-header {
+    margin-bottom: clamp(2rem, 4vw, 3rem);
+  }
+
+  .section-header h2 {
+    font-size: clamp(1.85rem, 3.3vw, 2.65rem);
+    margin: 0;
+    max-width: 40rem;
+  }
+
+  .section-header--split {
+    align-items: end;
+    display: grid;
+    gap: 1.5rem 3rem;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .metal-lead {
+    color: #d4e0e8;
+    margin: 0;
+  }
+
+  .wood-rows {
+    display: grid;
+    gap: clamp(3rem, 6vw, 5rem);
+  }
+
+  .wood-row {
+    align-items: center;
+    display: grid;
+    gap: clamp(2rem, 5vw, 4.5rem);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  }
+
+  .wood-row--reverse .wood-row__copy {
+    order: 2;
+  }
+
+  .wood-row__copy h2 {
+    font-size: clamp(1.75rem, 3vw, 2.35rem);
+    margin: 0;
+  }
+
+  .wood-row__text {
+    color: var(--color-text-muted);
+    margin: 1.35rem 0 1.75rem;
+    max-width: 34rem;
+  }
+
+  .wood-row__media {
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+  }
+
+  .wood-row__media img {
+    aspect-ratio: 520 / 350;
+    object-fit: cover;
+    width: 100%;
+  }
+
+  .metal-row-top {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-bottom: 1.5rem;
+  }
+
+  .metal-row-bottom {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .metal-card {
+    background: rgb(255 255 255 / 0.04);
+    border: 1px solid rgb(255 255 255 / 0.12);
+    display: flex;
+    flex-direction: column;
+    padding: 0.95rem;
+  }
+
+  .metal-card__media {
+    overflow: hidden;
+  }
+
+  .metal-card__media img {
+    aspect-ratio: 800 / 722;
+    object-fit: cover;
+    transition: filter 250ms ease;
+    width: 100%;
+  }
+
+  .metal-card:hover .metal-card__media img {
+    filter: brightness(0.75);
+  }
+
+  .metal-card h3 {
+    color: #ffffff;
+    font-size: 1.1rem;
+    margin: 1.15rem 0 0.85rem;
+  }
+
+  .metal-card__link {
+    align-items: center;
+    color: #d4e0e8;
+    display: inline-flex;
+    font-family: var(--font-display);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    gap: 0.45rem;
+    letter-spacing: 0.08em;
+    margin-top: auto;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  .metal-card__link:hover {
+    color: var(--color-red);
+  }
+
+  .about-top {
+    align-items: start;
+    display: grid;
+    gap: 2rem 4rem;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  }
+
+  .about-top h2 {
+    font-size: clamp(1.85rem, 3.2vw, 2.55rem);
+    margin: 0;
+  }
+
+  .about-copy p {
+    color: var(--color-text);
+    font-size: 1.08rem;
+    margin: 0 0 1rem;
+  }
+
+  .about-copy p:last-child {
+    margin-bottom: 0;
+  }
+
+  .anniversary-stroke {
+    color: transparent;
+    font-family: var(--font-body);
+    font-size: clamp(3.5rem, 15vw, 13.5rem);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1.05;
+    margin: 2rem 0 0;
+    opacity: 0.78;
+    -webkit-text-stroke: 2px var(--color-red-dark);
+    user-select: none;
+  }
+
+  .anniversary-stroke--hr {
+    font-size: clamp(2.5rem, 11.5vw, 10.5rem);
+    letter-spacing: -0.05em;
+  }
+
+  .references-grid {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .reference-card {
     background: var(--color-background);
     border: 1px solid var(--color-border);
-    border-radius: var(--radius-md);
-    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
   }
 
-  article span {
-    color: var(--color-accent-dark);
+  .reference-card img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    width: 100%;
+  }
+
+  .reference-card__body {
+    padding: 1rem 1.1rem 1.2rem;
+  }
+
+  .reference-card h3 {
+    font-size: 1.02rem;
+    margin: 0 0 0.35rem;
+  }
+
+  .reference-card__meta {
+    color: var(--color-red);
+    font-family: var(--font-display);
     font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .turnkey-grid {
+    align-items: start;
+    display: grid;
+    gap: 2rem 4rem;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  }
+
+  .turnkey-grid h2 {
+    font-size: clamp(1.85rem, 3.2vw, 2.55rem);
+    margin: 0;
+  }
+
+  .turnkey-text {
+    color: var(--color-text);
+    margin: 0 0 1.4rem;
+  }
+
+  .turnkey-list {
+    display: grid;
+    gap: 0.65rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .turnkey-list li {
+    align-items: center;
+    display: flex;
+    font-family: var(--font-display);
+    font-weight: 700;
+    gap: 0.7rem;
+  }
+
+  .turnkey-list li::before {
+    background: var(--color-red);
+    content: "";
+    flex-shrink: 0;
+    height: 0.5rem;
+    width: 0.5rem;
+  }
+
+  .stats-band {
+    background: var(--color-navy-deep);
+    color: #ffffff;
+    padding-block: clamp(2.5rem, 5vw, 3.75rem);
+  }
+
+  .stats-grid {
+    display: grid;
+    gap: 1.5rem 2rem;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .stat-item {
+    border-left: 2px solid rgb(255 255 255 / 0.16);
+    padding-left: 1.15rem;
+  }
+
+  .stat-value {
+    color: #ffffff;
+    display: block;
+    font-family: var(--font-display);
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
     font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 0.4rem;
   }
 
-  h2 {
-    font-size: 1.2rem;
-    margin: 2.5rem 0 0;
+  .stat-label {
+    color: #cbd8e2;
+    font-size: 0.92rem;
   }
 
-  @media (max-width: 48rem) {
-    .hero-grid,
-    .principle-grid {
+  .inquiry-box {
+    display: grid;
+    gap: 2rem;
+  }
+
+  .inquiry-box h2 {
+    font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+    margin: 0;
+  }
+
+  .inquiry-copy {
+    color: var(--color-text-muted);
+    margin: 1rem 0 0;
+    max-width: 44rem;
+  }
+
+  .inquiry-cards {
+    display: grid;
+    gap: 1.35rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .contact-card {
+    background: var(--color-background);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-sm);
+    padding: 1.8rem 1.5rem;
+    position: relative;
+  }
+
+  .contact-card::before {
+    background: linear-gradient(
+      90deg,
+      #000000 0 82%,
+      var(--color-red) 82% 100%
+    );
+    content: "";
+    height: 6px;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+  }
+
+  .contact-card h3 {
+    color: var(--color-navy);
+    font-size: 1.15rem;
+    margin: 0 0 0.55rem;
+    text-transform: uppercase;
+  }
+
+  .contact-card a {
+    color: var(--color-text);
+    font-weight: 700;
+    text-underline-offset: 3px;
+  }
+
+  .contact-card a:hover {
+    color: var(--color-red);
+  }
+
+  .contact-card p {
+    margin: 0;
+  }
+
+  @media (max-width: 68rem) {
+    .pillars-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .metal-row-bottom {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .references-grid,
+    .stats-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 56rem) {
+    .hero-overlay {
       grid-template-columns: 1fr;
     }
 
-    .architecture-card {
-      transform: none;
+    .hero-branch {
+      justify-self: center;
+    }
+
+    .section-header--split,
+    .wood-row,
+    .about-top,
+    .turnkey-grid,
+    .metal-row-top {
+      grid-template-columns: 1fr;
+    }
+
+    .wood-row--reverse .wood-row__copy {
+      order: 0;
+    }
+  }
+
+  @media (max-width: 38rem) {
+    .pillars-grid,
+    .metal-row-bottom,
+    .references-grid,
+    .stats-grid,
+    .inquiry-cards {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-video {
+      display: none;
+    }
+
+    .hero {
+      background:
+        linear-gradient(rgb(4 28 44 / 0.62), rgb(4 28 44 / 0.62)),
+        url("/media/home/hero-building.jpg") center / cover no-repeat;
     }
   }
 </style>

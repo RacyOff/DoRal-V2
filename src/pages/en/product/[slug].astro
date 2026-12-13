@@ -1,0 +1,10 @@
+---
+import ProductRouteView from "@/components/routes/ProductRouteView.astro";
+import { getProductStaticPathsForLocale } from "@/lib/catalog";
+
+export async function getStaticPaths() {
+  return getProductStaticPathsForLocale("en");
+}
+---
+
+<ProductRouteView locale="en" {...Astro.props} />

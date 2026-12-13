@@ -1,0 +1,85 @@
+---
+import ProductPage from "@/components/pages/ProductPage.astro";
+import { site } from "@/config/site";
+import { ui } from "@/i18n/translations";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import {
+  getCategoryBreadcrumbs,
+  resolveProductImages,
+  type CatalogCategory,
+  type CatalogProduct,
+} from "@/lib/catalog";
+import { homePath } from "@/i18n/utils";
+import type { AlternateLink, Locale } from "@/types/site";
+
+interface Props {
+  locale: Locale;
+  product: CatalogProduct;
+  productCategories: CatalogCategory[];
+  relatedProducts: CatalogProduct[];
+  alternates: AlternateLink[];
+  allCategories: CatalogCategory[];
+}
+
+const {
+  locale,
+  product,
+  productCategories,
+  relatedProducts,
+  alternates,
+  allCategories,
+} = Astro.props;
+const t = ui[locale];
+const primaryCategory = productCategories[0];
+const baseCrumbs = primaryCategory
+  ? getCategoryBreadcrumbs(allCategories, primaryCategory, t.catalog.home)
+  : [{ label: t.catalog.home, href: homePath(locale) }];
+const breadcrumbs = [
+  ...baseCrumbs,
+  { label: product.data.title, href: product.href },
+];
+const images = resolveProductImages(product);
+const seoTitle = product.data.seo.title ?? product.data.title;
+const seoDescription = product.data.seo.description ?? product.data.description;
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: breadcrumbs.map((crumb, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: crumb.label,
+      item: new URL(crumb.href, site.url).toString(),
+    })),
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name: product.data.title,
+    description: seoDescription,
+    sku: product.data.code,
+    url: new URL(product.href, site.url).toString(),
+    image: images[0] ? new URL(images[0].src, site.url).toString() : undefined,
+  },
+];
+---
+
+<BaseLayout
+  locale={locale}
+  title={seoTitle}
+  description={seoDescription}
+  canonicalPath={product.href}
+  alternates={alternates}
+  noindex={product.data.seo.noindex || product.isStaged}
+  ogImage={images[0]?.src}
+  jsonLd={jsonLd}
+>
+  <ProductPage
+    locale={locale}
+    product={product}
+    categories={productCategories}
+    breadcrumbs={breadcrumbs}
+    relatedProducts={relatedProducts}
+  />
+</BaseLayout>

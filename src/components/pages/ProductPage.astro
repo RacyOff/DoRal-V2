@@ -1,0 +1,390 @@
+---
+import { ui } from "@/i18n/translations";
+import {
+  inquiryAnchorPath,
+  resolveProductImages,
+  type CatalogCategory,
+  type CatalogProduct,
+} from "@/lib/catalog";
+import type { Locale } from "@/types/site";
+
+interface Props {
+  locale: Locale;
+  product: CatalogProduct;
+  categories: CatalogCategory[];
+  breadcrumbs: { label: string; href: string }[];
+  relatedProducts: CatalogProduct[];
+}
+
+const { locale, product, categories, breadcrumbs, relatedProducts } =
+  Astro.props;
+const t = ui[locale];
+const images = resolveProductImages(product);
+const primaryImage = images[0];
+---
+
+<section class="product-section">
+  <div class="container">
+    <nav aria-label={t.breadcrumbs}>
+      <ol class="breadcrumbs">
+        {breadcrumbs.map((crumb, index) => (
+          <li>
+            {index === breadcrumbs.length - 1 ? (
+              <span aria-current="page">{crumb.label}</span>
+            ) : (
+              <a href={crumb.href}>{crumb.label}</a>
+            )}
+          </li>
+        ))}
+      </ol>
+    </nav>
+
+    <div class="product-layout">
+      <div class="product-media">
+        {primaryImage && (
+          <img
+            src={primaryImage.src}
+            alt={primaryImage.alt}
+            width={primaryImage.width}
+            height={primaryImage.height}
+          />
+        )}
+      </div>
+
+      <div class="product-main">
+        <div class="product-badges">
+          {product.data.code && (
+            <span class="badge">
+              {t.catalog.codeLabel}: {product.data.code}
+            </span>
+          )}
+          {product.data.status === "review" && (
+            <span class="badge badge--review">{t.v2PreviewBadge}</span>
+          )}
+        </div>
+
+        <h1>{product.data.title}</h1>
+        <p class="product-summary">{product.data.summary}</p>
+        <span class="accent-bar" aria-hidden="true"></span>
+
+        <div class="product-description">
+          <h2>{t.catalog.descriptionTitle}</h2>
+          <p>{product.data.description}</p>
+        </div>
+
+        {categories.length > 0 && (
+          <div class="product-categories">
+            <span class="meta-label">{t.catalog.categoriesLabel}:</span>
+            {categories.map((cat) => (
+              <a class="category-chip" href={cat.href}>
+                {cat.data.title}
+              </a>
+            ))}
+          </div>
+        )}
+
+        <div class="product-actions">
+          <a class="button button--primary" href={inquiryAnchorPath(locale)}>
+            {t.catalog.inquiryCta}
+          </a>
+        </div>
+
+        {product.isStaged && (
+          <p class="staging-note" role="note">
+            {t.catalog.stagingNotice}
+            {locale === "hr" && ` ${t.catalog.hrGapsNotice}`}
+          </p>
+        )}
+      </div>
+    </div>
+  </div>
+</section>
+
+{(product.data.features.length > 0 ||
+  product.data.specifications.length > 0 ||
+  product.data.documents.length > 0) && (
+  <section class="section section--surface">
+    <div class="container details-grid">
+      {product.data.features.length > 0 && (
+        <div class="detail-panel">
+          <h2>{t.catalog.featuresTitle}</h2>
+          <dl class="feature-list">
+            {product.data.features.map((feature) => (
+              <div class="feature-row">
+                <dt>{feature.label}</dt>
+                <dd>{feature.value ?? "—"}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      )}
+
+      {product.data.specifications.length > 0 && (
+        <div class="detail-panel">
+          <h2>{t.catalog.specsTitle}</h2>
+          <table class="spec-table">
+            <tbody>
+              {product.data.specifications.map((spec) => (
+                <tr>
+                  <th scope="row">{spec.label}</th>
+                  <td>
+                    {spec.value}
+                    {spec.unit ? ` ${spec.unit}` : ""}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+
+      {product.data.documents.length > 0 && (
+        <div class="detail-panel">
+          <h2>{t.catalog.documentsTitle}</h2>
+          <ul class="document-list">
+            {product.data.documents.map((doc) => (
+              <li>
+                <a href={doc.href} target="_blank" rel="noopener noreferrer">
+                  {doc.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </div>
+  </section>
+)}
+
+{relatedProducts.length > 0 && (
+  <section class="section">
+    <div class="container">
+      <h2 class="related-heading">{t.catalog.relatedTitle}</h2>
+      <div class="related-grid">
+        {relatedProducts.map((related) => (
+          <article class="related-card">
+            <h3>
+              <a href={related.href}>{related.data.title}</a>
+            </h3>
+            <p>{related.data.summary}</p>
+            <a class="button button--outline" href={related.href}>
+              {t.catalog.viewProduct}
+            </a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+)}
+
+<style>
+  .product-section {
+    padding-block: clamp(2.5rem, 5vw, 4.25rem);
+  }
+
+  .product-layout {
+    align-items: start;
+    display: grid;
+    gap: clamp(2rem, 5vw, 3.75rem);
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  }
+
+  .product-media {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+  }
+
+  .product-media img {
+    aspect-ratio: 1 / 1;
+    margin-inline: auto;
+    max-height: 24rem;
+    object-fit: contain;
+    width: auto;
+  }
+
+  .product-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.9rem;
+  }
+
+  h1 {
+    font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+    margin: 0;
+  }
+
+  .product-summary {
+    color: var(--color-text-muted);
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin: 0.65rem 0 0;
+  }
+
+  .product-description {
+    margin-top: 1.5rem;
+  }
+
+  .product-description h2 {
+    font-size: 1.1rem;
+    margin: 0 0 0.5rem;
+  }
+
+  .product-description p {
+    margin: 0;
+    max-width: 44rem;
+  }
+
+  .product-categories {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1.4rem;
+  }
+
+  .meta-label {
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    font-weight: 700;
+  }
+
+  .category-chip {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+    color: var(--color-navy);
+    font-size: 0.875rem;
+    font-weight: 700;
+    padding: 0.3rem 0.85rem;
+    text-decoration: none;
+  }
+
+  .category-chip:hover {
+    border-color: var(--color-navy);
+  }
+
+  .product-actions {
+    margin-top: 1.75rem;
+  }
+
+  .staging-note {
+    background: #fff7e0;
+    border: 1px solid #eed27a;
+    border-radius: var(--radius-sm);
+    color: #5b4300;
+    font-size: 0.9rem;
+    margin: 1.5rem 0 0;
+    padding: 0.85rem 1rem;
+  }
+
+  .details-grid {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+  }
+
+  .detail-panel {
+    background: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+  }
+
+  .detail-panel h2 {
+    font-size: 1.25rem;
+    margin: 0 0 1rem;
+  }
+
+  .feature-list {
+    margin: 0;
+  }
+
+  .feature-row {
+    border-top: 1px solid var(--color-border);
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+    padding-block: 0.75rem;
+  }
+
+  .feature-row:last-child {
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  dt {
+    color: var(--color-text-muted);
+    font-weight: 700;
+  }
+
+  dd {
+    color: var(--color-navy);
+    font-weight: 700;
+    margin: 0;
+    text-align: right;
+  }
+
+  .spec-table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+
+  .spec-table th,
+  .spec-table td {
+    border-bottom: 1px solid var(--color-border);
+    padding: 0.65rem 0.5rem;
+    text-align: left;
+  }
+
+  .spec-table th {
+    color: var(--color-text-muted);
+    font-weight: 700;
+  }
+
+  .document-list {
+    display: grid;
+    gap: 0.6rem;
+    margin: 0;
+    padding-left: 1.25rem;
+  }
+
+  .related-heading {
+    font-size: 1.45rem;
+    margin: 0 0 1.25rem;
+  }
+
+  .related-grid {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  }
+
+  .related-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 1.35rem;
+  }
+
+  .related-card h3 {
+    font-size: 1.15rem;
+    margin: 0 0 0.5rem;
+  }
+
+  .related-card h3 a {
+    text-decoration: none;
+  }
+
+  .related-card p {
+    color: var(--color-text-muted);
+    margin: 0 0 1rem;
+  }
+
+  @media (max-width: 56rem) {
+    .product-layout {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
