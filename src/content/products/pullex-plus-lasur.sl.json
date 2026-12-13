@@ -1,0 +1,103 @@
+{
+  "entityId": "product:pullex-plus-lasur:sl",
+  "translationKey": "product:pullex-plus-lasur",
+  "locale": "sl",
+  "status": "review",
+  "title": "Pullex Plus – Lasur",
+  "slug": "pullex-plus-lasur",
+  "description": "Pullex Plus – Lasure je klasična lazura za les na osnovi topil, primerna za zunanjo zaščito lesa. Zaradi vsebnosti suhih snovi in UV filtrov, lazura zagotavlja dobro zaščito pred zunanjimi vplivi. Na voljo je v različnih transparentnih barvnih odtenkih (barvna karta).",
+  "seo": {
+    "title": "Pullex Plus – Lasur",
+    "description": "Lazura za zaščito zunanjih površin",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__pullex-plus-lasur.html",
+      "sourceUrl": "https://doral.si/izdelek/pullex-plus-lasur/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/pullex-plus-lasur/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/pullex-plus-lasur/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/pullex-plus-lasur/"
+    }
+  ],
+  "categoryKeys": ["category:solvent-materials-pullex"],
+  "summary": "Lazura za zaščito zunanjih površin",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "125 ml, 750 ml, 2,5 L, 5L, 20 L"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "50314 ff"
+    },
+    {
+      "label": "Čiščenje orodja",
+      "value": "Adlerol Aromatenfrei"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "12 ur (čas sušenja je odvisen od podlage, debeline nanosa, temperature, pretočnosti zraka in relativne zračne vlage...)"
+    },
+    {
+      "label": "Poraba in način nanosa",
+      "value": "8-12 m2/l, 2 nanosa"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-pulex-plus-lazur-kantica-1024x1024-1.jpg",
+      "alt": "Pullex Plus – Lasur",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:pullex-plus-lasur-tmb-4415-si",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/pullex-plus-lasur-tmb-4415-si.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 325574
+    },
+    {
+      "id": "document:letak-pullex-plus-lasure",
+      "label": "Letak (SI)",
+      "href": "/documents/letak-pullex-plus-lasure.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 2587552
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

@@ -1,0 +1,89 @@
+{
+  "entityId": "product:puridur-lack-farblos-hochglanzed-33320-1-0000:en",
+  "translationKey": "product:puridur-lack-farblos-hochglanzed-33320-1-0000",
+  "locale": "en",
+  "status": "review",
+  "title": "Puridur Lack farblos hochglanzed 33320-1-0000",
+  "slug": "puridur-lack-farblos-hochglanzed-33320-1-0000",
+  "description": "Puridur Lack 33320-1-0000 is a PUR 2K clearcoat – high gloss, very good flow. The coating is easy to sand and polish.",
+  "seo": {
+    "title": "Puridur Lack farblos hochglanzed 33320-1-0000",
+    "description": "PUR 2K high gloss lacquer",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__puridur-lack-farblos-hochglanzed-33320-1-0000.html",
+      "sourceUrl": "https://doral.si/en/product/puridur-lack-farblos-hochglanzed-33320-1-0000/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/puridur-lack-farblos-hochglanzed-33320-1-0000/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:special-products"],
+  "summary": "PUR 2K high gloss lacquer",
+  "features": [
+    {
+      "label": "Razmerje mešanja",
+      "value": "100 parts lacquer 3320-1-0000 : 30 parts hardener 38320-0-0000; 100 parts lacquer 3320-1-0000 : 30 parts hardener 38553-0-0000 (pre-bleached surface)"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "39310 Special - Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "1 - high gloss"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "Dust dry - 10 - 20 min; Touch dry - 3 - 4 hours; Fully dry - 72 hours"
+    },
+    {
+      "label": "Odprti čas mešanice",
+      "value": "3 hours after adding the hardener"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/33320-1-0000-puridur-hochglanzlack.jpg",
+      "alt": "Puridur Lack farblos hochglanzed 33320-1-0000",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:puridur-lack-farblos-33320-1-0000-pb-2",
+      "label": "Technical sheet (DE)",
+      "href": "/documents/puridur-lack-farblos-33320-1-0000-pb-2.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 40070
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

@@ -1,0 +1,41 @@
+{
+  "entityId": "category:constructions:en",
+  "translationKey": "category:constructions",
+  "locale": "en",
+  "status": "review",
+  "title": "Constructions",
+  "slug": "constructions",
+  "description": null,
+  "seo": {
+    "title": "Constructions",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/en__product-category__paints-and-coatings-for-metal__constructions.html",
+      "sourceUrl": "https://doral.si/en/product-category/paints-and-coatings-for-metal/constructions/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product-category/paints-and-coatings-for-metal/constructions/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:paints-and-coatings-for-metal",
+  "order": 10,
+  "image": {
+    "src": "/media/categories/paints-and-coatings-for-metal.jpg",
+    "alt": "Constructions",
+    "width": 600,
+    "height": 542
+  }
+}

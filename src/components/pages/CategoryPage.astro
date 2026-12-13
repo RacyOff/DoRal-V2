@@ -1,7 +1,7 @@
 ---
 import { ui } from "@/i18n/translations";
 import {
-  resolveProductImages,
+  resolveCategoryImage,
   type CatalogCategory,
   type CatalogProduct,
 } from "@/lib/catalog";
@@ -17,9 +17,11 @@ interface Props {
 
 const { locale, category, breadcrumbs, subcategories, products } = Astro.props;
 const t = ui[locale];
+const hasSubcategories = subcategories.length > 0;
+const hasProducts = products.length > 0;
 ---
 
-<section class="category-hero">
+<section class="category-page">
   <div class="container">
     <nav aria-label={t.breadcrumbs}>
       <ol class="breadcrumbs">
@@ -35,98 +37,116 @@ const t = ui[locale];
       </ol>
     </nav>
 
-    <div class="category-header">
+    <header class="category-header">
       <div class="category-title-row">
         <h1>{category.data.title}</h1>
         {category.data.status === "review" && (
           <span class="badge badge--review">{t.v2PreviewBadge}</span>
         )}
       </div>
-      <span class="accent-bar" aria-hidden="true"></span>
-      {category.data.description ? (
+
+      {category.data.description && (
         <p class="category-description">{category.data.description}</p>
-      ) : (
-        <p class="category-notice">{t.catalog.missingCopyNotice}</p>
       )}
-    </div>
+    </header>
+
+    {hasSubcategories && (
+      <div class="category-panel" aria-label={t.catalog.subcategories}>
+        <div
+          class:list={[
+            "subcategory-grid",
+            subcategories.length === 1 && "subcategory-grid--single",
+            subcategories.length === 2 && "subcategory-grid--two",
+          ]}
+        >
+          {subcategories.map((sub) => {
+            const image = resolveCategoryImage(sub);
+            return (
+              <article class="subcategory-card">
+                {image && (
+                  <a class="subcategory-card__media" href={sub.href}>
+                    <img
+                      src={image.src}
+                      alt={image.alt}
+                      width={image.width}
+                      height={image.height}
+                      loading="lazy"
+                    />
+                  </a>
+                )}
+                <h2>
+                  <a href={sub.href}>{sub.data.title}</a>
+                </h2>
+                <a class="subcategory-card__link" href={sub.href}>
+                  <span>{t.catalog.viewCategory}</span>
+                  <svg
+                    viewBox="0 0 13 13"
+                    width="11"
+                    height="11"
+                    aria-hidden="true"
+                  >
+                    <path d="M1 1l10 10M3 11h8V3" />
+                  </svg>
+                </a>
+              </article>
+            );
+          })}
+        </div>
+      </div>
+    )}
+
+    {hasProducts && (
+      <div
+        class:list={[
+          "products-section",
+          hasSubcategories && "products-section--spaced",
+        ]}
+        aria-label={t.catalog.products}
+      >
+        <div class="product-grid">
+          {products.map((product) => (
+            <article class="product-card">
+              <h2>
+                <a href={product.href}>{product.data.title}</a>
+              </h2>
+              <p class="product-card__summary">{product.data.summary}</p>
+              <a class="product-card__action" href={product.href}>
+                <span>{t.catalog.viewProduct}</span>
+                <svg
+                  viewBox="0 0 13 13"
+                  width="10"
+                  height="10"
+                  aria-hidden="true"
+                >
+                  <path d="M1 1l10 10M3 11h8V3" />
+                </svg>
+              </a>
+            </article>
+          ))}
+        </div>
+      </div>
+    )}
+
+    {!hasSubcategories && !hasProducts && (
+      <p class="empty-state">{t.catalog.emptyProducts}</p>
+    )}
 
     {category.isStaged && (
       <p class="staging-banner" role="note">
         {t.catalog.stagingNotice}
+        {!category.data.description && ` ${t.catalog.missingCopyNotice}`}
       </p>
     )}
   </div>
 </section>
 
-{subcategories.length > 0 && (
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">{t.catalog.subcategories}</h2>
-      <div class="card-grid">
-        {subcategories.map((sub) => (
-          <article class="catalog-card">
-            <h3>
-              <a href={sub.href}>{sub.data.title}</a>
-            </h3>
-            <p>{sub.data.description ?? t.catalog.missingCopyNotice}</p>
-            <a class="button button--outline" href={sub.href}>
-              {t.catalog.viewCategory}
-            </a>
-          </article>
-        ))}
-      </div>
-    </div>
-  </section>
-)}
-
-<section class="section section--surface">
-  <div class="container">
-    <h2 class="section-title">{t.catalog.products}</h2>
-
-    {products.length > 0 ? (
-      <div class="product-grid">
-        {products.map((product) => {
-          const images = resolveProductImages(product);
-          return (
-            <article class="product-card">
-              {images[0] && (
-                <a class="product-card__media" href={product.href}>
-                  <img
-                    src={images[0].src}
-                    alt={images[0].alt}
-                    width={images[0].width}
-                    height={images[0].height}
-                    loading="lazy"
-                  />
-                </a>
-              )}
-              <div class="product-card__body">
-                {product.data.code && (
-                  <span class="badge">{product.data.code}</span>
-                )}
-                <h3>
-                  <a href={product.href}>{product.data.title}</a>
-                </h3>
-                <p>{product.data.summary}</p>
-                <a class="button button--navy" href={product.href}>
-                  {t.catalog.viewProduct}
-                </a>
-              </div>
-            </article>
-          );
-        })}
-      </div>
-    ) : (
-      <p class="empty-state">{t.catalog.emptyProducts}</p>
-    )}
-  </div>
-</section>
-
 <style>
-  .category-hero {
-    background: var(--color-surface);
-    border-bottom: 1px solid var(--color-border);
-    padding-block: clamp(2.5rem, 5vw, 4rem);
+  .category-page {
+    padding-block: clamp(2.5rem, 5vw, 4.5rem) clamp(4rem, 7vw, 6.5rem);
+  }
+
+  .category-header {
+    margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
   }
 
   .category-title-row {
@@ -137,119 +157,235 @@ const t = ui[locale];
   }
 
   h1 {
-    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--color-navy-deep);
+    font-size: clamp(2rem, 4.2vw, 3.15rem);
+    font-weight: 800;
     margin: 0;
   }
 
   .category-description {
-    color: var(--color-text);
-    font-size: 1.125rem;
-    margin: 1.25rem 0 0;
-    max-width: 48rem;
-  }
-
-  .category-notice {
     color: var(--color-text-muted);
-    font-style: italic;
-    margin: 1.25rem 0 0;
+    font-size: 1.08rem;
+    margin: 1rem 0 0;
     max-width: 48rem;
   }
 
-  .staging-banner {
-    background: #fff7e0;
-    border: 1px solid #eed27a;
-    border-radius: var(--radius-sm);
-    color: #5b4300;
-    font-size: 0.9375rem;
-    margin: 1.5rem 0 0;
-    max-width: 52rem;
-    padding: 0.85rem 1.1rem;
+  .category-panel {
+    background: var(--color-navy-deep);
+    box-shadow: var(--shadow-lg);
+    padding: clamp(2rem, 5vw, 4.25rem) clamp(1.5rem, 5vw, 4.5rem);
   }
 
-  .section-title {
-    font-size: 1.5rem;
-    margin: 0 0 1.5rem;
-  }
-
-  .card-grid,
-  .product-grid {
+  .subcategory-grid {
     display: grid;
-    gap: 1.35rem;
-    grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+    gap: clamp(1.75rem, 3vw, 2.5rem);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    justify-content: center;
   }
 
-  .catalog-card,
-  .product-card {
-    background: var(--color-background);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-md);
-    box-shadow: var(--shadow-sm);
+  .subcategory-grid--two {
+    grid-template-columns: repeat(2, minmax(0, 26rem));
+  }
+
+  .subcategory-grid--single {
+    grid-template-columns: minmax(0, 26rem);
+  }
+
+  .subcategory-card {
     display: flex;
     flex-direction: column;
+    min-width: 0;
+  }
+
+  .subcategory-card__media {
+    display: block;
+    margin-bottom: 1.15rem;
     overflow: hidden;
   }
 
-  .catalog-card {
-    padding: 1.5rem;
+  .subcategory-card__media img {
+    aspect-ratio: 520 / 350;
+    object-fit: cover;
+    transition:
+      transform 260ms ease,
+      filter 260ms ease;
+    width: 100%;
   }
 
-  .catalog-card h3,
-  .product-card h3 {
-    font-size: 1.2rem;
-    margin: 0 0 0.65rem;
+  .subcategory-card:hover .subcategory-card__media img {
+    filter: brightness(0.86);
+    transform: scale(1.02);
   }
 
-  .catalog-card h3 a,
-  .product-card h3 a {
+  .subcategory-card h2 {
+    color: #ffffff;
+    font-size: clamp(1.2rem, 1.8vw, 1.45rem);
+    font-weight: 700;
+    margin: 0 0 0.85rem;
+  }
+
+  .subcategory-card h2 a {
+    color: inherit;
     text-decoration: none;
   }
 
-  .catalog-card h3 a:hover,
-  .product-card h3 a:hover {
-    color: var(--color-accent-dark);
-  }
-
-  .catalog-card p,
-  .product-card p {
-    color: var(--color-text-muted);
-    margin: 0 0 1.35rem;
-  }
-
-  .catalog-card .button,
-  .product-card .button {
+  .subcategory-card__link {
+    align-items: center;
     align-self: flex-start;
+    border-bottom: 1px solid rgb(255 255 255 / 0.65);
+    color: #ffffff;
+    display: inline-flex;
+    font-family: var(--font-display);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    gap: 1.1rem;
+    letter-spacing: 0.08em;
     margin-top: auto;
+    padding-bottom: 0.55rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition:
+      border-color 150ms ease,
+      color 150ms ease;
   }
 
-  .product-card__media {
-    background: var(--color-surface);
-    border-bottom: 1px solid var(--color-border);
-    display: block;
-    padding: 1.25rem;
+  .subcategory-card__link svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
   }
 
-  .product-card__media img {
-    aspect-ratio: 1 / 1;
-    margin-inline: auto;
-    max-height: 14rem;
-    object-fit: contain;
-    width: auto;
+  .subcategory-card__link:hover,
+  .subcategory-card h2 a:hover {
+    border-color: var(--color-red);
+    color: var(--color-red);
   }
 
-  .product-card__body {
-    display: flex;
-    flex: 1;
-    flex-direction: column;
-    padding: 1.5rem;
+  .products-section--spaced {
+    margin-top: clamp(2.5rem, 5vw, 3.75rem);
   }
 
-  .product-card__body .badge {
-    align-self: flex-start;
-    margin-bottom: 0.75rem;
+  .product-grid {
+    display: grid;
+    gap: 2.375rem 2.25rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .product-card {
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #dce3e7;
+    box-shadow: 0 8px 24px rgb(0 43 69 / 0.08);
+    display: grid;
+    gap: 0.875rem 1.375rem;
+    grid-template-areas:
+      "title title"
+      "summary action";
+    grid-template-columns: minmax(0, 1fr) auto;
+    min-width: 0;
+    padding: 1.5625rem 1.625rem;
+  }
+
+  .product-card h2 {
+    color: var(--color-navy-deep);
+    font-size: 1.25rem;
+    grid-area: title;
+    line-height: 1.45;
+    margin: 0;
+    min-height: 2.9em;
+    overflow-wrap: anywhere;
+  }
+
+  .product-card h2 a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .product-card h2 a:hover {
+    color: var(--color-red);
+  }
+
+  .product-card__summary {
+    color: #65727a;
+    font-size: 0.9375rem;
+    grid-area: summary;
+    line-height: 1.65;
+    margin: 0;
+  }
+
+  .product-card__action {
+    align-items: center;
+    background: var(--color-navy-deep);
+    color: #ffffff;
+    display: inline-flex;
+    font-family: var(--font-display);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    gap: 0.625rem;
+    grid-area: action;
+    justify-content: center;
+    justify-self: end;
+    line-height: 1.2;
+    min-height: 2.5rem;
+    padding: 0.625rem 0.875rem;
+    text-decoration: none;
+    transition: background-color 150ms ease;
+    white-space: nowrap;
+  }
+
+  .product-card__action svg {
+    fill: none;
+    flex-shrink: 0;
+    stroke: currentColor;
+    stroke-width: 1.8;
+  }
+
+  .product-card__action:hover {
+    background: var(--color-red);
+    color: #ffffff;
   }
 
   .empty-state {
     color: var(--color-text-muted);
     margin: 0;
+  }
+
+  .staging-banner {
+    background: #fff7e0;
+    border: 1px solid #eed27a;
+    color: #5b4300;
+    font-size: 0.92rem;
+    margin: 2.25rem 0 0;
+    max-width: 54rem;
+    padding: 0.85rem 1.1rem;
+  }
+
+  @media (max-width: 64rem) {
+    .subcategory-grid,
+    .subcategory-grid--two,
+    .product-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 40rem) {
+    .subcategory-grid,
+    .subcategory-grid--two,
+    .subcategory-grid--single,
+    .product-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .product-card {
+      grid-template-areas:
+        "title"
+        "summary"
+        "action";
+      grid-template-columns: 1fr;
+    }
+
+    .product-card__action {
+      justify-self: start;
+    }
   }
 </style>

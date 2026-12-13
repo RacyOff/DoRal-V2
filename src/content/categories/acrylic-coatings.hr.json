@@ -1,0 +1,42 @@
+{
+  "entityId": "category:acrylic-coatings:hr",
+  "translationKey": "category:acrylic-coatings",
+  "locale": "hr",
+  "status": "review",
+  "title": "Akrilni premazi",
+  "slug": "acrylic-coatings",
+  "description": "Akrilni premazi se koriste u industriji namještaja, posebno za vrste drva s otvorenim porama (hrast, jasen).",
+  "seo": {
+    "title": "Akrilni premazi",
+    "description": "Akrilni premazi se koriste u industriji namještaja, posebno za vrste drva s otvorenim porama (hrast, jasen).",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/lib/internationalization.mjs",
+      "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/acrylic-coatings/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/acrylic-coatings/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:general-use",
+  "order": 10,
+  "image": {
+    "src": "/media/categories/acrylic-coatings.jpg",
+    "alt": "Akrilni premazi",
+    "width": 520,
+    "height": 350
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "entityId": "product:puridur-feinschliffgrund-32075:sl",
+  "translationKey": "product:puridur-feinschliffgrund-32075",
+  "locale": "sl",
+  "status": "review",
+  "title": "Puridur Feinschliffgrund 32075",
+  "slug": "puridur-feinschliffgrund-32075",
+  "description": "Puridur Feinschliffgrund je PUR 2k temelj, ki ima izredno polnilno moč, je visoko transparenten in primeren za večkratni nanos. Odlično se odreže na vrstah lesa s širokimi porami.",
+  "seo": {
+    "title": "Puridur Feinschliffgrund 32075",
+    "description": "Puridur Feinschliffgrund je PUR 2k temelj, ki ima izredno polnilno moč, je visoko transparenten in primeren za večkratni nanos. Odlično se odreže na vrstah lesa s širokimi porami.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__puridur-feinschliffgrund-32075.html",
+      "sourceUrl": "https://doral.si/izdelek/puridur-feinschliffgrund-32075/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "V1 page contained summary only; description mirrored from summary."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/puridur-feinschliffgrund-32075/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/puridur-feinschliffgrund-32075/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/puridur-feinschliffgrund-32075/"
+    }
+  ],
+  "categoryKeys": ["category:special-products"],
+  "summary": "Puridur Feinschliffgrund je PUR 2k temelj, ki ima izredno polnilno moč, je visoko transparenten in primeren za večkratni nanos. Odlično se odreže na vrstah lesa s širokimi porami.",
+  "features": [
+    {
+      "label": "Razmerje mešanja",
+      "value": "100 delov laka 32075-0-0000: 100 delov trdilca 38057-0-0000; 100 delov laka 32075-0-0000: 150 delov trdilca 38055-0-0000"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "33971-0-0000 Puridur - Verdünnung ali 19947-0-0000 Special - Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "0- brez"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "Prašno suh – 10 - 15 min; Dotik – 2 uri; Popolnoma suh – 16 ur"
+    },
+    {
+      "label": "Odprti čas mešanice",
+      "value": "po dodajanju trdilca 4-6 ur"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/32075-0-0000-puridur-feinschliffgrund.jpg",
+      "alt": "Puridur Feinschliffgrund 32075",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:32075-0-0000-puridur-feinschliffgrund-2",
+      "label": "Tehnični list (DE)",
+      "href": "/documents/32075-0-0000-puridur-feinschliffgrund-2.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 47388
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

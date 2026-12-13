@@ -1,0 +1,87 @@
+{
+  "entityId": "product:interchar-404:hr",
+  "translationKey": "product:interchar-404",
+  "locale": "hr",
+  "status": "review",
+  "title": "Interchar 404",
+  "slug": "interchar-404",
+  "description": "Jednokomponentni intumescentni premaz na bazi otapala.",
+  "seo": {
+    "title": "Interchar 404",
+    "description": "Jednokomponentni intumescentni premaz na bazi otapala",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/interchar-404/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:passive-fire-protection"],
+  "summary": "Jednokomponentni intumescentni premaz na bazi otapala",
+  "features": [
+    {
+      "label": "Specifična težina",
+      "value": "1,37 kg/L"
+    },
+    {
+      "label": "Pakiranje",
+      "value": "20l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/2023-06-21-12-58-46-international-interchar-iskanje-google-mozilla-firefox1.png",
+      "alt": "Interchar 404",
+      "width": 450,
+      "height": 526
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interchar-404-slo-tehnicni-list",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/interchar-404-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 312443
+    },
+    {
+      "id": "document:interchar-404-eng-tehnical-specification",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/interchar-404-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 276781
+    },
+    {
+      "id": "document:interchar-404-letak",
+      "label": "Flyer",
+      "href": "/documents/interchar-404-letak.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 8426841
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

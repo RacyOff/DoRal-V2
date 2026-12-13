@@ -1,0 +1,42 @@
+{
+  "entityId": "category:fire-protection-for-wood:sl",
+  "translationKey": "category:fire-protection-for-wood",
+  "locale": "sl",
+  "status": "review",
+  "title": "Protipožarna lesna zaščita",
+  "slug": "protipozarna-lesna-zascita",
+  "description": "Protipožarni premazi in impregnacijski sistemi za notranje in zunanje lesene površine.",
+  "seo": {
+    "title": "Protipožarna lesna zaščita",
+    "description": "Protipožarni premazi in impregnacijski sistemi za notranje in zunanje lesene površine.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 customize-page.mjs runtime category definition."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "description", "parentKey", "legacyRoutes"],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/protipozarna-lesna-zascita/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-les/protipozarna-lesna-zascita/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:paints-and-coatings-for-wood",
+  "order": 30,
+  "image": {
+    "src": "/media/categories/fire-protection-for-wood.jpg",
+    "alt": "Protipožarna lesna zaščita",
+    "width": 2048,
+    "height": 1317
+  }
+}

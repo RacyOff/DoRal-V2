@@ -1,0 +1,91 @@
+{
+  "entityId": "product:aquawood-intermedio-iso-for-spraying:sl",
+  "translationKey": "product:aquawood-intermedio-iso-for-spraying",
+  "locale": "sl",
+  "status": "review",
+  "title": "Aquawood Intermedio ISO – za brizganje",
+  "slug": "aquawood-intermedio-iso-za-brizganje",
+  "description": "Vmesni premaz Aquawood Intermedio ISO za brizganje pripomore k popolnemu izgledu High Build sistemov. Uporaba se priporoča pri lesu z veliko smole (npr. macesen) in pri lesu z globokimi porami (npr. hrast). Lahko se uporablja pri transparentnih ali pokrivnih sistemih. Glavne lastnosti: + primeren za brizganje + High Build + vsestransko uporaben (vse vrste lesa)",
+  "seo": {
+    "title": "Aquawood Intermedio ISO – za brizganje",
+    "description": "Vmesni premaz za brizganje",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__aquawood-intermedio-iso-za-brizganje.html",
+      "sourceUrl": "https://doral.si/izdelek/aquawood-intermedio-iso-za-brizganje/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/aquawood-intermedio-iso-za-brizganje/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/aquawood-intermedio-iso-za-brizganje/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/aquawood-intermedio-iso-za-brizganje/"
+    }
+  ],
+  "categoryKeys": ["category:windows"],
+  "summary": "Vmesni premaz za brizganje",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "5 kg, 25 kg"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "53730"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/flow.jpg",
+      "alt": "Aquawood Intermedio ISO – za brizganje",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:aquawood-intermedio-iso-tehnical-specification-en",
+      "label": "Tehnični list (EN)",
+      "href": "/documents/aquawood-intermedio-iso-tehnical-specification-en.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 265850
+    },
+    {
+      "id": "document:letak-okna",
+      "label": "Letak (SI)",
+      "href": "/documents/letak-okna.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1045306
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

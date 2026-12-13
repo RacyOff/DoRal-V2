@@ -1,0 +1,42 @@
+{
+  "entityId": "category:aviation-programs:en",
+  "translationKey": "category:aviation-programs",
+  "locale": "en",
+  "status": "review",
+  "title": "Aviation programs",
+  "slug": "aviation-programs",
+  "description": "Certified AkzoNobel Aerospace Coatings systems, technical guidance, and qualified products list for demanding aviation applications.",
+  "seo": {
+    "title": "Aviation programs",
+    "description": "Certified AkzoNobel Aerospace Coatings systems, technical guidance, and qualified products list for demanding aviation applications.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 customize-page.mjs runtime category definition."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "description", "parentKey", "legacyRoutes"],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/en/product-category/paints-and-coatings-for-metal/aviation-programs/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product-category/paints-and-coatings-for-metal/aviation-programs/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:paints-and-coatings-for-metal",
+  "order": 70,
+  "image": {
+    "src": "/media/categories/aviation-programs.jpg",
+    "alt": "Aviation programs",
+    "width": 1920,
+    "height": 1080
+  }
+}

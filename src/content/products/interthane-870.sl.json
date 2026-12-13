@@ -1,0 +1,113 @@
+{
+  "entityId": "product:interthane-870:sl",
+  "translationKey": "product:interthane-870",
+  "locale": "sl",
+  "status": "review",
+  "title": "Interthane 870",
+  "slug": "interthane-870",
+  "description": "Dvokomponentna poliuretanska pokrivna barva, ki zagotavlja dolgoročno obstojnost",
+  "seo": {
+    "title": "Interthane 870",
+    "description": "Dvokomponentna poliuretanska pokrivna barva, ki zagotavlja dolgoročno obstojnost",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__interthane-870.html",
+      "sourceUrl": "https://doral.si/izdelek/interthane-870/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "V1 page contained summary only; description mirrored from summary."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/interthane-870/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/interthane-870/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/interthane-870/"
+    }
+  ],
+  "categoryKeys": [
+    "category:constructions",
+    "category:energetics",
+    "category:transport-mechanical-engineering-mining"
+  ],
+  "summary": "Dvokomponentna poliuretanska pokrivna barva, ki zagotavlja dolgoročno obstojnost",
+  "features": [
+    {
+      "label": "Suha snov (v %)",
+      "value": "56%±3%"
+    },
+    {
+      "label": "Sijaj",
+      "value": "polsijaj"
+    },
+    {
+      "label": "Specifična teža",
+      "value": "1,47kg/L"
+    },
+    {
+      "label": "Embalaža",
+      "value": "Part A: 17,5l Part B: 2,5l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/intergard-intertherm-1024x1024-1.jpg",
+      "alt": "Interthane 870",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interthane-870-slo-tehnicni-list",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/interthane-870-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 312635
+    },
+    {
+      "id": "document:interthane-870-eng-tehnical-specification",
+      "label": "Tehnični list (EN)",
+      "href": "/documents/interthane-870-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 277233
+    },
+    {
+      "id": "document:interthane-870-letak",
+      "label": "Letak",
+      "href": "/documents/interthane-870-letak.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 4574840
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

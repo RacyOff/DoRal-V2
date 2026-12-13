@@ -1,0 +1,42 @@
+{
+  "entityId": "category:windows:sl",
+  "translationKey": "category:windows",
+  "locale": "sl",
+  "status": "review",
+  "title": "Okna",
+  "slug": "okna",
+  "description": "Zahtevne podnebne razmere v Alpah so bile v navdih tirolskemu proizvajalcu ADLER, da so razvili premaze, ki ščitijo les pred zunanjimi obremenitvami. Vse več strokovnjakov prisega na tirolsko kakovost: znanje, izkušnje in usposobljenost za ohranjanje alpskega lesa.ADLER je že 40 let pionir na področju vodotesnih okenskih premaznih sistemov. Svojim strankam ponuja premazne rešitve, ki z uporabo najnovejših tehnologij dosegajo visoko stabilnost, odpornost in dolgotrajno obstojnost.",
+  "seo": {
+    "title": "Okna",
+    "description": "Zahtevne podnebne razmere v Alpah so bile v navdih tirolskemu proizvajalcu ADLER, da so razvili premaze, ki ščitijo les pred zunanjimi obremenitvami. Vse več strokovnjakov prisega ",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-les__zunanji-premazi__okna.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/okna/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/okna/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:external-coatings",
+  "order": 10,
+  "image": {
+    "src": "/media/categories/windows.jpg",
+    "alt": "Okna",
+    "width": 520,
+    "height": 350
+  }
+}

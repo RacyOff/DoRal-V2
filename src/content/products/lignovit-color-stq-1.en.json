@@ -1,0 +1,86 @@
+{
+  "entityId": "product:lignovit-color-stq-1:en",
+  "translationKey": "product:lignovit-color-stq-1",
+  "locale": "en",
+  "status": "review",
+  "title": "Lignovit Color STQ",
+  "slug": "lignovit-color-stq-1",
+  "description": "Vibrant, bright colors or pastel colors – nothing is impossible for Lignovit Color. Good covering power and weather-resistant iron oxide pigments ensure a perfect surface for a long time. To prevent yellowing of white and pastel color shades, we recommend using the Lignovit Sperrgrund primer before applying Lignovit Color. For best results, it is recommended to use Lignovit Color STQ or Lignovit Color VAC HF on rough sawn or sanded wood.",
+  "seo": {
+    "title": "Lignovit Color STQ",
+    "description": "Covering stain in RAL or NCS shades",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__lignovit-color-stq-1.html",
+      "sourceUrl": "https://doral.si/en/product/lignovit-color-stq-1/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/lignovit-color-stq-1/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:water-materials-lignovit"],
+  "summary": "Covering stain in RAL or NCS shades",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "4 L, 22 L"
+    },
+    {
+      "label": "Article no.",
+      "value": "W10 5343000010, W30 5343000030"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/lignovit-color-stq-5343-100491-r101.png",
+      "alt": "Lignovit Color STQ",
+      "width": 2480,
+      "height": 3507
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignovit-color-teh-en-3",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/lignovit-color-teh-en-3.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 259735
+    },
+    {
+      "id": "document:letak-lignovit-color-2",
+      "label": "Flyer (SI)",
+      "href": "/documents/letak-lignovit-color-2.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1325386
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

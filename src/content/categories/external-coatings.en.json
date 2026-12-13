@@ -1,0 +1,41 @@
+{
+  "entityId": "category:external-coatings:en",
+  "translationKey": "category:external-coatings",
+  "locale": "en",
+  "status": "review",
+  "title": "External coatings",
+  "slug": "external-coatings",
+  "description": null,
+  "seo": {
+    "title": "External coatings",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/en__product-category__paints-and-coatings-for-wood__external-coatings.html",
+      "sourceUrl": "https://doral.si/en/product-category/paints-and-coatings-for-wood/external-coatings/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product-category/paints-and-coatings-for-wood/external-coatings/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:paints-and-coatings-for-wood",
+  "order": 20,
+  "image": {
+    "src": "/media/categories/paints-and-coatings-for-wood.jpg",
+    "alt": "External coatings",
+    "width": 520,
+    "height": 350
+  }
+}

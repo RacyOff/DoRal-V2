@@ -28,37 +28,8 @@ export interface MenuNode {
   children?: readonly MenuNode[];
 }
 
-const woodRoot = (locale: Locale) =>
-  categoryUrl(
-    locale,
-    locale === "sl"
-      ? "barve-in-premazi-za-les"
-      : "paints-and-coatings-for-wood",
-  );
-
-const woodInternal = (locale: Locale) =>
-  categoryUrl(
-    locale,
-    locale === "sl"
-      ? "barve-in-premazi-za-les/notranji-premazi"
-      : "paints-and-coatings-for-wood/internal-coatings",
-  );
-
-const woodGeneralUse = (locale: Locale) =>
-  categoryUrl(
-    locale,
-    locale === "sl"
-      ? "barve-in-premazi-za-les/notranji-premazi/splosna-uporaba"
-      : "paints-and-coatings-for-wood/internal-coatings/general-use",
-  );
-
-const woodAcrylic = (locale: Locale) =>
-  categoryUrl(
-    locale,
-    locale === "sl"
-      ? "barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/akrilni-premazi"
-      : "paints-and-coatings-for-wood/internal-coatings/general-use/acrylic-coatings",
-  );
+const cat = (locale: Locale, slPath: string, enPath: string) =>
+  categoryUrl(locale, locale === "sl" ? slPath : enPath);
 
 const homeAnchor = (locale: Locale, anchor: string) =>
   locale === "sl" ? `/#${anchor}` : `/${locale}/#${anchor}`;
@@ -67,70 +38,172 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
   sl: [
     {
       label: "Barve in premazi",
-      href: woodRoot("sl"),
+      href: cat("sl", "barve-in-premazi-za-les", ""),
       children: [
         {
           label: "Les",
-          href: woodRoot("sl"),
+          href: cat("sl", "barve-in-premazi-za-les", ""),
           children: [
             {
               label: "Protipožarna lesna zaščita",
-              href: homeAnchor("sl", "povprasevanje"),
+              href: cat(
+                "sl",
+                "barve-in-premazi-za-les/protipozarna-lesna-zascita",
+                "",
+              ),
               children: [
                 {
                   label: "Notranja zaščita",
-                  href: homeAnchor("sl", "povprasevanje"),
+                  href: cat(
+                    "sl",
+                    "barve-in-premazi-za-les/notranji-premazi/notranja-protipozarna-lesna-zascita",
+                    "",
+                  ),
                 },
                 {
                   label: "Zunanja zaščita",
-                  href: homeAnchor("sl", "povprasevanje"),
+                  href: cat(
+                    "sl",
+                    "barve-in-premazi-za-les/zunanji-premazi/zunanja-protipozarna-lesna-zascita",
+                    "",
+                  ),
                 },
               ],
             },
             {
               label: "Notranji premazi",
-              href: woodInternal("sl"),
+              href: cat("sl", "barve-in-premazi-za-les/notranji-premazi", ""),
               children: [
                 {
                   label: "Splošna uporaba",
-                  href: woodGeneralUse("sl"),
+                  href: cat(
+                    "sl",
+                    "barve-in-premazi-za-les/notranji-premazi/splosna-uporaba",
+                    "",
+                  ),
                   children: [
                     {
                       label: "Poliuretanski premazi",
-                      href: woodGeneralUse("sl"),
+                      href: cat(
+                        "sl",
+                        "barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/poliuretanski-premazi",
+                        "",
+                      ),
                     },
-                    { label: "Akrilni premazi", href: woodAcrylic("sl") },
-                    { label: "Vodni premazi", href: woodGeneralUse("sl") },
-                    { label: "Topila in dodatki", href: woodGeneralUse("sl") },
-                    { label: "Mix sistem", href: woodGeneralUse("sl") },
+                    {
+                      label: "Akrilni premazi",
+                      href: cat(
+                        "sl",
+                        "barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/akrilni-premazi",
+                        "",
+                      ),
+                    },
+                    {
+                      label: "Vodni premazi",
+                      href: cat(
+                        "sl",
+                        "barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/vodni-premazi",
+                        "",
+                      ),
+                    },
+                    {
+                      label: "Topila in dodatki",
+                      href: cat(
+                        "sl",
+                        "barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/topila-in-dodatki",
+                        "",
+                      ),
+                    },
+                    {
+                      label: "Mix sistem",
+                      href: cat(
+                        "sl",
+                        "barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/mix-sistem",
+                        "",
+                      ),
+                    },
                   ],
                 },
                 {
                   label: "Zahtevne površine",
-                  href: woodInternal("sl"),
+                  href: cat(
+                    "sl",
+                    "barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine",
+                    "",
+                  ),
                   children: [
-                    { label: "Olja", href: woodInternal("sl") },
+                    {
+                      label: "Olja",
+                      href: cat(
+                        "sl",
+                        "barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/olja",
+                        "",
+                      ),
+                    },
                     {
                       label: "Poliuretanski akrilni premazi",
-                      href: woodInternal("sl"),
+                      href: cat(
+                        "sl",
+                        "barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/pu-akrilni-premazi",
+                        "",
+                      ),
                     },
-                    { label: "Specialni produkti", href: woodInternal("sl") },
+                    {
+                      label: "Specialni produkti",
+                      href: cat(
+                        "sl",
+                        "barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/specialni-produkti",
+                        "",
+                      ),
+                    },
                   ],
                 },
               ],
             },
             {
               label: "Zunanji premazi",
-              href: woodRoot("sl"),
+              href: cat("sl", "barve-in-premazi-za-les/zunanji-premazi", ""),
               children: [
-                { label: "Okna", href: woodRoot("sl") },
-                { label: "Vrata", href: woodRoot("sl") },
+                {
+                  label: "Okna",
+                  href: cat(
+                    "sl",
+                    "barve-in-premazi-za-les/zunanji-premazi/okna",
+                    "",
+                  ),
+                },
+                {
+                  label: "Vrata",
+                  href: cat(
+                    "sl",
+                    "barve-in-premazi-za-les/zunanji-premazi/vrata",
+                    "",
+                  ),
+                },
                 {
                   label: "Lesene hiše, balkoni, nadstreški in vrtno pohištvo",
-                  href: woodRoot("sl"),
+                  href: cat(
+                    "sl",
+                    "barve-in-premazi-za-les/zunanji-premazi/lesene-hise-balkoni-nadstreski-vrtno-pohistvo",
+                    "",
+                  ),
                   children: [
-                    { label: "Vodni materiali Lignovit", href: woodRoot("sl") },
-                    { label: "Topilni materiali Pullex", href: woodRoot("sl") },
+                    {
+                      label: "Vodni materiali Lignovit",
+                      href: cat(
+                        "sl",
+                        "barve-in-premazi-za-les/zunanji-premazi/lesene-hise-balkoni-nadstreski-vrtno-pohistvo/vodni-materiali-lignovit",
+                        "",
+                      ),
+                    },
+                    {
+                      label: "Topilni materiali Pullex",
+                      href: cat(
+                        "sl",
+                        "barve-in-premazi-za-les/zunanji-premazi/lesene-hise-balkoni-nadstreski-vrtno-pohistvo/topilni-materiali-pullex",
+                        "",
+                      ),
+                    },
                   ],
                 },
               ],
@@ -139,20 +212,55 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
         },
         {
           label: "Kovina",
-          href: homeAnchor("sl", "kovina"),
+          href: cat("sl", "barve-in-premazi-za-kovino", ""),
           children: [
-            { label: "Energetika", href: homeAnchor("sl", "kovina") },
-            { label: "Konstrukcije", href: homeAnchor("sl", "kovina") },
-            { label: "Naftna industrija", href: homeAnchor("sl", "kovina") },
+            {
+              label: "Energetika",
+              href: cat("sl", "barve-in-premazi-za-kovino/energetika", ""),
+            },
+            {
+              label: "Konstrukcije",
+              href: cat("sl", "barve-in-premazi-za-kovino/konstrukcije", ""),
+            },
+            {
+              label: "Naftna industrija",
+              href: cat(
+                "sl",
+                "barve-in-premazi-za-kovino/naftna-industrija",
+                "",
+              ),
+            },
             {
               label: "Pasivna protipožarna zaščita",
-              href: homeAnchor("sl", "kovina"),
+              href: cat(
+                "sl",
+                "barve-in-premazi-za-kovino/pasivna-protipozarna-zascita",
+                "",
+              ),
             },
-            { label: "Ladijski program", href: homeAnchor("sl", "kovina") },
-            { label: "Letalski program", href: homeAnchor("sl", "kovina") },
+            {
+              label: "Ladijski program",
+              href: cat(
+                "sl",
+                "barve-in-premazi-za-kovino/ladijski-program",
+                "",
+              ),
+            },
+            {
+              label: "Letalski program",
+              href: cat(
+                "sl",
+                "barve-in-premazi-za-kovino/letalski-programi",
+                "",
+              ),
+            },
             {
               label: "Transport, strojegradnja, rudarstvo",
-              href: homeAnchor("sl", "kovina"),
+              href: cat(
+                "sl",
+                "barve-in-premazi-za-kovino/transport-strojegradnja-rudarstvo",
+                "",
+              ),
             },
           ],
         },
@@ -164,7 +272,7 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
       children: [
         {
           label: "Les",
-          href: woodRoot("sl"),
+          href: cat("sl", "barve-in-premazi-za-les", ""),
           children: [
             { label: "Brošure", href: homeAnchor("sl", "partnerji") },
             { label: "Letaki", href: homeAnchor("sl", "partnerji") },
@@ -173,7 +281,7 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
         },
         {
           label: "Kovina",
-          href: homeAnchor("sl", "kovina"),
+          href: cat("sl", "barve-in-premazi-za-kovino", ""),
           children: [
             { label: "Brošure", href: homeAnchor("sl", "kovina") },
             { label: "Letaki", href: homeAnchor("sl", "kovina") },
@@ -197,77 +305,181 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
   en: [
     {
       label: "Paints and coatings",
-      href: woodRoot("en"),
+      href: cat("en", "", "paints-and-coatings-for-wood"),
       children: [
         {
           label: "Wood",
-          href: woodRoot("en"),
+          href: cat("en", "", "paints-and-coatings-for-wood"),
           children: [
             {
               label: "Fire protection for wood",
-              href: homeAnchor("en", "inquiry"),
+              href: cat(
+                "en",
+                "",
+                "paints-and-coatings-for-wood/fire-protection-for-wood",
+              ),
               children: [
                 {
                   label: "Interior protection",
-                  href: homeAnchor("en", "inquiry"),
+                  href: cat(
+                    "en",
+                    "",
+                    "paints-and-coatings-for-wood/internal-coatings/interior-fire-protection-for-wood",
+                  ),
                 },
                 {
                   label: "Exterior protection",
-                  href: homeAnchor("en", "inquiry"),
+                  href: cat(
+                    "en",
+                    "",
+                    "paints-and-coatings-for-wood/external-coatings/exterior-fire-protection-for-wood",
+                  ),
                 },
               ],
             },
             {
               label: "Internal coatings",
-              href: woodInternal("en"),
+              href: cat(
+                "en",
+                "",
+                "paints-and-coatings-for-wood/internal-coatings",
+              ),
               children: [
                 {
                   label: "General use",
-                  href: woodGeneralUse("en"),
+                  href: cat(
+                    "en",
+                    "",
+                    "paints-and-coatings-for-wood/internal-coatings/general-use",
+                  ),
                   children: [
-                    { label: "Acrylic coatings", href: woodAcrylic("en") },
+                    {
+                      label: "Acrylic coatings",
+                      href: cat(
+                        "en",
+                        "",
+                        "paints-and-coatings-for-wood/internal-coatings/general-use/acrylic-coatings",
+                      ),
+                    },
                     {
                       label: "Water based coatings",
-                      href: woodGeneralUse("en"),
+                      href: cat(
+                        "en",
+                        "",
+                        "paints-and-coatings-for-wood/internal-coatings/general-use/water-based-coatings",
+                      ),
                     },
                     {
                       label: "Polyurethane coatings",
-                      href: woodGeneralUse("en"),
+                      href: cat(
+                        "en",
+                        "",
+                        "paints-and-coatings-for-wood/internal-coatings/general-use/polyurethane-coatings",
+                      ),
                     },
-                    { label: "Mix system", href: woodGeneralUse("en") },
+                    {
+                      label: "Mix system",
+                      href: cat(
+                        "en",
+                        "",
+                        "paints-and-coatings-for-wood/internal-coatings/general-use/mix-system",
+                      ),
+                    },
                     {
                       label: "Solvents and additives",
-                      href: woodGeneralUse("en"),
+                      href: cat(
+                        "en",
+                        "",
+                        "paints-and-coatings-for-wood/internal-coatings/general-use/solvents-and-additives",
+                      ),
                     },
                   ],
                 },
                 {
                   label: "Challenging surfaces",
-                  href: woodInternal("en"),
+                  href: cat(
+                    "en",
+                    "",
+                    "paints-and-coatings-for-wood/internal-coatings/challenging-surfaces",
+                  ),
                   children: [
-                    { label: "Oils", href: woodInternal("en") },
+                    {
+                      label: "Oils",
+                      href: cat(
+                        "en",
+                        "",
+                        "paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/oils",
+                      ),
+                    },
                     {
                       label: "Polyurethane acrylic coatings",
-                      href: woodInternal("en"),
+                      href: cat(
+                        "en",
+                        "",
+                        "paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/polyurethane-acrylic-coatings",
+                      ),
                     },
-                    { label: "Special products", href: woodInternal("en") },
+                    {
+                      label: "Special products",
+                      href: cat(
+                        "en",
+                        "",
+                        "paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/special-products",
+                      ),
+                    },
                   ],
                 },
               ],
             },
             {
               label: "External coatings",
-              href: woodRoot("en"),
+              href: cat(
+                "en",
+                "",
+                "paints-and-coatings-for-wood/external-coatings",
+              ),
               children: [
-                { label: "Doors", href: woodRoot("en") },
-                { label: "Windows", href: woodRoot("en") },
+                {
+                  label: "Doors",
+                  href: cat(
+                    "en",
+                    "",
+                    "paints-and-coatings-for-wood/external-coatings/doors",
+                  ),
+                },
+                {
+                  label: "Windows",
+                  href: cat(
+                    "en",
+                    "",
+                    "paints-and-coatings-for-wood/external-coatings/windows",
+                  ),
+                },
                 {
                   label:
                     "Wooden houses, balconies, canopies and garden furniture",
-                  href: woodRoot("en"),
+                  href: cat(
+                    "en",
+                    "",
+                    "paints-and-coatings-for-wood/external-coatings/wooden-houses-balconies-canopies-and-garden-furniture",
+                  ),
                   children: [
-                    { label: "Solvent materials Pullex", href: woodRoot("en") },
-                    { label: "Water materials Lignovit", href: woodRoot("en") },
+                    {
+                      label: "Solvent materials Pullex",
+                      href: cat(
+                        "en",
+                        "",
+                        "paints-and-coatings-for-wood/external-coatings/wooden-houses-balconies-canopies-and-garden-furniture/solvent-materials-pullex",
+                      ),
+                    },
+                    {
+                      label: "Water materials Lignovit",
+                      href: cat(
+                        "en",
+                        "",
+                        "paints-and-coatings-for-wood/external-coatings/wooden-houses-balconies-canopies-and-garden-furniture/water-materials-lignovit",
+                      ),
+                    },
                   ],
                 },
               ],
@@ -276,20 +488,51 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
         },
         {
           label: "Metal",
-          href: homeAnchor("en", "metal"),
+          href: cat("en", "", "paints-and-coatings-for-metal"),
           children: [
-            { label: "Constructions", href: homeAnchor("en", "metal") },
-            { label: "Energetics", href: homeAnchor("en", "metal") },
-            { label: "Oil industry", href: homeAnchor("en", "metal") },
+            {
+              label: "Constructions",
+              href: cat(
+                "en",
+                "",
+                "paints-and-coatings-for-metal/constructions",
+              ),
+            },
+            {
+              label: "Energetics",
+              href: cat("en", "", "paints-and-coatings-for-metal/energetics"),
+            },
+            {
+              label: "Oil industry",
+              href: cat("en", "", "paints-and-coatings-for-metal/oil-industry"),
+            },
             {
               label: "Passive fire protection",
-              href: homeAnchor("en", "metal"),
+              href: cat(
+                "en",
+                "",
+                "paints-and-coatings-for-metal/passive-fire-protection",
+              ),
             },
-            { label: "Ship program", href: homeAnchor("en", "metal") },
-            { label: "Aviation programs", href: homeAnchor("en", "metal") },
+            {
+              label: "Ship program",
+              href: cat("en", "", "paints-and-coatings-for-metal/ship-program"),
+            },
+            {
+              label: "Aviation programs",
+              href: cat(
+                "en",
+                "",
+                "paints-and-coatings-for-metal/aviation-programs",
+              ),
+            },
             {
               label: "Transport, mechanical engineering, mining",
-              href: homeAnchor("en", "metal"),
+              href: cat(
+                "en",
+                "",
+                "paints-and-coatings-for-metal/transport-mechanical-engineering-mining",
+              ),
             },
           ],
         },
@@ -301,7 +544,7 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
       children: [
         {
           label: "Wood",
-          href: woodRoot("en"),
+          href: cat("en", "", "paints-and-coatings-for-wood"),
           children: [
             { label: "Brochures", href: homeAnchor("en", "partners") },
             { label: "Flyers", href: homeAnchor("en", "partners") },
@@ -310,7 +553,7 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
         },
         {
           label: "Metal",
-          href: homeAnchor("en", "metal"),
+          href: cat("en", "", "paints-and-coatings-for-metal"),
           children: [
             { label: "Brochures", href: homeAnchor("en", "metal") },
             { label: "Flyers", href: homeAnchor("en", "metal") },
@@ -334,78 +577,179 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
   hr: [
     {
       label: "Boje i premazi",
-      href: woodRoot("hr"),
+      href: cat("hr", "", "paints-and-coatings-for-wood"),
       children: [
         {
           label: "Drvo",
-          href: woodRoot("hr"),
+          href: cat("hr", "", "paints-and-coatings-for-wood"),
           children: [
             {
               label: "Protupožarna zaštita drva",
-              href: homeAnchor("hr", "upit"),
+              href: cat(
+                "hr",
+                "",
+                "paints-and-coatings-for-wood/fire-protection-for-wood",
+              ),
               children: [
                 {
                   label: "Zaštita unutarnjih površina",
-                  href: homeAnchor("hr", "upit"),
+                  href: cat(
+                    "hr",
+                    "",
+                    "paints-and-coatings-for-wood/internal-coatings/interior-fire-protection-for-wood",
+                  ),
                 },
                 {
                   label: "Zaštita vanjskih površina",
-                  href: homeAnchor("hr", "upit"),
+                  href: cat(
+                    "hr",
+                    "",
+                    "paints-and-coatings-for-wood/external-coatings/exterior-fire-protection-for-wood",
+                  ),
                 },
               ],
             },
             {
               label: "Unutarnji premazi",
-              href: woodInternal("hr"),
+              href: cat(
+                "hr",
+                "",
+                "paints-and-coatings-for-wood/internal-coatings",
+              ),
               children: [
                 {
                   label: "Opća uporaba",
-                  href: woodGeneralUse("hr"),
+                  href: cat(
+                    "hr",
+                    "",
+                    "paints-and-coatings-for-wood/internal-coatings/general-use",
+                  ),
                   children: [
-                    { label: "Akrilni premazi", href: woodAcrylic("hr") },
+                    {
+                      label: "Akrilni premazi",
+                      href: cat(
+                        "hr",
+                        "",
+                        "paints-and-coatings-for-wood/internal-coatings/general-use/acrylic-coatings",
+                      ),
+                    },
                     {
                       label: "Premazi na bazi vode",
-                      href: woodGeneralUse("hr"),
+                      href: cat(
+                        "hr",
+                        "",
+                        "paints-and-coatings-for-wood/internal-coatings/general-use/water-based-coatings",
+                      ),
                     },
                     {
                       label: "Poliuretanski premazi",
-                      href: woodGeneralUse("hr"),
+                      href: cat(
+                        "hr",
+                        "",
+                        "paints-and-coatings-for-wood/internal-coatings/general-use/polyurethane-coatings",
+                      ),
                     },
-                    { label: "Sustav miješanja", href: woodGeneralUse("hr") },
-                    { label: "Otapala i dodatci", href: woodGeneralUse("hr") },
+                    {
+                      label: "Sustav miješanja",
+                      href: cat(
+                        "hr",
+                        "",
+                        "paints-and-coatings-for-wood/internal-coatings/general-use/mix-system",
+                      ),
+                    },
+                    {
+                      label: "Otapala i dodatci",
+                      href: cat(
+                        "hr",
+                        "",
+                        "paints-and-coatings-for-wood/internal-coatings/general-use/solvents-and-additives",
+                      ),
+                    },
                   ],
                 },
                 {
                   label: "Zahtjevne površine",
-                  href: woodInternal("hr"),
+                  href: cat(
+                    "hr",
+                    "",
+                    "paints-and-coatings-for-wood/internal-coatings/challenging-surfaces",
+                  ),
                   children: [
-                    { label: "Ulja", href: woodInternal("hr") },
+                    {
+                      label: "Ulja",
+                      href: cat(
+                        "hr",
+                        "",
+                        "paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/oils",
+                      ),
+                    },
                     {
                       label: "Poliuretansko-akrilni premazi",
-                      href: woodInternal("hr"),
+                      href: cat(
+                        "hr",
+                        "",
+                        "paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/polyurethane-acrylic-coatings",
+                      ),
                     },
-                    { label: "Posebni proizvodi", href: woodInternal("hr") },
+                    {
+                      label: "Posebni proizvodi",
+                      href: cat(
+                        "hr",
+                        "",
+                        "paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/special-products",
+                      ),
+                    },
                   ],
                 },
               ],
             },
             {
               label: "Vanjski premazi",
-              href: woodRoot("hr"),
+              href: cat(
+                "hr",
+                "",
+                "paints-and-coatings-for-wood/external-coatings",
+              ),
               children: [
-                { label: "Vrata", href: woodRoot("hr") },
-                { label: "Prozori", href: woodRoot("hr") },
+                {
+                  label: "Vrata",
+                  href: cat(
+                    "hr",
+                    "",
+                    "paints-and-coatings-for-wood/external-coatings/doors",
+                  ),
+                },
+                {
+                  label: "Prozori",
+                  href: cat(
+                    "hr",
+                    "",
+                    "paints-and-coatings-for-wood/external-coatings/windows",
+                  ),
+                },
                 {
                   label: "Drvene kuće, balkoni, nadstrešnice i vrtni namještaj",
-                  href: woodRoot("hr"),
+                  href: cat(
+                    "hr",
+                    "",
+                    "paints-and-coatings-for-wood/external-coatings/wooden-houses-balconies-canopies-and-garden-furniture",
+                  ),
                   children: [
                     {
                       label: "Materijali na bazi otapala Pullex",
-                      href: woodRoot("hr"),
+                      href: cat(
+                        "hr",
+                        "",
+                        "paints-and-coatings-for-wood/external-coatings/wooden-houses-balconies-canopies-and-garden-furniture/solvent-materials-pullex",
+                      ),
                     },
                     {
                       label: "Materijali na bazi vode Lignovit",
-                      href: woodRoot("hr"),
+                      href: cat(
+                        "hr",
+                        "",
+                        "paints-and-coatings-for-wood/external-coatings/wooden-houses-balconies-canopies-and-garden-furniture/water-materials-lignovit",
+                      ),
                     },
                   ],
                 },
@@ -415,20 +759,51 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
         },
         {
           label: "Metal",
-          href: homeAnchor("hr", "metal"),
+          href: cat("hr", "", "paints-and-coatings-for-metal"),
           children: [
-            { label: "Konstrukcije", href: homeAnchor("hr", "metal") },
-            { label: "Energetika", href: homeAnchor("hr", "metal") },
-            { label: "Naftna industrija", href: homeAnchor("hr", "metal") },
+            {
+              label: "Konstrukcije",
+              href: cat(
+                "hr",
+                "",
+                "paints-and-coatings-for-metal/constructions",
+              ),
+            },
+            {
+              label: "Energetika",
+              href: cat("hr", "", "paints-and-coatings-for-metal/energetics"),
+            },
+            {
+              label: "Naftna industrija",
+              href: cat("hr", "", "paints-and-coatings-for-metal/oil-industry"),
+            },
             {
               label: "Pasivna protupožarna zaštita",
-              href: homeAnchor("hr", "metal"),
+              href: cat(
+                "hr",
+                "",
+                "paints-and-coatings-for-metal/passive-fire-protection",
+              ),
             },
-            { label: "Brodarski program", href: homeAnchor("hr", "metal") },
-            { label: "Zrakoplovni programi", href: homeAnchor("hr", "metal") },
+            {
+              label: "Brodarski program",
+              href: cat("hr", "", "paints-and-coatings-for-metal/ship-program"),
+            },
+            {
+              label: "Zrakoplovni programi",
+              href: cat(
+                "hr",
+                "",
+                "paints-and-coatings-for-metal/aviation-programs",
+              ),
+            },
             {
               label: "Transport, strojarstvo i rudarstvo",
-              href: homeAnchor("hr", "metal"),
+              href: cat(
+                "hr",
+                "",
+                "paints-and-coatings-for-metal/transport-mechanical-engineering-mining",
+              ),
             },
           ],
         },
@@ -440,7 +815,7 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
       children: [
         {
           label: "Drvo",
-          href: woodRoot("hr"),
+          href: cat("hr", "", "paints-and-coatings-for-wood"),
           children: [
             { label: "Brošure", href: homeAnchor("hr", "partneri") },
             { label: "Letci", href: homeAnchor("hr", "partneri") },
@@ -449,7 +824,7 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
         },
         {
           label: "Metal",
-          href: homeAnchor("hr", "metal"),
+          href: cat("hr", "", "paints-and-coatings-for-metal"),
           children: [
             { label: "Brošure", href: homeAnchor("hr", "metal") },
             { label: "Letci", href: homeAnchor("hr", "metal") },

@@ -1,0 +1,115 @@
+{
+  "entityId": "product:norflam-w313:en",
+  "translationKey": "product:norflam-w313",
+  "locale": "en",
+  "status": "review",
+  "title": "NORFLAM® W313",
+  "slug": "norflam-w313",
+  "description": "Bio-based flame-retardant coating for interior and exterior surfaces made of thermally modified spruce and pine. It preserves the natural appearance of wood with a clear or toned finish.",
+  "seo": {
+    "title": "NORFLAM® W313",
+    "description": "Flame retardant for thermally modified timber",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 customize-page.mjs fire-protection product definitions."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/en/product/norflam-w313/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/norflam-w313/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "NORFLAM W313",
+  "categoryKeys": ["category:external-fire-protection-for-wood"],
+  "summary": "Flame retardant for thermally modified timber",
+  "features": [
+    {
+      "label": "Use",
+      "value": "Interior and exterior cladding, panelling and slats"
+    },
+    {
+      "label": "Substrate",
+      "value": "Thermally modified spruce and pine"
+    },
+    {
+      "label": "Fire performance",
+      "value": "D-s1, d0 according to EN 13501-1"
+    },
+    {
+      "label": "Manufacturer",
+      "value": "Treet"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/norflam-w313-package.png",
+      "alt": "NORFLAM® W313",
+      "width": 894,
+      "height": 895
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:norflam-timber-brochure",
+      "label": "NORFLAM Timber Facades & Interiors Brochure (PDF)",
+      "href": "/documents/norflam-timber-facades-interiors-brochure-en-2025.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1607767
+    }
+  ],
+  "uses": [
+    "Interior and exterior cladding, panelling and slats",
+    "Thermally modified spruce and pine"
+  ],
+  "detailSections": [
+    {
+      "title": "Key properties",
+      "items": [
+        "one-component, water-borne system",
+        "for interior and exterior use",
+        "clear or toned appearance",
+        "suitable for LEED and BREEAM projects"
+      ]
+    },
+    {
+      "title": "Intended use",
+      "items": [
+        "Interior and exterior cladding, panelling and slats",
+        "Thermally modified spruce and pine"
+      ]
+    },
+    {
+      "title": "Application and documentation",
+      "items": [
+        "The final fire classification depends on the substrate, application rate and the approved coating system."
+      ]
+    }
+  ],
+  "importantNote": "The final fire classification depends on the substrate, application rate and the approved coating system.",
+  "relatedProductKeys": []
+}

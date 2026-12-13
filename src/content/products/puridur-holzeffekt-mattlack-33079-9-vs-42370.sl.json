@@ -1,0 +1,103 @@
+{
+  "entityId": "product:puridur-holzeffekt-mattlack-33079-9-vs-42370:sl",
+  "translationKey": "product:puridur-holzeffekt-mattlack-33079-9-vs-42370",
+  "locale": "sl",
+  "status": "review",
+  "title": "Puridur Holzeffekt Mattlack 33079-9-VS 42370",
+  "slug": "puridur-holzeffekt-mattlack-33079-9-vs-42370",
+  "description": "Puridur Holzeffekt Mattlack je 2K PUR – akrilni premaz, ki poudari naravni izgled lesa. Je hitro sušec in izredno mehansko, kemično in UV obstojen. Primeren je za mize in jedilne površine, saj je premazana površina dobro odporna na razlitja (kave, čaja, rdečega vina). Idealen za brizganje z Airmix ali Airless.",
+  "seo": {
+    "title": "Puridur Holzeffekt Mattlack 33079-9-VS 42370",
+    "description": "2K PUR – akrilni premaz, ki poudari naravni izgled lesa",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__puridur-holzeffekt-mattlack-33079-9-vs-42370.html",
+      "sourceUrl": "https://doral.si/izdelek/puridur-holzeffekt-mattlack-33079-9-vs-42370/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/puridur-holzeffekt-mattlack-33079-9-vs-42370/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/puridur-holzeffekt-mattlack-33079-9-vs-42370/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/puridur-holzeffekt-mattlack-33079-9-vs-42370/"
+    }
+  ],
+  "categoryKeys": ["category:polyurethane-acrylic-coatings"],
+  "summary": "2K PUR – akrilni premaz, ki poudari naravni izgled lesa",
+  "features": [
+    {
+      "label": "Razmerje mešanja",
+      "value": "100 delov laka 33079 : 20 delov trdilca 38080-0-0000"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "33971-0-0000 Puridur - Verdünnung ali 19947-0-0000 Special - Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "9 – stumpfmatt"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "Prašno suh - 10 -15 min; Dotik - 4 ure ; Popolnoma suh - 16 ur"
+    },
+    {
+      "label": "Odprti čas mešanice",
+      "value": "po dodajanju trdilca 8 ur"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/votteler-holzeffekt-mattlack.jpg",
+      "alt": "Puridur Holzeffekt Mattlack 33079-9-VS 42370",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:puridur-holzeffekt-mattlack-33079-9-vs42370",
+      "label": "Tehnični list (DE)",
+      "href": "/documents/puridur-holzeffekt-mattlack-33079-9-vs42370.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 142187
+    },
+    {
+      "id": "document:puridur-holzeffekt-mattlack-2",
+      "label": "Letak (SI)",
+      "href": "/documents/puridur-holzeffekt-mattlack-2.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 2378341
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

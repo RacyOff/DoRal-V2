@@ -1,0 +1,41 @@
+{
+  "entityId": "category:water-materials-lignovit:sl",
+  "translationKey": "category:water-materials-lignovit",
+  "locale": "sl",
+  "status": "review",
+  "title": "Vodni materiali Lignovit",
+  "slug": "vodni-materiali-lignovit",
+  "description": null,
+  "seo": {
+    "title": "Vodni materiali Lignovit",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-les__zunanji-premazi__lesene-hise-balkoni-nadstreski-vrtno-pohistvo__vodni-materiali-lignovit.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/lesene-hise-balkoni-nadstreski-vrtno-pohistvo/vodni-materiali-lignovit/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/lesene-hise-balkoni-nadstreski-vrtno-pohistvo/vodni-materiali-lignovit/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:wooden-houses-balconies-canopies-and-garden-furniture",
+  "order": 20,
+  "image": {
+    "src": "/media/categories/water-materials-lignovit.jpg",
+    "alt": "Vodni materiali Lignovit",
+    "width": 384,
+    "height": 438
+  }
+}

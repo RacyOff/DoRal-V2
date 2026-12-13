@@ -1,5 +1,6 @@
 import { defineCollection } from "astro:content";
 import { glob } from "astro/loaders";
+import type { z } from "astro/zod";
 
 import {
   categorySchema,
@@ -10,29 +11,27 @@ import {
   teamMemberSchema,
 } from "./content-model/schemas";
 
+const localizedCollection = <T extends z.ZodType>(base: string, schema: T) =>
+  defineCollection({
+    loader: glob({
+      pattern: "**/*.json",
+      base,
+      generateId: ({ entry, data }) =>
+        typeof data.entityId === "string"
+          ? data.entityId
+          : entry.replace(/\.json$/i, ""),
+    }),
+    schema,
+  });
+
 export const collections = {
-  products: defineCollection({
-    loader: glob({ pattern: "**/*.json", base: "./src/content/products" }),
-    schema: productSchema,
-  }),
-  categories: defineCollection({
-    loader: glob({ pattern: "**/*.json", base: "./src/content/categories" }),
-    schema: categorySchema,
-  }),
-  references: defineCollection({
-    loader: glob({ pattern: "**/*.json", base: "./src/content/references" }),
-    schema: referenceSchema,
-  }),
-  publications: defineCollection({
-    loader: glob({ pattern: "**/*.json", base: "./src/content/publications" }),
-    schema: publicationSchema,
-  }),
-  team: defineCollection({
-    loader: glob({ pattern: "**/*.json", base: "./src/content/team" }),
-    schema: teamMemberSchema,
-  }),
-  pages: defineCollection({
-    loader: glob({ pattern: "**/*.json", base: "./src/content/pages" }),
-    schema: pageSchema,
-  }),
+  products: localizedCollection("./src/content/products", productSchema),
+  categories: localizedCollection("./src/content/categories", categorySchema),
+  references: localizedCollection("./src/content/references", referenceSchema),
+  publications: localizedCollection(
+    "./src/content/publications",
+    publicationSchema,
+  ),
+  team: localizedCollection("./src/content/team", teamMemberSchema),
+  pages: localizedCollection("./src/content/pages", pageSchema),
 };

@@ -1,0 +1,105 @@
+{
+  "entityId": "product:puridur-karat-33550:sl",
+  "translationKey": "product:puridur-karat-33550",
+  "locale": "sl",
+  "status": "review",
+  "title": "Puridur Karat 33550",
+  "slug": "puridur-karat-33550",
+  "description": "Testiranja",
+  "seo": {
+    "title": "Puridur Karat 33550",
+    "description": "Univerzalni 2K PU-akrilni lak",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "detailSections",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__puridur-karat-33550.html",
+      "sourceUrl": "https://doral.si/izdelek/puridur-karat-33550/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/puridur-karat-33550/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/puridur-karat-33550/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/puridur-karat-33550/"
+    }
+  ],
+  "categoryKeys": ["category:polyurethane-acrylic-coatings"],
+  "summary": "Univerzalni 2K PU-akrilni lak",
+  "features": [
+    {
+      "label": "Razmerje mešanja",
+      "value": "100 delov laka 33550 : 10 delov trdilca 38080-0-0000"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "33971-0-0000 Puridur - Verdünnung ali 19947-0-0000 Special - Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "3: satin-gloss, 5: polsijajni, 6: antik, 7: antik mat, 8: mat, 9: globoki mat"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "Prašno suh - 10 min; Dotik - 3 ure; Popolnoma suh - 16 ur"
+    },
+    {
+      "label": "Odprti čas mešanice",
+      "value": "po dodajanju trdilca 36 ur"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/33550-puridur-karat.jpg",
+      "alt": "Puridur Karat 33550",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:puridur-karat-uv-33550-0000",
+      "label": "Tehnični list (DE)",
+      "href": "/documents/puridur-karat-uv-33550-0000.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 146072
+    }
+  ],
+  "uses": [],
+  "detailSections": [
+    {
+      "title": "Lastnosti",
+      "items": [
+        "ÖNORM 1605-12, razred 1B1",
+        "DIN EN12720",
+        "DIN 4102 – B1",
+        "klasifikacija protipožarne zaščite- DIN EN 13501-1"
+      ]
+    }
+  ],
+  "relatedProductKeys": []
+}

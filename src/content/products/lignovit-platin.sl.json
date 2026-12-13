@@ -1,0 +1,91 @@
+{
+  "entityId": "product:lignovit-platin:sl",
+  "translationKey": "product:lignovit-platin",
+  "locale": "sl",
+  "status": "review",
+  "title": "Lignovit Platin",
+  "slug": "lignovit-platin",
+  "description": "Z Lignovit Platin lahko dosežete spektakularen videz lesene površine. Posebni pigmenti zagotavljajo bleščeč, kovinski izgled premaza, površina pa je zaradi dobrega odboja UV svetlobe dolgo obstojna. Dokazana Lignovit tehnologija zagotavlja enostaven način nanosa, izjemno odpornost na vremenske vplive in zračnost površine. Lignovit Platin daje “piko na i” končnemu izgledu moderne lesene površine. S pomočjo ADLER | MIX Sistema se Lignovit Platin lahko obarva v različne barvne odtenke. Dobavljiv je od temne, turmalin črne, do elegantnih sivih tonov kot so Quarzgrau (kvarčno siva) ali Achatgrau (ahat siva) ter toplih rjavih tonov.",
+  "seo": {
+    "title": "Lignovit Platin",
+    "description": "Metalik lazura",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__lignovit-platin.html",
+      "sourceUrl": "https://doral.si/izdelek/lignovit-platin/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/lignovit-platin/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/lignovit-platin/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/lignovit-platin/"
+    }
+  ],
+  "categoryKeys": ["category:water-materials-lignovit"],
+  "summary": "Metalik lazura",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "4 L, 18 L"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "53289ff"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-lignovit-platin-kantica-1024x1024-1.jpg",
+      "alt": "Lignovit Platin",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignovit-platin-teh-si-3",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/lignovit-platin-teh-si-3.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 250896
+    },
+    {
+      "id": "document:letak-lignovit-platin-1",
+      "label": "Letak (SI)",
+      "href": "/documents/letak-lignovit-platin-1.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 710199
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

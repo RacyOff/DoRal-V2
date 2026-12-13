@@ -1,0 +1,42 @@
+{
+  "entityId": "category:solvents-and-additives:sl",
+  "translationKey": "category:solvents-and-additives",
+  "locale": "sl",
+  "status": "review",
+  "title": "Topila in dodatki",
+  "slug": "topila-in-dodatki",
+  "description": "V našem prodajnem programu boste našli širok nabor izbranih topil in razredčil. Italijansko podjetje SOLVEPI poleg topil in razredčil, proizvaja tudi najrazličnejša brusilna sredstva po naročilu kupcev, ki jih prav tako najdete na naših policah.",
+  "seo": {
+    "title": "Topila in dodatki",
+    "description": "V našem prodajnem programu boste našli širok nabor izbranih topil in razredčil. Italijansko podjetje SOLVEPI poleg topil in razredčil, proizvaja tudi najrazličnejša brusilna sredst",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__splosna-uporaba__topila-in-dodatki.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/topila-in-dodatki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/topila-in-dodatki/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:general-use",
+  "order": 40,
+  "image": {
+    "src": "/media/categories/solvents-and-additives.jpg",
+    "alt": "Topila in dodatki",
+    "width": 520,
+    "height": 350
+  }
+}

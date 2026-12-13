@@ -1,0 +1,91 @@
+{
+  "entityId": "product:aquawood-covapro:sl",
+  "translationKey": "product:aquawood-covapro",
+  "locale": "sl",
+  "status": "review",
+  "title": "Aquawood Covapro",
+  "slug": "aquawood-covapro",
+  "description": "Končni premaz Aquawood Covapro odlikujeta visoka pokrivnost in vremensko odporni pigmenti. Ti zagotavljajo popolno površino pokrivnih lesenih okna več let. Premaz v celoti pokrije strukturo lesa in je na voljo v vseh RAL in NCS odtenkih. Glavne lastnosti: + visoka pokrivnost in vremenska odpornost + dobra vodoodbojnost + hitro sušenje + dolga življenjska doba lesenih oken pri uporabi pokrivnega sistema + dobavljiv v neštetih odtenkih RAL in NCS",
+  "seo": {
+    "title": "Aquawood Covapro",
+    "description": "Pokrivni DSL premaz za okna in vrata",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__aquawood-covapro.html",
+      "sourceUrl": "https://doral.si/izdelek/aquawood-covapro/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/aquawood-covapro/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/aquawood-covapro/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/aquawood-covapro/"
+    }
+  ],
+  "categoryKeys": ["category:windows"],
+  "summary": "Pokrivni DSL premaz za okna in vrata",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "5 kg, 20 kg"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "W10 43261, W30 43260"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/covapro.jpg",
+      "alt": "Aquawood Covapro",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:aquawood-covapro-20-tmb-5023-si",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/aquawood-covapro-20-tmb-5023-si.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 361801
+    },
+    {
+      "id": "document:letak-okna",
+      "label": "Letak (SI)",
+      "href": "/documents/letak-okna.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1045306
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

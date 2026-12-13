@@ -1,0 +1,91 @@
+{
+  "entityId": "product:aquawood-fineline:sl",
+  "translationKey": "product:aquawood-fineline",
+  "locale": "sl",
+  "status": "review",
+  "title": "Aquawood Fineline",
+  "slug": "aquawood-fineline",
+  "description": "Aquawood Fineline je nova srednjeslojna zaščita za lesena okna in vrata. Združuje lastnosti tankoslojnih in debeloslojnih premazov. Sistem zagotavlja optimalen nanos premaza, nizko vpojnost vode, visoko vremensko odpornost in nizke stroške vzdrževanja. Elastičnost premaza ščiti pred nastankom razpok in mehanskimi vplivi. Sam sistem je primeren za premazovanje oken, vrat in polken iz mehkega lesa. Glavne lastnosti: + visoka razpršenost + nizka vpojnost vode + izredno primeren za industrijsko proizvodnjo",
+  "seo": {
+    "title": "Aquawood Fineline",
+    "description": "Srednjeslojni sistem za zaščito oken",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__aouawood-fineline.html",
+      "sourceUrl": "https://doral.si/izdelek/aouawood-fineline/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/aouawood-fineline/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/aouawood-fineline/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/aquawood-fineline/"
+    }
+  ],
+  "categoryKeys": ["category:windows"],
+  "summary": "Srednjeslojni sistem za zaščito oken",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "Aquawood Fineline D W 10 4 KG, 22 KG; Aquawood Fineline D W 30 4 KG, 22 KG; Aquawood Fineline L W40 , 22 KG"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "Aquawood Fineline D W 10 5019000010; Aquawood Fineline D W 30 5019000030; Aquawood Fineline L W 40 5019000040"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/fineline.jpg",
+      "alt": "Aquawood Fineline",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:aquawood-fineline-d-tehnical-specification-en",
+      "label": "Tehnični list (EN)",
+      "href": "/documents/aquawood-fineline-d-tehnical-specification-en.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 273357
+    },
+    {
+      "id": "document:letak-okna",
+      "label": "Letak (SI)",
+      "href": "/documents/letak-okna.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1045306
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

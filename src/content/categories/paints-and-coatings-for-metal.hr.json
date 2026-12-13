@@ -1,0 +1,41 @@
+{
+  "entityId": "category:paints-and-coatings-for-metal:hr",
+  "translationKey": "category:paints-and-coatings-for-metal",
+  "locale": "hr",
+  "status": "review",
+  "title": "Boje i premazi za metal",
+  "slug": "paints-and-coatings-for-metal",
+  "description": null,
+  "seo": {
+    "title": "Boje i premazi za metal",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/lib/internationalization.mjs",
+      "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-metal/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product-category/paints-and-coatings-for-metal/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": null,
+  "order": 20,
+  "image": {
+    "src": "/media/categories/paints-and-coatings-for-metal.jpg",
+    "alt": "Boje i premazi za metal",
+    "width": 600,
+    "height": 542
+  }
+}

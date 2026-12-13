@@ -1,0 +1,42 @@
+{
+  "entityId": "category:oils:hr",
+  "translationKey": "category:oils",
+  "locale": "hr",
+  "status": "review",
+  "title": "Ulja",
+  "slug": "oils",
+  "description": "Lignatur proizvodi prikladni su za površinsku obradu drva. Dobro prodiru u drvo, te na površini stvaraju učinkovitu zaštitu otpornu na vanjske utjecaje i elektrostatiku. Zbog prirodnih ulja koja sadrže ne ispuštaju opasne tvari u prostor. Nakon nanošenja Lignatur sustava drvo je dobro zaštićeno i izgleda vrlo lijepo.",
+  "seo": {
+    "title": "Ulja",
+    "description": "Lignatur proizvodi prikladni su za površinsku obradu drva. Dobro prodiru u drvo, te na površini stvaraju učinkovitu zaštitu otpornu na vanjske utjecaje i elektrostatiku. Zbog priro",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/lib/internationalization.mjs",
+      "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/oils/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/oils/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:challenging-surfaces",
+  "order": 10,
+  "image": {
+    "src": "/media/categories/oils.jpg",
+    "alt": "Ulja",
+    "width": 1024,
+    "height": 682
+  }
+}

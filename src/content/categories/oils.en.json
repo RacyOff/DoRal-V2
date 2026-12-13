@@ -1,0 +1,42 @@
+{
+  "entityId": "category:oils:en",
+  "translationKey": "category:oils",
+  "locale": "en",
+  "status": "review",
+  "title": "Oils",
+  "slug": "oils",
+  "description": "Lignatur products are suitable for surface treatment of wood. They penetrate the wood well, and create an effective protection on the surface that is resistant to external influences and electrostatics. Due to the natural oils they contain, they do not emit dangerous substances into the room. After applying the Lignatur system, the wood is well protected and looks very beautiful.",
+  "seo": {
+    "title": "Oils",
+    "description": "Lignatur products are suitable for surface treatment of wood. They penetrate the wood well, and create an effective protection on the surface that is resistant to external influenc",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/en__product-category__paints-and-coatings-for-wood__internal-coatings__challenging-surfaces__oils.html",
+      "sourceUrl": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/oils/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/oils/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:challenging-surfaces",
+  "order": 10,
+  "image": {
+    "src": "/media/categories/oils.jpg",
+    "alt": "Oils",
+    "width": 1024,
+    "height": 682
+  }
+}

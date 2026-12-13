@@ -1,0 +1,99 @@
+{
+  "entityId": "product:variopur-brilliant-pu820mp1-ral:en",
+  "translationKey": "product:variopur-brilliant-pu820mp1-ral",
+  "locale": "en",
+  "status": "review",
+  "title": "Variopur Brilliant PU820MP1-RAL",
+  "slug": "variopur-brilliant-pu820mp1-ral",
+  "description": "Variopur Brilliant PU820MP1 is a pigmented coating with high gloss, good flow properties and excellent filling power. The dried surface is light, almost fluffy, but nevertheless has good chemical resistance.",
+  "seo": {
+    "title": "Variopur Brilliant PU820MP1-RAL",
+    "description": "PUR 2K pigmented high gloss coating",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__variopur-brilliant-pu820mp1-ral.html",
+      "sourceUrl": "https://doral.si/en/product/variopur-brilliant-pu820mp1-ral/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/variopur-brilliant-pu820mp1-ral/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "PU820MP1-RAL",
+  "categoryKeys": ["category:special-products"],
+  "summary": "PUR 2K pigmented high gloss coating",
+  "features": [
+    {
+      "label": "Razmerje mešanja",
+      "value": "100 parts of coating PU820MP1-RAL : 50 parts of hardener PU820HE440"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "39310 -0-0000 Special - Verdünnung and 19947-0-0000 Special - Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "1 - high gloss"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "Powder dry – 20 - 30 min; Touch - 16 hours; Completely dry - 72 hours"
+    },
+    {
+      "label": "Odprti čas mešanice",
+      "value": "for 1-2 hours after adding the hardener"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/slika-izdelka-logo.png",
+      "alt": "Variopur Brilliant PU820MP1-RAL",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:variopur-brillant-ral-9010-pu820mp1-pigm-pb-2",
+      "label": "Technical sheet (DE)",
+      "href": "/documents/variopur-brillant-ral-9010-pu820mp1-pigm-pb-2.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 756470
+    },
+    {
+      "id": "document:letak-variopur-brilliant-1",
+      "label": "Flyer (DE)",
+      "href": "/documents/letak-variopur-brilliant-1.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 200018
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

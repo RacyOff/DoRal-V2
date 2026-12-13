@@ -1,0 +1,41 @@
+{
+  "entityId": "category:ship-program:en",
+  "translationKey": "category:ship-program",
+  "locale": "en",
+  "status": "review",
+  "title": "Ship program",
+  "slug": "ship-program",
+  "description": null,
+  "seo": {
+    "title": "Ship program",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/en__product-category__paints-and-coatings-for-metal__ship-program.html",
+      "sourceUrl": "https://doral.si/en/product-category/paints-and-coatings-for-metal/ship-program/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product-category/paints-and-coatings-for-metal/ship-program/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:paints-and-coatings-for-metal",
+  "order": 50,
+  "image": {
+    "src": "/media/categories/ship-program.jpg",
+    "alt": "Ship program",
+    "width": 1108,
+    "height": 1000
+  }
+}

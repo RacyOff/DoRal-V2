@@ -1,0 +1,91 @@
+{
+  "entityId": "product:aquawood-nativa:sl",
+  "translationKey": "product:aquawood-nativa",
+  "locale": "sl",
+  "status": "review",
+  "title": "Aquawood Nativa",
+  "slug": "aquawood-nativa",
+  "description": "Končni premaz Aquawood Nativa poudarja naraven videz in topel občutek lesene površine. Čeprav je površina na izgled nebarvana, premaz nudi dobro kemično odpornost površine in ustrezno UV zaščito. Nativa ustvari izrazit mat izgled površine, kar je v kombinaciji s temnim lesom videti res nekaj posebnega. Glavne lastnosti + naravni videz lesa + površina prijetna na dotik + ekstra mat učinek",
+  "seo": {
+    "title": "Aquawood Nativa",
+    "description": "Transparentni premaz za wood – alu okna",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__aquawood-nativa.html",
+      "sourceUrl": "https://doral.si/izdelek/aquawood-nativa/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/aquawood-nativa/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/aquawood-nativa/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/aquawood-nativa/"
+    }
+  ],
+  "categoryKeys": ["category:windows"],
+  "summary": "Transparentni premaz za wood – alu okna",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "5 kg, 25 kg"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "519060274"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/nativa.jpg",
+      "alt": "Aquawood Nativa",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:aquawood-nativa-tehnical-specification-en",
+      "label": "Tehnični list (EN)",
+      "href": "/documents/aquawood-nativa-tehnical-specification-en.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 291714
+    },
+    {
+      "id": "document:letak-okna",
+      "label": "Letak (SI)",
+      "href": "/documents/letak-okna.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1045306
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

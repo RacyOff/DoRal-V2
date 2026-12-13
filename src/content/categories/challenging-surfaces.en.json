@@ -1,0 +1,42 @@
+{
+  "entityId": "category:challenging-surfaces:en",
+  "translationKey": "category:challenging-surfaces",
+  "locale": "en",
+  "status": "review",
+  "title": "Challenging surfaces",
+  "slug": "challenging-surfaces",
+  "description": "All wood products need effective care and attention so that they can shine in all their beauty. That’s why we offer you a wide range of products for different surfaces and purposes (oils, paints, water- or solvent-based varnishes).",
+  "seo": {
+    "title": "Challenging surfaces",
+    "description": "All wood products need effective care and attention so that they can shine in all their beauty. That’s why we offer you a wide range of products for different surfaces and purposes",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/en__product-category__paints-and-coatings-for-wood__internal-coatings__challenging-surfaces.html",
+      "sourceUrl": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:internal-coatings",
+  "order": 20,
+  "image": {
+    "src": "/media/categories/challenging-surfaces.jpg",
+    "alt": "Challenging surfaces",
+    "width": 520,
+    "height": 350
+  }
+}

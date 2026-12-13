@@ -1,0 +1,41 @@
+{
+  "entityId": "category:constructions:sl",
+  "translationKey": "category:constructions",
+  "locale": "sl",
+  "status": "review",
+  "title": "Konstrukcije",
+  "slug": "konstrukcije",
+  "description": null,
+  "seo": {
+    "title": "Konstrukcije",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-kovino__konstrukcije.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-kovino/konstrukcije/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-kovino/konstrukcije/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:paints-and-coatings-for-metal",
+  "order": 10,
+  "image": {
+    "src": "/media/categories/paints-and-coatings-for-metal.jpg",
+    "alt": "Konstrukcije",
+    "width": 600,
+    "height": 542
+  }
+}

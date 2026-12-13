@@ -1,0 +1,89 @@
+{
+  "entityId": "product:aquawood-protor-finish-d-ng:en",
+  "translationKey": "product:aquawood-protor-finish-d-ng",
+  "locale": "en",
+  "status": "review",
+  "title": "Aquawood Protor – Finish D NG",
+  "slug": "aquawood-protor-finish-d-ng",
+  "description": "Aquawood Protor front door finish provides excellent UV and weather protection, as well as being scratch and chemical resistant. Available in all RAL and NCS shades.",
+  "seo": {
+    "title": "Aquawood Protor – Finish D NG",
+    "description": "Finishing system coating for the entrance door – 2k",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__aquawood-protor-finish-d-ng.html",
+      "sourceUrl": "https://doral.si/en/product/aquawood-protor-finish-d-ng/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/aquawood-protor-finish-d-ng/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:doors"],
+  "summary": "Finishing system coating for the entrance door – 2k",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "2,7 kg, 8 kg"
+    },
+    {
+      "label": "Article no.",
+      "value": "5809 ff"
+    },
+    {
+      "label": "Tool cleaning",
+      "value": "Immediately after use with water, afterwards we recommend ADLER Aqua-Cleaner 80080."
+    },
+    {
+      "label": "Drying time",
+      "value": "12 hours (Drying time depends on the substrate, coating thickness, temperature, air flow and relative air humidity. Avoid direct sunlight.)"
+    },
+    {
+      "label": "Consumption and method of application",
+      "value": "100 units of Aquawood Protor-Finish D 5173 ff : 7 units of hardener Aqua-Pur Harter 82220."
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/finishd.jpg",
+      "alt": "Aquawood Protor – Finish D NG",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:aquawood-protor-finish-d-tehnicni-list-slo",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/aquawood-protor-finish-d-tehnicni-list-slo.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 266565
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

@@ -1,0 +1,104 @@
+{
+  "entityId": "product:lignatur-protect-hartol:sl",
+  "translationKey": "product:lignatur-protect-hartol",
+  "locale": "sl",
+  "status": "review",
+  "title": "Lignatur Protect Hartol ON010MK-V004212",
+  "slug": "lignatur-protect-hartol",
+  "description": "Olje za pohištvo Lignatur Protect Hartol poskrbi, da les ohrani vse svoje dobre lastnosti. Olje se vpije globoko v les in ustvari zaščitni sloj, ki je enostaven vzdrževanje. Je prijetnega vonja, površini daje naravni izgled, vodoodbojnost in dobro mehansko odpornost (zato je primeren za stopnice in kuhinjske pulte). Primerno je za različne tehnike nanosa (čopič, valjček, krpa). Poleg klasičnega nanosa se olje lahko tudi brizga, zaradi česar je obdelava med nanosi hitra, poraba pa nizka. Lignatur olje se lahko obarva v različne barvne odtenke. Tako na enostaven način dosežemo željen ton lesa brez uporabe lužil. Olje je enostavno za uporabo. Za vzdrževanje priporočamo izdelek Lignatur Pflegeol (sredstvo za nego površin na osnovi rastlinskih olj in voskov).",
+  "seo": {
+    "title": "Lignatur Protect Hartol ON010MK-V004212",
+    "description": "Olje za pohištvo",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__lignatur-protect-hartol.html",
+      "sourceUrl": "https://doral.si/izdelek/lignatur-protect-hartol/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/lignatur-protect-hartol/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/lignatur-protect-hartol/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/lignatur-protect-hartol/"
+    }
+  ],
+  "code": "ON010MK-V004212",
+  "categoryKeys": ["category:oils"],
+  "summary": "Olje za pohištvo",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "1l, 5 l, 25 l"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "79500-0-0000 – Lignatur -Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "0- brez sijaja"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "16-24 ur"
+    },
+    {
+      "label": "Razmerje mešanja",
+      "value": "Se ne meša"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/votteler-lignatur-protect-hartol-kantica.jpg",
+      "alt": "Lignatur Protect Hartol ON010MK-V004212",
+      "width": 700,
+      "height": 700
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignatur-protect-hartol-on010mk-v004212-pb",
+      "label": "Tehnični list (DE)",
+      "href": "/documents/lignatur-protect-hartol-on010mk-v004212-pb.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 34281
+    },
+    {
+      "id": "document:lignatur-protect-hartol-ng-1",
+      "label": "Letak (SI)",
+      "href": "/documents/lignatur-protect-hartol-ng-1.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 4845863
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

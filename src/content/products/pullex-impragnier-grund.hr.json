@@ -1,0 +1,82 @@
+{
+  "entityId": "product:pullex-impragnier-grund:hr",
+  "translationKey": "product:pullex-impragnier-grund",
+  "locale": "hr",
+  "status": "review",
+  "title": "Pullex Imprägnier – Grund",
+  "slug": "pullex-impragnier-grund",
+  "description": "Pullex Imprägnier – Grund temeljni premaz je bezbojna impregnacija na bazi otapala koja se koristi kao prvi sloj. Namijenjen je za zaštitu vanjskih drvenih površina koje će se naknadno premazati s Pullex Plus, Pullex Silverwood, Pullex platinum i sl. Sadrži aktivne biocide koji štite drvo od fungicida, gljivica i termita.",
+  "seo": {
+    "title": "Pullex Imprägnier – Grund",
+    "description": "Impregnacija za zaštitu drva",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/pullex-impragnier-grund/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:solvent-materials-pullex"],
+  "summary": "Impregnacija za zaštitu drva",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "750 ml, 2,5 L, 5 L, 20 L"
+    },
+    {
+      "label": "Vrijeme sušenja",
+      "value": "12 sati (vrijeme sušenja ovisi o podlozi, debljini nanosa, temperaturi, protoku zraka i relativnoj vlažnosti zraka...)"
+    },
+    {
+      "label": "Potrošnja i način primjene",
+      "value": "8-12 m2/l, 1 primjena"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-pulex-impragbnier-grund-kantica-1024x1024-1.jpg",
+      "alt": "Pullex Imprägnier – Grund",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:pullex-impraegnier-grund-tmb-4436-si",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/pullex-impraegnier-grund-tmb-4436-si.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 330912
+    },
+    {
+      "id": "document:letak-pullex-impragniergrund",
+      "label": "Flyer (SI)",
+      "href": "/documents/letak-pullex-impragniergrund.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 3440015
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

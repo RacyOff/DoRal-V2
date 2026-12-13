@@ -1,0 +1,82 @@
+{
+  "entityId": "product:lignovit-primo:sl",
+  "translationKey": "product:lignovit-primo",
+  "locale": "sl",
+  "status": "review",
+  "title": "Lignovit Primo",
+  "slug": "lignovit-primo",
+  "description": "Glavni namen impregnacije Lignovit Primo je, da oskrbi les s potrebno kemično zaščito. Zunanje lesene kontrukcije: okna, vrata, balkone, nadstreške, napušče in fasade ščiti pred glivami modrivkami, napadi insekticidov in razpadom lesa zaradi fungicidov. Kot alkidno / akrilna emulzija se vpija globoko v les brez, da bi dvignil lesna vlakna. Nanaša se lahko s čopičem, valjčkom, kratkotrajnim potapljanjem in oblivanjem. Lignovit Primo je bil odobren s strani skupine za impregnacijo lesa (ARGE).",
+  "seo": {
+    "title": "Lignovit Primo",
+    "description": "Impregnacija za zaščito lesa",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__lignovit-primo.html",
+      "sourceUrl": "https://doral.si/izdelek/lignovit-primo/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/lignovit-primo/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/lignovit-primo/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/lignovit-primo/"
+    }
+  ],
+  "categoryKeys": ["category:water-materials-lignovit"],
+  "summary": "Impregnacija za zaščito lesa",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "4 L, 22 L"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "5358000200"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-lignovit-primo-kantica-1024x1024-1.jpg",
+      "alt": "Lignovit Primo",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignovit-primo-tmb-5358-si-3",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/lignovit-primo-tmb-5358-si-3.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 197995
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

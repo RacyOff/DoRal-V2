@@ -1,0 +1,115 @@
+{
+  "entityId": "product:norflam-w313:sl",
+  "translationKey": "product:norflam-w313",
+  "locale": "sl",
+  "status": "review",
+  "title": "NORFLAM® W313",
+  "slug": "norflam-w313",
+  "description": "Biološko osnovan protipožarni premaz za notranje in zunanje površine iz termično modificirane smreke in bora. Ohranja naraven videz lesa s prozornim ali toniranim zaključkom.",
+  "seo": {
+    "title": "NORFLAM® W313",
+    "description": "Protipožarni premaz za termično modificiran les",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 customize-page.mjs fire-protection product definitions."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/izdelek/norflam-w313/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/norflam-w313/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "NORFLAM W313",
+  "categoryKeys": ["category:external-fire-protection-for-wood"],
+  "summary": "Protipožarni premaz za termično modificiran les",
+  "features": [
+    {
+      "label": "Uporaba",
+      "value": "Notranje in zunanje obloge, paneli in letvice"
+    },
+    {
+      "label": "Podlaga",
+      "value": "Termično modificirana smreka in bor"
+    },
+    {
+      "label": "Požarna učinkovitost",
+      "value": "D-s1, d0 po EN 13501-1"
+    },
+    {
+      "label": "Proizvajalec",
+      "value": "Treet"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/norflam-w313-package.png",
+      "alt": "NORFLAM® W313",
+      "width": 894,
+      "height": 895
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:norflam-timber-brochure",
+      "label": "Brošura NORFLAM fasade in interierji (EN, PDF)",
+      "href": "/documents/norflam-timber-facades-interiors-brochure-en-2025.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1607767
+    }
+  ],
+  "uses": [
+    "Notranje in zunanje obloge, paneli in letvice",
+    "Termično modificirana smreka in bor"
+  ],
+  "detailSections": [
+    {
+      "title": "Glavne lastnosti",
+      "items": [
+        "enokomponentni sistem na vodni osnovi",
+        "za notranjo in zunanjo uporabo",
+        "prozoren ali toniran videz",
+        "primerno za projekte LEED in BREEAM"
+      ]
+    },
+    {
+      "title": "Namen uporabe",
+      "items": [
+        "Notranje in zunanje obloge, paneli in letvice",
+        "Termično modificirana smreka in bor"
+      ]
+    },
+    {
+      "title": "Nanos in dokumentacija",
+      "items": [
+        "Končni požarni razred je odvisen od podlage, porabe in potrjenega sistema nanosa."
+      ]
+    }
+  ],
+  "importantNote": "Končni požarni razred je odvisen od podlage, porabe in potrjenega sistema nanosa.",
+  "relatedProductKeys": []
+}

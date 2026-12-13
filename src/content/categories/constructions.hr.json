@@ -1,0 +1,41 @@
+{
+  "entityId": "category:constructions:hr",
+  "translationKey": "category:constructions",
+  "locale": "hr",
+  "status": "review",
+  "title": "Konstrukcije",
+  "slug": "constructions",
+  "description": null,
+  "seo": {
+    "title": "Konstrukcije",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/lib/internationalization.mjs",
+      "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-metal/constructions/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product-category/paints-and-coatings-for-metal/constructions/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:paints-and-coatings-for-metal",
+  "order": 10,
+  "image": {
+    "src": "/media/categories/paints-and-coatings-for-metal.jpg",
+    "alt": "Konstrukcije",
+    "width": 600,
+    "height": 542
+  }
+}

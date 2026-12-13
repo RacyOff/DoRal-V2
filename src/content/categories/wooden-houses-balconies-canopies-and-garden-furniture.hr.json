@@ -1,0 +1,42 @@
+{
+  "entityId": "category:wooden-houses-balconies-canopies-and-garden-furniture:hr",
+  "translationKey": "category:wooden-houses-balconies-canopies-and-garden-furniture",
+  "locale": "hr",
+  "status": "review",
+  "title": "Drvene kuće, balkoni, nadstrešnice i vrtni namještaj",
+  "slug": "wooden-houses-balconies-canopies-and-garden-furniture",
+  "description": "Obitelj Lignovit namijenjena je profesionalnoj uporabi i zaštiti vanjskih drvenih konstrukcija. Lignovit lakovi prvenstveno se koriste za fasade drvenih kuća, vanjskih vrtnih garnitura, drvenih ograda i ostalih drvenih proizvoda izloženih vremenskim uvjetima. Premazi koji čine obitelj Lignovit su na bazi vode. Imaju dobru upojnost i stvaraju tanak i postojan sloj na površini koji je ključan za dugotrajnu postojanost i lijep izgled vanjskih drvenih površina.",
+  "seo": {
+    "title": "Drvene kuće, balkoni, nadstrešnice i vrtni namještaj",
+    "description": "Obitelj Lignovit namijenjena je profesionalnoj uporabi i zaštiti vanjskih drvenih konstrukcija. Lignovit lakovi prvenstveno se koriste za fasade drvenih kuća, vanjskih vrtnih garni",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/lib/internationalization.mjs",
+      "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-wood/external-coatings/wooden-houses-balconies-canopies-and-garden-furniture/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product-category/paints-and-coatings-for-wood/external-coatings/wooden-houses-balconies-canopies-and-garden-furniture/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:external-coatings",
+  "order": 30,
+  "image": {
+    "src": "/media/categories/wooden-houses-balconies-canopies-and-garden-furniture.jpg",
+    "alt": "Drvene kuće, balkoni, nadstrešnice i vrtni namještaj",
+    "width": 520,
+    "height": 350
+  }
+}

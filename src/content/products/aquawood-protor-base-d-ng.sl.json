@@ -1,0 +1,94 @@
+{
+  "entityId": "product:aquawood-protor-base-d-ng:sl",
+  "translationKey": "product:aquawood-protor-base-d-ng",
+  "locale": "sl",
+  "status": "review",
+  "title": "Aquawood Protor – Base D NG",
+  "slug": "aquawood-protor-base-d-ng",
+  "description": "Dvokomponentni vmesni premaz Aquawood Protor je primeren za vhodna vrata pri pokrivnih sistemih. Služi kot dobra izolacija premaznemu sistemu in ustvarja polnejšo površino.",
+  "seo": {
+    "title": "Aquawood Protor – Base D NG",
+    "description": "Pokrivni sistemski premaz za vhodna vrata – 2k",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__aquawood-protor-base-d-ng.html",
+      "sourceUrl": "https://doral.si/izdelek/aquawood-protor-base-d-ng/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/aquawood-protor-base-d-ng/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/aquawood-protor-base-d-ng/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/aquawood-protor-base-d-ng/"
+    }
+  ],
+  "categoryKeys": ["category:doors"],
+  "summary": "Pokrivni sistemski premaz za vhodna vrata – 2k",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "2,7 kg, 8 kg, 22 kg"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "5806050000"
+    },
+    {
+      "label": "Čiščenje orodja",
+      "value": "Takoj po uporabi z vodo, kasneje priporočamo ADLER Aqua-Cleaner 80080."
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "12 ur (Čas sušenja je odvisen od podlage, debeline nanosa, temperature, pretočnosti zraka in relativne zračne vlage. Izogibajte se neposredni sončni svetlobi.)"
+    },
+    {
+      "label": "Poraba in način nanosa",
+      "value": "100 enot Aquawood Protor-Base D 43740 ff: 7 enot trdilca Aqua-Pur Harter 82220."
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/based.jpg",
+      "alt": "Aquawood Protor – Base D NG",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:aquawood-protor-base-d-tehnicni-list-slo",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/aquawood-protor-base-d-tehnicni-list-slo.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 258459
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

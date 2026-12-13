@@ -24,6 +24,7 @@ export interface HomepageMetalSector {
   image: string;
   imageAlt: string;
   ctaLabel: string;
+  ctaHref: string;
 }
 
 export interface HomepageReference {
@@ -194,7 +195,7 @@ export const homepageContent: Record<Locale, HomepageContent> = {
         image: "/media/categories/wood-exterior.jpg",
         imageAlt: "Zunanja zaščita lesenih površin s premazi ADLER",
         ctaLabel: "Ponudba",
-        ctaHref: categoryUrl("sl", "barve-in-premazi-za-les"),
+        ctaHref: categoryUrl("sl", "barve-in-premazi-za-les/zunanji-premazi"),
       },
       {
         eyebrow: "Barvni premazi za les",
@@ -204,10 +205,7 @@ export const homepageContent: Record<Locale, HomepageContent> = {
         image: "/media/categories/wood-interior.jpg",
         imageAlt: "Notranji pohištveni laki ICRO in VOTTELER",
         ctaLabel: "Ponudba",
-        ctaHref: categoryUrl(
-          "sl",
-          "barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/akrilni-premazi",
-        ),
+        ctaHref: categoryUrl("sl", "barve-in-premazi-za-les/notranji-premazi"),
       },
       {
         eyebrow: "Barvni premazi za les",
@@ -217,7 +215,10 @@ export const homepageContent: Record<Locale, HomepageContent> = {
         image: "/media/categories/wood-fire-protection.jpg",
         imageAlt: "Protipožarno zaščitena lesena fasada Wood Up v Parizu",
         ctaLabel: "Ponudba",
-        ctaHref: "#povprasevanje",
+        ctaHref: categoryUrl(
+          "sl",
+          "barve-in-premazi-za-les/protipozarna-lesna-zascita",
+        ),
       },
     ],
     metalSection: {
@@ -231,42 +232,64 @@ export const homepageContent: Record<Locale, HomepageContent> = {
           image: "/media/categories/metal-transport.jpg",
           imageAlt: "Premazi za transport, strojegradnjo in rudarstvo",
           ctaLabel: "Poglej več",
+          ctaHref: categoryUrl(
+            "sl",
+            "barve-in-premazi-za-kovino/transport-strojegradnja-rudarstvo",
+          ),
         },
         {
           title: "Pasivna protipožarna zaščita",
           image: "/media/categories/metal-fire-protection.jpg",
           imageAlt: "Pasivna protipožarna zaščita jeklenih konstrukcij",
           ctaLabel: "Poglej več",
+          ctaHref: categoryUrl(
+            "sl",
+            "barve-in-premazi-za-kovino/pasivna-protipozarna-zascita",
+          ),
         },
         {
           title: "Naftna industrija",
           image: "/media/categories/metal-oil-industry.jpg",
           imageAlt: "Premazi za naftno industrijo",
           ctaLabel: "Poglej več",
+          ctaHref: categoryUrl(
+            "sl",
+            "barve-in-premazi-za-kovino/naftna-industrija",
+          ),
         },
         {
           title: "Ladijski program",
           image: "/media/categories/metal-marine.jpg",
           imageAlt: "Premazi za ladijski program",
           ctaLabel: "Poglej več",
+          ctaHref: categoryUrl(
+            "sl",
+            "barve-in-premazi-za-kovino/ladijski-program",
+          ),
         },
         {
           title: "Konstrukcije",
           image: "/media/categories/metal-constructions.jpg",
           imageAlt: "Antikorozijski premazi za konstrukcije",
           ctaLabel: "Poglej več",
+          ctaHref: categoryUrl("sl", "barve-in-premazi-za-kovino/konstrukcije"),
         },
         {
           title: "Energetika",
           image: "/media/categories/metal-energetics.jpg",
           imageAlt: "Premazi za energetiko",
           ctaLabel: "Poglej več",
+          ctaHref: categoryUrl("sl", "barve-in-premazi-za-kovino/energetika"),
         },
         {
           title: "Aerospace",
           image: "/media/categories/metal-aviation.jpg",
           imageAlt: "Letalo Saab GE Aerospace med letom",
           ctaLabel: "Poglej več",
+          ctaHref: categoryUrl(
+            "sl",
+            "barve-in-premazi-za-kovino/letalski-programi",
+          ),
         },
       ],
     },
@@ -444,7 +467,10 @@ export const homepageContent: Record<Locale, HomepageContent> = {
         image: "/media/categories/wood-exterior.jpg",
         imageAlt: "Exterior wood protection with ADLER coatings",
         ctaLabel: "Offer",
-        ctaHref: categoryUrl("en", "paints-and-coatings-for-wood"),
+        ctaHref: categoryUrl(
+          "en",
+          "paints-and-coatings-for-wood/external-coatings",
+        ),
       },
       {
         eyebrow: "Coatings for wood",
@@ -456,7 +482,7 @@ export const homepageContent: Record<Locale, HomepageContent> = {
         ctaLabel: "Offer",
         ctaHref: categoryUrl(
           "en",
-          "paints-and-coatings-for-wood/internal-coatings/general-use/acrylic-coatings",
+          "paints-and-coatings-for-wood/internal-coatings",
         ),
       },
       {
@@ -467,7 +493,10 @@ export const homepageContent: Record<Locale, HomepageContent> = {
         image: "/media/categories/wood-fire-protection.jpg",
         imageAlt: "Fire-protected timber facade at Wood Up in Paris",
         ctaLabel: "Offer",
-        ctaHref: "#inquiry",
+        ctaHref: categoryUrl(
+          "en",
+          "paints-and-coatings-for-wood/fire-protection-for-wood",
+        ),
       },
     ],
     metalSection: {
@@ -481,42 +510,70 @@ export const homepageContent: Record<Locale, HomepageContent> = {
           image: "/media/categories/metal-transport.jpg",
           imageAlt: "Coatings for transport, engineering, and mining",
           ctaLabel: "See more",
+          ctaHref: categoryUrl(
+            "en",
+            "paints-and-coatings-for-metal/transport-mechanical-engineering-mining",
+          ),
         },
         {
           title: "Passive fire protection",
           image: "/media/categories/metal-fire-protection.jpg",
           imageAlt: "Passive fire protection for steel structures",
           ctaLabel: "See more",
+          ctaHref: categoryUrl(
+            "en",
+            "paints-and-coatings-for-metal/passive-fire-protection",
+          ),
         },
         {
           title: "Oil industry",
           image: "/media/categories/metal-oil-industry.jpg",
           imageAlt: "Coatings for the oil industry",
           ctaLabel: "See more",
+          ctaHref: categoryUrl(
+            "en",
+            "paints-and-coatings-for-metal/oil-industry",
+          ),
         },
         {
           title: "Shipping programme",
           image: "/media/categories/metal-marine.jpg",
           imageAlt: "Marine and shipping coatings",
           ctaLabel: "See more",
+          ctaHref: categoryUrl(
+            "en",
+            "paints-and-coatings-for-metal/ship-program",
+          ),
         },
         {
           title: "Constructions",
           image: "/media/categories/metal-constructions.jpg",
           imageAlt: "Coatings for steel constructions",
           ctaLabel: "See more",
+          ctaHref: categoryUrl(
+            "en",
+            "paints-and-coatings-for-metal/constructions",
+          ),
         },
         {
           title: "Energetics",
           image: "/media/categories/metal-energetics.jpg",
           imageAlt: "Coatings for energetics and wind assets",
           ctaLabel: "See more",
+          ctaHref: categoryUrl(
+            "en",
+            "paints-and-coatings-for-metal/energetics",
+          ),
         },
         {
           title: "Aerospace",
           image: "/media/categories/metal-aviation.jpg",
           imageAlt: "GE Aerospace Saab aircraft in flight",
           ctaLabel: "View more",
+          ctaHref: categoryUrl(
+            "en",
+            "paints-and-coatings-for-metal/aviation-programs",
+          ),
         },
       ],
     },
@@ -694,7 +751,10 @@ export const homepageContent: Record<Locale, HomepageContent> = {
         image: "/media/categories/wood-exterior.jpg",
         imageAlt: "Vanjska zaštita drvenih površina premazima ADLER",
         ctaLabel: "Ponuda",
-        ctaHref: categoryUrl("hr", "paints-and-coatings-for-wood"),
+        ctaHref: categoryUrl(
+          "hr",
+          "paints-and-coatings-for-wood/external-coatings",
+        ),
       },
       {
         eyebrow: "Premazi za drvo",
@@ -706,7 +766,7 @@ export const homepageContent: Record<Locale, HomepageContent> = {
         ctaLabel: "Ponuda",
         ctaHref: categoryUrl(
           "hr",
-          "paints-and-coatings-for-wood/internal-coatings/general-use/acrylic-coatings",
+          "paints-and-coatings-for-wood/internal-coatings",
         ),
       },
       {
@@ -717,7 +777,10 @@ export const homepageContent: Record<Locale, HomepageContent> = {
         image: "/media/categories/wood-fire-protection.jpg",
         imageAlt: "Protupožarno zaštićena drvena fasada Wood Up u Parizu",
         ctaLabel: "Ponuda",
-        ctaHref: "#upit",
+        ctaHref: categoryUrl(
+          "hr",
+          "paints-and-coatings-for-wood/fire-protection-for-wood",
+        ),
       },
     ],
     metalSection: {
@@ -731,42 +794,70 @@ export const homepageContent: Record<Locale, HomepageContent> = {
           image: "/media/categories/metal-transport.jpg",
           imageAlt: "Premazi za transport, strojarstvo i rudarstvo",
           ctaLabel: "Saznajte više",
+          ctaHref: categoryUrl(
+            "hr",
+            "paints-and-coatings-for-metal/transport-mechanical-engineering-mining",
+          ),
         },
         {
           title: "Pasivna protupožarna zaštita",
           image: "/media/categories/metal-fire-protection.jpg",
           imageAlt: "Pasivna protupožarna zaštita čeličnih konstrukcija",
           ctaLabel: "Saznajte više",
+          ctaHref: categoryUrl(
+            "hr",
+            "paints-and-coatings-for-metal/passive-fire-protection",
+          ),
         },
         {
           title: "Naftna industrija",
           image: "/media/categories/metal-oil-industry.jpg",
           imageAlt: "Premazi za naftnu industriju",
           ctaLabel: "Saznajte više",
+          ctaHref: categoryUrl(
+            "hr",
+            "paints-and-coatings-for-metal/oil-industry",
+          ),
         },
         {
           title: "Brodarski program",
           image: "/media/categories/metal-marine.jpg",
           imageAlt: "Premazi za brodarski program",
           ctaLabel: "Saznajte više",
+          ctaHref: categoryUrl(
+            "hr",
+            "paints-and-coatings-for-metal/ship-program",
+          ),
         },
         {
           title: "Konstrukcije",
           image: "/media/categories/metal-constructions.jpg",
           imageAlt: "Antikorozivni premazi za konstrukcije",
           ctaLabel: "Saznajte više",
+          ctaHref: categoryUrl(
+            "hr",
+            "paints-and-coatings-for-metal/constructions",
+          ),
         },
         {
           title: "Energetika",
           image: "/media/categories/metal-energetics.jpg",
           imageAlt: "Premazi za energetiku",
           ctaLabel: "Saznajte više",
+          ctaHref: categoryUrl(
+            "hr",
+            "paints-and-coatings-for-metal/energetics",
+          ),
         },
         {
           title: "Aerospace",
           image: "/media/categories/metal-aviation.jpg",
           imageAlt: "Zrakoplov Saab GE Aerospace u letu",
           ctaLabel: "Saznajte više",
+          ctaHref: categoryUrl(
+            "hr",
+            "paints-and-coatings-for-metal/aviation-programs",
+          ),
         },
       ],
     },

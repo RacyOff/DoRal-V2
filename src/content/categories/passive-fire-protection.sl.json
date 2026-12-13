@@ -1,0 +1,41 @@
+{
+  "entityId": "category:passive-fire-protection:sl",
+  "translationKey": "category:passive-fire-protection",
+  "locale": "sl",
+  "status": "review",
+  "title": "Pasivna protipožarna zaščita",
+  "slug": "pasivna-protipozarna-zascita",
+  "description": null,
+  "seo": {
+    "title": "Pasivna protipožarna zaščita",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-kovino__pasivna-protipozarna-zascita.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-kovino/pasivna-protipozarna-zascita/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-kovino/pasivna-protipozarna-zascita/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:paints-and-coatings-for-metal",
+  "order": 40,
+  "image": {
+    "src": "/media/categories/passive-fire-protection.jpg",
+    "alt": "Pasivna protipožarna zaščita",
+    "width": 600,
+    "height": 542
+  }
+}

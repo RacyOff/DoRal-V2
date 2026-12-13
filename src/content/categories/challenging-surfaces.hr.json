@@ -1,0 +1,42 @@
+{
+  "entityId": "category:challenging-surfaces:hr",
+  "translationKey": "category:challenging-surfaces",
+  "locale": "hr",
+  "status": "review",
+  "title": "Zahtjevne površine",
+  "slug": "challenging-surfaces",
+  "description": "Svi proizvodi od drva trebaju učinkovitu njegu i brigu kako bi mogli zasjati u svoj svojoj ljepoti. Zato vam nudimo širok izbor proizvoda za različite površine i namjene (ulja, boje, lakovi na bazi vode ili otapala).",
+  "seo": {
+    "title": "Zahtjevne površine",
+    "description": "Svi proizvodi od drva trebaju učinkovitu njegu i brigu kako bi mogli zasjati u svoj svojoj ljepoti. Zato vam nudimo širok izbor proizvoda za različite površine i namjene (ulja, boj",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/lib/internationalization.mjs",
+      "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:internal-coatings",
+  "order": 20,
+  "image": {
+    "src": "/media/categories/challenging-surfaces.jpg",
+    "alt": "Zahtjevne površine",
+    "width": 520,
+    "height": 350
+  }
+}

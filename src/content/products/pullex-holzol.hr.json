@@ -1,0 +1,82 @@
+{
+  "entityId": "product:pullex-holzol:hr",
+  "translationKey": "product:pullex-holzol",
+  "locale": "hr",
+  "status": "review",
+  "title": "Pullex Holzöl",
+  "slug": "pullex-holzol",
+  "description": "Pullex Holzöl je specijalno ulje s visokim udjelom suhe tvari na bazi modificiranih vrsta ulja. Ulje sadrži posebne UV apsorbere i jako se dobro upija u drvo. Koristi se za premazivanje vanjskog drva (drvene kuće, balkoni, drvene fasade, ograde…). Osim u tri osnovna tona (Farblos, Larche i Natur), ulje se može pigmentirati i u široku paletu nijansi boja. Nije prikladno za prskanje!",
+  "seo": {
+    "title": "Pullex Holzöl",
+    "description": "Specijalno ulje za drvo za vanjske površine",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/pullex-holzol/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:solvent-materials-pullex"],
+  "summary": "Specijalno ulje za drvo za vanjske površine",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "750 ml, 2,5 l, 10 L"
+    },
+    {
+      "label": "Vrijeme sušenja",
+      "value": "12 sati (vrijeme sušenja ovisi o podlozi, debljini nanosa, temperaturi, protoku zraka i relativnoj vlažnosti zraka...)"
+    },
+    {
+      "label": "Potrošnja i način primjene",
+      "value": "15–20 m²/l, 2 nanosa"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-pulex-holzol-kantica-1024x1024-1.jpg",
+      "alt": "Pullex Holzöl",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:pullex-holzoel-teh-si",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/pullex-holzoel-teh-si.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 321710
+    },
+    {
+      "id": "document:letak-pullex-holzol",
+      "label": "Flyer (SI)",
+      "href": "/documents/letak-pullex-holzol.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 556154
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

@@ -1,0 +1,41 @@
+{
+  "entityId": "category:internal-coatings:hr",
+  "translationKey": "category:internal-coatings",
+  "locale": "hr",
+  "status": "review",
+  "title": "Unutarnji premazi",
+  "slug": "internal-coatings",
+  "description": null,
+  "seo": {
+    "title": "Unutarnji premazi",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/lib/internationalization.mjs",
+      "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-wood/internal-coatings/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product-category/paints-and-coatings-for-wood/internal-coatings/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:paints-and-coatings-for-wood",
+  "order": 10,
+  "image": {
+    "src": "/media/categories/internal-coatings.jpg",
+    "alt": "Unutarnji premazi",
+    "width": 520,
+    "height": 350
+  }
+}

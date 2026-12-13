@@ -1,0 +1,42 @@
+{
+  "entityId": "category:water-based-coatings:sl",
+  "translationKey": "category:water-based-coatings",
+  "locale": "sl",
+  "status": "review",
+  "title": "Vodni premazi",
+  "slug": "vodni-premazi",
+  "description": "Vodni premazi za pohištvo se uporabljajo za lakiranje vseh vrst pohištva. Vodne lake odlikuje dobra polnilna moč, hitro sušenje in dobra odpornost na praske.",
+  "seo": {
+    "title": "Vodni premazi",
+    "description": "Vodni premazi za pohištvo se uporabljajo za lakiranje vseh vrst pohištva. Vodne lake odlikuje dobra polnilna moč, hitro sušenje in dobra odpornost na praske.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__splosna-uporaba__vodni-premazi.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/vodni-premazi/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/vodni-premazi/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:general-use",
+  "order": 30,
+  "image": {
+    "src": "/media/categories/water-based-coatings.jpg",
+    "alt": "Vodni premazi",
+    "width": 520,
+    "height": 350
+  }
+}

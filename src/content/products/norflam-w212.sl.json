@@ -1,0 +1,113 @@
+{
+  "entityId": "product:norflam-w212:sl",
+  "translationKey": "product:norflam-w212",
+  "locale": "sl",
+  "status": "review",
+  "title": "NORFLAM® W212",
+  "slug": "norflam-w212",
+  "description": "NORFLAM® W212 je prozoren oziroma polprosojno toniran protipožarni sistem na vodni osnovi za notranje lesene obloge in lesne plošče. Površinsko impregnira les, ohrani vidno strukturo podlage ter lahko v potrjenem sistemu doseže požarni razred B-s1, d0.",
+  "seo": {
+    "title": "NORFLAM® W212",
+    "description": "Protipožarni sistem za notranje lesene površine (B-s1, d0)",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 customize-page.mjs fire-protection product definitions."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/izdelek/norflam-w212/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/norflam-w212/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "NORFLAM W212",
+  "categoryKeys": ["category:internal-fire-protection-for-wood"],
+  "summary": "Protipožarni sistem za notranje lesene površine (B-s1, d0)",
+  "features": [
+    {
+      "label": "Požarni razred",
+      "value": "B-s1, d0 v potrjenem sistemu"
+    },
+    {
+      "label": "Uporaba",
+      "value": "Notranje lesene površine"
+    },
+    {
+      "label": "Videz",
+      "value": "Prozoren ali polprosojno toniran"
+    },
+    {
+      "label": "Sistem",
+      "value": "Temeljni in zaključni premaz"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/norflam-w212-package.png",
+      "alt": "NORFLAM® W212",
+      "width": 1268,
+      "height": 1241
+    }
+  ],
+  "documents": [],
+  "uses": [
+    "stenske in stropne obloge v notranjih prostorih",
+    "vezane plošče, OSB, MDF in drugi lesni materiali",
+    "masivni les ter notranji leseni paneli",
+    "profesionalna protipožarna obdelava vidnih lesenih površin"
+  ],
+  "detailSections": [
+    {
+      "title": "Namen uporabe",
+      "items": [
+        "stenske in stropne obloge v notranjih prostorih",
+        "vezane plošče, OSB, MDF in drugi lesni materiali",
+        "masivni les ter notranji leseni paneli",
+        "profesionalna protipožarna obdelava vidnih lesenih površin"
+      ]
+    },
+    {
+      "title": "Lastnosti",
+      "items": [
+        "Euroclass B-s1, d0 po EN 13501-1 v certificirani izvedbi",
+        "premaz na vodni osnovi z nizko vsebnostjo VOC",
+        "prozoren ali polprosojno toniran zaključek",
+        "ohranjena vidna tekstura lesa",
+        "primerno za širok nabor lesnih vrst in plošč"
+      ]
+    },
+    {
+      "title": "Nanos in dokumentacija",
+      "items": [
+        "temeljni in zaključni premaz se uporabljata kot potrjena celota",
+        "količina, število obdelanih strani in način vgradnje morajo slediti certifikatu",
+        "dodatni nepotrjeni zaključni premazi niso dovoljeni",
+        "za končno specifikacijo preverite aktualni tehnični list sistema"
+      ]
+    }
+  ],
+  "importantNote": "Požarni razred velja samo za preizkušen sistem. Podlaga, gostota in debelina lesa, poraba, število obdelanih strani ter način vgradnje morajo ustrezati klasifikacijskemu poročilu.",
+  "relatedProductKeys": []
+}

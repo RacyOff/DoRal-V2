@@ -1,0 +1,82 @@
+{
+  "entityId": "product:lignovit-spritzfertig-ng:sl",
+  "translationKey": "product:lignovit-spritzfertig-ng",
+  "locale": "sl",
+  "status": "review",
+  "title": "Lignovit Spritzfertig NG",
+  "slug": "lignovit-spritzfertig-ng",
+  "description": "Lignovit Spritzfertig NG je premaz na vodni osnovi, ki se zaradi svojih tiksotropičnih lastnosti odlično obnese tudi na vertikalnih površinah. Lignovit Spritzfertig se je še posebej izkazal v kombinaciji s končnim premazom Lignovit lasur pri temnejših barvnih odtenkih. Rezultat navedenega sistema je poenotena, gladka površina. S pomočjo ADLER | MIX sistema se premaz lahko obarva v različne barvne odtenke (od naravnih do drugih barvitih nians).",
+  "seo": {
+    "title": "Lignovit Spritzfertig NG",
+    "description": "Lazura primerna za brizganje",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__lignovit-spritzfertig-ng.html",
+      "sourceUrl": "https://doral.si/izdelek/lignovit-spritzfertig-ng/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/lignovit-spritzfertig-ng/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/lignovit-spritzfertig-ng/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/lignovit-spritzfertig-ng/"
+    }
+  ],
+  "categoryKeys": ["category:water-materials-lignovit"],
+  "summary": "Lazura primerna za brizganje",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "4 L, 22 L"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "W10 5353000010, W30 5353000030"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/lignovit-spritzfertig-ng-5353-100491-r10-724x1024.png",
+      "alt": "Lignovit Spritzfertig NG",
+      "width": 724,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignovit-spritzfertig-teh-en-3",
+      "label": "Tehnični list (EN)",
+      "href": "/documents/lignovit-spritzfertig-teh-en-3.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 272743
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

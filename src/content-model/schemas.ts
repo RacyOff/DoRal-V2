@@ -179,6 +179,16 @@ export const productSchema = addIdentityCheck("product", {
     .default([]),
   images: z.array(imageSchema).default([]),
   documents: z.array(documentSchema).default([]),
+  uses: z.array(z.string().min(1)).default([]),
+  detailSections: z
+    .array(
+      z.object({
+        title: z.string().min(1),
+        items: z.array(z.string().min(1)).min(1),
+      }),
+    )
+    .default([]),
+  importantNote: z.string().min(1).optional(),
   relatedProductKeys: z
     .array(z.string().regex(new RegExp(`^product:${keyPart}$`)))
     .default([]),

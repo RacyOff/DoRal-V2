@@ -1,0 +1,41 @@
+{
+  "entityId": "category:windows:hr",
+  "translationKey": "category:windows",
+  "locale": "hr",
+  "status": "review",
+  "title": "Prozori",
+  "slug": "windows",
+  "description": null,
+  "seo": {
+    "title": "Prozori",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/lib/internationalization.mjs",
+      "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-wood/external-coatings/windows/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product-category/paints-and-coatings-for-wood/external-coatings/windows/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:external-coatings",
+  "order": 10,
+  "image": {
+    "src": "/media/categories/windows.jpg",
+    "alt": "Prozori",
+    "width": 520,
+    "height": 350
+  }
+}

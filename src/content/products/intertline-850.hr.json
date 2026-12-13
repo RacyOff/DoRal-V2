@@ -1,0 +1,82 @@
+{
+  "entityId": "product:intertline-850:hr",
+  "translationKey": "product:intertline-850",
+  "locale": "hr",
+  "status": "review",
+  "title": "Interline 850",
+  "slug": "intertline-850",
+  "description": "Za zaštitu od korozije unutarnjih dijelova čeličnih spremnika i cijevi koji sadrže niz proizvoda, uključujući sirovu naftu, mješavine bezolovnog benzina, MTBE, mlazna goriva, kaustične otopine, pitku vodu i odabrani raspon aromatskih i alifatskih otapala.",
+  "seo": {
+    "title": "Interline 850",
+    "description": "Dvokomponentni, kemijski otporan, s visokim udjelom krutine, visokogradnji epoksidni fenolni spremnik i obloga cijevi.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/intertline-850/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:oil-industry"],
+  "summary": "Dvokomponentni, kemijski otporan, s visokim udjelom krutine, visokogradnji epoksidni fenolni spremnik i obloga cijevi.",
+  "features": [
+    {
+      "label": "Suha tvar (u %)",
+      "value": "76 %"
+    },
+    {
+      "label": "Specifična težina",
+      "value": "1,57 kg/L"
+    },
+    {
+      "label": "Pakiranje",
+      "value": "Dio A: 16l Dio B: 4l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/intergard-intertherm-1024x1024-1.jpg",
+      "alt": "Interline 850",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interline-850-slo-tehnicni-list",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/interline-850-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 288734
+    },
+    {
+      "id": "document:interline-850-eng-tehnical-specification",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/interline-850-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 467060
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

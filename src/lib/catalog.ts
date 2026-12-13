@@ -216,6 +216,28 @@ export function resolveProductImages(
   return [];
 }
 
+const stagedCategoryImageMap: Record<string, string> = {
+  "category:paints-and-coatings-for-wood":
+    "/media/categories/wood-exterior.jpg",
+  "category:internal-coatings": "/media/categories/wood-internal.jpg",
+  "category:general-use": "/media/categories/wood-general-use.jpg",
+  "category:acrylic-coatings": "/media/categories/wood-acrylic.jpg",
+};
+
+export function resolveCategoryImage(
+  category: CatalogCategory,
+): Category["image"] | undefined {
+  if (category.data.image) return category.data.image;
+  const src = stagedCategoryImageMap[category.data.translationKey];
+  if (!src) return undefined;
+  return {
+    src,
+    alt: category.data.title,
+    width: 520,
+    height: 350,
+  };
+}
+
 export function inquiryAnchorPath(locale: Locale): string {
   if (locale === "sl") return "/#povprasevanje";
   if (locale === "en") return "/en/#inquiry";

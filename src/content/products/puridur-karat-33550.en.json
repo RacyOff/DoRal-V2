@@ -1,0 +1,100 @@
+{
+  "entityId": "product:puridur-karat-33550:en",
+  "translationKey": "product:puridur-karat-33550",
+  "locale": "en",
+  "status": "review",
+  "title": "Puridur Karat 33550",
+  "slug": "puridur-karat-33550",
+  "description": "Puridur KARAT UV 33550 is a standard PU-acrylic coating with good filling power. The coating is fragrance-free and dries quickly, which allows for quick sanding. It is characterized by good mechanical resistance, so it is also suitable for stairs. KARAT 33550 is used as a primer and topcoat.",
+  "seo": {
+    "title": "Puridur Karat 33550",
+    "description": "Universal 2K PU-acrylic coating",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "detailSections",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__puridur-karat-33550.html",
+      "sourceUrl": "https://doral.si/en/product/puridur-karat-33550/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/puridur-karat-33550/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:polyurethane-acrylic-coatings"],
+  "summary": "Universal 2K PU-acrylic coating",
+  "features": [
+    {
+      "label": "Razmerje mešanja",
+      "value": "100 parts coating 33550 : 10 parts hardener 38080-0-0000"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "33971-0-0000 Puridur - Verdünnung or 19947-0-0000 Special - Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "3: satin-gloss, 5: semi-gloss, 6: antique, 7: antique matt, 8: matt, 9: deep matt"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "Powder dry - 10 min; Touch - 3 hours; Completely dry - 16 hours"
+    },
+    {
+      "label": "Odprti čas mešanice",
+      "value": "for 36 hours after adding the hardener"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/33550-puridur-karat.jpg",
+      "alt": "Puridur Karat 33550",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:puridur-karat-uv-33550-0000",
+      "label": "Technical sheet (DE)",
+      "href": "/documents/puridur-karat-uv-33550-0000.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 146072
+    }
+  ],
+  "uses": [],
+  "detailSections": [
+    {
+      "title": "Tests",
+      "items": [
+        "ÖNORM 1605-12, class 1B1",
+        "DIN EN12720",
+        "DIN 4102 – B1",
+        "fire protection classification – DIN EN 13501-1"
+      ]
+    }
+  ],
+  "relatedProductKeys": []
+}

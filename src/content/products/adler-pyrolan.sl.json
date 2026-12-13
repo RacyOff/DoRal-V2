@@ -1,0 +1,133 @@
+{
+  "entityId": "product:adler-pyrolan:sl",
+  "translationKey": "product:adler-pyrolan",
+  "locale": "sl",
+  "status": "review",
+  "title": "ADLER Pyrolan",
+  "slug": "adler-pyrolan",
+  "description": "ADLER Pyrolan združuje protipožarne sisteme na vodni osnovi za izboljšanje odziva lesa in lesnih materialov na ogenj. Pyrolan Ionic prodre globoko v les z vakuumsko-tlačno impregnacijo, Pyrolan Expand pa se ob požaru razširi v toplotno izolacijsko zaščitno plast.",
+  "seo": {
+    "title": "ADLER Pyrolan",
+    "description": "Vodni protipožarni sistemi Pyrolan Ionic KDI in Expand",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 customize-page.mjs fire-protection product definitions."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/izdelek/adler-pyrolan/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/adler-pyrolan/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "ADLER Pyrolan",
+  "categoryKeys": ["category:internal-fire-protection-for-wood"],
+  "summary": "Vodni protipožarni sistemi Pyrolan Ionic KDI in Expand",
+  "features": [
+    {
+      "label": "Požarni razred",
+      "value": "do B-s1, d0 v potrjenem sistemu"
+    },
+    {
+      "label": "Sistemi",
+      "value": "Ionic KDI in Expand"
+    },
+    {
+      "label": "Uporaba",
+      "value": "Notranjost in potrjene zaščitene površine"
+    },
+    {
+      "label": "Osnova",
+      "value": "Vodni sistemi"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/adler-pyrolan-expand-top-white.png",
+      "alt": "ADLER Pyrolan",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:adler-pyrolan-base-d-tds",
+      "label": "Tehnični list Pyrolan Expand Base D 5393 (EN, PDF)",
+      "href": "/documents/adler-pyrolan-expand-base-d-5393-tds-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 128088
+    },
+    {
+      "id": "document:adler-pyrolan-top-tds",
+      "label": "Tehnični list Pyrolan Expand Top 5394 (EN, PDF)",
+      "href": "/documents/adler-pyrolan-expand-top-5394-tds-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 131523
+    }
+  ],
+  "uses": [
+    "stenske in stropne obloge ter ostrešja",
+    "masivni les in lesne plošče v potrjenih sestavah",
+    "notranji javni, poslovni in stanovanjski objekti",
+    "zaščitene zunanje površine samo po predhodni tehnični potrditvi"
+  ],
+  "detailSections": [
+    {
+      "title": "Namen uporabe",
+      "items": [
+        "stenske in stropne obloge ter ostrešja",
+        "masivni les in lesne plošče v potrjenih sestavah",
+        "notranji javni, poslovni in stanovanjski objekti",
+        "zaščitene zunanje površine samo po predhodni tehnični potrditvi"
+      ]
+    },
+    {
+      "title": "Lastnosti",
+      "items": [
+        "Pyrolan Ionic je brezborova impregnacija na osnovi organskih fosforjevih spojin",
+        "Pyrolan Expand tvori toplotno izolacijsko penasto plast",
+        "na voljo so prozorni, tonirani in prekrivni sistemi",
+        "sistemi so na vodni osnovi in namenjeni profesionalni uporabi",
+        "naraven videz lesa se lahko v prozorni izvedbi večinoma ohrani"
+      ]
+    },
+    {
+      "title": "Nanos in dokumentacija",
+      "items": [
+        "Ionic Base KDI se nanaša z vakuumsko-tlačnim postopkom",
+        "Expand Base L ali D se nanaša z airless brizganjem oziroma čopičem",
+        "uporabiti je treba pripadajoči potrjeni zaključni premaz",
+        "temperatura izdelka, podlage in prostora mora biti najmanj 15 °C",
+        "končno sestavo določata tehnični list in klasifikacijsko poročilo"
+      ]
+    }
+  ],
+  "importantNote": "Razred B-s1, d0 ni lastnost posameznega premaza brez pogojev. Velja za preizkušeno kombinacijo podlage, količine nanosa, načina obdelave in zaključnega sistema.",
+  "relatedProductKeys": []
+}

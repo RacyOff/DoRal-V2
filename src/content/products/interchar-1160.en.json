@@ -1,0 +1,85 @@
+{
+  "entityId": "product:interchar-1160:en",
+  "translationKey": "product:interchar-1160",
+  "locale": "en",
+  "status": "review",
+  "title": "Interchar 1160",
+  "slug": "interchar-1160",
+  "description": "It offers a more environmentally friendly protection of metal structures, and due to its weak smell, it can also be used in a more sensitive environment.",
+  "seo": {
+    "title": "Interchar 1160",
+    "description": "One-component water-based intumescent coating.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__interchar-1160.html",
+      "sourceUrl": "https://doral.si/en/product/interchar-1160/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/interchar-1160/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:passive-fire-protection"],
+  "summary": "One-component water-based intumescent coating.",
+  "features": [
+    {
+      "label": "Dry matter (in %)",
+      "value": "68%±3%"
+    },
+    {
+      "label": "Gloss",
+      "value": "matte"
+    },
+    {
+      "label": "Specific weight",
+      "value": "1,40 kg/L"
+    },
+    {
+      "label": "Packaging",
+      "value": "20l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/2023-06-21-12-58-46-international-interchar-iskanje-google-mozilla-firefox1.png",
+      "alt": "Interchar 1160",
+      "width": 450,
+      "height": 526
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interchar-1160-eng-tehnical-specification",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/interchar-1160-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 276533
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

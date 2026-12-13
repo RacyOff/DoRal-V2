@@ -1,0 +1,42 @@
+{
+  "entityId": "category:polyurethane-coatings:sl",
+  "translationKey": "category:polyurethane-coatings",
+  "locale": "sl",
+  "status": "review",
+  "title": "Poliuretanski premazi",
+  "slug": "poliuretanski-premazi",
+  "description": "Klasični 2K poliuretanski premazi so stalnica v pohištveni industriji. Vsebujejo visok delež suhe snovi, kar omogoča, da dosežemo kvalitetno površino z manjšim številom nanosov. PU premazi so dobavljivi v transparentni in pokrivni izvedbi za različne namembnosti (splošno pohištvo, stopnice, stoli, kuhinjske fronte itd). Vedno bolj so v trendu tudi strukturni PU premazi, ki močno izboljšajo mehansko odpornost in pripomorejo k lažjemu načinu brizganja.",
+  "seo": {
+    "title": "Poliuretanski premazi",
+    "description": "Klasični 2K poliuretanski premazi so stalnica v pohištveni industriji. Vsebujejo visok delež suhe snovi, kar omogoča, da dosežemo kvalitetno površino z manjšim številom nanosov. PU",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__splosna-uporaba__poliuretanski-premazi.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/poliuretanski-premazi/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/poliuretanski-premazi/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:general-use",
+  "order": 20,
+  "image": {
+    "src": "/media/categories/polyurethane-coatings.jpg",
+    "alt": "Poliuretanski premazi",
+    "width": 520,
+    "height": 350
+  }
+}

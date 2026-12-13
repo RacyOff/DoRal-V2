@@ -1,0 +1,90 @@
+{
+  "entityId": "product:lignatur-wachsol:sl",
+  "translationKey": "product:lignatur-wachsol",
+  "locale": "sl",
+  "status": "review",
+  "title": "Lignatur Wachsol 75035-0-0000",
+  "slug": "lignatur-wachsol",
+  "description": "Vosek Lignatur Wachsol 75035 je proizveden na osnovi naravnih olj in voskov. Utrjuje notranje lesene površine in odbija elektrostatiko. Je vodoodbojen in odporen na alkohol ( na osnovi standarda: DIN EN 12720 ). LIGNATUR vosek ohranja naravni izgled lesa in je posebno primeren na premazovanje lesa z finimi porami kot npr. breza, jelša, češnja. Vosek se lahko uporabi kot temeljna in končna zaščita v enem.",
+  "seo": {
+    "title": "Lignatur Wachsol 75035-0-0000",
+    "description": "Vosek na osnovi olj za notranje površine",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__lignatur-wachsol.html",
+      "sourceUrl": "https://doral.si/izdelek/lignatur-wachsol/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/lignatur-wachsol/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/lignatur-wachsol/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/lignatur-wachsol/"
+    }
+  ],
+  "categoryKeys": ["category:oils"],
+  "summary": "Vosek na osnovi olj za notranje površine",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "1l, 5 l, 25 l"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "79500-0-0000 Lignatur- Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "0- brez sijaja"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "Zračno sušeč po cca 8-16 urah, brušenje po 16-24 urah"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/slika-izdelka-logo.png",
+      "alt": "Lignatur Wachsol 75035-0-0000",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignatur-wachsol-75035-0-0000",
+      "label": "Tehnični list (DE)",
+      "href": "/documents/lignatur-wachsol-75035-0-0000.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 73663
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

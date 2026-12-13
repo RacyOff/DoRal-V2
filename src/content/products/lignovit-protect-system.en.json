@@ -1,0 +1,86 @@
+{
+  "entityId": "product:lignovit-protect-system:en",
+  "translationKey": "product:lignovit-protect-system",
+  "locale": "en",
+  "status": "review",
+  "title": "Lignovit Protect System",
+  "slug": "lignovit-protect-system",
+  "description": "Thanks to intensive research in the ADLER laboratory, it has become possible to coat coniferous wood with a transparent stain which provides permanent protection and a natural appearance. This is achieved by using the Lignovit Protect system (special Lignovit Protect-Primo impregnation and Lignovit Protect Finish). The special lignin stabilizers in the Lignovit Protect Primo coating prevent the gradual darkening of coniferous wood. The combination of binders in oil and high-quality PUR emulsion makes Lignovit Protect particularly effective for larch wood. The new formula, based on NANO technology, provides the coating with UV protection and a long-lasting water-repellent effect. Lignovit Protect differs from other classic “nano coatings” in that it actively protects wood from discoloration. Add value to your wooden surfaces with ADLER coatings!",
+  "seo": {
+    "title": "Lignovit Protect System",
+    "description": "Highly transparent stain for larch and spruce",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__lignovit-protect-system.html",
+      "sourceUrl": "https://doral.si/en/product/lignovit-protect-system/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/lignovit-protect-system/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:water-materials-lignovit"],
+  "summary": "Highly transparent stain for larch and spruce",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "4 L, 22 L"
+    },
+    {
+      "label": "Article no.",
+      "value": "Lignovit Protect Primo 5359000200; Lignovit Protect Finish – fichte 5320055484; Lignovit Protect Finish – larche 5320055485; Lignovit Protect Finish – tanne 5320063511"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/slika-lignovit-protect.jpg",
+      "alt": "Lignovit Protect System",
+      "width": 1100,
+      "height": 733
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignovit-protect-primo-teh-si-3",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/lignovit-protect-primo-teh-si-3.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 196390
+    },
+    {
+      "id": "document:letak-sistem-lignovit-protect-ng-2",
+      "label": "Flyer (SI)",
+      "href": "/documents/letak-sistem-lignovit-protect-ng-2.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 7215916
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

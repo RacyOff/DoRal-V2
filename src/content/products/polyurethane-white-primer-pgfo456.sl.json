@@ -1,0 +1,77 @@
+{
+  "entityId": "product:polyurethane-white-primer-pgfo456:sl",
+  "translationKey": "product:polyurethane-white-primer-pgfo456",
+  "locale": "sl",
+  "status": "review",
+  "title": "Poliuretanski beli temeljni lak PGFO456",
+  "slug": "poliuretanski-beli-temeljni-lak-pgfo456",
+  "description": "Temeljni lak PGFO456 je narejen na osnovi različnih smol in titanovega dioksida. Uporablja se predvsem za vrata, pohištvo in MDF plošče.",
+  "seo": {
+    "title": "Poliuretanski beli temeljni lak PGFO456",
+    "description": "Poliuretanski beli temeljni lak",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__poliuretanski-beli-temeljni-lak-pgfo456.html",
+      "sourceUrl": "https://doral.si/izdelek/poliuretanski-beli-temeljni-lak-pgfo456/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/poliuretanski-beli-temeljni-lak-pgfo456/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/poliuretanski-beli-temeljni-lak-pgfo456/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/poliuretanski-beli-temeljni-lak-pgfo456/"
+    }
+  ],
+  "code": "PGFO456",
+  "categoryKeys": ["category:polyurethane-coatings"],
+  "summary": "Poliuretanski beli temeljni lak",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "5 l; 25 l"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "20 % DILLS00N/DILL0002"
+    },
+    {
+      "label": "Razmerje mešanja",
+      "value": "50 % z INUR1398"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/icro-koncni-lak-1024x1024-1-1-1.jpg",
+      "alt": "Poliuretanski beli temeljni lak PGFO456",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

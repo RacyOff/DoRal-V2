@@ -1,0 +1,82 @@
+{
+  "entityId": "product:pullex-teakol:hr",
+  "translationKey": "product:pullex-teakol",
+  "locale": "hr",
+  "status": "review",
+  "title": "Pullex Teaköl",
+  "slug": "pullex-teakol",
+  "description": "Pullex Teaköl je ulje koje se koristi za dugotrajnu zaštitu tikovine i drugih egzotičnih vrsta. Odlikuje se dobrom upojnošću i vodoodbojnošću, što osigurava da drvo zadrži svoju boju i teksturu. Bez biocida je. Dostupan je u dvije osnovne nijanse (Farblos i Teak).",
+  "seo": {
+    "title": "Pullex Teaköl",
+    "description": "Ulje za zaštitu egzotičnih vrsta drva",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/pullex-teakol/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:solvent-materials-pullex"],
+  "summary": "Ulje za zaštitu egzotičnih vrsta drva",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "750 ml, 2,5 l, 5L, 20 L"
+    },
+    {
+      "label": "Vrijeme sušenja",
+      "value": "6 sati (vrijeme sušenja ovisi o podlozi, debljini nanosa, temperaturi, protoku zraka i relativnoj vlažnosti zraka...)"
+    },
+    {
+      "label": "Potrošnja i način primjene",
+      "value": "cca. 30 m2/l, 2-3 nanošenja krpom"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-pulex-teakol-kantica-1024x1024-1.jpg",
+      "alt": "Pullex Teaköl",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:pullex-teakoel-teh-en",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/pullex-teakoel-teh-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 261251
+    },
+    {
+      "id": "document:letak-pullex-teakol",
+      "label": "Flyer (SI)",
+      "href": "/documents/letak-pullex-teakol.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 784864
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

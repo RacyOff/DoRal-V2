@@ -1,0 +1,41 @@
+{
+  "entityId": "category:solvent-materials-pullex:sl",
+  "translationKey": "category:solvent-materials-pullex",
+  "locale": "sl",
+  "status": "review",
+  "title": "Topilni materiali Pullex",
+  "slug": "topilni-materiali-pullex",
+  "description": null,
+  "seo": {
+    "title": "Topilni materiali Pullex",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-les__zunanji-premazi__lesene-hise-balkoni-nadstreski-vrtno-pohistvo__topilni-materiali-pullex.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/lesene-hise-balkoni-nadstreski-vrtno-pohistvo/topilni-materiali-pullex/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/lesene-hise-balkoni-nadstreski-vrtno-pohistvo/topilni-materiali-pullex/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:wooden-houses-balconies-canopies-and-garden-furniture",
+  "order": 10,
+  "image": {
+    "src": "/media/categories/solvent-materials-pullex.jpg",
+    "alt": "Topilni materiali Pullex",
+    "width": 384,
+    "height": 438
+  }
+}

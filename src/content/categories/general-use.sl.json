@@ -1,0 +1,41 @@
+{
+  "entityId": "category:general-use:sl",
+  "translationKey": "category:general-use",
+  "locale": "sl",
+  "status": "review",
+  "title": "Splošna uporaba",
+  "slug": "splosna-uporaba",
+  "description": null,
+  "seo": {
+    "title": "Splošna uporaba",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__splosna-uporaba.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:internal-coatings",
+  "order": 10,
+  "image": {
+    "src": "/media/categories/general-use.jpg",
+    "alt": "Splošna uporaba",
+    "width": 520,
+    "height": 350
+  }
+}

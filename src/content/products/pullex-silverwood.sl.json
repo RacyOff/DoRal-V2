@@ -1,0 +1,103 @@
+{
+  "entityId": "product:pullex-silverwood:sl",
+  "translationKey": "product:pullex-silverwood",
+  "locale": "sl",
+  "status": "review",
+  "title": "Pullex Silverwood",
+  "slug": "pullex-silverwood",
+  "description": "Pullex Silverwood je tankoslojna lazura na osnovi topil. Uporablja se za premazovanje zunanjih površin. Posebni pigmenti pričarajo metalik učinek, kar zagotavlja maksimalno UV obstojnost premaza. Premazana površina ohrani odprte pore, zaradi česar se lazura ne lušči. Na voljo je v različnih barvnih odtenkih (barvna karta).",
+  "seo": {
+    "title": "Pullex Silverwood",
+    "description": "Lazura z metalik izgledom",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__pullex-silverwood.html",
+      "sourceUrl": "https://doral.si/izdelek/pullex-silverwood/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/pullex-silverwood/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/pullex-silverwood/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/pullex-silverwood/"
+    }
+  ],
+  "categoryKeys": ["category:solvent-materials-pullex"],
+  "summary": "Lazura z metalik izgledom",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "750 ml, 5L, 20 L"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "50314 ff"
+    },
+    {
+      "label": "Čiščenje orodja",
+      "value": "Adlerol Aromatenfrei"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "12 ur (čas sušenja je odvisen od podlage, debeline nanosa, temperature, pretočnosti zraka in relativne zračne vlage...)"
+    },
+    {
+      "label": "Poraba in način nanosa",
+      "value": "4-8 m2/l, 2 nanosa (žagan les); 8-12 m2/l, 2 nanosa (brušen les)"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-pulex-silverwood-kantica-1024x1024-1.jpg",
+      "alt": "Pullex Silverwood",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:pullex-silverwood-teh-en",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/pullex-silverwood-teh-en.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 600792
+    },
+    {
+      "id": "document:pullex-silverwood",
+      "label": "Letak (SI)",
+      "href": "/documents/pullex-silverwood.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 605060
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

@@ -1,0 +1,42 @@
+{
+  "entityId": "category:paints-and-coatings-for-metal:en",
+  "translationKey": "category:paints-and-coatings-for-metal",
+  "locale": "en",
+  "status": "review",
+  "title": "Paints and coatings for metal",
+  "slug": "paints-and-coatings-for-metal",
+  "description": "In our company, we help you implement your entire project. This includes assistance in choosing the right coating and color shade, advice on the appropriate painting system, technical supervision of the project, together with all necessary documentation such as certificates, technical and safety data sheets and a final report prepared by our ‘in-house’ FROSIO inspector (Level 3).",
+  "seo": {
+    "title": "Paints and coatings for metal",
+    "description": "In our company, we help you implement your entire project. This includes assistance in choosing the right coating and color shade, advice on the appropriate painting system, techni",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/en__product-category__paints-and-coatings-for-metal.html",
+      "sourceUrl": "https://doral.si/en/product-category/paints-and-coatings-for-metal/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product-category/paints-and-coatings-for-metal/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": null,
+  "order": 20,
+  "image": {
+    "src": "/media/categories/paints-and-coatings-for-metal.jpg",
+    "alt": "Paints and coatings for metal",
+    "width": 600,
+    "height": 542
+  }
+}

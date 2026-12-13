@@ -1,0 +1,89 @@
+{
+  "entityId": "product:pullex-bodenol:en",
+  "translationKey": "product:pullex-bodenol",
+  "locale": "en",
+  "status": "review",
+  "title": "Pullex Bodenöl",
+  "slug": "pullex-bodenol",
+  "description": "Pullex Bodenöl is used for long-term protection of wooden walk-on surfaces. The oil absorbs well into the wood, provides good UV resistance, reduces the formation of cracks and graying of the wood. It is available in two basic shades (Java, Congo).",
+  "seo": {
+    "title": "Pullex Bodenöl",
+    "description": "Oil for outdoor walk-on surfaces",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__pullex-bodenol.html",
+      "sourceUrl": "https://doral.si/en/product/pullex-bodenol/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/pullex-bodenol/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:solvent-materials-pullex"],
+  "summary": "Oil for outdoor walk-on surfaces",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "750 ml, 2,5 l"
+    },
+    {
+      "label": "Article no.",
+      "value": "50527 ff"
+    },
+    {
+      "label": "Tool cleaning",
+      "value": "Adlerol Aromatenfrei"
+    },
+    {
+      "label": "Drying time",
+      "value": "12 hours (drying time depends on the substrate, application thickness, temperature, air flow and relative air humidity...)"
+    },
+    {
+      "label": "Consumption and method of application",
+      "value": "15 m2/l, 2 applications"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-pulex-bodenol-kantica-1024x1024-1.jpg",
+      "alt": "Pullex Bodenöl",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:pullex-bodenoel-teh-en",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/pullex-bodenoel-teh-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 240565
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

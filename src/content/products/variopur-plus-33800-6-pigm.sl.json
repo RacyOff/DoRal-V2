@@ -1,0 +1,100 @@
+{
+  "entityId": "product:variopur-plus-33800-6-pigm:sl",
+  "translationKey": "product:variopur-plus-33800-6-pigm",
+  "locale": "sl",
+  "status": "review",
+  "title": "Variopur plus 33800-6-pigm",
+  "slug": "variopur-plus-33800-6-pigm",
+  "description": "VARIOPUR PLUS 33800-6 je pokrivni PU-akrilni končni lak, dobavljiv v različnih niansah ( RAL, NCS, PANTONE itd). Končni lak odlikuje dobra mehanska in kemična odpornost ter dobra oprijemljivost na različne podlage. Akrilni laki so primerni predvsem za vrste lesa z odprtimi porami, kot sta hrast in jesen. VARIOPUR PLUS 33800-6 se uporablja kot končni premaz po temelju 30507 Isoliergrund Testiranja: DIN EN 12720 DIN 4102 – B1 ONORM 1605; 1B1",
+  "seo": {
+    "title": "Variopur plus 33800-6-pigm",
+    "description": "Pokrivni PU – akrilni končni lak",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "detailSections",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__variopur-plus-33800-6-pigm.html",
+      "sourceUrl": "https://doral.si/izdelek/variopur-plus-33800-6-pigm/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/variopur-plus-33800-6-pigm/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/variopur-plus-33800-6-pigm/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/variopur-plus-33800-6-pigm/"
+    }
+  ],
+  "categoryKeys": ["category:polyurethane-acrylic-coatings"],
+  "summary": "Pokrivni PU – akrilni končni lak",
+  "features": [
+    {
+      "label": "Razmerje mešanja",
+      "value": "100 delov laka 33800-6 : 10 delov trdilca 38080-0-0000; 100 delov laka 33800-6 : 15 delov trdilca 38080-0-0000 (za bolj obremenjene površine)"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "33971-0-0000 Puridur - Verdünnung ali 19947-0-0000 Special - Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "6 - antik"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "Prašno suh - 15 min; Dotik - 3 - 4 ure ; Popolnoma suh - 16 ur"
+    },
+    {
+      "label": "Odprti čas mešanice",
+      "value": "po dodajanju trdilca 24 ur"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/votteler-variopur-plus.jpg",
+      "alt": "Variopur plus 33800-6-pigm",
+      "width": 520,
+      "height": 520
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:variopur-plus-33800-6-pigm",
+      "label": "Tehnični list (DE)",
+      "href": "/documents/variopur-plus-33800-6-pigm.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 142828
+    }
+  ],
+  "uses": [],
+  "detailSections": [
+    {
+      "title": "Lastnosti",
+      "items": ["DIN EN 12720", "DIN 4102 – B1", "ONORM 1605; 1B1"]
+    }
+  ],
+  "relatedProductKeys": []
+}

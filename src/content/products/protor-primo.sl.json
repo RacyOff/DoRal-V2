@@ -1,0 +1,94 @@
+{
+  "entityId": "product:protor-primo:sl",
+  "translationKey": "product:protor-primo",
+  "locale": "sl",
+  "status": "review",
+  "title": "Protor Primo",
+  "slug": "protor-primo",
+  "description": "Protor Primo je osnovna sistemska zaščita na osnovi topil, ki jo Adlerjevi strokovnjaki svetujejo za zaščito trdega lesa z globokimi porami (npr. hrast). Protor Primo se suši počasneje in vpija globje, kot alternativni vodni temelji.",
+  "seo": {
+    "title": "Protor Primo",
+    "description": "Topilni temelj za sistemsko zaščito oken in vrat (trdi les)",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__protor-primo.html",
+      "sourceUrl": "https://doral.si/izdelek/protor-primo/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/protor-primo/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/protor-primo/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/protor-primo/"
+    }
+  ],
+  "categoryKeys": ["category:doors"],
+  "summary": "Topilni temelj za sistemsko zaščito oken in vrat (trdi les)",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "750 ml, 2,5 L"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "50770"
+    },
+    {
+      "label": "Čiščenje orodja",
+      "value": "ADLER Adlerol 80301"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "12 ur (Čas sušenja je odvisen od podlage, debeline nanosa, temperature, pretočnosti zraka in relativne zračne vlage. Izogibajte se neposredni sončni svetlobi.)"
+    },
+    {
+      "label": "Poraba in način nanosa",
+      "value": "ga ni"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/protorprimo.jpg",
+      "alt": "Protor Primo",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:protor-primo-tehnical-specification-en",
+      "label": "Tehnični list (EN)",
+      "href": "/documents/protor-primo-tehnical-specification-en.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 302704
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

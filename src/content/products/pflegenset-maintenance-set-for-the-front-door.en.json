@@ -1,0 +1,78 @@
+{
+  "entityId": "product:pflegenset-maintenance-set-for-the-front-door:en",
+  "translationKey": "product:pflegenset-maintenance-set-for-the-front-door",
+  "locale": "en",
+  "status": "review",
+  "title": "Pflegenset – maintenance set for the front door",
+  "slug": "pflegenset-maintenance-set-for-the-front-door",
+  "description": "Step 1: Adler top-cleaner ADLER Top-Cleaner is used for deep cleaning of coated wooden surfaces. Apply the cleaner to the wooden surface with a cleaning cloth or spray it with the supplied spray head. Rinse with warm, clean water to remove dirt. Step 2: Adler door – finish After the surface is cleaned, apply Adler door finish. Shake the product well before use, screw on the attached spray head and spray it. After about ten minutes of drying, rinse the surface with a cleaning cloth. If you want a shiny surface, repeat the process. We recommend cleaning and caring for the door twice a year. Pflegenset contains: ADLER Top-Cleaner 500 ml ADLER Door-Finish 500 ml 2 sprays 2 cleaning and polishing cloths",
+  "seo": {
+    "title": "Pflegenset – maintenance set for the front door",
+    "description": "Set for maintenance of transparent windows and doors",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "detailSections",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__pflegenset-maintenance-set-for-the-front-door.html",
+      "sourceUrl": "https://doral.si/en/product/pflegenset-maintenance-set-for-the-front-door/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/pflegenset-maintenance-set-for-the-front-door/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:doors"],
+  "summary": "Set for maintenance of transparent windows and doors",
+  "features": [
+    {
+      "label": "Article no.",
+      "value": "51709"
+    },
+    {
+      "label": "Drying time",
+      "value": "about 15 min"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/windoor.jpg",
+      "alt": "Pflegenset – maintenance set for the front door",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [],
+  "uses": [],
+  "detailSections": [
+    {
+      "title": "Pflegenset contains",
+      "items": [
+        "ADLER Top-Cleaner 500 ml",
+        "ADLER Door-Finish 500 ml",
+        "2 sprays",
+        "2 cleaning and polishing cloths"
+      ]
+    }
+  ],
+  "relatedProductKeys": []
+}

@@ -21,6 +21,17 @@ const { locale, product, categories, breadcrumbs, relatedProducts } =
 const t = ui[locale];
 const images = resolveProductImages(product);
 const primaryImage = images[0];
+const rawDetailSections = product.data.detailSections ?? [];
+const rawUses = product.data.uses ?? [];
+const features = product.data.features ?? [];
+const specifications = product.data.specifications ?? [];
+const documents = product.data.documents ?? [];
+const detailSections =
+  rawDetailSections.length > 0
+    ? rawDetailSections
+    : rawUses.length > 0
+      ? [{ title: t.catalog.usesTitle, items: rawUses }]
+      : [];
 ---
 
 <section class="product-section">
@@ -97,19 +108,38 @@ const primaryImage = images[0];
         )}
       </div>
     </div>
+
+    {detailSections.length > 0 && (
+      <div class="detail-sections">
+        {detailSections.map((section) => (
+          <article class="detail-card">
+            <h2>{section.title}</h2>
+            <ul>
+              {section.items.map((item) => (
+                <li>{item}</li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
+    )}
+
+    {product.data.importantNote && (
+      <aside class="important-note">
+        <strong>{t.catalog.importantTitle}</strong> {product.data.importantNote}
+      </aside>
+    )}
   </div>
 </section>
 
-{(product.data.features.length > 0 ||
-  product.data.specifications.length > 0 ||
-  product.data.documents.length > 0) && (
+{(features.length > 0 || specifications.length > 0 || documents.length > 0) && (
   <section class="section section--surface">
     <div class="container details-grid">
-      {product.data.features.length > 0 && (
+      {features.length > 0 && (
         <div class="detail-panel">
           <h2>{t.catalog.featuresTitle}</h2>
           <dl class="feature-list">
-            {product.data.features.map((feature) => (
+            {features.map((feature) => (
               <div class="feature-row">
                 <dt>{feature.label}</dt>
                 <dd>{feature.value ?? "—"}</dd>
@@ -119,12 +149,12 @@ const primaryImage = images[0];
         </div>
       )}
 
-      {product.data.specifications.length > 0 && (
+      {specifications.length > 0 && (
         <div class="detail-panel">
           <h2>{t.catalog.specsTitle}</h2>
           <table class="spec-table">
             <tbody>
-              {product.data.specifications.map((spec) => (
+              {specifications.map((spec) => (
                 <tr>
                   <th scope="row">{spec.label}</th>
                   <td>
@@ -138,11 +168,11 @@ const primaryImage = images[0];
         </div>
       )}
 
-      {product.data.documents.length > 0 && (
+      {documents.length > 0 && (
         <div class="detail-panel">
           <h2>{t.catalog.documentsTitle}</h2>
           <ul class="document-list">
-            {product.data.documents.map((doc) => (
+            {documents.map((doc) => (
               <li>
                 <a href={doc.href} target="_blank" rel="noopener noreferrer">
                   {doc.label}
@@ -190,9 +220,8 @@ const primaryImage = images[0];
   }
 
   .product-media {
-    background: var(--color-surface);
+    background: var(--color-surface-soft);
     border: 1px solid var(--color-border);
-    border-radius: var(--radius-lg);
     padding: clamp(1.5rem, 4vw, 2.5rem);
   }
 
@@ -235,6 +264,7 @@ const primaryImage = images[0];
   .product-description p {
     margin: 0;
     max-width: 44rem;
+    white-space: pre-line;
   }
 
   .product-categories {
@@ -252,9 +282,8 @@ const primaryImage = images[0];
   }
 
   .category-chip {
-    background: var(--color-surface);
+    background: var(--color-surface-soft);
     border: 1px solid var(--color-border);
-    border-radius: 999px;
     color: var(--color-navy);
     font-size: 0.875rem;
     font-weight: 700;
@@ -273,11 +302,69 @@ const primaryImage = images[0];
   .staging-note {
     background: #fff7e0;
     border: 1px solid #eed27a;
-    border-radius: var(--radius-sm);
     color: #5b4300;
     font-size: 0.9rem;
     margin: 1.5rem 0 0;
     padding: 0.85rem 1rem;
+  }
+
+  .detail-sections {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+    margin-top: 2.5rem;
+  }
+
+  .detail-card {
+    background: var(--color-surface-soft);
+    border: 1px solid var(--color-border);
+    padding: 1.75rem 1.65rem;
+  }
+
+  .detail-card h2 {
+    color: var(--color-navy-deep);
+    font-size: 1.3rem;
+    margin: 0 0 1rem;
+  }
+
+  .detail-card ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .detail-card li {
+    color: var(--color-text-muted);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0.55rem 0;
+    padding-left: 1.25rem;
+    position: relative;
+  }
+
+  .detail-card li::before {
+    color: var(--color-red);
+    content: "›";
+    font-size: 1.25rem;
+    left: 0;
+    line-height: 1.2;
+    position: absolute;
+  }
+
+  .important-note {
+    background: #ffffff;
+    border: 1px solid var(--color-border);
+    border-left: 4px solid var(--color-red);
+    box-shadow: var(--shadow-sm);
+    color: var(--color-text-muted);
+    font-size: 0.95rem;
+    line-height: 1.65;
+    margin-top: 1.75rem;
+    padding: 1.35rem 1.6rem;
+  }
+
+  .important-note strong {
+    color: var(--color-navy-deep);
   }
 
   .details-grid {
@@ -289,7 +376,6 @@ const primaryImage = images[0];
   .detail-panel {
     background: var(--color-background);
     border: 1px solid var(--color-border);
-    border-radius: var(--radius-md);
     padding: 1.5rem;
   }
 
@@ -364,7 +450,6 @@ const primaryImage = images[0];
   .related-card {
     background: var(--color-surface);
     border: 1px solid var(--color-border);
-    border-radius: var(--radius-md);
     padding: 1.35rem;
   }
 

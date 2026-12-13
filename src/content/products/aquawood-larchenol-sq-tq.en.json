@@ -1,0 +1,86 @@
+{
+  "entityId": "product:aquawood-larchenol-sq-tq:en",
+  "translationKey": "product:aquawood-larchenol-sq-tq",
+  "locale": "en",
+  "status": "review",
+  "title": "Aquawood Lärchenöl SQ / TQ",
+  "slug": "aquawood-larchenol-sq-tq",
+  "description": "Lärchenöl is an oil that works best on larch wood. It gives a noble, silky shine and a natural look. Adler presents two solutions: SQ version oil: it is ready for spraying, so it is an ideal solution for the industrial production of Wood / ALU windows TQ version oil: it is ready for dipping, it penetrates well into the wood and is well water-repellent, which allows the protection of weather-exposed windows (high altitudes) without peeling. Main features: + can be sprayed and pigmented in all transparent shades + is suitable for pouring / dipping without peeling + has a short drying time",
+  "seo": {
+    "title": "Aquawood Lärchenöl SQ / TQ",
+    "description": "Oil for the protection of wooden windows and doors with the possibility of spraying (SQ) and pouring (TQ)",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "detailSections",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__aquawood-larchenol-sq-tq.html",
+      "sourceUrl": "https://doral.si/en/product/aquawood-larchenol-sq-tq/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/aquawood-larchenol-sq-tq/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:windows"],
+  "summary": "Oil for the protection of wooden windows and doors with the possibility of spraying (SQ) and pouring (TQ)",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "Aquawood Larchenol SQ 4 KG, 22 KG; Aquawood Larchenol TQ 25 KG"
+    },
+    {
+      "label": "Article no.",
+      "value": "Aquawood Larchenol SQ 53173, Aquawood Larchenol TQ 53179"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/sq.jpg",
+      "alt": "Aquawood Lärchenöl SQ / TQ",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:letak-okna",
+      "label": "Flyer (SI)",
+      "href": "/documents/letak-okna.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1045306
+    }
+  ],
+  "uses": [],
+  "detailSections": [
+    {
+      "title": "Lastnosti",
+      "items": [
+        "SQ version oil: it is ready for spraying, so it is an ideal solution for the industrial production of Wood / ALU windows",
+        "TQ version oil: it is ready for dipping, it penetrates well into the wood and is well water-repellent, which allows the protection of weather-exposed windows (high altitudes) without peeling."
+      ]
+    }
+  ],
+  "relatedProductKeys": []
+}

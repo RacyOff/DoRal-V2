@@ -1,0 +1,99 @@
+{
+  "entityId": "product:interspeed-6400:sl",
+  "translationKey": "product:interspeed-6400",
+  "locale": "sl",
+  "status": "review",
+  "title": "Interspeed 6400",
+  "slug": "interspeed-6400",
+  "description": "Interspeed 6400 je enokomponentni, antifouling premaz, ki se uporablja pri novogradnja ali za vzdrževanje/popravilo. V popravilih se Interspeed 6400 lahko nanese neposredno na obstoječe antifouling premaze.",
+  "seo": {
+    "title": "Interspeed 6400",
+    "description": "‘’Anti-fouling’’ SPC premaz, brez vsebnosti TBT",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__interspeed-6400.html",
+      "sourceUrl": "https://doral.si/izdelek/interspeed-6400/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/interspeed-6400/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/interspeed-6400/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/interspeed-6400/"
+    }
+  ],
+  "categoryKeys": ["category:ship-program"],
+  "summary": "‘’Anti-fouling’’ SPC premaz, brez vsebnosti TBT",
+  "features": [
+    {
+      "label": "Suha snov (v %)",
+      "value": "60% ±2%"
+    },
+    {
+      "label": "Sijaj",
+      "value": "polsijaj"
+    },
+    {
+      "label": "Specifična teža",
+      "value": "1,87 kg / L"
+    },
+    {
+      "label": "Embalaža",
+      "value": "Part A: 20 L"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/ena-kantica.jpg",
+      "alt": "Interspeed 6400",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interspeed-6400-eng-a4-20160418",
+      "label": "Tehnični list (EN)",
+      "href": "/documents/interspeed-6400-eng-a4-20160418.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 312939
+    },
+    {
+      "id": "document:pic-interspeed6400-6400na",
+      "label": "Letak",
+      "href": "/documents/pic-interspeed6400-6400na.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 891267
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

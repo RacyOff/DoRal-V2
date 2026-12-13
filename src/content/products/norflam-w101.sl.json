@@ -1,0 +1,110 @@
+{
+  "entityId": "product:norflam-w101:sl",
+  "translationKey": "product:norflam-w101",
+  "locale": "sl",
+  "status": "review",
+  "title": "NORFLAM® W101",
+  "slug": "norflam-w101",
+  "description": "NORFLAM® W101 je brezbarvna transparentna zaščita za notranjo protipožarno zaščito lesa.",
+  "seo": {
+    "title": "NORFLAM® W101",
+    "description": "Brezbarvna transparentna zaščita za notranje lesene površine",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 customize-page.mjs fire-protection product definitions."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/izdelek/norflam-w101/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/norflam-w101/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "NORFLAM W101",
+  "categoryKeys": ["category:internal-fire-protection-for-wood"],
+  "summary": "Brezbarvna transparentna zaščita za notranje lesene površine",
+  "features": [
+    {
+      "label": "Uporaba",
+      "value": "Notranje lesene površine"
+    },
+    {
+      "label": "Videz",
+      "value": "Brezbarven in transparenten"
+    },
+    {
+      "label": "Proizvajalec",
+      "value": "Treet"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/norflam-w101-package-white.png",
+      "alt": "NORFLAM® W101",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:norflam-w101-brochure",
+      "label": "Brošura NORFLAM W101 (EN, PDF)",
+      "href": "/documents/norflam-w101-brochure-en.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1571998
+    },
+    {
+      "id": "document:norflam-w101-tds",
+      "label": "Tehnični list NORFLAM W101 v2.1 (EN, PDF)",
+      "href": "/documents/norflam-w101-tds-v2-1-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 111766
+    }
+  ],
+  "uses": ["notranje lesene površine", "protipožarna lesna zaščita"],
+  "detailSections": [
+    {
+      "title": "Namen uporabe",
+      "items": ["notranje lesene površine", "protipožarna lesna zaščita"]
+    },
+    {
+      "title": "Videz",
+      "items": ["brezbarvna zaščita", "transparenten zaključek"]
+    },
+    {
+      "title": "Dokumentacija",
+      "items": [
+        "aktualni tehnični list je dostopen pri materialu",
+        "pogoje uporabe in sestavo sistema preverite v tehničnem listu"
+      ]
+    }
+  ],
+  "importantNote": "Pri specifikaciji in nanosu upoštevajte aktualni tehnični list proizvajalca.",
+  "relatedProductKeys": []
+}

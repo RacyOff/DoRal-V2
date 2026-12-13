@@ -1,0 +1,82 @@
+{
+  "entityId": "product:lignovit-ultramatt:sl",
+  "translationKey": "product:lignovit-ultramatt",
+  "locale": "sl",
+  "status": "review",
+  "title": "Lignovit Ultramatt",
+  "slug": "lignovit-ultramatt",
+  "description": "Lignovit Ultramatt, pokrivni premaz na vodni osnovi z globokim mat efektom prepriča z izjemnim, naravnim izgledom, dolgo obstojnostjo in vodoodbojno površino. Lignovit Ultramatt je vsestransko uporaben. Primeren je za lesene fasade, balkone, brunarice in tudi notranje lesene obloge, saj ne vsebuje kemičnih sestavin. Vsebuje elastična organska in trdna anorganska veziva, ki preprečujejo pokanje premaza. Zaradi teh unikatnih lastnosti je Lignovit Ultramatt odlična izbira za kreativne arhitekte in zahtevne stranke.",
+  "seo": {
+    "title": "Lignovit Ultramatt",
+    "description": "Pokrivna lazura v RAL in NCS odtenkih – mat",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__lignovit-ultramatt.html",
+      "sourceUrl": "https://doral.si/izdelek/lignovit-ultramatt/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/lignovit-ultramatt/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/lignovit-ultramatt/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/lignovit-ultramatt/"
+    }
+  ],
+  "categoryKeys": ["category:water-materials-lignovit"],
+  "summary": "Pokrivna lazura v RAL in NCS odtenkih – mat",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "4 L, 22 L"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "W10 5346000010, W30 5346000030"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/ultramat-lignovit.jpg",
+      "alt": "Lignovit Ultramatt",
+      "width": 605,
+      "height": 605
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignovit-ultramatt-teh-en-3",
+      "label": "Tehnični list (EN)",
+      "href": "/documents/lignovit-ultramatt-teh-en-3.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 288928
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

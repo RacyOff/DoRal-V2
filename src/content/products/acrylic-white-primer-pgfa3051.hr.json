@@ -1,0 +1,56 @@
+{
+  "entityId": "product:acrylic-white-primer-pgfa3051:hr",
+  "translationKey": "product:acrylic-white-primer-pgfa3051",
+  "locale": "hr",
+  "status": "review",
+  "title": "Akrilni bijeli temeljni premaz PGFA3051",
+  "slug": "acrylic-white-primer-pgfa3051",
+  "description": "Bijeli akrilni temeljni premaz za prskanje ili nanošenje vela. Brzo sušenje, izvrsna otpornost na svjetlo i žutilo, pogodno za cikluse otvorenih pora. Može se koristiti i kao temeljni premaz/finiš.",
+  "seo": {
+    "title": "Akrilni bijeli temeljni premaz PGFA3051",
+    "description": "Akrilni bijeli temeljni premaz",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/acrylic-white-primer-pgfa3051/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "PGFA3051",
+  "categoryKeys": ["category:acrylic-coatings"],
+  "summary": "Akrilni bijeli temeljni premaz",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "5 l; 25 l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/icro-koncni-lak-1024x1024-1-1-1.jpg",
+      "alt": "Akrilni bijeli temeljni premaz PGFA3051",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

@@ -1,0 +1,73 @@
+{
+  "entityId": "product:puridur-lack-farblos-hochglanzed-33320-1-0000:hr",
+  "translationKey": "product:puridur-lack-farblos-hochglanzed-33320-1-0000",
+  "locale": "hr",
+  "status": "review",
+  "title": "Puridur Lack farblos hochglanzed 33320-1-0000",
+  "slug": "puridur-lack-farblos-hochglanzed-33320-1-0000",
+  "description": "Puridur Lack 33320-1-0000 je PUR 2K bezbojni lak – visoki sjaj, vrlo dobra tečnost. Premaz se lako brusi i polira.",
+  "seo": {
+    "title": "Puridur Lack farblos hochglanzed 33320-1-0000",
+    "description": "PUR 2K lak visokog sjaja",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/puridur-lack-farblos-hochglanzed-33320-1-0000/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:special-products"],
+  "summary": "PUR 2K lak visokog sjaja",
+  "features": [
+    {
+      "label": "Omjer miješanja",
+      "value": "100 dijelova laka 3320-1-0000 : 30 dijelova učvršćivača 38320-0-0000; 100 dijelova laka 3320-1-0000 : 30 dijelova učvršćivača 38553-0-0000 (prethodno izbijeljena površina)"
+    },
+    {
+      "label": "Vrijeme sušenja",
+      "value": "Sušenje na prašinu - 10 - 20 min; Suho na dodir - 3 - 4 sata; Potpuno suho - 72 sata"
+    },
+    {
+      "label": "Vrijeme upotrebljivosti mješavine",
+      "value": "3 sata nakon dodavanja učvršćivača"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/33320-1-0000-puridur-hochglanzlack.jpg",
+      "alt": "Puridur Lack farblos hochglanzed 33320-1-0000",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:puridur-lack-farblos-33320-1-0000-pb-2",
+      "label": "Technical sheet (DE)",
+      "href": "/documents/puridur-lack-farblos-33320-1-0000-pb-2.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 40070
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

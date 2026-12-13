@@ -1,0 +1,94 @@
+{
+  "entityId": "product:interbond-2340-upc:en",
+  "translationKey": "product:interbond-2340-upc",
+  "locale": "en",
+  "status": "review",
+  "title": "Interbond 2340 UPC",
+  "slug": "interbond-2340-upc",
+  "description": "A high temperature pipe coating providing corrosion resistance in accordance with the ISO 12944-9 standard at ambient temperatures delivering productivity savings compared to inorganic zinc silicate and traditional epoxy phenolic based systems. Based on alkylated amine epoxy technology, Interbond 2340UPC is a next generation epoxy phenolic coating for high temperature applications",
+  "seo": {
+    "title": "Interbond 2340 UPC",
+    "description": "A high temperature pipe coating providing corrosion resistance in accordance with the ISO 12944-9.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__interbond-2340-upc.html",
+      "sourceUrl": "https://doral.si/en/product/interbond-2340-upc/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/interbond-2340-upc/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:oil-industry"],
+  "summary": "A high temperature pipe coating providing corrosion resistance in accordance with the ISO 12944-9.",
+  "features": [
+    {
+      "label": "Dry matter (in %)",
+      "value": "60 %"
+    },
+    {
+      "label": "Gloss",
+      "value": "semi gloss"
+    },
+    {
+      "label": "Specific weight",
+      "value": "1,22 kg/L"
+    },
+    {
+      "label": "Packaging",
+      "value": "Part A: 15l Part B: 5l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/intergard-intertherm-1024x1024-1.jpg",
+      "alt": "Interbond 2340 UPC",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interbond-2340-upc-slo-tehnicni-list",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/interbond-2340-upc-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 289838
+    },
+    {
+      "id": "document:interbond-2340upc-eng-tehnical-specification",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/interbond-2340upc-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 294135
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

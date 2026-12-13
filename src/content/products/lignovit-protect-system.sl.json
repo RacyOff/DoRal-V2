@@ -1,0 +1,91 @@
+{
+  "entityId": "product:lignovit-protect-system:sl",
+  "translationKey": "product:lignovit-protect-system",
+  "locale": "sl",
+  "status": "review",
+  "title": "Sistem Lignovit Protect",
+  "slug": "sistem-lignovit-protect",
+  "description": "Zahvaljujoč intenzivnim raziskavam v laboratoriju ADLER, je postalo možno, da se tudi les iglavcev premaže s transparentno lazuro, ki omogoča trajno zaščito in naraven izgled. To dosežemo z uporabo sistema Lignovit Protect (posebno impregnacijo Lignovit Protect-Primo in končnim premazom Lignovit Protect Finish). Posebni stabilizatorji lignina v premazu Lignovit Protect Primo preprečujejo postopno temnitev lesa iglavcev. Kombinacija veziv v olju in visokokakovostne PUR emulzije naredi Lignovit Protect posebno učinkovit za macesnov les. Nova receptura, ki temelji na NANO tehnologiji, zagotavlja premazu UV zaščito in dolgotrajen vodoodbojni učinek. Od drugih klasičnih “nano premazov“ se Lignovit Protect razlikuje po tem, da aktivno ščiti les pred razbarvanjem. Vašim lesenim površinam dodajte dodano vrednost s premazi ADLER!",
+  "seo": {
+    "title": "Sistem Lignovit Protect",
+    "description": "Visoko transparentna lazura za macesen in smreko",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__sistem-lignovit-protect.html",
+      "sourceUrl": "https://doral.si/izdelek/sistem-lignovit-protect/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/sistem-lignovit-protect/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/sistem-lignovit-protect/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/sistem-lignovit-protect/"
+    }
+  ],
+  "categoryKeys": ["category:water-materials-lignovit"],
+  "summary": "Visoko transparentna lazura za macesen in smreko",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "4 L, 22 L"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "Lignovit Protect Primo 5359000200; Lignovit Protect Finish – fichte 5320055484; Lignovit Protect Finish – larche 5320055485; Lignovit Protect Finish – tanne 5320063511"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/slika-lignovit-protect.jpg",
+      "alt": "Sistem Lignovit Protect",
+      "width": 1100,
+      "height": 733
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignovit-protect-primo-teh-si-3",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/lignovit-protect-primo-teh-si-3.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 196390
+    },
+    {
+      "id": "document:letak-sistem-lignovit-protect-ng-2",
+      "label": "Letak (SI)",
+      "href": "/documents/letak-sistem-lignovit-protect-ng-2.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 7215916
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

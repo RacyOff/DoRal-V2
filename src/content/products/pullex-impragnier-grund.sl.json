@@ -1,0 +1,103 @@
+{
+  "entityId": "product:pullex-impragnier-grund:sl",
+  "translationKey": "product:pullex-impragnier-grund",
+  "locale": "sl",
+  "status": "review",
+  "title": "Pullex Imprägnier – Grund",
+  "slug": "pullex-impragnier-grund",
+  "description": "Pullex Imprägnier – grund je brezbarvna impregnacija na osnovi topil, ki se uporablja kot prvi sloj. Namenjena je zaščiti zunanjih lesenih površin, ki bodo naknadno premazane z lazurami Pullex Plus, Pullex Silverwood, Pullex platin itd. Vsebuje aktivne biocide, ki ščitijo les pred fungicidi, glivami in napadom mrčesa.",
+  "seo": {
+    "title": "Pullex Imprägnier – Grund",
+    "description": "Impregnacija za zaščito lesa",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__pullex-impragnier-grund.html",
+      "sourceUrl": "https://doral.si/izdelek/pullex-impragnier-grund/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/pullex-impragnier-grund/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/pullex-impragnier-grund/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/pullex-impragnier-grund/"
+    }
+  ],
+  "categoryKeys": ["category:solvent-materials-pullex"],
+  "summary": "Impregnacija za zaščito lesa",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "750 ml, 2,5 L, 5L, 20 L"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "4436000200"
+    },
+    {
+      "label": "Čiščenje orodja",
+      "value": "Adlerol aromatenfrei"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "12 ur (čas sušenja je odvisen od podlage, debeline nanosa, temperature, pretočnosti zraka in relativne zračne vlage...)"
+    },
+    {
+      "label": "Poraba in način nanosa",
+      "value": "8-12 m2/l, 1 nanos"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-pulex-impragbnier-grund-kantica-1024x1024-1.jpg",
+      "alt": "Pullex Imprägnier – Grund",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:pullex-impraegnier-grund-tmb-4436-si",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/pullex-impraegnier-grund-tmb-4436-si.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 330912
+    },
+    {
+      "id": "document:letak-pullex-impragniergrund",
+      "label": "Letak (SI)",
+      "href": "/documents/letak-pullex-impragniergrund.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 3440015
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

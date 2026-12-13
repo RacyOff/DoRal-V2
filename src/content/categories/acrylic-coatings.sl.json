@@ -1,0 +1,42 @@
+{
+  "entityId": "category:acrylic-coatings:sl",
+  "translationKey": "category:acrylic-coatings",
+  "locale": "sl",
+  "status": "review",
+  "title": "Akrilni premazi",
+  "slug": "akrilni-premazi",
+  "description": "Akrilni premazi se uporabljajo v pohištveni industriji predvsem pri vrstah lesa z odprtimi porami (hrast, jesen).",
+  "seo": {
+    "title": "Akrilni premazi",
+    "description": "Akrilni premazi se uporabljajo v pohištveni industriji predvsem pri vrstah lesa z odprtimi porami (hrast, jesen).",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__splosna-uporaba__akrilni-premazi.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/akrilni-premazi/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/akrilni-premazi/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:general-use",
+  "order": 10,
+  "image": {
+    "src": "/media/categories/acrylic-coatings.jpg",
+    "alt": "Akrilni premazi",
+    "width": 520,
+    "height": 350
+  }
+}

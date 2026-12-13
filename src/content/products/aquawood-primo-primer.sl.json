@@ -1,0 +1,104 @@
+{
+  "entityId": "product:aquawood-primo-primer:sl",
+  "translationKey": "product:aquawood-primo-primer",
+  "locale": "sl",
+  "status": "review",
+  "title": "Aquawood Primo",
+  "slug": "aquawood-primo-temelj",
+  "description": "Kombinacija aktivnih sestavin v temelju Aquawood Primo nudi zaščito pred modrivkami in lesnimi glivami (certifikat: ÖNORM B3803 in DIN 68800-3), obenem pa vsebuje kvalitetne železo oksidne pigmente, ki prispevajo k odlični UV – zaščiti. Impregnacija pripomore k stabilizaciji lignina v lesu in izenačuje barvni ton lesene površine (egalizacija). Glavne lastnosti: dobra kemična zaščita stabilizacija lignina poenoti lesno strukturo (egalizacija)",
+  "seo": {
+    "title": "Aquawood Primo",
+    "description": "Kombinacijski temelj za sistemsko zaščito oken in vrat (mehki les)",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "detailSections",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__aqauawood-primo.html",
+      "sourceUrl": "https://doral.si/izdelek/aqauawood-primo/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/aqauawood-primo/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/aqauawood-primo/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/aquawood-primo-temelj/"
+    }
+  ],
+  "categoryKeys": ["category:doors"],
+  "summary": "Kombinacijski temelj za sistemsko zaščito oken in vrat (mehki les)",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "4 l, 22 l"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "57628, 57629"
+    },
+    {
+      "label": "Čiščenje orodja",
+      "value": "Takoj po uporabi z vodo, kasneje priporočamo ADLER Aqua-Cleaner 80080."
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "4 ure (Čas sušenja je odvisen od podlage, debeline nanosa, temperature, pretočnosti zraka in relativne zračne vlage. Izogibajte se neposredni sončni svetlobi.)"
+    },
+    {
+      "label": "Poraba in način nanosa",
+      "value": "ga ni"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/aquawood-primo-a1-5451-100492-r10-724x1024.png",
+      "alt": "Aquawood Primo",
+      "width": 724,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:aquawood-primo-a1-tmb-5451-si",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/aquawood-primo-a1-tmb-5451-si.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 340428
+    }
+  ],
+  "uses": [],
+  "detailSections": [
+    {
+      "title": "Glavne lastnosti",
+      "items": [
+        "dobra kemična zaščita",
+        "stabilizacija lignina",
+        "poenoti lesno strukturo (egalizacija)"
+      ]
+    }
+  ],
+  "relatedProductKeys": []
+}

@@ -1,0 +1,42 @@
+{
+  "entityId": "category:aviation-programs:sl",
+  "translationKey": "category:aviation-programs",
+  "locale": "sl",
+  "status": "review",
+  "title": "Letalski program",
+  "slug": "letalski-programi",
+  "description": "Certificirani sistemi premazov AkzoNobel Aerospace Coatings, tehnično svetovanje in seznam kvalificiranih izdelkov za letalstvo.",
+  "seo": {
+    "title": "Letalski program",
+    "description": "Certificirani sistemi premazov AkzoNobel Aerospace Coatings, tehnično svetovanje in seznam kvalificiranih izdelkov za letalstvo.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 customize-page.mjs runtime category definition."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "description", "parentKey", "legacyRoutes"],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-kovino/letalski-programi/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-kovino/letalski-programi/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:paints-and-coatings-for-metal",
+  "order": 70,
+  "image": {
+    "src": "/media/categories/aviation-programs.jpg",
+    "alt": "Letalski program",
+    "width": 1920,
+    "height": 1080
+  }
+}

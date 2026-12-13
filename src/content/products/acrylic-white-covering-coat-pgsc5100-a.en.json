@@ -1,0 +1,72 @@
+{
+  "entityId": "product:acrylic-white-covering-coat-pgsc5100-a:en",
+  "translationKey": "product:acrylic-white-covering-coat-pgsc5100-a",
+  "locale": "en",
+  "status": "review",
+  "title": "Acrylic white enamel PGSC5100-A",
+  "slug": "acrylic-white-covering-coat-pgsc5100-a",
+  "description": "High quality white acrylic enamel for spray application. Fast drying with excellent yellowing resistance, good stretch and resistance to cold liquids and metal-marking, excellent pore cutting in open-pore systems. The enamel is compatible with the ICROMIX tinting system.",
+  "seo": {
+    "title": "Acrylic white enamel PGSC5100-A",
+    "description": "Acrylic white enamel",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__acrylic-white-covering-coat-pgsc5100-a.html",
+      "sourceUrl": "https://doral.si/en/product/acrylic-white-covering-coat-pgsc5100-a/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/acrylic-white-covering-coat-pgsc5100-a/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "PGSC5100-A",
+  "categoryKeys": ["category:acrylic-coatings"],
+  "summary": "Acrylic white enamel",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "5 l; 25 l"
+    },
+    {
+      "label": "Diluent",
+      "value": "30 % DILLS00N"
+    },
+    {
+      "label": "Mixing ratio",
+      "value": "20 % INUR3051"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/icro-koncni-lak-1024x1024-1-1-1.jpg",
+      "alt": "Acrylic white enamel PGSC5100-A",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

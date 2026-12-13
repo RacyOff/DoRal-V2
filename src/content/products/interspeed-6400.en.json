@@ -1,0 +1,94 @@
+{
+  "entityId": "product:interspeed-6400:en",
+  "translationKey": "product:interspeed-6400",
+  "locale": "en",
+  "status": "review",
+  "title": "Interspeed 6400",
+  "slug": "interspeed-6400",
+  "description": "Interspeed 6400 is a one-component, antifouling coating used in new construction or for maintenance/repair. In repairs, Interspeed 6400 can be applied directly to existing antifouling coatings.",
+  "seo": {
+    "title": "Interspeed 6400",
+    "description": "Antifouling coating, without TBT",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__interspeed-6400.html",
+      "sourceUrl": "https://doral.si/en/product/interspeed-6400/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/interspeed-6400/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:ship-program"],
+  "summary": "Antifouling coating, without TBT",
+  "features": [
+    {
+      "label": "Dry matter (in %)",
+      "value": "60% ±2%"
+    },
+    {
+      "label": "Gloss",
+      "value": "semi gloss"
+    },
+    {
+      "label": "Specific weight",
+      "value": "1,87 kg / L"
+    },
+    {
+      "label": "Packaging",
+      "value": "Part A: 20 L"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/ena-kantica.jpg",
+      "alt": "Interspeed 6400",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interspeed-6400-eng-a4-20160418",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/interspeed-6400-eng-a4-20160418.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 312939
+    },
+    {
+      "id": "document:pic-interspeed6400-6400na",
+      "label": "Flyer",
+      "href": "/documents/pic-interspeed6400-6400na.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 891267
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

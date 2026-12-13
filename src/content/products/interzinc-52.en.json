@@ -1,0 +1,94 @@
+{
+  "entityId": "product:interzinc-52:en",
+  "translationKey": "product:interzinc-52",
+  "locale": "en",
+  "status": "review",
+  "title": "Interzinc 52",
+  "slug": "interzinc-52",
+  "description": "As a high performance primer to give maximum protection as part of any anti-corrosive coating system for aggressive environments including those found on offshore structures, petrochemical facilities, pulp and paper plants, bridges and power plants. Interzinc 52 has been designed to provide excellent corrosion resistance in both maintenance and new construction situations.",
+  "seo": {
+    "title": "Interzinc 52",
+    "description": "A two component, metallic zinc rich epoxy primer which complies with the composition and performance requirements of SSPC Paint 20",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__interzinc-52.html",
+      "sourceUrl": "https://doral.si/en/product/interzinc-52/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/interzinc-52/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:constructions", "category:oil-industry"],
+  "summary": "A two component, metallic zinc rich epoxy primer which complies with the composition and performance requirements of SSPC Paint 20",
+  "features": [
+    {
+      "label": "Dry matter (in %)",
+      "value": "59%±2%"
+    },
+    {
+      "label": "Gloss",
+      "value": "matte"
+    },
+    {
+      "label": "Specific weight",
+      "value": "2,52 kg/L"
+    },
+    {
+      "label": "Packaging",
+      "value": "Part A: 8l Part B: 2l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/intergard-intertherm-1024x1024-1.jpg",
+      "alt": "Interzinc 52",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interzinc-52-slo-tehnicni-list",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/interzinc-52-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 312653
+    },
+    {
+      "id": "document:interzinc-52-eng-tehnical-specification",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/interzinc-52-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 296829
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

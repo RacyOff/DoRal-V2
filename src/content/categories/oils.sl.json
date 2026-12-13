@@ -1,0 +1,42 @@
+{
+  "entityId": "category:oils:sl",
+  "translationKey": "category:oils",
+  "locale": "sl",
+  "status": "review",
+  "title": "Olja",
+  "slug": "olja",
+  "description": "Izdelki Lignatur so primerni za površinsko obdelavo lesa. Dobro prodrejo v les, na površini pa ustvarijo učinkovito zaščito, ki je odporna na zunanje vplive in elektrostatiko. Zaradi naravnih olj, ki jih vsebujejo, v prostor ne oddajajo nevarnih snovi. Po nanosu sistema Lignatur je les dobro zaščiten na pogled pa zelo lep.",
+  "seo": {
+    "title": "Olja",
+    "description": "Izdelki Lignatur so primerni za površinsko obdelavo lesa. Dobro prodrejo v les, na površini pa ustvarijo učinkovito zaščito, ki je odporna na zunanje vplive in elektrostatiko. Zara",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__zahtevne-povrsine__olja.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/olja/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/olja/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:challenging-surfaces",
+  "order": 10,
+  "image": {
+    "src": "/media/categories/oils.jpg",
+    "alt": "Olja",
+    "width": 1024,
+    "height": 682
+  }
+}

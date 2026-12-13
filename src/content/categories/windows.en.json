@@ -1,0 +1,42 @@
+{
+  "entityId": "category:windows:en",
+  "translationKey": "category:windows",
+  "locale": "en",
+  "status": "review",
+  "title": "Windows",
+  "slug": "windows",
+  "description": "The extreme climatic conditions in the Alps inspired the Tyrolean manufacturer ADLER to develop coatings that protect wood from external stress. More and more experts swear by Tyrolean quality: knowledge, experience and competence for the preservation of Alpine wood.ADLER has been a pioneer in the field of waterproof window coating systems for 40 years. It offers its customers coating solutions that achieve high stability, resistance and long-term durability using the latest technologies.",
+  "seo": {
+    "title": "Windows",
+    "description": "The extreme climatic conditions in the Alps inspired the Tyrolean manufacturer ADLER to develop coatings that protect wood from external stress. More and more experts swear by Tyro",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/en__product-category__paints-and-coatings-for-wood__external-coatings__windows.html",
+      "sourceUrl": "https://doral.si/en/product-category/paints-and-coatings-for-wood/external-coatings/windows/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product-category/paints-and-coatings-for-wood/external-coatings/windows/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:external-coatings",
+  "order": 10,
+  "image": {
+    "src": "/media/categories/windows.jpg",
+    "alt": "Windows",
+    "width": 520,
+    "height": 350
+  }
+}

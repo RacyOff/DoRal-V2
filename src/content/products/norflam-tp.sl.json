@@ -1,0 +1,101 @@
+{
+  "entityId": "product:norflam-tp:sl",
+  "translationKey": "product:norflam-tp",
+  "locale": "sl",
+  "status": "review",
+  "title": "NORFLAM® TP",
+  "slug": "norflam-tp",
+  "description": "NORFLAM® TP je brezbarvna transparentna zaščita za notranjo protipožarno zaščito lesa.",
+  "seo": {
+    "title": "NORFLAM® TP",
+    "description": "Brezbarvna transparentna zaščita za notranje lesene površine",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 customize-page.mjs fire-protection product definitions."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/izdelek/norflam-tp/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/norflam-tp/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "NORFLAM TP",
+  "categoryKeys": ["category:internal-fire-protection-for-wood"],
+  "summary": "Brezbarvna transparentna zaščita za notranje lesene površine",
+  "features": [
+    {
+      "label": "Uporaba",
+      "value": "Notranje lesene površine"
+    },
+    {
+      "label": "Videz",
+      "value": "Brezbarven in transparenten"
+    },
+    {
+      "label": "Proizvajalec",
+      "value": "Treet"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/treet-logo-transparent.png",
+      "alt": "NORFLAM® TP",
+      "width": 2897,
+      "height": 895
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:norflam-tp-tds",
+      "label": "Tehnični list NORFLAM TP v6.1 (EN, PDF)",
+      "href": "/documents/norflam-tp-tds-v6-1-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 113905
+    }
+  ],
+  "uses": ["notranje lesene površine", "protipožarna lesna zaščita"],
+  "detailSections": [
+    {
+      "title": "Namen uporabe",
+      "items": ["notranje lesene površine", "protipožarna lesna zaščita"]
+    },
+    {
+      "title": "Videz",
+      "items": ["brezbarvna zaščita", "transparenten zaključek"]
+    },
+    {
+      "title": "Dokumentacija",
+      "items": [
+        "aktualni tehnični list je dostopen pri materialu",
+        "pogoje uporabe in sestavo sistema preverite v tehničnem listu"
+      ]
+    }
+  ],
+  "importantNote": "Pri specifikaciji in nanosu upoštevajte aktualni tehnični list proizvajalca.",
+  "relatedProductKeys": []
+}

@@ -1,0 +1,86 @@
+{
+  "entityId": "product:interbond-1202-upc:hr",
+  "translationKey": "product:interbond-1202-upc",
+  "locale": "hr",
+  "status": "review",
+  "title": "Interbond 1202 UPC",
+  "slug": "interbond-1202-upc",
+  "description": "Visokotemperaturni univerzalni premaz za cijevi (UPC) koji je u skladu s kriterijima izvedbe standarda ISO12944-9 za zaštitu od korozije u offshore okruženjima. Interbond 1202UPC je dvokomponentni anorganski kopolimer koji se stvrdnjava na ambijentalnoj temperaturi. Odgovara definiciji inertnog multi-polimernog matričnog premaza prema standardu NACE SP0198.",
+  "seo": {
+    "title": "Interbond 1202 UPC",
+    "description": "UPC visokotemperaturni univerzalni premaz za cijevi (UPC).",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/interbond-1202-upc/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:oil-industry"],
+  "summary": "UPC visokotemperaturni univerzalni premaz za cijevi (UPC).",
+  "features": [
+    {
+      "label": "Suha tvar (u %)",
+      "value": "70 %"
+    },
+    {
+      "label": "Sjaj",
+      "value": "polusjaj"
+    },
+    {
+      "label": "Specifična težina",
+      "value": "2,10 kg/L"
+    },
+    {
+      "label": "Pakiranje",
+      "value": "Dio A: 14,48l Dio B: 0,52l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/intergard-intertherm-1024x1024-1.jpg",
+      "alt": "Interbond 1202 UPC",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interbond-1202upc-slo-tehnicni-list",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/interbond-1202upc-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 314348
+    },
+    {
+      "id": "document:interbond-1202upc-eng-tehnical-specification",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/interbond-1202upc-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 299793
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

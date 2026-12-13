@@ -1,0 +1,41 @@
+{
+  "entityId": "category:paints-and-coatings-for-wood:sl",
+  "translationKey": "category:paints-and-coatings-for-wood",
+  "locale": "sl",
+  "status": "review",
+  "title": "Barve in premazi za les",
+  "slug": "barve-in-premazi-za-les",
+  "description": null,
+  "seo": {
+    "title": "Barve in premazi za les",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-les.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-les/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": null,
+  "order": 10,
+  "image": {
+    "src": "/media/categories/paints-and-coatings-for-wood.jpg",
+    "alt": "Barve in premazi za les",
+    "width": 520,
+    "height": 350
+  }
+}

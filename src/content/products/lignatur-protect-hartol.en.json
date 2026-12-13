@@ -1,0 +1,99 @@
+{
+  "entityId": "product:lignatur-protect-hartol:en",
+  "translationKey": "product:lignatur-protect-hartol",
+  "locale": "en",
+  "status": "review",
+  "title": "Lignatur Protect Hartol ON010MK-V004212",
+  "slug": "lignatur-protect-hartol",
+  "description": "Lignatur Protect Hartol furniture oil ensures that wood retains all its good properties. The oil penetrates deep into the wood and creates a protective layer that is easy to maintain. It has a pleasant smell, gives the surface a natural look, water repellency and good mechanical resistance (which is why it is suitable for stairs and kitchen counters). It is suitable for various application techniques (brush, roller, cloth). In addition to the classic application, the oil can also be sprayed on, which makes processing between applications fast and consumption low. Lignatur oil comes in different shades. In this way, the desired wood tone can be easily achieved without the use of bleach. The oil is easy to use. For maintenance, we recommend the product Lignatur Pflegeol (surface care agent based on vegetable oils and waxes).",
+  "seo": {
+    "title": "Lignatur Protect Hartol ON010MK-V004212",
+    "description": "Oil for furniture",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__lignatur-protect-hartol.html",
+      "sourceUrl": "https://doral.si/en/product/lignatur-protect-hartol/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/lignatur-protect-hartol/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "ON010MK-V004212",
+  "categoryKeys": ["category:oils"],
+  "summary": "Oil for furniture",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "1l, 5 l, 25 l"
+    },
+    {
+      "label": "Diluent",
+      "value": "79500-0-0000 – Lignatur -Verdünnung"
+    },
+    {
+      "label": "Gloss",
+      "value": "0- no gloss"
+    },
+    {
+      "label": "Drying time",
+      "value": "16-24 hours"
+    },
+    {
+      "label": "Mixing ratio",
+      "value": "It does not mix"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/votteler-lignatur-protect-hartol-kantica.jpg",
+      "alt": "Lignatur Protect Hartol ON010MK-V004212",
+      "width": 700,
+      "height": 700
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignatur-protect-hartol-on010mk-v004212-pb",
+      "label": "Technical sheet (DE)",
+      "href": "/documents/lignatur-protect-hartol-on010mk-v004212-pb.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 34281
+    },
+    {
+      "id": "document:lignatur-protect-hartol-ng-1",
+      "label": "Flyer (SI)",
+      "href": "/documents/lignatur-protect-hartol-ng-1.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 4845863
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

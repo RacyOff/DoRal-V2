@@ -1,0 +1,94 @@
+{
+  "entityId": "product:interbond-1202-upc:en",
+  "translationKey": "product:interbond-1202-upc",
+  "locale": "en",
+  "status": "review",
+  "title": "Interbond 1202 UPC",
+  "slug": "interbond-1202-upc",
+  "description": "High temperature universal pipe coating (UPC) that complies with the performance criteria of ISO12944-9 standard for corrosion protection in offshore environments. Interbond 1202UPC is a two component, ambient cure, inorganic copolymer. Conforms to the inert multi-polymeric matrix coating definition as per NACE SP0198 standard.",
+  "seo": {
+    "title": "Interbond 1202 UPC",
+    "description": "UPC high temperature universal pipe coating (UPC).",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__interbond-1202-upc.html",
+      "sourceUrl": "https://doral.si/en/product/interbond-1202-upc/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/interbond-1202-upc/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:oil-industry"],
+  "summary": "UPC high temperature universal pipe coating (UPC).",
+  "features": [
+    {
+      "label": "Dry matter (in %)",
+      "value": "70 %"
+    },
+    {
+      "label": "Gloss",
+      "value": "semi gloss"
+    },
+    {
+      "label": "Specific weight",
+      "value": "2,10 kg/L"
+    },
+    {
+      "label": "Packaging",
+      "value": "Part A: 14,48l Part B: 0,52l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/intergard-intertherm-1024x1024-1.jpg",
+      "alt": "Interbond 1202 UPC",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interbond-1202upc-slo-tehnicni-list",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/interbond-1202upc-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 314348
+    },
+    {
+      "id": "document:interbond-1202upc-eng-tehnical-specification",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/interbond-1202upc-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 299793
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

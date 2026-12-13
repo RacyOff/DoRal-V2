@@ -1,0 +1,136 @@
+{
+  "entityId": "product:norflam-w310-nt-deco:en",
+  "translationKey": "product:norflam-w310-nt-deco",
+  "locale": "en",
+  "status": "review",
+  "title": "NORFLAM® W310 (NT Deco)",
+  "slug": "norflam-w310-nt-deco",
+  "description": "Water-borne, bio-based flame retardant for exterior and interior wooden surfaces. It provides fire protection up to class B-s1, d0 while preserving the natural character of wood with a clear or toned semi-translucent finish.",
+  "seo": {
+    "title": "NORFLAM® W310 (NT Deco)",
+    "description": "Water-borne bio-based flame retardant for wood up to class B-s1, d0",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 customize-page.mjs fire-protection product definitions."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/en/product/norflam-w310-nt-deco/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/norflam-w310-nt-deco/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "NORFLAM W310",
+  "categoryKeys": [
+    "category:internal-fire-protection-for-wood",
+    "category:external-fire-protection-for-wood"
+  ],
+  "summary": "Water-borne bio-based flame retardant for wood up to class B-s1, d0",
+  "features": [
+    {
+      "label": "Fire class",
+      "value": "up to B-s1, d0"
+    },
+    {
+      "label": "Consumption",
+      "value": "150–350 g/m² depending on the substrate"
+    },
+    {
+      "label": "Packaging",
+      "value": "5–25 l and 300–1000 l IBC"
+    },
+    {
+      "label": "VOC",
+      "value": "2.5 g/l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/norflam-w310-package-white.png",
+      "alt": "NORFLAM® W310 (NT Deco)",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:norflam-w310-brochure",
+      "label": "NORFLAM W310 Brochure (PDF)",
+      "href": "/documents/norflam-w310-brosura-en.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 2120443
+    },
+    {
+      "id": "document:norflam-w310-tds",
+      "label": "NORFLAM W310 Technical data sheet v3.0 (PDF)",
+      "href": "/documents/norflam-w310-nt-deco-tds-v3-0-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 126624
+    }
+  ],
+  "uses": [
+    "Exterior cladding and interior wooden panelling",
+    "Interior CLT, wood-based panels and glulam",
+    "Spruce, larch, cedar and Douglas fir",
+    "Industrial, on-site and off-site application"
+  ],
+  "detailSections": [
+    {
+      "title": "Uses and substrates",
+      "items": [
+        "Exterior cladding and interior wooden panelling",
+        "Interior CLT, wood-based panels and glulam",
+        "Spruce, larch, cedar and Douglas fir",
+        "Industrial, on-site and off-site application"
+      ]
+    },
+    {
+      "title": "Properties",
+      "items": [
+        "Water-borne coating with very low VOC",
+        "Clear or toned semi-translucent finish",
+        "UV protection for toned colours",
+        "EPD, M1, A+, LEED and BREEAM",
+        "Exterior maintenance interval up to 5–10 years"
+      ]
+    },
+    {
+      "title": "Application",
+      "items": [
+        "Air-mix or airless spray, brush line, flow coating or vacumat",
+        "Product and air temperature 15–50 °C",
+        "Relative humidity 20–60%, wood moisture content 5–25%",
+        "Final drying for 48 hours at 18 °C and 60% relative humidity",
+        "No thinning and no topcoat"
+      ]
+    }
+  ],
+  "importantNote": "This product is for professional use. If treated wood is cut, the exposed areas must be treated again, and only stainless-steel fixings may be used in contact with treated wood.",
+  "relatedProductKeys": []
+}

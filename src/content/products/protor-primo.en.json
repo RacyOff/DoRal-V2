@@ -1,0 +1,89 @@
+{
+  "entityId": "product:protor-primo:en",
+  "translationKey": "product:protor-primo",
+  "locale": "en",
+  "status": "review",
+  "title": "Protor Primo",
+  "slug": "protor-primo",
+  "description": "Protor Primo is the basic solvent-based system protection recommended by Adler’s experts for the protection of hard wood with deep pores (e.g., oak). Protor Primo dries more slowly and absorbs more deeply than alternative water foundations.",
+  "seo": {
+    "title": "Protor Primo",
+    "description": "Solvent primer for system protection of windows and doors (hard wood)",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__protor-primo.html",
+      "sourceUrl": "https://doral.si/en/product/protor-primo/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/protor-primo/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:doors"],
+  "summary": "Solvent primer for system protection of windows and doors (hard wood)",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "750 ml, 2,5 L"
+    },
+    {
+      "label": "Article no.",
+      "value": "50770"
+    },
+    {
+      "label": "Tool cleaning",
+      "value": "ADLER Adlerol 80301"
+    },
+    {
+      "label": "Drying time",
+      "value": "12 hours (Drying time depends on the substrate, coating thickness, temperature, air flow and relative air humidity. Avoid direct sunlight.)"
+    },
+    {
+      "label": "Consumption and method of application",
+      "value": "no mixing"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/protorprimo.jpg",
+      "alt": "Protor Primo",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:protor-primo-tehnical-specification-en",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/protor-primo-tehnical-specification-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 302704
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

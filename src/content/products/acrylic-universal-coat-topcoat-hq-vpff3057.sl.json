@@ -1,0 +1,77 @@
+{
+  "entityId": "product:acrylic-universal-coat-topcoat-hq-vpff3057:sl",
+  "translationKey": "product:acrylic-universal-coat-topcoat-hq-vpff3057",
+  "locale": "sl",
+  "status": "review",
+  "title": "Akrilni univerzalni/končni lak – HQ VPFF3057",
+  "slug": "akrilni-univerzalni-koncni-lak-hq-vpff3057",
+  "description": "Akrilni lak VPFF3057 je primeren za uporabo na svetlem ali pobeljenem lesu z zaprtimi ali polzaprtimi porami. Odlikuje ga dobra polnilna moč, odpornost proti rumenenju in hitro sušenje.",
+  "seo": {
+    "title": "Akrilni univerzalni/končni lak – HQ VPFF3057",
+    "description": "Akrilni univerzalni/kočni lak – HQ",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__akrilni-univerzalni-koncni-lak-hq-vpff3057.html",
+      "sourceUrl": "https://doral.si/izdelek/akrilni-univerzalni-koncni-lak-hq-vpff3057/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/akrilni-univerzalni-koncni-lak-hq-vpff3057/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/akrilni-univerzalni-koncni-lak-hq-vpff3057/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/akrilni-univerzalni-koncni-lak-hq-vpff3057/"
+    }
+  ],
+  "code": "VPFF3057",
+  "categoryKeys": ["category:acrylic-coatings"],
+  "summary": "Akrilni univerzalni/kočni lak – HQ",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "5 l; 25 l"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "30 % DILLS00N"
+    },
+    {
+      "label": "Razmerje mešanja",
+      "value": "20 % INUR3051"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/icro-koncni-lak-1024x1024-1-1-1.jpg",
+      "alt": "Akrilni univerzalni/končni lak – HQ VPFF3057",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

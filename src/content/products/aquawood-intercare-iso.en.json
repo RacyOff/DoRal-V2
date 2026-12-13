@@ -1,0 +1,86 @@
+{
+  "entityId": "product:aquawood-intercare-iso:en",
+  "translationKey": "product:aquawood-intercare-iso",
+  "locale": "en",
+  "status": "review",
+  "title": "Aquawood Intercare ISO",
+  "slug": "aquawood-intercare-iso",
+  "description": "Acryl Spritzfüller is used as a white, intermediate coating for cover windows, providing them with protection against moisture and a High Build surface with high elasticity of the entire system. The material is environmentally friendly and does not contain biocides, and at the same time has a low VOC content. Main features: + High Build + good insulation + permanent elasticity + quick drying + excellent sanding",
+  "seo": {
+    "title": "Aquawood Intercare ISO",
+    "description": "White insulating primer for the covering system",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__aquawood-intercare-iso.html",
+      "sourceUrl": "https://doral.si/en/product/aquawood-intercare-iso/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/aquawood-intercare-iso/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:windows"],
+  "summary": "White insulating primer for the covering system",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "6 kg, 32 kg"
+    },
+    {
+      "label": "Article no.",
+      "value": "41002"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/intercare.jpg",
+      "alt": "Aquawood Intercare ISO",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:aquawood-intercare-flowq-tmb-5521-en",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/aquawood-intercare-flowq-tmb-5521-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 257570
+    },
+    {
+      "id": "document:letak-okna",
+      "label": "Flyer (SI)",
+      "href": "/documents/letak-okna.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1045306
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

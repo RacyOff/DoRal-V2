@@ -1,0 +1,72 @@
+{
+  "entityId": "product:polyurethane-white-topcoat-high-gloss-pgsl0330a:en",
+  "translationKey": "product:polyurethane-white-topcoat-high-gloss-pgsl0330a",
+  "locale": "en",
+  "status": "review",
+  "title": "Polyurethane white topcoat – high gloss PGSL0330A",
+  "slug": "polyurethane-white-topcoat-high-gloss-pgsl0330a",
+  "description": "Polyurethane coating PGSL0330A in high gloss is made on the basis of acrylic resins. It is used for wooden furniture and doors. Its advantage is that it can be applied in several layers and is also suitable for a rotary application system. It is easy to use and also suitable for thicker applications.",
+  "seo": {
+    "title": "Polyurethane white topcoat – high gloss PGSL0330A",
+    "description": "Polyurethane white topcoat – high gloss",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__polyurethane-white-topcoat-high-gloss-pgsl0330a.html",
+      "sourceUrl": "https://doral.si/en/product/polyurethane-white-topcoat-high-gloss-pgsl0330a/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/polyurethane-white-topcoat-high-gloss-pgsl0330a/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "PGSL0330A",
+  "categoryKeys": ["category:polyurethane-coatings"],
+  "summary": "Polyurethane white topcoat – high gloss",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "5 l; 25 l"
+    },
+    {
+      "label": "Diluent",
+      "value": "30 % DILL0002/DILLS00N/DILL0322"
+    },
+    {
+      "label": "Mixing ratio",
+      "value": "100 % INUR0330"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/icro-koncni-lak-1024x1024-1-1-1.jpg",
+      "alt": "Polyurethane white topcoat – high gloss PGSL0330A",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

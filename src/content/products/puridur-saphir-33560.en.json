@@ -1,0 +1,120 @@
+{
+  "entityId": "product:puridur-saphir-33560:en",
+  "translationKey": "product:puridur-saphir-33560",
+  "locale": "en",
+  "status": "review",
+  "title": "Puridur Saphir 33560",
+  "slug": "puridur-saphir-33560",
+  "description": "PURIDUR SAPHIR 33560 is a high-quality and extremely effective 2K colorless universal coating for furniture (MDF, solid wood, veneer…), suitable for professional use. Suitable for a variety of indoor furniture applications. It is used as a primer or topcoat (also for already coated surfaces). Extremely mechanically and UV resistant.\n\nSaphir corresponds to group 33560 and B corresponds to stress groups 1 (chemical resistance) according to DIN 68861-1, group 4 D (scratch resistance) according to DIN 68861-4, and O-Norm Al 605 I BI.",
+  "seo": {
+    "title": "Puridur Saphir 33560",
+    "description": "Universal 2K coating for demanding surfaces",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "detailSections",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__puridur-saphir-33560.html",
+      "sourceUrl": "https://doral.si/en/product/puridur-saphir-33560/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/puridur-saphir-33560/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:polyurethane-acrylic-coatings"],
+  "summary": "Universal 2K coating for demanding surfaces",
+  "features": [
+    {
+      "label": "Razmerje mešanja",
+      "value": "100 parts coating 33560 : 10 parts hardener 38080-0-0000"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "33971-0-0000 Puridur - Verdünnung or 19947-0-0000 Special - Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "3: satin-gloss, 5: semi-gloss, 6: antique, 7: antique matt, 8: matt, 9: deep matt"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "Powder dry - 15 min; Touch - 3-4 hours; Completely dry - 16 hours"
+    },
+    {
+      "label": "Odprti čas mešanice",
+      "value": "for 48 hours after adding the hardener"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/votteler-puridur-saphir.jpg",
+      "alt": "Puridur Saphir 33560",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:puridur-saphir-33560-0000",
+      "label": "Technical sheet (DE)",
+      "href": "/documents/puridur-saphir-33560-0000.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 211041
+    },
+    {
+      "id": "document:puridur-saphir-ng-2",
+      "label": "Flyer (SI)",
+      "href": "/documents/puridur-saphir-ng-2.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 675857
+    },
+    {
+      "id": "document:letak-puridur-saphir",
+      "label": "Flyer (DE)",
+      "href": "/documents/letak-puridur-saphir.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 649734
+    }
+  ],
+  "uses": [],
+  "detailSections": [
+    {
+      "title": "Advantages",
+      "items": [
+        "the natural appearance of the wood is preserved due to UV absorbers (excellent UV resistance)",
+        "quick grinding",
+        "easy processing, good stability",
+        "high mechanical resistance",
+        "low consumption",
+        "good charging power"
+      ]
+    }
+  ],
+  "relatedProductKeys": []
+}

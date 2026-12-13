@@ -1,0 +1,86 @@
+{
+  "entityId": "product:aquawood-covapro:en",
+  "translationKey": "product:aquawood-covapro",
+  "locale": "en",
+  "status": "review",
+  "title": "Aquawood Covapro",
+  "slug": "aquawood-covapro",
+  "description": "The Acryl Spritzlack topcoat is characterized by high coverage and weather-resistant pigments. These ensure the perfect surface coverage of wooden window for many years. The coating completely covers the structure of the wood and is available in all RAL and NCS shades. Main features: + high coverage and weather resistance + good water repellency + fast drying + long service life of wooden windows when using the covering system + available in countless RAL and NCS shades",
+  "seo": {
+    "title": "Aquawood Covapro",
+    "description": "Covering DSL coating for windows and doors",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__aquawood-covapro.html",
+      "sourceUrl": "https://doral.si/en/product/aquawood-covapro/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/aquawood-covapro/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:windows"],
+  "summary": "Covering DSL coating for windows and doors",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "5 kg, 20 kg"
+    },
+    {
+      "label": "Article no.",
+      "value": "W10 43261, W30 43260"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/covapro.jpg",
+      "alt": "Aquawood Covapro",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:aquawood-covapro-20-tmb-5023-si",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/aquawood-covapro-20-tmb-5023-si.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 361801
+    },
+    {
+      "id": "document:letak-okna",
+      "label": "Flyer (SI)",
+      "href": "/documents/letak-okna.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1045306
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

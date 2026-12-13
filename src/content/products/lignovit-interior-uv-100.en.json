@@ -1,0 +1,89 @@
+{
+  "entityId": "product:lignovit-interior-uv-100:en",
+  "translationKey": "product:lignovit-interior-uv-100",
+  "locale": "en",
+  "status": "review",
+  "title": "Lignovit Interior UV 100",
+  "slug": "lignovit-interior-uv-100",
+  "description": "Wooden constructions are extremely popular for construction, as they are environmentally friendly, create a good climate for living and enable quick installation. Wood is used more and more, not only in exteriors, but also in interiors (ceiling and wall elements). Lignovit Interior UV 100 is specially developed for indoor use. The UV filters in the Lignovit Interior UV 100 coating ensure the absorption of UV radiation and stabilize the lignin in the wood so that it does not turn yellow. The natural appearance of coniferous wood is thus preserved for a long time. Lignovit UV 100 is water-based and odorless.",
+  "seo": {
+    "title": "Lignovit Interior UV 100",
+    "description": "Coating for interiors",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__lignovit-interior-uv-100.html",
+      "sourceUrl": "https://doral.si/en/product/lignovit-interior-uv-100/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/lignovit-interior-uv-100/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": [
+    "category:water-based-coatings",
+    "category:water-materials-lignovit"
+  ],
+  "summary": "Coating for interiors",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "4 L, 18 L"
+    },
+    {
+      "label": "Article no.",
+      "value": "natur 53229"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-lingovit-interior-uv100.jpg",
+      "alt": "Lignovit Interior UV 100",
+      "width": 420,
+      "height": 420
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignovit-interior-uv-100-teh-si-3",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/lignovit-interior-uv-100-teh-si-3.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 321446
+    },
+    {
+      "id": "document:letak-lignovit-interior-uv-100-ng-2",
+      "label": "Flyer (SI)",
+      "href": "/documents/letak-lignovit-interior-uv-100-ng-2.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 6503071
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

@@ -1,0 +1,86 @@
+{
+  "entityId": "product:aquawood-dsl-carat:en",
+  "translationKey": "product:aquawood-dsl-carat",
+  "locale": "en",
+  "status": "review",
+  "title": "Aquawood DSL Carat",
+  "slug": "aquawood-dsl-carat",
+  "description": "The Carat system is a classic DSL coating with an added metallic effect. Carat contains special metallic pigments that are reflected in various metallic shades and offer high UV protection of the coating itself. This system protection is perfectly compatible with the Lignovit Platin coating which is used to protect wooden facades. This combination is ideal for anyone who wants to unify the color of the windows and the facade Main features: + proven standard DSL system + shimmering metallic pigments + full compatibility with Adler",
+  "seo": {
+    "title": "Aquawood DSL Carat",
+    "description": "Transparent metallic DSL coating for windows and doors",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__aquawood-dsl-carat.html",
+      "sourceUrl": "https://doral.si/en/product/aquawood-dsl-carat/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/aquawood-dsl-carat/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:windows"],
+  "summary": "Transparent metallic DSL coating for windows and doors",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "5 kg, 20 kg"
+    },
+    {
+      "label": "Article no.",
+      "value": "5108060235"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/carat.jpg",
+      "alt": "Aquawood DSL Carat",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:aquawood-dsl-carat-tehnical-specification-en",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/aquawood-dsl-carat-tehnical-specification-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 291998
+    },
+    {
+      "id": "document:letak-okna",
+      "label": "Flyer (SI)",
+      "href": "/documents/letak-okna.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1045306
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

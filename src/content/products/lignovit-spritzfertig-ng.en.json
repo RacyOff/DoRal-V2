@@ -1,0 +1,77 @@
+{
+  "entityId": "product:lignovit-spritzfertig-ng:en",
+  "translationKey": "product:lignovit-spritzfertig-ng",
+  "locale": "en",
+  "status": "review",
+  "title": "Lignovit Spritzfertig NG",
+  "slug": "lignovit-spritzfertig-ng",
+  "description": "Lignovit Spritzfertig NG is a water-based coating that, due to its thixotropic properties, also works well on vertical surfaces. Lignovit Spritzfertig was especially successful in combination with the Lignovit lasur finish in darker color shades. The result of the mentioned system is a unified, smooth surface. With the help of ADLER | MIX system the coating can be colored in various shades (from natural to other colorful shades).",
+  "seo": {
+    "title": "Lignovit Spritzfertig NG",
+    "description": "Stain suitable for spraying",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__lignovit-spritzfertig-ng.html",
+      "sourceUrl": "https://doral.si/en/product/lignovit-spritzfertig-ng/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/lignovit-spritzfertig-ng/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:water-materials-lignovit"],
+  "summary": "Stain suitable for spraying",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "4 L, 22 L"
+    },
+    {
+      "label": "Article no.",
+      "value": "W10 5353000010, W30 5353000030"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/lignovit-spritzfertig-ng-5353-100491-r10-724x1024.png",
+      "alt": "Lignovit Spritzfertig NG",
+      "width": 724,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignovit-spritzfertig-teh-en-3",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/lignovit-spritzfertig-teh-en-3.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 272743
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

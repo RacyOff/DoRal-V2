@@ -1,0 +1,98 @@
+{
+  "entityId": "product:pullex-3-in-1:en",
+  "translationKey": "product:pullex-3-in-1",
+  "locale": "en",
+  "status": "review",
+  "title": "Pullex 3 in 1",
+  "slug": "pullex-3-in-1",
+  "description": "Pullex 3 in 1 is a universal matte coating that, in addition to the color stain, also contains impregnation. This protects the wood from mold fungi, insecticides and fungicides. The coating contains UV filters, which ensure that the wood remains well protected against the effects of the weather for a long time. The coated surface has a pleasant, natural matte appearance. It is available in five basic shades, but it can be pigmented according to the customer’s wishes.",
+  "seo": {
+    "title": "Pullex 3 in 1",
+    "description": "Universal matte stain 3 in 1",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__pullex-3-in-1.html",
+      "sourceUrl": "https://doral.si/en/product/pullex-3-in-1/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/pullex-3-in-1/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:solvent-materials-pullex"],
+  "summary": "Universal matte stain 3 in 1",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "750 ml, 2,5 l, 5l, 20 l"
+    },
+    {
+      "label": "Article no.",
+      "value": "4435000030 ff"
+    },
+    {
+      "label": "Tool cleaning",
+      "value": "Adlerol Aromatenfrei"
+    },
+    {
+      "label": "Drying time",
+      "value": "12 hours (drying time depends on the substrate, application thickness, temperature, air flow and relative air humidity...)"
+    },
+    {
+      "label": "Consumption and method of application",
+      "value": "8 m2/l, 2-3 applications (sawn wood); 12 m2/l, 2-3 applications (sanded wood)"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-pullex-3-in-1.jpg",
+      "alt": "Pullex 3 in 1",
+      "width": 580,
+      "height": 580
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:pullex-3in1-lasur-teh-en",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/pullex-3in1-lasur-teh-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 496693
+    },
+    {
+      "id": "document:pullex-3-in-1",
+      "label": "Flyer (SI)",
+      "href": "/documents/pullex-3-in-1.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 699981
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

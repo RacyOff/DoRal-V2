@@ -1,0 +1,42 @@
+{
+  "entityId": "category:wooden-houses-balconies-canopies-and-garden-furniture:en",
+  "translationKey": "category:wooden-houses-balconies-canopies-and-garden-furniture",
+  "locale": "en",
+  "status": "review",
+  "title": "Wooden houses, balconies, canopies and garden furniture",
+  "slug": "wooden-houses-balconies-canopies-and-garden-furniture",
+  "description": "The Lignovit family is designed for professional use and the protection of exterior wooden structures. Lignovit varnishes are primarily used for wooden house facades, outdoor garden furniture, wooden fences, and other wooden products exposed to weather conditions. The coatings that make up the Lignovit family are water-based. They have good absorbency and create a thin and durable layer on the surface, which is crucial for long-lasting durability and a beautiful appearance of exterior wooden surfaces.",
+  "seo": {
+    "title": "Wooden houses, balconies, canopies and garden furniture",
+    "description": "The Lignovit family is designed for professional use and the protection of exterior wooden structures. Lignovit varnishes are primarily used for wooden house facades, outdoor garde",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/en__product-category__paints-and-coatings-for-wood__external-coatings__wooden-houses-balconies-canopies-and-garden-furniture.html",
+      "sourceUrl": "https://doral.si/en/product-category/paints-and-coatings-for-wood/external-coatings/wooden-houses-balconies-canopies-and-garden-furniture/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product-category/paints-and-coatings-for-wood/external-coatings/wooden-houses-balconies-canopies-and-garden-furniture/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:external-coatings",
+  "order": 30,
+  "image": {
+    "src": "/media/categories/wooden-houses-balconies-canopies-and-garden-furniture.jpg",
+    "alt": "Wooden houses, balconies, canopies and garden furniture",
+    "width": 520,
+    "height": 350
+  }
+}

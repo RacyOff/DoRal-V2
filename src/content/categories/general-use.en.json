@@ -1,0 +1,41 @@
+{
+  "entityId": "category:general-use:en",
+  "translationKey": "category:general-use",
+  "locale": "en",
+  "status": "review",
+  "title": "General use",
+  "slug": "general-use",
+  "description": null,
+  "seo": {
+    "title": "General use",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/en__product-category__paints-and-coatings-for-wood__internal-coatings__general-use.html",
+      "sourceUrl": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:internal-coatings",
+  "order": 10,
+  "image": {
+    "src": "/media/categories/general-use.jpg",
+    "alt": "General use",
+    "width": 520,
+    "height": 350
+  }
+}

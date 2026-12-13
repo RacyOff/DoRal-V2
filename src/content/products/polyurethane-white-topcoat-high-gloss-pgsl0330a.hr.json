@@ -1,0 +1,56 @@
+{
+  "entityId": "product:polyurethane-white-topcoat-high-gloss-pgsl0330a:hr",
+  "translationKey": "product:polyurethane-white-topcoat-high-gloss-pgsl0330a",
+  "locale": "hr",
+  "status": "review",
+  "title": "Poliuretanski bijeli završni premaz – visoki sjaj PGSL0330A",
+  "slug": "polyurethane-white-topcoat-high-gloss-pgsl0330a",
+  "description": "Poliuretanski premaz PGSL0330A u visokom sjaju izrađen je na bazi akrilnih smola. Koristi se za drveni namještaj i vrata. Prednost mu je što se može nanositi u više slojeva, a pogodan je i za rotacijski sustav nanošenja. Jednostavan je za korištenje i prikladan i za deblje nanose.",
+  "seo": {
+    "title": "Poliuretanski bijeli završni premaz – visoki sjaj PGSL0330A",
+    "description": "Poliuretanski bijeli završni premaz – visoki sjaj",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/polyurethane-white-topcoat-high-gloss-pgsl0330a/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "PGSL0330A",
+  "categoryKeys": ["category:polyurethane-coatings"],
+  "summary": "Poliuretanski bijeli završni premaz – visoki sjaj",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "5 l; 25 l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/icro-koncni-lak-1024x1024-1-1-1.jpg",
+      "alt": "Poliuretanski bijeli završni premaz – visoki sjaj PGSL0330A",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

@@ -1,0 +1,81 @@
+{
+  "entityId": "product:upe-zusatzlack-58400-0-0000:en",
+  "translationKey": "product:upe-zusatzlack-58400-0-0000",
+  "locale": "en",
+  "status": "review",
+  "title": "UPE Zusatzlack 58400-0-0000",
+  "slug": "upe-zusatzlack-58400-0-0000",
+  "description": "UPE Zusatzlack 58400-0-0000 is a peroxide-containing solution that acts as an auxiliary coating for UPE spray coatings. It is non-aromatic, with optimized VOC.",
+  "seo": {
+    "title": "UPE Zusatzlack 58400-0-0000",
+    "description": "Auxiliary coating for other PU coatings",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__upe-zusatzlack-58400-0-0000.html",
+      "sourceUrl": "https://doral.si/en/product/upe-zusatzlack-58400-0-0000/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/upe-zusatzlack-58400-0-0000/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:special-products"],
+  "summary": "Auxiliary coating for other PU coatings",
+  "features": [
+    {
+      "label": "Razmerje mešanja",
+      "value": "100 parts coating : 10 parts Zusatzlack 58400-0-0000 coating"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "33971-0-0000 Puridur - Verdünnung or 19947-0-0000 Special - Verdünnung"
+    },
+    {
+      "label": "Odprti čas mešanice",
+      "value": "9-12 min"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/slika-izdelka-logo.png",
+      "alt": "UPE Zusatzlack 58400-0-0000",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:58400-0-0000-upe-zusatzlack-2",
+      "label": "Technical sheet (DE)",
+      "href": "/documents/58400-0-0000-upe-zusatzlack-2.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 68425
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

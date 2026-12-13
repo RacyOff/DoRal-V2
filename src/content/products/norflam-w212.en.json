@@ -1,0 +1,113 @@
+{
+  "entityId": "product:norflam-w212:en",
+  "translationKey": "product:norflam-w212",
+  "locale": "en",
+  "status": "review",
+  "title": "NORFLAM® W212",
+  "slug": "norflam-w212",
+  "description": "NORFLAM® W212 is a clear or translucent, water-borne fire-retardant system for interior timber linings and wood-based panels. It impregnates the surface, keeps the wood texture visible and can achieve Euroclass B-s1, d0 as part of an approved system.",
+  "seo": {
+    "title": "NORFLAM® W212",
+    "description": "Fire-retardant system for interior wood surfaces (B-s1, d0)",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 customize-page.mjs fire-protection product definitions."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/en/product/norflam-w212/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/norflam-w212/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "NORFLAM W212",
+  "categoryKeys": ["category:internal-fire-protection-for-wood"],
+  "summary": "Fire-retardant system for interior wood surfaces (B-s1, d0)",
+  "features": [
+    {
+      "label": "Fire class",
+      "value": "B-s1, d0 in an approved system"
+    },
+    {
+      "label": "Use",
+      "value": "Interior wooden surfaces"
+    },
+    {
+      "label": "Appearance",
+      "value": "Clear or translucent toned"
+    },
+    {
+      "label": "System",
+      "value": "Primer and topcoat"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/norflam-w212-package.png",
+      "alt": "NORFLAM® W212",
+      "width": 1268,
+      "height": 1241
+    }
+  ],
+  "documents": [],
+  "uses": [
+    "interior wall and ceiling linings",
+    "plywood, OSB, MDF and other wood-based panels",
+    "solid wood and interior timber panels",
+    "professional fire protection of visible wood surfaces"
+  ],
+  "detailSections": [
+    {
+      "title": "Intended use",
+      "items": [
+        "interior wall and ceiling linings",
+        "plywood, OSB, MDF and other wood-based panels",
+        "solid wood and interior timber panels",
+        "professional fire protection of visible wood surfaces"
+      ]
+    },
+    {
+      "title": "Properties",
+      "items": [
+        "Euroclass B-s1, d0 according to EN 13501-1 in a certified build-up",
+        "water-borne, low-VOC formulation",
+        "clear or translucent toned finish",
+        "keeps the natural texture of wood visible",
+        "suitable for a broad range of wood species and panel products"
+      ]
+    },
+    {
+      "title": "Application and documentation",
+      "items": [
+        "primer and topcoat must be used as the approved system",
+        "application rate, treated sides and installation must follow the certificate",
+        "unapproved additional topcoats must not be applied",
+        "check the current system data sheet before final specification"
+      ]
+    }
+  ],
+  "importantNote": "The fire classification applies only to the tested system. Substrate, density and thickness, application rate, treated sides and installation must comply with the classification report.",
+  "relatedProductKeys": []
+}

@@ -1,0 +1,94 @@
+{
+  "entityId": "product:aquawood-protor-finish-l-ng:sl",
+  "translationKey": "product:aquawood-protor-finish-l-ng",
+  "locale": "sl",
+  "status": "review",
+  "title": "Aquawood Protor – Finish L NG",
+  "slug": "aquawood-protor-finish-l-ng",
+  "description": "Končni premaz Aquawood Protor za vhodna vrata nudi odlično UV zaščito in zaščito pred vremenskimi vplivi, poleg tega pa je odporen tudi na praske in kemikalije. Na voljo v transparenten sistemu.",
+  "seo": {
+    "title": "Aquawood Protor – Finish L NG",
+    "description": "Transparentni sistemski premaz za vhodna vrata – 2k",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__aquawood-protor-finish-l-ng.html",
+      "sourceUrl": "https://doral.si/izdelek/aquawood-protor-finish-l-ng/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/aquawood-protor-finish-l-ng/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/aquawood-protor-finish-l-ng/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/aquawood-protor-finish-l-ng/"
+    }
+  ],
+  "categoryKeys": ["category:doors"],
+  "summary": "Transparentni sistemski premaz za vhodna vrata – 2k",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "2,7 kg, 8 kg"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "5808 ff"
+    },
+    {
+      "label": "Čiščenje orodja",
+      "value": "Takoj po uporabi z vodo, kasneje priporočamo ADLER Aqua-Cleaner 80080."
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "12 ur (Čas sušenja je odvisen od podlage, debeline nanosa, temperature, pretočnosti zraka in relativne zračne vlage. Izogibajte se neposredni sončni svetlobi.)"
+    },
+    {
+      "label": "Poraba in način nanosa",
+      "value": "100 enot Aquawood-Protor Base : 7 enot trdilca Aqua-Pur Harter 82220."
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/finishl.jpg",
+      "alt": "Aquawood Protor – Finish L NG",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:protor-primo-tehnical-specification-en",
+      "label": "Tehnični list (EN)",
+      "href": "/documents/protor-primo-tehnical-specification-en.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 302704
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

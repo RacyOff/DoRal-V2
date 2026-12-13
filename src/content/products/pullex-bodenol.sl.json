@@ -1,0 +1,94 @@
+{
+  "entityId": "product:pullex-bodenol:sl",
+  "translationKey": "product:pullex-bodenol",
+  "locale": "sl",
+  "status": "review",
+  "title": "Pullex Bodenöl",
+  "slug": "pullex-bodenol",
+  "description": "Pullex Bodenöl se uporablja za dolgotrajno zaščito lesenih pohodnih površin. Olje se dobro vpija v les, zagotavlja dobro UV obstojnost, zmanjšuje nastajanje razpok in sivenje lesa. Na voljo je v dveh osnovnih odtenkih (Java, Kongo).",
+  "seo": {
+    "title": "Pullex Bodenöl",
+    "description": "Olje za zunanje pohodne površine",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__pullex-bodenol.html",
+      "sourceUrl": "https://doral.si/izdelek/pullex-bodenol/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/pullex-bodenol/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/pullex-bodenol/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/pullex-bodenol/"
+    }
+  ],
+  "categoryKeys": ["category:solvent-materials-pullex"],
+  "summary": "Olje za zunanje pohodne površine",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "750 ml, 2,5 l"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "50527 ff"
+    },
+    {
+      "label": "Čiščenje orodja",
+      "value": "Adlerol Aromatenfrei"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "12 ur (čas sušenja je odvisen od podlage, debeline nanosa, temperature, pretočnosti zraka in relativne zračne vlage...)"
+    },
+    {
+      "label": "Poraba in način nanosa",
+      "value": "15 m2/l, 2 nanosa"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-pulex-bodenol-kantica-1024x1024-1.jpg",
+      "alt": "Pullex Bodenöl",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:pullex-bodenoel-teh-en",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/pullex-bodenoel-teh-en.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 240565
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

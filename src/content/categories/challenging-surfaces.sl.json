@@ -1,0 +1,42 @@
+{
+  "entityId": "category:challenging-surfaces:sl",
+  "translationKey": "category:challenging-surfaces",
+  "locale": "sl",
+  "status": "review",
+  "title": "Zahtevne površine",
+  "slug": "zahtevne-povrsine",
+  "description": "Vsi izdelki iz lesa potrebujejo učinkovito nego in pozornost, da lahko zasijejo v vsej svoji lepoti. Zato vam ponujamo širok nabor izdelkov za različne površine in namene (olja, barve, laki na vodni ali topilni osnovi).",
+  "seo": {
+    "title": "Zahtevne površine",
+    "description": "Vsi izdelki iz lesa potrebujejo učinkovito nego in pozornost, da lahko zasijejo v vsej svoji lepoti. Zato vam ponujamo širok nabor izdelkov za različne površine in namene (olja, ba",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__zahtevne-povrsine.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:internal-coatings",
+  "order": 20,
+  "image": {
+    "src": "/media/categories/challenging-surfaces.jpg",
+    "alt": "Zahtevne površine",
+    "width": 520,
+    "height": 350
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "entityId": "product:lignatur-high-solid-hartgrund-farblos:sl",
+  "translationKey": "product:lignatur-high-solid-hartgrund-farblos",
+  "locale": "sl",
+  "status": "review",
+  "title": "Lignatur High-solid Hartgrund LN100GK9V005259",
+  "slug": "lignatur-high-solid-hartgrund-farblos",
+  "description": "Temeljni premaz lesu da željen odtenek in skupaj z oljem Lignatur Protect Hartol ohranja čudovit, naravni izgled površine. Temeljni premaz je na osnovi Schellack-a, kar omogoča dobro brušenje. Dobavljiv je v različnih barvnih odtenkih. Primeren je za različne tehnike nanosa (čopič, valjček, krpa), lahko pa se ga tudi brizga.",
+  "seo": {
+    "title": "Lignatur High-solid Hartgrund LN100GK9V005259",
+    "description": "Temeljni / osnovni premaz v družini Lignatur olj za zaščito pohištva.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__lignatur-high-solid-hartgrund-farblos.html",
+      "sourceUrl": "https://doral.si/izdelek/lignatur-high-solid-hartgrund-farblos/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/lignatur-high-solid-hartgrund-farblos/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/lignatur-high-solid-hartgrund-farblos/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/lignatur-high-solid-hartgrund-farblos/"
+    }
+  ],
+  "code": "LN100GK9V005259",
+  "categoryKeys": ["category:oils"],
+  "summary": "Temeljni / osnovni premaz v družini Lignatur olj za zaščito pohištva.",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "1l, 5 l, 25 l"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "19008-0-000 Spezial-Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "9- stumpfmatt"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "2 uri"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/slika-izdelka-logo.png",
+      "alt": "Lignatur High-solid Hartgrund LN100GK9V005259",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignatur-high-solid-ln100gk9v005259-pb",
+      "label": "Tehnični list (DE)",
+      "href": "/documents/lignatur-high-solid-ln100gk9v005259-pb.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 29517
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

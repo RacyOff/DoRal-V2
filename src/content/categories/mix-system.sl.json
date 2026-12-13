@@ -1,0 +1,42 @@
+{
+  "entityId": "category:mix-system:sl",
+  "translationKey": "category:mix-system",
+  "locale": "sl",
+  "status": "review",
+  "title": "Mix sistem",
+  "slug": "mix-sistem",
+  "description": "K vsaki stranki in vsakemu projektu pristopamo individualno, kar si štejemo v prednost pred konkurenco. Storitev dopolnjujemo z dolgoletnimi izkušnjami in moderno opremo.Težimo k stalnem izobraževanju in uvajanju novosti v naših stroki in tudi k optimizaciji delovnih procesov. Le dobra organizacija in sproščeni odnosi vodijo do pravih rezultatov.",
+  "seo": {
+    "title": "Mix sistem",
+    "description": "K vsaki stranki in vsakemu projektu pristopamo individualno, kar si štejemo v prednost pred konkurenco. Storitev dopolnjujemo z dolgoletnimi izkušnjami in moderno opremo.Težimo k s",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__splosna-uporaba__mix-sistem.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/mix-sistem/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/splosna-uporaba/mix-sistem/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:general-use",
+  "order": 50,
+  "image": {
+    "src": "/media/categories/mix-system.jpg",
+    "alt": "Mix sistem",
+    "width": 520,
+    "height": 350
+  }
+}

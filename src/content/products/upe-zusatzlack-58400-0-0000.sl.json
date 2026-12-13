@@ -1,0 +1,86 @@
+{
+  "entityId": "product:upe-zusatzlack-58400-0-0000:sl",
+  "translationKey": "product:upe-zusatzlack-58400-0-0000",
+  "locale": "sl",
+  "status": "review",
+  "title": "UPE Zusatzlack 58400-0-0000",
+  "slug": "upe-zusatzlack-58400-0-0000",
+  "description": "UPE Zusatzlack 58400-0-0000 je raztopina, ki vsebuje peroksid in deluje kot pomožni lak za UPE lake, ki se brizgajo. Je nearomatičen, z optimiziranim VOC.",
+  "seo": {
+    "title": "UPE Zusatzlack 58400-0-0000",
+    "description": "Pomožni lak za ostale PU lake",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__upe-zusatzlack-58400-0-0000.html",
+      "sourceUrl": "https://doral.si/izdelek/upe-zusatzlack-58400-0-0000/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/upe-zusatzlack-58400-0-0000/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/upe-zusatzlack-58400-0-0000/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/upe-zusatzlack-58400-0-0000/"
+    }
+  ],
+  "categoryKeys": ["category:special-products"],
+  "summary": "Pomožni lak za ostale PU lake",
+  "features": [
+    {
+      "label": "Razmerje mešanja",
+      "value": "100 delov laka : 10 delov laka Zusatzlack 58400-0-0000"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "33971-0-0000 Puridur - Verdünnung ali 19947-0-0000 Special - Verdünnung"
+    },
+    {
+      "label": "Odprti čas mešanice",
+      "value": "9-12 min"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/slika-izdelka-logo.png",
+      "alt": "UPE Zusatzlack 58400-0-0000",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:58400-0-0000-upe-zusatzlack-2",
+      "label": "Tehnični list (DE)",
+      "href": "/documents/58400-0-0000-upe-zusatzlack-2.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 68425
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

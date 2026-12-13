@@ -1,0 +1,125 @@
+{
+  "entityId": "product:puridur-saphir-33560:sl",
+  "translationKey": "product:puridur-saphir-33560",
+  "locale": "sl",
+  "status": "review",
+  "title": "Puridur Saphir 33560",
+  "slug": "puridur-saphir-33560",
+  "description": "PURIDUR SAPHIR 33560 je visoko kakovosten in izredno učinkovit 2K brezbarvni univerzalni lak za pohištvo (MDF, masivni les, furnir… ), primeren za profesionalno uporabo. Primeren za različne načine aplikacij za notranje pohištvo. Uporablja se kot temeljni ali zaključni premaz (tudi za že obarvane površine). Izredno mehansko in UV obstojen.",
+  "seo": {
+    "title": "Puridur Saphir 33560",
+    "description": "Univerzalni 2K premaz za zahtevne površine",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "detailSections",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__puridur-saphir-33560.html",
+      "sourceUrl": "https://doral.si/izdelek/puridur-saphir-33560/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/puridur-saphir-33560/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/puridur-saphir-33560/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/puridur-saphir-33560/"
+    }
+  ],
+  "categoryKeys": ["category:polyurethane-acrylic-coatings"],
+  "summary": "Univerzalni 2K premaz za zahtevne površine",
+  "features": [
+    {
+      "label": "Razmerje mešanja",
+      "value": "100 delov laka 33560 : 10 delov trdilca 38080-0-0000"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "33971-0-0000 Puridur - Verdünnung ali 19947-0-0000 Special - Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "3: satin-gloss, 5: polsijajni, 6: antik, 7: antik mat, 8: mat, 9: globoki mat"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "Prašno suh - 15 min; Dotik - 3-4 ure; Popolnoma suh - 16 ur"
+    },
+    {
+      "label": "Odprti čas mešanice",
+      "value": "po dodajanju trdilca 48 ur"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/votteler-puridur-saphir.jpg",
+      "alt": "Puridur Saphir 33560",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:puridur-saphir-33560-0000",
+      "label": "Tehnični list (DE)",
+      "href": "/documents/puridur-saphir-33560-0000.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 211041
+    },
+    {
+      "id": "document:puridur-saphir-ng-2",
+      "label": "Letak (SI)",
+      "href": "/documents/puridur-saphir-ng-2.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 675857
+    },
+    {
+      "id": "document:letak-puridur-saphir",
+      "label": "Letak (DE)",
+      "href": "/documents/letak-puridur-saphir.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 649734
+    }
+  ],
+  "uses": [],
+  "detailSections": [
+    {
+      "title": "Prednosti",
+      "items": [
+        "ohranja se naravni izgled lesa zaradi UV abzorberjev (odlična UV obstojnost)",
+        "hitro brušenje",
+        "enostavna obdelava, dobra stabilnost",
+        "visoka mehanska odpornost",
+        "nizka poraba",
+        "dobra polnilna moč"
+      ]
+    }
+  ],
+  "relatedProductKeys": []
+}

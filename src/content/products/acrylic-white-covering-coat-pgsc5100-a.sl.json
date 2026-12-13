@@ -1,0 +1,77 @@
+{
+  "entityId": "product:acrylic-white-covering-coat-pgsc5100-a:sl",
+  "translationKey": "product:acrylic-white-covering-coat-pgsc5100-a",
+  "locale": "sl",
+  "status": "review",
+  "title": "Akrilni beli pokrivni lak PGSC5100-A",
+  "slug": "akrilni-beli-pokrivni-lak-pgsc5100-a",
+  "description": "Beli pokrivni lak PGSC5100 je izdelan na osnovi posebnih akrilno-vinilnih smol. Uporablja se kot pokrivni premaz za pohištvo na lesu z odprtimi porami, kot sta hrast in brest. Za izboljšanje njegove trdote vam svetujemo, da ga mešate z INUR3051. Lak je izredno UV obstojen.",
+  "seo": {
+    "title": "Akrilni beli pokrivni lak PGSC5100-A",
+    "description": "Akrilni beli pokrivni lak",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__akrilni-beli-pokrivni-lak-pgsc5100-a.html",
+      "sourceUrl": "https://doral.si/izdelek/akrilni-beli-pokrivni-lak-pgsc5100-a/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/akrilni-beli-pokrivni-lak-pgsc5100-a/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/akrilni-beli-pokrivni-lak-pgsc5100-a/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/akrilni-beli-pokrivni-lak-pgsc5100-a/"
+    }
+  ],
+  "code": "PGSC5100-A",
+  "categoryKeys": ["category:acrylic-coatings"],
+  "summary": "Akrilni beli pokrivni lak",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "5 l; 25 l"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "30 % DILLS00N"
+    },
+    {
+      "label": "Razmerje mešanja",
+      "value": "20 % INUR3051"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/icro-koncni-lak-1024x1024-1-1-1.jpg",
+      "alt": "Akrilni beli pokrivni lak PGSC5100-A",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

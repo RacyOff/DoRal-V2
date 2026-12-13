@@ -1,0 +1,42 @@
+{
+  "entityId": "category:mix-system:en",
+  "translationKey": "category:mix-system",
+  "locale": "en",
+  "status": "review",
+  "title": "Mix system",
+  "slug": "mix-system",
+  "description": "We approach each client and each project individually, which we consider an advantage over the competition. We complement the service with many years of experience and modern equipment.We strive for continuous education and the introduction of innovations in our profession, as well as the optimization of work processes. Only good organization and relaxed relationships lead to the right results.",
+  "seo": {
+    "title": "Mix system",
+    "description": "We approach each client and each project individually, which we consider an advantage over the competition. We complement the service with many years of experience and modern equip",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/en__product-category__paints-and-coatings-for-wood__internal-coatings__general-use__mix-system.html",
+      "sourceUrl": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/mix-system/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/mix-system/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:general-use",
+  "order": 50,
+  "image": {
+    "src": "/media/categories/mix-system.jpg",
+    "alt": "Mix system",
+    "width": 520,
+    "height": 350
+  }
+}

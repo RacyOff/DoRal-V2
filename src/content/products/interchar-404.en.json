@@ -1,0 +1,103 @@
+{
+  "entityId": "product:interchar-404:en",
+  "translationKey": "product:interchar-404",
+  "locale": "en",
+  "status": "review",
+  "title": "Interchar 404",
+  "slug": "interchar-404",
+  "description": "One-component solvent-based intumescent coating.",
+  "seo": {
+    "title": "Interchar 404",
+    "description": "Solvent-based one-component intumescent coating",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__interchar-404.html",
+      "sourceUrl": "https://doral.si/en/product/interchar-404/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/interchar-404/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:passive-fire-protection"],
+  "summary": "Solvent-based one-component intumescent coating",
+  "features": [
+    {
+      "label": "Dry matter (in %)",
+      "value": "75%±2%"
+    },
+    {
+      "label": "Gloss",
+      "value": "matte"
+    },
+    {
+      "label": "Specific weight",
+      "value": "1,37 kg/L"
+    },
+    {
+      "label": "Packaging",
+      "value": "20l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/2023-06-21-12-58-46-international-interchar-iskanje-google-mozilla-firefox1.png",
+      "alt": "Interchar 404",
+      "width": 450,
+      "height": 526
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interchar-404-slo-tehnicni-list",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/interchar-404-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 312443
+    },
+    {
+      "id": "document:interchar-404-eng-tehnical-specification",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/interchar-404-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 276781
+    },
+    {
+      "id": "document:interchar-404-letak",
+      "label": "Flyer",
+      "href": "/documents/interchar-404-letak.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 8426841
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

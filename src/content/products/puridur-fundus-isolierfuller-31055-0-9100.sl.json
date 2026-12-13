@@ -1,0 +1,94 @@
+{
+  "entityId": "product:puridur-fundus-isolierfuller-31055-0-9100:sl",
+  "translationKey": "product:puridur-fundus-isolierfuller-31055-0-9100",
+  "locale": "sl",
+  "status": "review",
+  "title": "Puridur Fundus isolierfuller 31055-0-9100",
+  "slug": "puridur-fundus-isolierfuller-31055-0-9100",
+  "description": "Primeren za masivo ali MDF. Premaz je dobro izolativen in odlično zapolni pore lesa. Enostavno se ga obarva v željen odtenek, tako da dodamo 20 % Variopur plus končnega premaza.",
+  "seo": {
+    "title": "Puridur Fundus isolierfuller 31055-0-9100",
+    "description": "Aakrilni temelj z visoko polnilno močjo in dobrimi brusnimi lastnosti.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__puridur-fundus-isolierfuller-31055-0-9100.html",
+      "sourceUrl": "https://doral.si/izdelek/puridur-fundus-isolierfuller-31055-0-9100/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/puridur-fundus-isolierfuller-31055-0-9100/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/puridur-fundus-isolierfuller-31055-0-9100/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/puridur-fundus-isolierfuller-31055-0-9100/"
+    }
+  ],
+  "categoryKeys": ["category:polyurethane-acrylic-coatings"],
+  "summary": "Aakrilni temelj z visoko polnilno močjo in dobrimi brusnimi lastnosti.",
+  "features": [
+    {
+      "label": "Razmerje mešanja",
+      "value": "100 delov laka 31055 : 20 delov trdilca 38055-0-0000"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "33971-0-0000 Puridur - Verdünnung ali 19947-0-0000 Special - Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "brez"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "Prašno suh - 20 min; Dotik - 3 ure ; Popolnoma suh - 16 ur"
+    },
+    {
+      "label": "Odprti čas mešanice",
+      "value": "po dodajanju trdilca 3-4 ure"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/votteler-puridur-fundus.jpg",
+      "alt": "Puridur Fundus isolierfuller 31055-0-9100",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:puridur-fundus-31055-0-9100",
+      "label": "Tehnični list (DE)",
+      "href": "/documents/puridur-fundus-31055-0-9100.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 180530
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

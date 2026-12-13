@@ -1,0 +1,86 @@
+{
+  "entityId": "product:lignatur-high-solid-hartgrund-farblos:en",
+  "translationKey": "product:lignatur-high-solid-hartgrund-farblos",
+  "locale": "en",
+  "status": "review",
+  "title": "Lignatur High-solid Hartgrund LN100GK9V005259",
+  "slug": "lignatur-high-solid-hartgrund-farblos",
+  "description": "The primer gives the wood the desired shade and, together with the Lignatur Protect Hartol oil, preserves the beautiful, natural appearance of the surface. The primer is based on Schellack, which allows for good sanding. It is available in different color shades. It is suitable for various application techniques (brush, roller, cloth), but it can also be sprayed.",
+  "seo": {
+    "title": "Lignatur High-solid Hartgrund LN100GK9V005259",
+    "description": "Lignatur High – Solid Hartgrund is used as a primer in the Lignatur family of furniture protection oils.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__lignatur-high-solid-hartgrund-farblos.html",
+      "sourceUrl": "https://doral.si/en/product/lignatur-high-solid-hartgrund-farblos/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/lignatur-high-solid-hartgrund-farblos/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "LN100GK9V005259",
+  "categoryKeys": ["category:oils"],
+  "summary": "Lignatur High – Solid Hartgrund is used as a primer in the Lignatur family of furniture protection oils.",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "1l, 5 l, 25 l"
+    },
+    {
+      "label": "Diluent",
+      "value": "19008-0-000 Spezial-Verdünnung"
+    },
+    {
+      "label": "Gloss",
+      "value": "9- stumpfmatt"
+    },
+    {
+      "label": "Drying time",
+      "value": "2 hours"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/slika-izdelka-logo.png",
+      "alt": "Lignatur High-solid Hartgrund LN100GK9V005259",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignatur-high-solid-ln100gk9v005259-pb",
+      "label": "Technical sheet (DE)",
+      "href": "/documents/lignatur-high-solid-ln100gk9v005259-pb.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 29517
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

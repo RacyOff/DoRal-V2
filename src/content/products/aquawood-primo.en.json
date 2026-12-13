@@ -1,0 +1,96 @@
+{
+  "entityId": "product:aquawood-primo:en",
+  "translationKey": "product:aquawood-primo",
+  "locale": "en",
+  "status": "review",
+  "title": "Aquawood Primo",
+  "slug": "aquawood-primo",
+  "description": "The combination of active ingredients in the foundation Aquawood Tig Highres offers protection against bruises and wood fungi (certificate: ÖNORM B3803 and DIN 68800-3), and at the same time contains high-quality iron oxide pigments that contribute to excellent UV protection. Impregnation helps to stabilize the lignin in the wood and equalizes the color tone of the wooden surface (equalization). Main features: good chemical protection stabilization of lignin unify the wood structure (equalization)",
+  "seo": {
+    "title": "Aquawood Primo",
+    "description": "Set for maintenance of transparent windows.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "detailSections",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__aquawood-primo.html",
+      "sourceUrl": "https://doral.si/en/product/aquawood-primo/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/aquawood-primo/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:windows"],
+  "summary": "Set for maintenance of transparent windows.",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "4 L, 22 L"
+    },
+    {
+      "label": "Article no.",
+      "value": "5432 ff"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/primo1a.jpg",
+      "alt": "Aquawood Primo",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:aquawood-primo-a1-tmb-5451-si",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/aquawood-primo-a1-tmb-5451-si.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 340428
+    },
+    {
+      "id": "document:letak-okna",
+      "label": "Flyer (SI)",
+      "href": "/documents/letak-okna.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1045306
+    }
+  ],
+  "uses": [],
+  "detailSections": [
+    {
+      "title": "Main features",
+      "items": [
+        "good chemical protection",
+        "stabilization of lignin",
+        "unify the wood structure (equalization)"
+      ]
+    }
+  ],
+  "relatedProductKeys": []
+}

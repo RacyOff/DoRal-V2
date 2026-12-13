@@ -1,0 +1,101 @@
+{
+  "entityId": "product:aquawood-primo:sl",
+  "translationKey": "product:aquawood-primo",
+  "locale": "sl",
+  "status": "review",
+  "title": "Aquawood Primo",
+  "slug": "aquawood-primo",
+  "description": "Kombinacija aktivnih sestavin v temelju Aquawood Primo nudi zaščito pred modrivkami in lesnimi glivami (certifikat: ÖNORM B3803 in DIN 68800-3), obenem pa vsebuje kvalitetne železo oksidne pigmente, ki prispevajo k odlični UV – zaščiti. Impregnacija pripomore k stabilizaciji lignina v lesu in izenačuje barvni ton lesene površine (egalizacija). Glavne lastnosti: dobra kemična zaščita stabilizacija lignina poenoti lesno strukturo (egalizacija)",
+  "seo": {
+    "title": "Aquawood Primo",
+    "description": "Set za vzdrževanje transparentnih oken",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "detailSections",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__aquawood-primo.html",
+      "sourceUrl": "https://doral.si/izdelek/aquawood-primo/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/aquawood-primo/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/aquawood-primo/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/aquawood-primo/"
+    }
+  ],
+  "categoryKeys": ["category:windows"],
+  "summary": "Set za vzdrževanje transparentnih oken",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "4 L, 22 L"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "5432 ff"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/primo1a.jpg",
+      "alt": "Aquawood Primo",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:aquawood-primo-a1-tmb-5451-si",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/aquawood-primo-a1-tmb-5451-si.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 340428
+    },
+    {
+      "id": "document:letak-okna",
+      "label": "Letak (SI)",
+      "href": "/documents/letak-okna.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1045306
+    }
+  ],
+  "uses": [],
+  "detailSections": [
+    {
+      "title": "Glavne lastnosti",
+      "items": [
+        "dobra kemična zaščita",
+        "stabilizacija lignina",
+        "poenoti lesno strukturo (egalizacija)"
+      ]
+    }
+  ],
+  "relatedProductKeys": []
+}

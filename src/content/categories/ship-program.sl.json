@@ -1,0 +1,41 @@
+{
+  "entityId": "category:ship-program:sl",
+  "translationKey": "category:ship-program",
+  "locale": "sl",
+  "status": "review",
+  "title": "Ladijski program",
+  "slug": "ladijski-program",
+  "description": null,
+  "seo": {
+    "title": "Ladijski program",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-kovino__ladijski-program.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-kovino/ladijski-program/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-kovino/ladijski-program/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:paints-and-coatings-for-metal",
+  "order": 50,
+  "image": {
+    "src": "/media/categories/ship-program.jpg",
+    "alt": "Ladijski program",
+    "width": 1108,
+    "height": 1000
+  }
+}

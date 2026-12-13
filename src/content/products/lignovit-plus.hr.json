@@ -1,0 +1,74 @@
+{
+  "entityId": "product:lignovit-plus:hr",
+  "translationKey": "product:lignovit-plus",
+  "locale": "hr",
+  "status": "review",
+  "title": "Lignovit Plus",
+  "slug": "lignovit-plus",
+  "description": "Lignovit Plus je visokokvalitetna transparentna lazura na bazi vode s visokim udjelom suhe tvari. Lazura ima dobru moć punjenja i dugotrajna je. Zbog posebne kombinacije akrilnih alkidnih smola, lazura se dobro upija u drvo, a premazana površina je dugotrajno zaštićena. Premaz je pogodan za nanošenje četkom, valjkom ili Vakumatom®. Lignovit Plus nije izuzetan samo zbog svoje tehnologije, već i zbog mogućnosti bojanja u različitim nijansama s ADLER | MIX sustav. Izbor nijansi Lignovita Plus je izuzetno širok jer nudi prirodne i šarene nijanse.",
+  "seo": {
+    "title": "Lignovit Plus",
+    "description": "Srednjeslojna lazura",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/lignovit-plus/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:water-materials-lignovit"],
+  "summary": "Srednjeslojna lazura",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "4 L, 18 L"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-lignovit-plus-kantica-1024x1024-1.jpg",
+      "alt": "Lignovit Plus",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignovit-plus-teh-si-3",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/lignovit-plus-teh-si-3.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 321498
+    },
+    {
+      "id": "document:letak-lignovit-plus-2",
+      "label": "Flyer (SI)",
+      "href": "/documents/letak-lignovit-plus-2.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 2152940
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

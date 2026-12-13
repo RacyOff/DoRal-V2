@@ -1,0 +1,94 @@
+{
+  "entityId": "product:upe-lack-mit-uv-absorber-53070-1-0000:sl",
+  "translationKey": "product:upe-lack-mit-uv-absorber-53070-1-0000",
+  "locale": "sl",
+  "status": "review",
+  "title": "UPE – lack mit UV absorber 53070-1-0000",
+  "slug": "upe-lack-mit-uv-absorber-53070-1-0000",
+  "description": "UPE – lack 53070-1-000 je lak, visokega sijaj, s peroksidom in brez perafina. Vsebuje UV absorberje. Narejen je na osnovi nenasičneih poliestrskih smol. Je izredno odporen na temperaturne in klimatske spremembe. Enostaven za brušenje.",
+  "seo": {
+    "title": "UPE – lack mit UV absorber 53070-1-0000",
+    "description": "Tiksotropični lak z UV absorberji – visoki sijaj",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__upe-lack-mit-uv-absorber-53070-1-0000.html",
+      "sourceUrl": "https://doral.si/izdelek/upe-lack-mit-uv-absorber-53070-1-0000/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/upe-lack-mit-uv-absorber-53070-1-0000/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/upe-lack-mit-uv-absorber-53070-1-0000/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/upe-lack-mit-uv-absorber-53070-1-0000/"
+    }
+  ],
+  "categoryKeys": ["category:special-products"],
+  "summary": "Tiksotropični lak z UV absorberji – visoki sijaj",
+  "features": [
+    {
+      "label": "Razmerje mešanja",
+      "value": "100 delov laka 53070-1-0000: 0,5 – 1,0 delov aceleratorja 59333-0-0000 : 10 delov pomožnega laka 58400-0-0000"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "59 999-0-0000 razredčilo za UPE®-LAKE"
+    },
+    {
+      "label": "Sijaj",
+      "value": "1- visoki sijaj"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "popolnoma suh : 24 ur"
+    },
+    {
+      "label": "Odprti čas mešanice",
+      "value": "po dodajanju trdilca 3 ure"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/slika-izdelka-logo.png",
+      "alt": "UPE – lack mit UV absorber 53070-1-0000",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:53070-1-0000-upe-lack-mit-uv-absorber-2",
+      "label": "Tehnični list (DE)",
+      "href": "/documents/53070-1-0000-upe-lack-mit-uv-absorber-2.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 47330
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

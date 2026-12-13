@@ -1,0 +1,42 @@
+{
+  "entityId": "category:aviation-programs:hr",
+  "translationKey": "category:aviation-programs",
+  "locale": "hr",
+  "status": "review",
+  "title": "Zrakoplovni programi",
+  "slug": "aviation-programs",
+  "description": "Certificirani sustavi premaza AkzoNobel Aerospace Coatings, tehničko savjetovanje i popis kvalificiranih proizvoda za zrakoplovstvo.",
+  "seo": {
+    "title": "Zrakoplovni programi",
+    "description": "Certificirani sustavi premaza AkzoNobel Aerospace Coatings, tehničko savjetovanje i popis kvalificiranih proizvoda za zrakoplovstvo.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 customize-page.mjs runtime category definition."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "slug", "description", "parentKey", "legacyRoutes"],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-metal/aviation-programs/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product-category/paints-and-coatings-for-metal/aviation-programs/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:paints-and-coatings-for-metal",
+  "order": 70,
+  "image": {
+    "src": "/media/categories/aviation-programs.jpg",
+    "alt": "Zrakoplovni programi",
+    "width": 1920,
+    "height": 1080
+  }
+}

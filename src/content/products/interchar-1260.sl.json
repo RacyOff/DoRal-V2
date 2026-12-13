@@ -1,0 +1,108 @@
+{
+  "entityId": "product:interchar-1260:sl",
+  "translationKey": "product:interchar-1260",
+  "locale": "sl",
+  "status": "review",
+  "title": "Interchar 1260",
+  "slug": "interchar-1260",
+  "description": "Enokomponentni intumestenčni premaz na vodni osnovi.",
+  "seo": {
+    "title": "Interchar 1260",
+    "description": "Enokomponentni intumestenčni premaz na vodni osnovi",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__interchar-1260.html",
+      "sourceUrl": "https://doral.si/izdelek/interchar-1260/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/interchar-1260/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/interchar-1260/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/interchar-1260/"
+    }
+  ],
+  "categoryKeys": ["category:passive-fire-protection"],
+  "summary": "Enokomponentni intumestenčni premaz na vodni osnovi",
+  "features": [
+    {
+      "label": "Suha snov (v %)",
+      "value": "73%±3%"
+    },
+    {
+      "label": "Sijaj",
+      "value": "mat"
+    },
+    {
+      "label": "Specifična teža",
+      "value": "1,46kg/L"
+    },
+    {
+      "label": "Embalaža",
+      "value": "20l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/2023-06-21-12-58-46-international-interchar-iskanje-google-mozilla-firefox1.png",
+      "alt": "Interchar 1260",
+      "width": 450,
+      "height": 526
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interchar-1260-slo-tehnicni-list",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/interchar-1260-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 312463
+    },
+    {
+      "id": "document:interchar-1260-eng-tehnical-specification",
+      "label": "Tehnični list (EN)",
+      "href": "/documents/interchar-1260-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 289176
+    },
+    {
+      "id": "document:interchar-1260-letak",
+      "label": "Letak",
+      "href": "/documents/interchar-1260-letak.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 10014890
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

@@ -1,0 +1,42 @@
+{
+  "entityId": "category:doors:sl",
+  "translationKey": "category:doors",
+  "locale": "sl",
+  "status": "review",
+  "title": "Vrata",
+  "slug": "vrata",
+  "description": "Vhodna vrata so ogledalo vsake hiše in so zaslužna za dober prvi vtis. Ne služijo le kot pomemben arhitekturni element, ampak imajo tudi funkcijo zaščite pred zunanjimi vremenskimi vplivi. Premazni sistemi na vhodnih vratih so stalno izpostavljeni toploti, mrazu, dežju in UV sevanju.Inovativen sistem Aquawood Protor NG je uspel postaviti nove standarde na področju zaščite vhodnih vrat.",
+  "seo": {
+    "title": "Vrata",
+    "description": "Vhodna vrata so ogledalo vsake hiše in so zaslužna za dober prvi vtis. Ne služijo le kot pomemben arhitekturni element, ampak imajo tudi funkcijo zaščite pred zunanjimi vremenskimi",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-les__zunanji-premazi__vrata.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/vrata/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/vrata/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:external-coatings",
+  "order": 20,
+  "image": {
+    "src": "/media/categories/doors.jpg",
+    "alt": "Vrata",
+    "width": 520,
+    "height": 350
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "entityId": "product:interprime-198:sl",
+  "translationKey": "product:interprime-198",
+  "locale": "sl",
+  "status": "review",
+  "title": "Interprime 198",
+  "slug": "interprime-198",
+  "description": "Enokomponentni, hitrosušeči, univerzalni alkidni temeljni premaz.",
+  "seo": {
+    "title": "Interprime 198",
+    "description": "Enokomponentni, hitrosušeči, univerzalni alkidni temeljni premaz",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__interprime-198.html",
+      "sourceUrl": "https://doral.si/izdelek/interprime-198/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/interprime-198/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/interprime-198/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/interprime-198/"
+    }
+  ],
+  "categoryKeys": [
+    "category:constructions",
+    "category:transport-mechanical-engineering-mining"
+  ],
+  "summary": "Enokomponentni, hitrosušeči, univerzalni alkidni temeljni premaz",
+  "features": [
+    {
+      "label": "Suha snov (v %)",
+      "value": "41 %"
+    },
+    {
+      "label": "Sijaj",
+      "value": "mat"
+    },
+    {
+      "label": "Specifična teža",
+      "value": "1,26kg/L"
+    },
+    {
+      "label": "Embalaža",
+      "value": "20l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/ena-kantica.jpg",
+      "alt": "Interprime 198",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interprime-198-slo-tehnicni-list",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/interprime-198-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 312400
+    },
+    {
+      "id": "document:interprime-198-eng-tehnical-specification",
+      "label": "Tehnični list (EN)",
+      "href": "/documents/interprime-198-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 275980
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

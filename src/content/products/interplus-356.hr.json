@@ -1,0 +1,82 @@
+{
+  "entityId": "product:interplus-356:hr",
+  "translationKey": "product:interplus-356",
+  "locale": "hr",
+  "status": "review",
+  "title": "Interplus 356",
+  "slug": "interplus-356",
+  "description": "Metalik pigmentiran aluminijem i lamelarnim liskunastim željeznim oksidom za povećanu otpornost na koroziju. Premaz za održavanje visoke učinkovitosti za korištenje na raznim površinama uključujući zahrđali čelik očišćen ručno ili električnim alatom. Posebno dizajniran za korištenje na niskim temperaturama ili gdje je neophodno brzo nanošenje drugog premaza. Idealan za korištenje u kombinaciji s mokrim abrazivnim pjeskarenjem i vodenim pjeskarenjem pod ultra visokim pritiskom. Interplus 356 posebno je koristan u održavanju offshore struktura i drugih agresivnih okruženja kao što su rafinerije, kemijska postrojenja, obalne strukture, tvornice celuloze i papira i mostovi kada suho abrazivno pjeskarenje nije moguće.",
+  "seo": {
+    "title": "Interplus 356",
+    "description": "Nisko VOC, dvokomponentni, interno fleksibilan, čvrst, stvrdnjava na niskim temperaturama (do -5°C 23°F), površinski tolerantan epoksidni temeljni premaz.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/interplus-356/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:energetics", "category:oil-industry"],
+  "summary": "Nisko VOC, dvokomponentni, interno fleksibilan, čvrst, stvrdnjava na niskim temperaturama (do -5°C 23°F), površinski tolerantan epoksidni temeljni premaz.",
+  "features": [
+    {
+      "label": "Suha tvar (u %)",
+      "value": "70 %"
+    },
+    {
+      "label": "Specifična težina",
+      "value": "1,51 kg/L"
+    },
+    {
+      "label": "Pakiranje",
+      "value": "Dio A: 15l Dio B: 5l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/intergard-intertherm-1024x1024-1.jpg",
+      "alt": "Interplus 356",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interplus-356-slo-tehnicni-list",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/interplus-356-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 291241
+    },
+    {
+      "id": "document:interplus-356-eng-tehnical-specification",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/interplus-356-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 296424
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

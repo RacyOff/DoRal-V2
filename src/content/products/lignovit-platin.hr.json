@@ -1,0 +1,74 @@
+{
+  "entityId": "product:lignovit-platin:hr",
+  "translationKey": "product:lignovit-platin",
+  "locale": "hr",
+  "status": "review",
+  "title": "Lignovit Platin",
+  "slug": "lignovit-platin",
+  "description": "Uz Lignovit Platin možete postići spektakularan izgled drvene površine. Posebni pigmenti osiguravaju sjajan, metalik izgled premaza, a površina je dugotrajna zbog dobre refleksije UV svjetla. Provjerena Lignovit tehnologija osigurava jednostavan način nanošenja, izuzetnu otpornost na vremenske utjecaje i prozračnost podloge. Lignovit Platin dodaje završne detalje konačnom izgledu moderne drvene površine. Uz pomoć ADLER | MIX System, Lignovit Platin moguće je bojati u raznim nijansama. Dostupna je od tamne, turmalin crne, do elegantnih sivih tonova, kao što su Quarzgrau (kvarcno siva) ili Achatgrau (ahatno siva), te toplih smeđih tonova.",
+  "seo": {
+    "title": "Lignovit Platin",
+    "description": "Metalizirana lazura",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/lignovit-platin/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:water-materials-lignovit"],
+  "summary": "Metalizirana lazura",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "4 L, 18 L"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-lignovit-platin-kantica-1024x1024-1.jpg",
+      "alt": "Lignovit Platin",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignovit-platin-teh-si-3",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/lignovit-platin-teh-si-3.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 250896
+    },
+    {
+      "id": "document:letak-lignovit-platin-1",
+      "label": "Flyer (SI)",
+      "href": "/documents/letak-lignovit-platin-1.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 710199
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

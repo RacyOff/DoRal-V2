@@ -1,0 +1,108 @@
+{
+  "entityId": "product:interthane-870:en",
+  "translationKey": "product:interthane-870",
+  "locale": "en",
+  "status": "review",
+  "title": "Interthane 870",
+  "slug": "interthane-870",
+  "description": "A two component, high build, acrylic polyurethane finish giving excellent durability and long term recoatability.",
+  "seo": {
+    "title": "Interthane 870",
+    "description": "A two component, high build, acrylic polyurethane finish giving excellent durability and long term recoatability.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__interthane-870.html",
+      "sourceUrl": "https://doral.si/en/product/interthane-870/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "V1 page contained summary only; description mirrored from summary."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/interthane-870/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": [
+    "category:constructions",
+    "category:energetics",
+    "category:transport-mechanical-engineering-mining"
+  ],
+  "summary": "A two component, high build, acrylic polyurethane finish giving excellent durability and long term recoatability.",
+  "features": [
+    {
+      "label": "Dry matter (in %)",
+      "value": "56%±3%"
+    },
+    {
+      "label": "Gloss",
+      "value": "half gloss"
+    },
+    {
+      "label": "Specific weight",
+      "value": "1,47 kg/L"
+    },
+    {
+      "label": "Packaging",
+      "value": "Part A: 17,5l Part B: 2,5l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/intergard-intertherm-1024x1024-1.jpg",
+      "alt": "Interthane 870",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interthane-870-slo-tehnicni-list",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/interthane-870-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 312635
+    },
+    {
+      "id": "document:interthane-870-eng-tehnical-specification",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/interthane-870-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 277233
+    },
+    {
+      "id": "document:interthane-870-letak",
+      "label": "Flyer",
+      "href": "/documents/interthane-870-letak.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 4574840
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

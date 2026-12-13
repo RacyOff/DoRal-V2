@@ -1,0 +1,41 @@
+{
+  "entityId": "category:mix-system:hr",
+  "translationKey": "category:mix-system",
+  "locale": "hr",
+  "status": "review",
+  "title": "Sustav miješanja",
+  "slug": "mix-system",
+  "description": null,
+  "seo": {
+    "title": "Sustav miješanja",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/lib/internationalization.mjs",
+      "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/mix-system/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/mix-system/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:general-use",
+  "order": 50,
+  "image": {
+    "src": "/media/categories/mix-system.jpg",
+    "alt": "Sustav miješanja",
+    "width": 520,
+    "height": 350
+  }
+}

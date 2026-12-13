@@ -1,0 +1,100 @@
+{
+  "entityId": "product:interchar-1120:sl",
+  "translationKey": "product:interchar-1120",
+  "locale": "sl",
+  "status": "review",
+  "title": "Interchar 1120",
+  "slug": "interchar-1120",
+  "description": "Eno komponentni intumestenčni premaz na vodni osnovi",
+  "seo": {
+    "title": "Interchar 1120",
+    "description": "Eno komponentni intumestenčni premaz na vodni osnovi",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__interchar-1120.html",
+      "sourceUrl": "https://doral.si/izdelek/interchar-1120/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "V1 page contained summary only; description mirrored from summary."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/interchar-1120/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/interchar-1120/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/interchar-1120/"
+    }
+  ],
+  "categoryKeys": ["category:passive-fire-protection"],
+  "summary": "Eno komponentni intumestenčni premaz na vodni osnovi",
+  "features": [
+    {
+      "label": "Suha snov (v %)",
+      "value": "68%±3%"
+    },
+    {
+      "label": "Sijaj",
+      "value": "mat"
+    },
+    {
+      "label": "Specifična teža",
+      "value": "1,40kg/L"
+    },
+    {
+      "label": "Embalaža",
+      "value": "20l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/2023-06-21-12-58-46-international-interchar-iskanje-google-mozilla-firefox.png",
+      "alt": "Interchar 1120",
+      "width": 450,
+      "height": 526
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interchar-1120-slo-tehnicni-list",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/interchar-1120-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 312506
+    },
+    {
+      "id": "document:interchar-1120-eng-tehnical-specification",
+      "label": "Tehnični list (EN)",
+      "href": "/documents/interchar-1120-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 290135
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

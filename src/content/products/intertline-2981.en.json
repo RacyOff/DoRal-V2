@@ -1,0 +1,81 @@
+{
+  "entityId": "product:intertline-2981:en",
+  "translationKey": "product:intertline-2981",
+  "locale": "en",
+  "status": "review",
+  "title": "Intertline 2981",
+  "slug": "intertline-2981",
+  "description": "To provide corrosion protection for the internal of steel storage tanks and pipes containing crude oil and a limited range of hydrocarbon products. Interline 2981 is resistant to crude oil at temperatures up to 60°C (140°F).",
+  "seo": {
+    "title": "Intertline 2981",
+    "description": "A solvent free, two component epoxy phenolic lining system.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__intertline-2981.html",
+      "sourceUrl": "https://doral.si/en/product/intertline-2981/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/intertline-2981/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:oil-industry"],
+  "summary": "A solvent free, two component epoxy phenolic lining system.",
+  "features": [
+    {
+      "label": "Dry matter (in %)",
+      "value": "100 %"
+    },
+    {
+      "label": "Specific weight",
+      "value": "1,57 kg/L"
+    },
+    {
+      "label": "Packaging",
+      "value": "Part A: 13,5l Part B: 4,5l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/intergard-intertherm-1024x1024-1.jpg",
+      "alt": "Intertline 2981",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interline-2981-eng-tehnical-specification",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/interline-2981-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 312691
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

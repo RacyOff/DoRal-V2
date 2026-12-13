@@ -1,0 +1,72 @@
+{
+  "entityId": "product:polyurethane-white-topcoat-hq-pgsm340130a:en",
+  "translationKey": "product:polyurethane-white-topcoat-hq-pgsm340130a",
+  "locale": "en",
+  "status": "review",
+  "title": "Polyurethane white topcoat – HQ PGSM340120A",
+  "slug": "polyurethane-white-topcoat-hq-pgsm340130a",
+  "description": "PU coating PGSM340120A is made on the basis of acrylic resins. It is used for all wooden furniture (tables, slats…). The coating is characterized by good strength of the coated surface and the possibility of vertical application.",
+  "seo": {
+    "title": "Polyurethane white topcoat – HQ PGSM340120A",
+    "description": "Polyurethane white topcoat – HQ",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__polyurethane-white-topcoat-hq-pgsm340130a.html",
+      "sourceUrl": "https://doral.si/en/product/polyurethane-white-topcoat-hq-pgsm340130a/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/polyurethane-white-topcoat-hq-pgsm340130a/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "PGSM340130A",
+  "categoryKeys": ["category:polyurethane-coatings"],
+  "summary": "Polyurethane white topcoat – HQ",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "5 l; 25 l"
+    },
+    {
+      "label": "Diluent",
+      "value": "30 % DILL0002/DILL0001"
+    },
+    {
+      "label": "Mixing ratio",
+      "value": "50 % INLL0102"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/icro-koncni-lak-1024x1024-1-1-1.jpg",
+      "alt": "Polyurethane white topcoat – HQ PGSM340120A",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

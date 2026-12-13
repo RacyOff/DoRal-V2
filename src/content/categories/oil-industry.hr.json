@@ -1,0 +1,41 @@
+{
+  "entityId": "category:oil-industry:hr",
+  "translationKey": "category:oil-industry",
+  "locale": "hr",
+  "status": "review",
+  "title": "Naftna industrija",
+  "slug": "oil-industry",
+  "description": null,
+  "seo": {
+    "title": "Naftna industrija",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/lib/internationalization.mjs",
+      "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-metal/oil-industry/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product-category/paints-and-coatings-for-metal/oil-industry/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:paints-and-coatings-for-metal",
+  "order": 30,
+  "image": {
+    "src": "/media/categories/oil-industry.jpg",
+    "alt": "Naftna industrija",
+    "width": 800,
+    "height": 722
+  }
+}

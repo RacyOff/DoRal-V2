@@ -1,0 +1,73 @@
+{
+  "entityId": "product:protor-primo:hr",
+  "translationKey": "product:protor-primo",
+  "locale": "hr",
+  "status": "review",
+  "title": "Protor Primo",
+  "slug": "protor-primo",
+  "description": "Protor Primo je osnovna zaštita sustava na bazi otapala koju preporučuju Adlerovi stručnjaci za zaštitu tvrdog drva s dubokim porama (npr. hrast). Protor Primo se suši sporije i upija dublje od alternativnih vodenih podloga.",
+  "seo": {
+    "title": "Protor Primo",
+    "description": "Solventni temeljni premaz za sistemsku zaštitu prozora i vrata (tvrdo drvo)",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/protor-primo/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:doors"],
+  "summary": "Solventni temeljni premaz za sistemsku zaštitu prozora i vrata (tvrdo drvo)",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "750 ml, 2,5 L"
+    },
+    {
+      "label": "Vrijeme sušenja",
+      "value": "12 sati (Vrijeme sušenja ovisi o podlozi, debljini premaza, temperaturi, protoku zraka i relativnoj vlažnosti zraka. Izbjegavajte direktnu sunčevu svjetlost.)"
+    },
+    {
+      "label": "Potrošnja i način primjene",
+      "value": "nema miješanja"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/protorprimo.jpg",
+      "alt": "Protor Primo",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:protor-primo-tehnical-specification-en",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/protor-primo-tehnical-specification-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 302704
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

@@ -1,0 +1,72 @@
+{
+  "entityId": "product:polyurethane-white-topcoat-eco-pgsm525020a:en",
+  "translationKey": "product:polyurethane-white-topcoat-eco-pgsm525020a",
+  "locale": "en",
+  "status": "review",
+  "title": "Polyurethane white enamel – ECO PGSM525020A",
+  "slug": "polyurethane-white-topcoat-eco-pgsm525020a",
+  "description": "Universal white thixotropic polyurethane enamel for spray application. Excellent resistance to cold liquids, good scratch resistance, good softness to the touch, excellent resistance to yellowing, thixotropic, but with high stress relief on the surfaces. The enamel is compatible with the ICROMIX tinting system.",
+  "seo": {
+    "title": "Polyurethane white enamel – ECO PGSM525020A",
+    "description": "Polyurethane white enamel",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__polyurethane-white-topcoat-eco-pgsm525020a.html",
+      "sourceUrl": "https://doral.si/en/product/polyurethane-white-topcoat-eco-pgsm525020a/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/polyurethane-white-topcoat-eco-pgsm525020a/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "PGSM525020A",
+  "categoryKeys": ["category:polyurethane-coatings"],
+  "summary": "Polyurethane white enamel",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "5 l; 25 l"
+    },
+    {
+      "label": "Diluent",
+      "value": "30 % DILL0002/DILLS000N"
+    },
+    {
+      "label": "Mixing ratio",
+      "value": "50 % INLL0102"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/icro-koncni-lak-1024x1024-1-1-1.jpg",
+      "alt": "Polyurethane white enamel – ECO PGSM525020A",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

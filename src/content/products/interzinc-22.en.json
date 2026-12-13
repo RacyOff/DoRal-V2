@@ -1,0 +1,94 @@
+{
+  "entityId": "product:interzinc-22:en",
+  "translationKey": "product:interzinc-22",
+  "locale": "en",
+  "status": "review",
+  "title": "Interzinc 22",
+  "slug": "interzinc-22",
+  "description": "A zinc rich primer suitable for use with a wide range of high performance systems and topcoats in both maintenance and new construction of bridges, tanks, pipework, offshore structures and structural steelwork. Interzinc 22 can also be used as tank coating suitable for the carriage of different chemical cargoes (e.g. styrene) according to International Paint’s chemical resistance guide. Provides excellent corrosion protection for correctly prepared steel substrates, up to temperatures of 1004°F (540°C) when suitably topcoated.",
+  "seo": {
+    "title": "Interzinc 22",
+    "description": "A two component, rapid recoat, fast curing solvent based inorganic zinc rich ethyl silicate primer, containing 85% zinc by weight in the dry film.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__interzinc-22.html",
+      "sourceUrl": "https://doral.si/en/product/interzinc-22/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/interzinc-22/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:oil-industry"],
+  "summary": "A two component, rapid recoat, fast curing solvent based inorganic zinc rich ethyl silicate primer, containing 85% zinc by weight in the dry film.",
+  "features": [
+    {
+      "label": "Dry matter (in %)",
+      "value": "63 %"
+    },
+    {
+      "label": "Gloss",
+      "value": "mat"
+    },
+    {
+      "label": "Specific weight",
+      "value": "2,44 kg/L"
+    },
+    {
+      "label": "Packaging",
+      "value": "Part A: 10,42l Part B: 3,36l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/intergard-intertherm-1024x1024-1.jpg",
+      "alt": "Interzinc 22",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interzinc-22-slo-tehnicni-list",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/interzinc-22-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 315024
+    },
+    {
+      "id": "document:interzinc-22-eng-tehnical-specification",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/interzinc-22-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 298525
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

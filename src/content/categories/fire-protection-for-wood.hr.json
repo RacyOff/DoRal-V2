@@ -1,0 +1,42 @@
+{
+  "entityId": "category:fire-protection-for-wood:hr",
+  "translationKey": "category:fire-protection-for-wood",
+  "locale": "hr",
+  "status": "review",
+  "title": "Protupožarna zaštita drva",
+  "slug": "fire-protection-for-wood",
+  "description": "Protupožarni premazi i impregnacijski sustavi za unutarnje i vanjske drvene površine.",
+  "seo": {
+    "title": "Protupožarna zaštita drva",
+    "description": "Protupožarni premazi i impregnacijski sustavi za unutarnje i vanjske drvene površine.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 customize-page.mjs runtime category definition."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "slug", "description", "parentKey", "legacyRoutes"],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-wood/fire-protection-for-wood/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product-category/paints-and-coatings-for-wood/fire-protection-for-wood/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:paints-and-coatings-for-wood",
+  "order": 30,
+  "image": {
+    "src": "/media/categories/fire-protection-for-wood.jpg",
+    "alt": "Protupožarna zaštita drva",
+    "width": 2048,
+    "height": 1317
+  }
+}

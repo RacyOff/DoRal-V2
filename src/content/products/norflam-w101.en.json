@@ -1,0 +1,110 @@
+{
+  "entityId": "product:norflam-w101:en",
+  "translationKey": "product:norflam-w101",
+  "locale": "en",
+  "status": "review",
+  "title": "NORFLAM® W101",
+  "slug": "norflam-w101",
+  "description": "NORFLAM® W101 is a colourless transparent protection for interior fire protection of wood.",
+  "seo": {
+    "title": "NORFLAM® W101",
+    "description": "Colourless transparent protection for interior wooden surfaces",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 customize-page.mjs fire-protection product definitions."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/en/product/norflam-w101/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/norflam-w101/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "NORFLAM W101",
+  "categoryKeys": ["category:internal-fire-protection-for-wood"],
+  "summary": "Colourless transparent protection for interior wooden surfaces",
+  "features": [
+    {
+      "label": "Use",
+      "value": "Interior wooden surfaces"
+    },
+    {
+      "label": "Appearance",
+      "value": "Colourless and transparent"
+    },
+    {
+      "label": "Manufacturer",
+      "value": "Treet"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/norflam-w101-package-white.png",
+      "alt": "NORFLAM® W101",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:norflam-w101-brochure",
+      "label": "NORFLAM W101 Brochure (PDF)",
+      "href": "/documents/norflam-w101-brochure-en.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1571998
+    },
+    {
+      "id": "document:norflam-w101-tds",
+      "label": "NORFLAM W101 Technical data sheet v2.1 (PDF)",
+      "href": "/documents/norflam-w101-tds-v2-1-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 111766
+    }
+  ],
+  "uses": ["interior wooden surfaces", "fire protection for wood"],
+  "detailSections": [
+    {
+      "title": "Intended use",
+      "items": ["interior wooden surfaces", "fire protection for wood"]
+    },
+    {
+      "title": "Appearance",
+      "items": ["colourless protection", "transparent finish"]
+    },
+    {
+      "title": "Documentation",
+      "items": [
+        "the current technical data sheet is available with this material",
+        "check the data sheet for application conditions and system build-up"
+      ]
+    }
+  ],
+  "importantNote": "Follow the manufacturer’s current technical data sheet when specifying and applying the product.",
+  "relatedProductKeys": []
+}

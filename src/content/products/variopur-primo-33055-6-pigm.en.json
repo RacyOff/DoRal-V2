@@ -1,0 +1,121 @@
+{
+  "entityId": "product:variopur-primo-33055-6-pigm:en",
+  "translationKey": "product:variopur-primo-33055-6-pigm",
+  "locale": "en",
+  "status": "review",
+  "title": "Variopur primo 33055-6-pigm",
+  "slug": "variopur-primo-33055-6-pigm",
+  "description": "Advantages",
+  "seo": {
+    "title": "Variopur primo 33055-6-pigm",
+    "description": "Covering PU – acrylic coating for furniture",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "detailSections",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__variopur-primo-33055-6-pigm.html",
+      "sourceUrl": "https://doral.si/en/product/variopur-primo-33055-6-pigm/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/variopur-primo-33055-6-pigm/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:polyurethane-acrylic-coatings"],
+  "summary": "Covering PU – acrylic coating for furniture",
+  "features": [
+    {
+      "label": "Razmerje mešanja",
+      "value": "100 parts coating 33800-6 : 50 parts hardener 38055-0-0000"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "33971-0-0000 Puridur - Verdünnung or 19947-0-0000 Special - Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "6 - antique"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "Powder dry - 15 min; Touch - 3 - 4 hours; Completely dry - 16 hours"
+    },
+    {
+      "label": "Odprti čas mešanice",
+      "value": "for 3 hours after adding the hardener"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/variopur.jpg",
+      "alt": "Variopur primo 33055-6-pigm",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:variopur-primo-33055-6-pigm",
+      "label": "Technical sheet (DE)",
+      "href": "/documents/variopur-primo-33055-6-pigm.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 148414
+    },
+    {
+      "id": "document:variopur-primo-2",
+      "label": "Flyer (SI)",
+      "href": "/documents/variopur-primo-2.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 733673
+    },
+    {
+      "id": "document:letak-variopur-primo",
+      "label": "Flyer (DE)",
+      "href": "/documents/letak-variopur-primo.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 637389
+    }
+  ],
+  "uses": [],
+  "detailSections": [
+    {
+      "title": "Lastnosti",
+      "items": [
+        "fast drying time",
+        "extremely good filling power",
+        "good grinding",
+        "excellent wear resistance (abrasive test)",
+        "suitable for vertical application",
+        "high resistance to chemical components (proved by the DIN EN 12720 test)",
+        "comes in all RAL and NCS shades"
+      ]
+    }
+  ],
+  "relatedProductKeys": []
+}

@@ -1,0 +1,73 @@
+{
+  "entityId": "product:pullex-bodenol:hr",
+  "translationKey": "product:pullex-bodenol",
+  "locale": "hr",
+  "status": "review",
+  "title": "Pullex Bodenöl",
+  "slug": "pullex-bodenol",
+  "description": "Pullex Bodenöl koristi se za dugotrajnu zaštitu drvenih površina za hodanje. Ulje se dobro upija u drvo, pruža dobru otpornost na UV zračenje, smanjuje stvaranje pukotina i sivenje drva. Dostupan je u dvije osnovne nijanse (Java, Congo).",
+  "seo": {
+    "title": "Pullex Bodenöl",
+    "description": "Ulje za vanjske površine za hodanje",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/pullex-bodenol/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:solvent-materials-pullex"],
+  "summary": "Ulje za vanjske površine za hodanje",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "750 ml, 2,5 l"
+    },
+    {
+      "label": "Vrijeme sušenja",
+      "value": "12 sati (vrijeme sušenja ovisi o podlozi, debljini nanosa, temperaturi, protoku zraka i relativnoj vlažnosti zraka...)"
+    },
+    {
+      "label": "Potrošnja i način primjene",
+      "value": "15 m²/l, 2 nanosa"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-pulex-bodenol-kantica-1024x1024-1.jpg",
+      "alt": "Pullex Bodenöl",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:pullex-bodenoel-teh-en",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/pullex-bodenoel-teh-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 240565
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

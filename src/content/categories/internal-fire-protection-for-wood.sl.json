@@ -1,0 +1,42 @@
+{
+  "entityId": "category:internal-fire-protection-for-wood:sl",
+  "translationKey": "category:internal-fire-protection-for-wood",
+  "locale": "sl",
+  "status": "review",
+  "title": "Protipožarna lesna zaščita",
+  "slug": "notranja-protipozarna-lesna-zascita",
+  "description": "Za profesionalno protipožarno zaščito notranjih lesenih površin izberite med prozornimi premazi in impregnacijskimi sistemi NORFLAM® in ADLER Pyrolan.",
+  "seo": {
+    "title": "Protipožarna lesna zaščita",
+    "description": "Za profesionalno protipožarno zaščito notranjih lesenih površin izberite med prozornimi premazi in impregnacijskimi sistemi NORFLAM® in ADLER Pyrolan.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 customize-page.mjs runtime category definition."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "description", "parentKey", "legacyRoutes"],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/protipozarna-lesna-zascita/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/protipozarna-lesna-zascita/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:internal-coatings",
+  "order": 30,
+  "image": {
+    "src": "/media/categories/challenging-surfaces.jpg",
+    "alt": "Protipožarna lesna zaščita",
+    "width": 520,
+    "height": 350
+  }
+}

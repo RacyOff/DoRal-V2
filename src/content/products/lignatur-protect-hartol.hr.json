@@ -1,0 +1,87 @@
+{
+  "entityId": "product:lignatur-protect-hartol:hr",
+  "translationKey": "product:lignatur-protect-hartol",
+  "locale": "hr",
+  "status": "review",
+  "title": "Lignatur Protect Hartol ON010MK-V004212",
+  "slug": "lignatur-protect-hartol",
+  "description": "Lignatur Protect Hartol ulje za namještaj osigurava da drvo zadrži sva svoja dobra svojstva. Ulje prodire duboko u drvo i stvara zaštitni sloj koji se lako održava. Ugodnog je mirisa, daje površini prirodan izgled, vodoodbojnost i dobru mehaničku otpornost (zbog čega je pogodan za stepenice i kuhinjske pulte). Pogodan je za razne tehnike nanošenja (kist, valjak, krpa). Osim klasičnog nanošenja, ulje se može i špricati, što čini obradu između nanošenja brzom, a potrošnju niskom. Lignatur ulje dolazi u različitim nijansama. Na taj način se lako postiže željeni ton drva bez upotrebe izbjeljivača. Ulje je jednostavno za korištenje. Za održavanje preporučamo proizvod Lignatur Pflegeol (sredstvo za njegu površina na bazi biljnih ulja i voskova).",
+  "seo": {
+    "title": "Lignatur Protect Hartol ON010MK-V004212",
+    "description": "Ulje za namještaj",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/lignatur-protect-hartol/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "ON010MK-V004212",
+  "categoryKeys": ["category:oils"],
+  "summary": "Ulje za namještaj",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "1l, 5 l, 25 l"
+    },
+    {
+      "label": "Sjaj",
+      "value": "0- bez sjaja"
+    },
+    {
+      "label": "Vrijeme sušenja",
+      "value": "16-24 sata"
+    },
+    {
+      "label": "Omjer miješanja",
+      "value": "Ne miješa se"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/votteler-lignatur-protect-hartol-kantica.jpg",
+      "alt": "Lignatur Protect Hartol ON010MK-V004212",
+      "width": 700,
+      "height": 700
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignatur-protect-hartol-on010mk-v004212-pb",
+      "label": "Technical sheet (DE)",
+      "href": "/documents/lignatur-protect-hartol-on010mk-v004212-pb.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 34281
+    },
+    {
+      "id": "document:lignatur-protect-hartol-ng-1",
+      "label": "Flyer (SI)",
+      "href": "/documents/lignatur-protect-hartol-ng-1.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 4845863
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

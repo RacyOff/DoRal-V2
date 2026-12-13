@@ -1,0 +1,77 @@
+{
+  "entityId": "product:acrylic-white-primer-pgfa3051:sl",
+  "translationKey": "product:acrylic-white-primer-pgfa3051",
+  "locale": "sl",
+  "status": "review",
+  "title": "Akrilni beli temeljni lak PGFA3051",
+  "slug": "akrilni-beli-temeljni-lak-pgfa3051",
+  "description": "Temeljni lak PGFA3051 je narejen na osnovi akrilno vinilnih smol. Uporabljamo ga za premazovanje vseh vrst pohištva (vrata, stoli, omare …) in predvsem za les z odprtimi porami (hrast, brest …).",
+  "seo": {
+    "title": "Akrilni beli temeljni lak PGFA3051",
+    "description": "Akrilni beli temeljni lak",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__akrilni-beli-temeljni-lak-pgfa3051.html",
+      "sourceUrl": "https://doral.si/izdelek/akrilni-beli-temeljni-lak-pgfa3051/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/akrilni-beli-temeljni-lak-pgfa3051/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/akrilni-beli-temeljni-lak-pgfa3051/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/akrilni-beli-temeljni-lak-pgfa3051/"
+    }
+  ],
+  "code": "PGFA3051",
+  "categoryKeys": ["category:acrylic-coatings"],
+  "summary": "Akrilni beli temeljni lak",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "5 l; 25 l"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "70 % DILL0002"
+    },
+    {
+      "label": "Razmerje mešanja",
+      "value": "10 % INUR3051"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/icro-koncni-lak-1024x1024-1-1-1.jpg",
+      "alt": "Akrilni beli temeljni lak PGFA3051",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

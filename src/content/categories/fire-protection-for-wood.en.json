@@ -1,0 +1,42 @@
+{
+  "entityId": "category:fire-protection-for-wood:en",
+  "translationKey": "category:fire-protection-for-wood",
+  "locale": "en",
+  "status": "review",
+  "title": "Fire protection for wood",
+  "slug": "fire-protection-for-wood",
+  "description": "Fire-retardant coatings and impregnation systems for interior and exterior wooden surfaces.",
+  "seo": {
+    "title": "Fire protection for wood",
+    "description": "Fire-retardant coatings and impregnation systems for interior and exterior wooden surfaces.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 customize-page.mjs runtime category definition."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "description", "parentKey", "legacyRoutes"],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/en/product-category/paints-and-coatings-for-wood/fire-protection-for-wood/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product-category/paints-and-coatings-for-wood/fire-protection-for-wood/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:paints-and-coatings-for-wood",
+  "order": 30,
+  "image": {
+    "src": "/media/categories/fire-protection-for-wood.jpg",
+    "alt": "Fire protection for wood",
+    "width": 2048,
+    "height": 1317
+  }
+}

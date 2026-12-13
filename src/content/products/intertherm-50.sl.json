@@ -1,0 +1,86 @@
+{
+  "entityId": "product:intertherm-50:sl",
+  "translationKey": "product:intertherm-50",
+  "locale": "sl",
+  "status": "review",
+  "title": "Intertherm 50",
+  "slug": "intertherm-50",
+  "description": "Enokomponentni visokotemperaturno obstojni premaz, ki temelji na silikonskem vezivu. Mehanizem zamreževanja z vlago omogoča nanos številnih premazov brez toplotnega utrjevanja. Primerno za temperature do 540°C.",
+  "seo": {
+    "title": "Intertherm 50",
+    "description": "Enokomponentni visokotemperaturno obstojni premaz, ki temelji na silikonskem vezivu",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__intertherm-50.html",
+      "sourceUrl": "https://doral.si/izdelek/intertherm-50/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/intertherm-50/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/intertherm-50/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/intertherm-50/"
+    }
+  ],
+  "categoryKeys": ["category:oil-industry"],
+  "summary": "Enokomponentni visokotemperaturno obstojni premaz, ki temelji na silikonskem vezivu",
+  "features": [
+    {
+      "label": "Suha snov (v %)",
+      "value": "45 %"
+    },
+    {
+      "label": "Specifična teža",
+      "value": "1,13kg/L"
+    },
+    {
+      "label": "Embalaža",
+      "value": "4,8l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/2023-06-21-12-58-46-international-interchar-iskanje-google-mozilla-firefox1.png",
+      "alt": "Intertherm 50",
+      "width": 450,
+      "height": 526
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:intertherm-50-slo-tehnicni-list",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/intertherm-50-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 312583
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

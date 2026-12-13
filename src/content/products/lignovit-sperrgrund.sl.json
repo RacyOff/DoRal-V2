@@ -1,0 +1,82 @@
+{
+  "entityId": "product:lignovit-sperrgrund:sl",
+  "translationKey": "product:lignovit-sperrgrund",
+  "locale": "sl",
+  "status": "review",
+  "title": "Lignovit Sperrgrund",
+  "slug": "lignovit-sperrgrund",
+  "description": "Lignovit Sperrgrund je odlično dopolnilo premazu Lignovit Color. Lignovit Sperrgrund ni zgolj izolacijska, zaščitna podlaga, ampak se zaradi različnih barvnih odtenkov tudi odlično ujema z nianso zaključnega sloja. Lignovit Sperrgrund vsebuje posebne aktivne snovi, ki so odporne na razbarvanje lesa, ki ga povzroči vlaga. Razbarvanost je lahko še posebej moteča pri belih ali pastelnih barvnih odtenkih. Nanosu temeljnega, tesnilnega premaza Lignovit Sperrgrund sledi nanos Lignovit Color v želenem barvnem odtenku. Premaz ima odličen oprijem, kar pa predstavlja dodatno prednost pri trajnosti in dolgi življenski dobi lesenih fasad, premazanih z zaključnim, pokrivnim slojem.",
+  "seo": {
+    "title": "Lignovit Sperrgrund",
+    "description": "izolacijski / beli temelj za pokrivne lazure",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__lignovit-sperrgrund.html",
+      "sourceUrl": "https://doral.si/izdelek/lignovit-sperrgrund/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/lignovit-sperrgrund/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/lignovit-sperrgrund/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/lignovit-sperrgrund/"
+    }
+  ],
+  "categoryKeys": ["category:water-materials-lignovit"],
+  "summary": "izolacijski / beli temelj za pokrivne lazure",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "4 L, 18 L"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "5322055636ff"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-lingovit-sperrgrund.jpg",
+      "alt": "Lignovit Sperrgrund",
+      "width": 420,
+      "height": 420
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignovit-sperrgrund-teh-en-3",
+      "label": "Tehnični list (EN)",
+      "href": "/documents/lignovit-sperrgrund-teh-en-3.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 306466
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

@@ -1,0 +1,126 @@
+{
+  "entityId": "product:variopur-primo-33055-6-pigm:sl",
+  "translationKey": "product:variopur-primo-33055-6-pigm",
+  "locale": "sl",
+  "status": "review",
+  "title": "Variopur primo 33055-6-pigm",
+  "slug": "variopur-primo-33055-6-pigm",
+  "description": "VARIOPUR PRIMO 33/055 / PU055MP je visoko kvaliteten 2K pokrivni lak za pohištvo (MDF, masivni les, furnir… ), primeren za profesionalno uporabo. Ima zelo dober oprijem na različne podlage, premazana površina je ekstremno dobro odporna. Lahko se uporablja kot temelj, vmesni in končni pokrivni lak v enem. Primeren za različne načine aplikacij za notranje pohištvo. Lak je negorljiv in izpolnjuje zahteve DIN 4102 B 1. Prednosti: hiter čas sušenja izredno dobra polnilna moč dobro brušenje odlična odpornost proti obrabi (abrasive test) ustrezen za vertikalen nanos visoka odpornost na kemijske sestavine (dokazano s testom DIN EN 12720) v vseh RAL in NCS odtenkih",
+  "seo": {
+    "title": "Variopur primo 33055-6-pigm",
+    "description": "Pokrivni PU – akrilni lak za pohištvo",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "detailSections",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__variopur-primo-33055-6-pigm.html",
+      "sourceUrl": "https://doral.si/izdelek/variopur-primo-33055-6-pigm/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/variopur-primo-33055-6-pigm/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/variopur-primo-33055-6-pigm/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/variopur-primo-33055-6-pigm/"
+    }
+  ],
+  "categoryKeys": ["category:polyurethane-acrylic-coatings"],
+  "summary": "Pokrivni PU – akrilni lak za pohištvo",
+  "features": [
+    {
+      "label": "Razmerje mešanja",
+      "value": "100 delov laka 33800-6 : 50 delov trdilca 38055-0-0000"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "33971-0-0000 Puridur - Verdünnung ali 19947-0-0000 Special - Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "6 - antik"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "Prašno suh - 15 min; Dotik - 3 - 4 ure ; Popolnoma suh - 16 ur"
+    },
+    {
+      "label": "Odprti čas mešanice",
+      "value": "po dodajanju trdilca 3 ure"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/variopur.jpg",
+      "alt": "Variopur primo 33055-6-pigm",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:variopur-primo-33055-6-pigm",
+      "label": "Tehnični list (DE)",
+      "href": "/documents/variopur-primo-33055-6-pigm.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 148414
+    },
+    {
+      "id": "document:variopur-primo-2",
+      "label": "Letak (SI)",
+      "href": "/documents/variopur-primo-2.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 733673
+    },
+    {
+      "id": "document:letak-variopur-primo",
+      "label": "Letak (DE)",
+      "href": "/documents/letak-variopur-primo.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 637389
+    }
+  ],
+  "uses": [],
+  "detailSections": [
+    {
+      "title": "Prednosti",
+      "items": [
+        "hiter čas sušenja",
+        "izredno dobra polnilna moč",
+        "dobro brušenje",
+        "odlična odpornost proti obrabi (abrasive test)",
+        "ustrezen za vertikalen nanos",
+        "visoka odpornost na kemijske sestavine (dokazano s testom DIN EN 12720)",
+        "v vseh RAL in NCS odtenkih"
+      ]
+    }
+  ],
+  "relatedProductKeys": []
+}

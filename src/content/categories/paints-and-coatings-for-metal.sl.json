@@ -1,0 +1,42 @@
+{
+  "entityId": "category:paints-and-coatings-for-metal:sl",
+  "translationKey": "category:paints-and-coatings-for-metal",
+  "locale": "sl",
+  "status": "review",
+  "title": "Barve in premazi za kovino",
+  "slug": "barve-in-premazi-za-kovino",
+  "description": "V našem podjetju vam pomagamo pri izvedbi vašega celotnega projekta. To vključuje pomoč pri izbiri pravega premaza in barvnega odtenka, svetovanje o ustreznem sistemu barvanja, tehnični nadzor nad projektom, skupaj z vso potrebno dokumentacijo, kot so certifikati, tehnični in varnostni listi ter zaključno poročilo, ki ga uredi naš »hišni« FROSIO inšpektor (Level 3).",
+  "seo": {
+    "title": "Barve in premazi za kovino",
+    "description": "V našem podjetju vam pomagamo pri izvedbi vašega celotnega projekta. To vključuje pomoč pri izbiri pravega premaza in barvnega odtenka, svetovanje o ustreznem sistemu barvanja, teh",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-kovino.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-kovino/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-kovino/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": null,
+  "order": 20,
+  "image": {
+    "src": "/media/categories/paints-and-coatings-for-metal.jpg",
+    "alt": "Barve in premazi za kovino",
+    "width": 600,
+    "height": 542
+  }
+}

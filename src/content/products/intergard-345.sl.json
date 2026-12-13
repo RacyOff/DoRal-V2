@@ -1,0 +1,108 @@
+{
+  "entityId": "product:intergard-345:sl",
+  "translationKey": "product:intergard-345",
+  "locale": "sl",
+  "status": "review",
+  "title": "Intergard 345",
+  "slug": "intergard-345",
+  "description": "Dvokomponentni, hitro sušeči epoksidni temeljni/končni premaz z vsebnostjo cink fosfata, visokim odstotkom suhih snovi in nizkim deležem hlapnih organskih spojin.",
+  "seo": {
+    "title": "Intergard 345",
+    "description": "Dvokomponentni, hitro sušeči epoksidni temeljni/končni premaz z vsebnostjo cink fosfata, visokim odstotkom suhih snovi in nizkim deležem hlapnih organskih spojin",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__intergard-345.html",
+      "sourceUrl": "https://doral.si/izdelek/intergard-345/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/intergard-345/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/intergard-345/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/intergard-345/"
+    }
+  ],
+  "categoryKeys": ["category:constructions"],
+  "summary": "Dvokomponentni, hitro sušeči epoksidni temeljni/končni premaz z vsebnostjo cink fosfata, visokim odstotkom suhih snovi in nizkim deležem hlapnih organskih spojin",
+  "features": [
+    {
+      "label": "Suha snov (v %)",
+      "value": "70 %"
+    },
+    {
+      "label": "Sijaj",
+      "value": "polsijaj"
+    },
+    {
+      "label": "Specifična teža",
+      "value": "1,45kg/L"
+    },
+    {
+      "label": "Embalaža",
+      "value": "Part A: 16l Part B: 4l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/intergard-intertherm-1024x1024-1.jpg",
+      "alt": "Intergard 345",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:intergard-345-slo-tehnicni-list",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/intergard-345-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 313000
+    },
+    {
+      "id": "document:intergard-345-eng-tehnical-specification",
+      "label": "Tehnični list (EN)",
+      "href": "/documents/intergard-345-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 295475
+    },
+    {
+      "id": "document:intergard-345-letak",
+      "label": "Letak",
+      "href": "/documents/intergard-345-letak.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 4208106
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

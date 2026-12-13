@@ -1,0 +1,42 @@
+{
+  "entityId": "category:polyurethane-coatings:hr",
+  "translationKey": "category:polyurethane-coatings",
+  "locale": "hr",
+  "status": "review",
+  "title": "Poliuretanski premazi",
+  "slug": "polyurethane-coatings",
+  "description": "Klasični 2K poliuretanski premazi su konstanta u industriji namještaja. Sadrže visok udio suhe tvari što nam omogućuje postizanje kvalitetne površine s manjim brojem nanošenja. PU premazi dostupni su u prozirnoj i pokrivnoj verziji za razne namjene (opći namještaj, stepenice, stolice, kuhinjske fronte itd.). Sve su više u trendu i strukturni PU premazi koji uvelike poboljšavaju mehaničku otpornost i doprinose lakšem načinu prskanja.",
+  "seo": {
+    "title": "Poliuretanski premazi",
+    "description": "Klasični 2K poliuretanski premazi su konstanta u industriji namještaja. Sadrže visok udio suhe tvari što nam omogućuje postizanje kvalitetne površine s manjim brojem nanošenja. PU ",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/lib/internationalization.mjs",
+      "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/polyurethane-coatings/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/polyurethane-coatings/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:general-use",
+  "order": 20,
+  "image": {
+    "src": "/media/categories/polyurethane-coatings.jpg",
+    "alt": "Poliuretanski premazi",
+    "width": 520,
+    "height": 350
+  }
+}

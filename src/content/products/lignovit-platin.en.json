@@ -1,0 +1,86 @@
+{
+  "entityId": "product:lignovit-platin:en",
+  "translationKey": "product:lignovit-platin",
+  "locale": "en",
+  "status": "review",
+  "title": "Lignovit Platin",
+  "slug": "lignovit-platin",
+  "description": "With Lignovit Platin, you can achieve a spectacular look on a wooden surface. Special pigments ensure a shiny, metallic appearance of the coating, and the surface is long-lasting due to good reflection of UV light. The proven Lignovit technology ensures an easy method of application, exceptional resistance to weather influences and breathability of the surface. Lignovit Platin adds the finishing touches to the final appearance of a modern wooden surface. With the help of ADLER | MIX System, Lignovit Platin can be colored in various shades. It is available from dark, tourmaline black, to elegant gray tones, such as Quarzgrau (quartz gray) or Achatgrau (agate gray), and warm brown tones.",
+  "seo": {
+    "title": "Lignovit Platin",
+    "description": "Metallic stain",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__lignovit-platin.html",
+      "sourceUrl": "https://doral.si/en/product/lignovit-platin/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/lignovit-platin/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:water-materials-lignovit"],
+  "summary": "Metallic stain",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "4 L, 18 L"
+    },
+    {
+      "label": "Article no.",
+      "value": "53289ff"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-lignovit-platin-kantica-1024x1024-1.jpg",
+      "alt": "Lignovit Platin",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignovit-platin-teh-si-3",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/lignovit-platin-teh-si-3.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 250896
+    },
+    {
+      "id": "document:letak-lignovit-platin-1",
+      "label": "Flyer (SI)",
+      "href": "/documents/letak-lignovit-platin-1.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 710199
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

@@ -1,0 +1,84 @@
+{
+  "entityId": "product:pflegenset-smart:en",
+  "translationKey": "product:pflegenset-smart",
+  "locale": "en",
+  "status": "review",
+  "title": "Pflegenset Smart",
+  "slug": "pflegenset-smart",
+  "description": "By using the maintenance set, you extend the life of wooden windows, doors and other garden furniture. Active substances and selected resins close the cracks and pores in the wood and ensure a silky sheen of the surface. Only for transparent color tones! Contains ADLER Top cleaner 100ml ADLER Top-finish 100ml ADLER Beschlägeöl 20ml Cleaning cloth",
+  "seo": {
+    "title": "Pflegenset Smart",
+    "description": "Set for maintenance of transparent windows",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "detailSections",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__pflegenset-smart.html",
+      "sourceUrl": "https://doral.si/en/product/pflegenset-smart/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/pflegenset-smart/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:windows"],
+  "summary": "Set for maintenance of transparent windows",
+  "features": [
+    {
+      "label": "Article no.",
+      "value": "721900021001"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/pflegeset-plus-karton-1024x1024.png",
+      "alt": "Pflegenset Smart",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:letak-okna",
+      "label": "Flyer (SI)",
+      "href": "/documents/letak-okna.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1045306
+    }
+  ],
+  "uses": [],
+  "detailSections": [
+    {
+      "title": "Contains",
+      "items": [
+        "ADLER Top cleaner 100ml",
+        "ADLER Top-finish 100ml",
+        "ADLER Beschlägeöl 20ml",
+        "Cleaning cloth"
+      ]
+    }
+  ],
+  "relatedProductKeys": []
+}

@@ -1,0 +1,86 @@
+{
+  "entityId": "product:aquawood-nativa:en",
+  "translationKey": "product:aquawood-nativa",
+  "locale": "en",
+  "status": "review",
+  "title": "Aquawood Nativa",
+  "slug": "aquawood-nativa",
+  "description": "The Aquawood Nativa topcoat underlines the natural look and warm feel of the wooden surface. Although the surface is seemingly uncoated, the coating offers good chemical resistance of the surface and adequate UV protection. Nativa creates a distinct matte appearance of the surface, which in combination with dark wood looks really special. Main features + natural look of wood + surface pleasant to the touch + extra matte effect",
+  "seo": {
+    "title": "Aquawood Nativa",
+    "description": "Transparent coating for wood-aluminum windows",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__aquawood-nativa.html",
+      "sourceUrl": "https://doral.si/en/product/aquawood-nativa/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/aquawood-nativa/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:windows"],
+  "summary": "Transparent coating for wood-aluminum windows",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "5 kg, 25 kg"
+    },
+    {
+      "label": "Article no.",
+      "value": "519060274"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/nativa.jpg",
+      "alt": "Aquawood Nativa",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:aquawood-nativa-tehnical-specification-en",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/aquawood-nativa-tehnical-specification-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 291714
+    },
+    {
+      "id": "document:letak-okna",
+      "label": "Flyer (SI)",
+      "href": "/documents/letak-okna.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1045306
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

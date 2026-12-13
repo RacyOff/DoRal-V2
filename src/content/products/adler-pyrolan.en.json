@@ -1,0 +1,133 @@
+{
+  "entityId": "product:adler-pyrolan:en",
+  "translationKey": "product:adler-pyrolan",
+  "locale": "en",
+  "status": "review",
+  "title": "ADLER Pyrolan",
+  "slug": "adler-pyrolan",
+  "description": "ADLER Pyrolan combines water-borne systems that improve the reaction to fire of timber and wood-based materials. Pyrolan Ionic penetrates deeply by vacuum-pressure impregnation, while Pyrolan Expand forms a heat-insulating protective layer when exposed to fire.",
+  "seo": {
+    "title": "ADLER Pyrolan",
+    "description": "Water-borne fire-protection systems Pyrolan Ionic KDI and Expand",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 customize-page.mjs fire-protection product definitions."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/en/product/adler-pyrolan/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/adler-pyrolan/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "ADLER Pyrolan",
+  "categoryKeys": ["category:internal-fire-protection-for-wood"],
+  "summary": "Water-borne fire-protection systems Pyrolan Ionic KDI and Expand",
+  "features": [
+    {
+      "label": "Fire class",
+      "value": "up to B-s1, d0 in an approved system"
+    },
+    {
+      "label": "Systems",
+      "value": "Ionic KDI and Expand"
+    },
+    {
+      "label": "Use",
+      "value": "Interior and approved protected surfaces"
+    },
+    {
+      "label": "Base",
+      "value": "Water-borne systems"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/adler-pyrolan-expand-top-white.png",
+      "alt": "ADLER Pyrolan",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:adler-pyrolan-base-d-tds",
+      "label": "Pyrolan Expand Base D 5393 technical data sheet (PDF)",
+      "href": "/documents/adler-pyrolan-expand-base-d-5393-tds-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 128088
+    },
+    {
+      "id": "document:adler-pyrolan-top-tds",
+      "label": "Pyrolan Expand Top 5394 technical data sheet (PDF)",
+      "href": "/documents/adler-pyrolan-expand-top-5394-tds-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 131523
+    }
+  ],
+  "uses": [
+    "wall and ceiling linings and roof structures",
+    "solid timber and wood-based panels in approved build-ups",
+    "interior public, commercial and residential buildings",
+    "protected exterior surfaces only after technical approval"
+  ],
+  "detailSections": [
+    {
+      "title": "Intended use",
+      "items": [
+        "wall and ceiling linings and roof structures",
+        "solid timber and wood-based panels in approved build-ups",
+        "interior public, commercial and residential buildings",
+        "protected exterior surfaces only after technical approval"
+      ]
+    },
+    {
+      "title": "Properties",
+      "items": [
+        "Pyrolan Ionic is a boron-free impregnation based on organic phosphorus compounds",
+        "Pyrolan Expand forms a heat-insulating foam layer",
+        "clear, toned and opaque systems are available",
+        "water-borne systems for professional application",
+        "clear versions can largely preserve the natural appearance of wood"
+      ]
+    },
+    {
+      "title": "Application and documentation",
+      "items": [
+        "Ionic Base KDI is applied by vacuum-pressure impregnation",
+        "Expand Base L or D is applied by airless spray or brush",
+        "the corresponding approved topcoat must be used",
+        "product, substrate and room temperature must be at least 15 °C",
+        "the final build-up is defined by the data sheet and classification report"
+      ]
+    }
+  ],
+  "importantNote": "Class B-s1, d0 is not an unconditional property of a single coating. It applies to the tested combination of substrate, application rate, treatment method and finishing system.",
+  "relatedProductKeys": []
+}

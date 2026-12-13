@@ -1,0 +1,136 @@
+{
+  "entityId": "product:norflam-w310-nt-deco:sl",
+  "translationKey": "product:norflam-w310-nt-deco",
+  "locale": "sl",
+  "status": "review",
+  "title": "NORFLAM® W310 (NT Deco)",
+  "slug": "norflam-w310-nt-deco",
+  "description": "Vodni, biološko osnovan protipožarni premaz za zunanje in notranje lesene površine. Omogoča požarno zaščito do razreda B-s1, d0 ter ohranja naraven videz lesa s prozornim ali toniranim polprosojnim zaključkom.",
+  "seo": {
+    "title": "NORFLAM® W310 (NT Deco)",
+    "description": "Vodni, biološko osnovan protipožarni premaz za les do razreda B-s1, d0",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 customize-page.mjs fire-protection product definitions."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/izdelek/norflam-w310-nt-deco/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/norflam-w310-nt-deco/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "NORFLAM W310",
+  "categoryKeys": [
+    "category:internal-fire-protection-for-wood",
+    "category:external-fire-protection-for-wood"
+  ],
+  "summary": "Vodni, biološko osnovan protipožarni premaz za les do razreda B-s1, d0",
+  "features": [
+    {
+      "label": "Požarni razred",
+      "value": "do B-s1, d0"
+    },
+    {
+      "label": "Poraba",
+      "value": "150–350 g/m² glede na podlago"
+    },
+    {
+      "label": "Embalaža",
+      "value": "5–25 l in 300–1000 l IBC"
+    },
+    {
+      "label": "VOC",
+      "value": "2,5 g/l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/norflam-w310-package-white.png",
+      "alt": "NORFLAM® W310 (NT Deco)",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:norflam-w310-brochure",
+      "label": "Brošura NORFLAM W310 (EN, PDF)",
+      "href": "/documents/norflam-w310-brosura-en.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 2120443
+    },
+    {
+      "id": "document:norflam-w310-tds",
+      "label": "Tehnični list NORFLAM W310 v3.0 (EN, PDF)",
+      "href": "/documents/norflam-w310-nt-deco-tds-v3-0-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 126624
+    }
+  ],
+  "uses": [
+    "Zunanje fasadne obloge in notranje lesene obloge",
+    "Notranji CLT, lesne plošče in lepljen les",
+    "Smreka, macesen, cedra in duglazija",
+    "Industrijski nanos ter nanos na objektu ali zunaj njega"
+  ],
+  "detailSections": [
+    {
+      "title": "Uporaba in podlage",
+      "items": [
+        "Zunanje fasadne obloge in notranje lesene obloge",
+        "Notranji CLT, lesne plošče in lepljen les",
+        "Smreka, macesen, cedra in duglazija",
+        "Industrijski nanos ter nanos na objektu ali zunaj njega"
+      ]
+    },
+    {
+      "title": "Lastnosti",
+      "items": [
+        "Premaz na vodni osnovi z zelo nizko vsebnostjo VOC",
+        "Prozoren ali toniran polprosojni videz",
+        "UV-zaščita pri toniranih odtenkih",
+        "EPD, M1, A+, LEED in BREEAM",
+        "Vzdrževalni interval zunaj do 5–10 let"
+      ]
+    },
+    {
+      "title": "Nanos",
+      "items": [
+        "Air-mix ali airless brizganje, čopična linija, oblivanje ali vacumat",
+        "Temperatura izdelka in zraka 15–50 °C",
+        "Relativna vlažnost 20–60 %, vlažnost lesa 5–25 %",
+        "Končno sušenje 48 ur pri 18 °C in 60 % relativni vlažnosti",
+        "Brez redčenja in brez zaključnega premaza"
+      ]
+    }
+  ],
+  "importantNote": "Izdelek je namenjen profesionalni uporabi. Pri rezanju že obdelanega lesa je treba izpostavljene površine ponovno zaščititi, pritrdilni elementi v stiku z obdelanim lesom pa morajo biti iz nerjavnega jekla.",
+  "relatedProductKeys": []
+}

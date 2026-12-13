@@ -1,0 +1,86 @@
+{
+  "entityId": "product:aquawood-finapro:en",
+  "translationKey": "product:aquawood-finapro",
+  "locale": "en",
+  "status": "review",
+  "title": "Aquawood Finapro",
+  "slug": "aquawood-finapro",
+  "description": "Aquawood Finapro is a classic DSL topcoat for system window protection. It is characterized by very good water repellency, air permeability (breathability) and elasticity. Main features: + very good water repellency + High Build + good mechanical resistance",
+  "seo": {
+    "title": "Aquawood Finapro",
+    "description": "Transparent DSL coating for windows and doors",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__aquawood-finapro.html",
+      "sourceUrl": "https://doral.si/en/product/aquawood-finapro/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/aquawood-finapro/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:windows"],
+  "summary": "Transparent DSL coating for windows and doors",
+  "features": [
+    {
+      "label": "Packing",
+      "value": "5 kg, 20 kg"
+    },
+    {
+      "label": "Article no.",
+      "value": "51787"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/finapro.jpg",
+      "alt": "Aquawood Finapro",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:aquawood-finapro-20-tmb-5101-si",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/aquawood-finapro-20-tmb-5101-si.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 393676
+    },
+    {
+      "id": "document:letak-okna",
+      "label": "Flyer (SI)",
+      "href": "/documents/letak-okna.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1045306
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

@@ -1,0 +1,65 @@
+{
+  "entityId": "product:lignovit-sperrgrund:hr",
+  "translationKey": "product:lignovit-sperrgrund",
+  "locale": "hr",
+  "status": "review",
+  "title": "Lignovit Sperrgrund",
+  "slug": "lignovit-sperrgrund",
+  "description": "Lignovit Sperrgrund je izvrsna nadopuna Lignovit Color premazu. Lignovit Sperrgrund nije samo izolacijska, zaštitna baza, već se zbog različitih nijansi boja savršeno slaže s nijansom završnog premaza. Lignovit Sperrgrund sadrži posebne aktivne tvari koje odolijevaju promjeni boje drva uzrokovanoj vlagom. Promjena boje može biti posebno uznemirujuća u bijelim ili pastelnim nijansama. Nakon nanošenja temeljnog premaza Lignovit Sperrgrund slijedi nanošenje Lignovit Colora u željenoj nijansi. Premaz ima izvrsnu prionjivost, što je dodatna prednost u pogledu postojanosti i dugovječnosti drvenih fasada obloženih završnim pokrivnim slojem.",
+  "seo": {
+    "title": "Lignovit Sperrgrund",
+    "description": "izolacijski / bijeli temeljni premaz za prekrivanje mrlja",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/lignovit-sperrgrund/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:water-materials-lignovit"],
+  "summary": "izolacijski / bijeli temeljni premaz za prekrivanje mrlja",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "4 L, 18 L"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-lingovit-sperrgrund.jpg",
+      "alt": "Lignovit Sperrgrund",
+      "width": 420,
+      "height": 420
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignovit-sperrgrund-teh-en-3",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/lignovit-sperrgrund-teh-en-3.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 306466
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

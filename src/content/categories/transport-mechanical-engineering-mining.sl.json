@@ -1,0 +1,41 @@
+{
+  "entityId": "category:transport-mechanical-engineering-mining:sl",
+  "translationKey": "category:transport-mechanical-engineering-mining",
+  "locale": "sl",
+  "status": "review",
+  "title": "Transport, strojegradnja, rudarstvo",
+  "slug": "transport-strojegradnja-rudarstvo",
+  "description": null,
+  "seo": {
+    "title": "Transport, strojegradnja, rudarstvo",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-kovino__transport-strojegradnja-rudarstvo.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-kovino/transport-strojegradnja-rudarstvo/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-kovino/transport-strojegradnja-rudarstvo/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:paints-and-coatings-for-metal",
+  "order": 60,
+  "image": {
+    "src": "/media/categories/transport-mechanical-engineering-mining.jpg",
+    "alt": "Transport, strojegradnja, rudarstvo",
+    "width": 800,
+    "height": 722
+  }
+}

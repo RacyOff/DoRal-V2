@@ -1,0 +1,42 @@
+{
+  "entityId": "category:special-products:en",
+  "translationKey": "category:special-products",
+  "locale": "en",
+  "status": "review",
+  "title": "Special products",
+  "slug": "special-products",
+  "description": "Votteler offers a wide range of high-quality coatings that also have IMO certificates. Coatings are available in all glosses (from matte to high gloss), in standard shades or in shades with special effects.We always approach the project individually and listen to the suggestions and requests of our clients. Together with partners and technologists from Votteler, we always try to find innovative design and coating solutions for the aviation and shipping sectors (private jets, mega yachts and cruise ships).",
+  "seo": {
+    "title": "Special products",
+    "description": "Votteler offers a wide range of high-quality coatings that also have IMO certificates. Coatings are available in all glosses (from matte to high gloss), in standard shades or in sh",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/en__product-category__paints-and-coatings-for-wood__internal-coatings__challenging-surfaces__special-products.html",
+      "sourceUrl": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/special-products/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/special-products/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:challenging-surfaces",
+  "order": 30,
+  "image": {
+    "src": "/media/categories/special-products.jpg",
+    "alt": "Special products",
+    "width": 719,
+    "height": 480
+  }
+}

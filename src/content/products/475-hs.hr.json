@@ -1,0 +1,82 @@
+{
+  "entityId": "product:475-hs:hr",
+  "translationKey": "product:475-hs",
+  "locale": "hr",
+  "status": "review",
+  "title": "Intergard 475 HS",
+  "slug": "475-hs",
+  "description": "Dostupan s konvencionalnom pigmentacijom ili alternativno može biti pigmentiran liskunastim željeznim oksidom kako bi se osigurala poboljšana svojstva premaza.",
+  "seo": {
+    "title": "Intergard 475 HS",
+    "description": "Dvokomponentni epoksidni premaz s niskim sadržajem VOC-a, visokim udjelom krutine, visokogradnji.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/475-hs/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:constructions"],
+  "summary": "Dvokomponentni epoksidni premaz s niskim sadržajem VOC-a, visokim udjelom krutine, visokogradnji.",
+  "features": [
+    {
+      "label": "Suha tvar (u %)",
+      "value": "80 %"
+    },
+    {
+      "label": "Specifična težina",
+      "value": "2,10 kg/L"
+    },
+    {
+      "label": "Pakiranje",
+      "value": "Dio A: 15l Dio B: 5l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/intergard-intertherm-1024x1024-1.jpg",
+      "alt": "Intergard 475 HS",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:intergard-475hs-slo-tehnicni-list",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/intergard-475hs-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 314329
+    },
+    {
+      "id": "document:intergard-475hs-eng-tehnical-specification",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/intergard-475hs-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 327031
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

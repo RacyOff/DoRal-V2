@@ -1,0 +1,73 @@
+{
+  "entityId": "product:intertherm-50:hr",
+  "translationKey": "product:intertherm-50",
+  "locale": "hr",
+  "status": "review",
+  "title": "Intertherm 50",
+  "slug": "intertherm-50",
+  "description": "Kao temeljni/završni premaz koji reflektira svjetlo za površine koje mogu doseći tamnocrvenu toplinu do 540°C, kao što su ispušni kanali. Za korištenje u novogradnji, održavanju i popravcima ili održavanju na brodu.",
+  "seo": {
+    "title": "Intertherm 50",
+    "description": "Jednopakirani aluminijski pigmentirani premaz od silikonske smole.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/intertherm-50/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:oil-industry"],
+  "summary": "Jednopakirani aluminijski pigmentirani premaz od silikonske smole.",
+  "features": [
+    {
+      "label": "Suha tvar (u %)",
+      "value": "45 %"
+    },
+    {
+      "label": "Specifična težina",
+      "value": "1,13 kg/L"
+    },
+    {
+      "label": "Pakiranje",
+      "value": "4,8l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/2023-06-21-12-58-46-international-interchar-iskanje-google-mozilla-firefox1.png",
+      "alt": "Intertherm 50",
+      "width": 450,
+      "height": 526
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:intertherm-50-slo-tehnicni-list",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/intertherm-50-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 312583
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

@@ -1,0 +1,90 @@
+{
+  "entityId": "product:puridur-feinschliffgrund-32075:en",
+  "translationKey": "product:puridur-feinschliffgrund-32075",
+  "locale": "en",
+  "status": "review",
+  "title": "Puridur Feinschliffgrund 32075",
+  "slug": "puridur-feinschliffgrund-32075",
+  "description": "Puridur Feinschliffgrund is a PUR 2k primer that has exceptional filling power, is highly transparent and suitable for repeated application. It performs perfectly on types of wood with wide pores.",
+  "seo": {
+    "title": "Puridur Feinschliffgrund 32075",
+    "description": "Puridur Feinschliffgrund is a PUR 2k primer that has exceptional filling power, is highly transparent and suitable for repeated application. It performs perfectly on types of wood ",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__puridur-feinschliffgrund-32075.html",
+      "sourceUrl": "https://doral.si/en/product/puridur-feinschliffgrund-32075/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "V1 page contained summary only; description mirrored from summary."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/puridur-feinschliffgrund-32075/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:special-products"],
+  "summary": "Puridur Feinschliffgrund is a PUR 2k primer that has exceptional filling power, is highly transparent and suitable for repeated application. It performs perfectly on types of wood with wide pores.",
+  "features": [
+    {
+      "label": "Razmerje mešanja",
+      "value": "100 parts coating 32075-0-0000: 100 parts hardener 38057-0-0000; 100 parts coating 32075-0-0000: 150 parts hardener 38055-0-0000"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "33971-0-0000 Puridur - Verdünnung or 19947-0-0000 Special - Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "0- none"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "Powder dry – 10-15 min; Touch - 2 hours; Completely dry - 16 hours"
+    },
+    {
+      "label": "Odprti čas mešanice",
+      "value": "for 4-6 hours after adding the hardener"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/32075-0-0000-puridur-feinschliffgrund.jpg",
+      "alt": "Puridur Feinschliffgrund 32075",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:32075-0-0000-puridur-feinschliffgrund-2",
+      "label": "Technical sheet (DE)",
+      "href": "/documents/32075-0-0000-puridur-feinschliffgrund-2.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 47388
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

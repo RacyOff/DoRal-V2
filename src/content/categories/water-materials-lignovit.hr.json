@@ -1,0 +1,41 @@
+{
+  "entityId": "category:water-materials-lignovit:hr",
+  "translationKey": "category:water-materials-lignovit",
+  "locale": "hr",
+  "status": "review",
+  "title": "Materijali na bazi vode Lignovit",
+  "slug": "water-materials-lignovit",
+  "description": null,
+  "seo": {
+    "title": "Materijali na bazi vode Lignovit",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/lib/internationalization.mjs",
+      "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-wood/external-coatings/wooden-houses-balconies-canopies-and-garden-furniture/water-materials-lignovit/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product-category/paints-and-coatings-for-wood/external-coatings/wooden-houses-balconies-canopies-and-garden-furniture/water-materials-lignovit/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:wooden-houses-balconies-canopies-and-garden-furniture",
+  "order": 20,
+  "image": {
+    "src": "/media/categories/water-materials-lignovit.jpg",
+    "alt": "Materijali na bazi vode Lignovit",
+    "width": 384,
+    "height": 438
+  }
+}

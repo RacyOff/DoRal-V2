@@ -1,0 +1,74 @@
+{
+  "entityId": "product:lignovit-protect-system:hr",
+  "translationKey": "product:lignovit-protect-system",
+  "locale": "hr",
+  "status": "review",
+  "title": "Lignovit Protect System",
+  "slug": "lignovit-protect-system",
+  "description": "Zahvaljujući intenzivnim istraživanjima u laboratoriju ADLER postalo je moguće crnogorično drvo premazati prozirnom lazuri koja pruža trajnu zaštitu i prirodan izgled. To se postiže korištenjem Lignovit Protect sustava (specijalna Lignovit Protect-Primo impregnacija i Lignovit Protect Finish). Posebni stabilizatori lignina u premazu Lignovit Protect Primo sprječavaju postupno tamnjenje drva crnogorice. Kombinacija veziva u ulju i visokokvalitetne PUR emulzije čini Lignovit Protect posebno učinkovitim za drvo ariša. Nova formula temeljena na NANO tehnologiji osigurava premazu UV zaštitu i dugotrajan vodoodbojni učinak. Lignovit Protect razlikuje se od ostalih klasičnih “nano premaza” po tome što aktivno štiti drvo od promjene boje. Dodajte vrijednost svojim drvenim površinama s ADLER premazima!",
+  "seo": {
+    "title": "Lignovit Protect System",
+    "description": "Visoko prozirna lazura za ariš i smreku",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/lignovit-protect-system/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:water-materials-lignovit"],
+  "summary": "Visoko prozirna lazura za ariš i smreku",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "4 L, 22 L"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/slika-lignovit-protect.jpg",
+      "alt": "Lignovit Protect System",
+      "width": 1100,
+      "height": 733
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignovit-protect-primo-teh-si-3",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/lignovit-protect-primo-teh-si-3.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 196390
+    },
+    {
+      "id": "document:letak-sistem-lignovit-protect-ng-2",
+      "label": "Flyer (SI)",
+      "href": "/documents/letak-sistem-lignovit-protect-ng-2.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 7215916
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

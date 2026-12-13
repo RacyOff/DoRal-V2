@@ -1,0 +1,42 @@
+{
+  "entityId": "category:polyurethane-acrylic-coatings:hr",
+  "translationKey": "category:polyurethane-acrylic-coatings",
+  "locale": "hr",
+  "status": "review",
+  "title": "Poliuretansko-akrilni premazi",
+  "slug": "polyurethane-acrylic-coatings",
+  "description": "Osim premaza za drvo nudimo i poliuretanske akrilne premaze koji se odlikuju velikom otpornošću na habanje i UV zrake. Dobro štite od ogrebotina i ogrebotina i imaju kratko vrijeme sušenja.",
+  "seo": {
+    "title": "Poliuretansko-akrilni premazi",
+    "description": "Osim premaza za drvo nudimo i poliuretanske akrilne premaze koji se odlikuju velikom otpornošću na habanje i UV zrake. Dobro štite od ogrebotina i ogrebotina i imaju kratko vrijeme",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/lib/internationalization.mjs",
+      "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/polyurethane-acrylic-coatings/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product-category/paints-and-coatings-for-wood/internal-coatings/challenging-surfaces/polyurethane-acrylic-coatings/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:challenging-surfaces",
+  "order": 20,
+  "image": {
+    "src": "/media/categories/polyurethane-acrylic-coatings.jpg",
+    "alt": "Poliuretansko-akrilni premazi",
+    "width": 1024,
+    "height": 683
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "entityId": "product:intergard-251-hs:sl",
+  "translationKey": "product:intergard-251-hs",
+  "locale": "sl",
+  "status": "review",
+  "title": "Intergard 251 HS",
+  "slug": "intergard-251-hs",
+  "description": "Dvokomponentni epoksidni temeljni premaz z nizko vsebnostjo hlapnih organskih spojin in visoko vsebnostjo suhih snovi. Je hitro sušeči material primeren za uporabo v proizvodnjah.",
+  "seo": {
+    "title": "Intergard 251 HS",
+    "description": "Dvokomponentni epoksidni temeljni premaz z nizko vsebnostjo hlapnih organskih spojin in visoko vsebnostjo suhih snovi",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__intergard-251-hs.html",
+      "sourceUrl": "https://doral.si/izdelek/intergard-251-hs/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/intergard-251-hs/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/intergard-251-hs/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/intergard-251-hs/"
+    }
+  ],
+  "categoryKeys": [
+    "category:constructions",
+    "category:energetics",
+    "category:transport-mechanical-engineering-mining"
+  ],
+  "summary": "Dvokomponentni epoksidni temeljni premaz z nizko vsebnostjo hlapnih organskih spojin in visoko vsebnostjo suhih snovi",
+  "features": [
+    {
+      "label": "Suha snov (v %)",
+      "value": "75%±2%"
+    },
+    {
+      "label": "Sijaj",
+      "value": "mat"
+    },
+    {
+      "label": "Specifična teža",
+      "value": "1,59kg/L"
+    },
+    {
+      "label": "Embalaža",
+      "value": "Part A: 15l Part B: 5l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/intergard-intertherm-1024x1024-1.jpg",
+      "alt": "Intergard 251 HS",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:intergard-251hs-slo-tehnicni-list",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/intergard-251hs-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 313161
+    },
+    {
+      "id": "document:intergard-251hs-eng-tehnical-specification",
+      "label": "Tehnični list (EN)",
+      "href": "/documents/intergard-251hs-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 327522
+    },
+    {
+      "id": "document:intergard-251hs-letak",
+      "label": "Letak",
+      "href": "/documents/intergard-251hs-letak.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 5506881
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

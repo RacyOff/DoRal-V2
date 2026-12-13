@@ -1,0 +1,98 @@
+{
+  "entityId": "product:puridur-holzeffekt-mattlack-33079-9-vs-42370:en",
+  "translationKey": "product:puridur-holzeffekt-mattlack-33079-9-vs-42370",
+  "locale": "en",
+  "status": "review",
+  "title": "Puridur Holzeffekt Mattlack 33079-9-VS 42370",
+  "slug": "puridur-holzeffekt-mattlack-33079-9-vs-42370",
+  "description": "Puridur Holzeffekt Mattlack is a 2K PUR – acrylic coating that emphasizes the natural look of wood. It dries quickly and is extremely mechanically, chemically and UV resistant. It is suitable for tables and dining surfaces, as the coated surface is well resistant to spills (coffee, tea, red wine). Ideal for spraying with Airmix or Airless.",
+  "seo": {
+    "title": "Puridur Holzeffekt Mattlack 33079-9-VS 42370",
+    "description": "2K PUR – acrylic coating that emphasizes the natural look of wood",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__puridur-holzeffekt-mattlack-33079-9-vs-42370.html",
+      "sourceUrl": "https://doral.si/en/product/puridur-holzeffekt-mattlack-33079-9-vs-42370/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/puridur-holzeffekt-mattlack-33079-9-vs-42370/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": ["category:polyurethane-acrylic-coatings"],
+  "summary": "2K PUR – acrylic coating that emphasizes the natural look of wood",
+  "features": [
+    {
+      "label": "Razmerje mešanja",
+      "value": "100 parts coating 33079 : 20 parts hardener 38080-0-0000"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "33971-0-0000 Puridur - Verdünnung or 19947-0-0000 Special - Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "9 – stumpfmatt"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "Powder dry - 10 -15 min; Touch - 4 hours; Completely dry - 16 hours"
+    },
+    {
+      "label": "Odprti čas mešanice",
+      "value": "for 8 hours after adding the hardener"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/votteler-holzeffekt-mattlack.jpg",
+      "alt": "Puridur Holzeffekt Mattlack 33079-9-VS 42370",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:puridur-holzeffekt-mattlack-33079-9-vs42370",
+      "label": "Technical sheet (DE)",
+      "href": "/documents/puridur-holzeffekt-mattlack-33079-9-vs42370.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 142187
+    },
+    {
+      "id": "document:puridur-holzeffekt-mattlack-2",
+      "label": "Flyer (SI)",
+      "href": "/documents/puridur-holzeffekt-mattlack-2.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 2378341
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

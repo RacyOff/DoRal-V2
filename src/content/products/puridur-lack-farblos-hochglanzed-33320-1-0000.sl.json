@@ -1,0 +1,94 @@
+{
+  "entityId": "product:puridur-lack-farblos-hochglanzed-33320-1-0000:sl",
+  "translationKey": "product:puridur-lack-farblos-hochglanzed-33320-1-0000",
+  "locale": "sl",
+  "status": "review",
+  "title": "Puridur Lack farblos hochglanzed 33320-1-0000",
+  "slug": "puridur-lack-farblos-hochglanzed-33320-1-0000",
+  "description": "Puridur Lack 33320-1-0000 je PUR 2K brezbarvni lak – visoki sijaj, zelo dobro pretočen. Premaz je enostaven za brušenje in poliranje.",
+  "seo": {
+    "title": "Puridur Lack farblos hochglanzed 33320-1-0000",
+    "description": "PUR 2K lak visoki sijaj",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__puridur-lack-farblos-hochglanzed-33320-1-0000.html",
+      "sourceUrl": "https://doral.si/izdelek/puridur-lack-farblos-hochglanzed-33320-1-0000/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/puridur-lack-farblos-hochglanzed-33320-1-0000/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/puridur-lack-farblos-hochglanzed-33320-1-0000/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/puridur-lack-farblos-hochglanzed-33320-1-0000/"
+    }
+  ],
+  "categoryKeys": ["category:special-products"],
+  "summary": "PUR 2K lak visoki sijaj",
+  "features": [
+    {
+      "label": "Razmerje mešanja",
+      "value": "100 delov laka 3320-1-0000 : 30 delov trdilca 38320-0-0000; 100 delov laka 3320-1-0000 : 30 delov trdilca 38553-0-0000 (predhodno beljena površina)"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "39310 Special - Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "1 – visoki sijaj"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "Prašno suh – 10 - 20 min; Dotik – 3 - 4 ure; Popolnoma suh – 72 ur"
+    },
+    {
+      "label": "Odprti čas mešanice",
+      "value": "po dodajanju trdilca 3 ure"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/33320-1-0000-puridur-hochglanzlack.jpg",
+      "alt": "Puridur Lack farblos hochglanzed 33320-1-0000",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:puridur-lack-farblos-33320-1-0000-pb-2",
+      "label": "Tehnični list (DE)",
+      "href": "/documents/puridur-lack-farblos-33320-1-0000-pb-2.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 40070
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

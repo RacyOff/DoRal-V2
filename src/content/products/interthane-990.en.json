@@ -1,0 +1,100 @@
+{
+  "entityId": "product:interthane-990:en",
+  "translationKey": "product:interthane-990",
+  "locale": "en",
+  "status": "review",
+  "title": "Interthane 990",
+  "slug": "interthane-990",
+  "description": "Two-component polyurethane topcoat that ensures long-term durability.",
+  "seo": {
+    "title": "Interthane 990",
+    "description": "Two-component polyurethane topcoat that ensures long-term durability.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__interthane-990.html",
+      "sourceUrl": "https://doral.si/en/product/interthane-990/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "V1 page contained summary only; description mirrored from summary."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product/interthane-990/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": [
+    "category:constructions",
+    "category:energetics",
+    "category:oil-industry",
+    "category:transport-mechanical-engineering-mining"
+  ],
+  "summary": "Two-component polyurethane topcoat that ensures long-term durability.",
+  "features": [
+    {
+      "label": "Dry matter (in %)",
+      "value": "57%±3%"
+    },
+    {
+      "label": "Gloss",
+      "value": "high gloss"
+    },
+    {
+      "label": "Specific weight",
+      "value": "1,21 kg/L"
+    },
+    {
+      "label": "Packaging",
+      "value": "Part A: 17,14l Part B: 2,86l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/intergard-intertherm-1024x1024-1.jpg",
+      "alt": "Interthane 990",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interthane-990-slo-tehnicni-list",
+      "label": "Technical sheet (SI)",
+      "href": "/documents/interthane-990-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 313122
+    },
+    {
+      "id": "document:interthane-990-eng-tehnical-specification",
+      "label": "Technical sheet (EN)",
+      "href": "/documents/interthane-990-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 294873
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

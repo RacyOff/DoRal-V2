@@ -1,0 +1,42 @@
+{
+  "entityId": "category:special-products:sl",
+  "translationKey": "category:special-products",
+  "locale": "sl",
+  "status": "review",
+  "title": "Specialni produkti",
+  "slug": "specialni-produkti",
+  "description": "Votteler nudi širok spekter visokokvalitetnih premazov, ki imajo tudi IMO certifikate. Premazi so dobavljivi v vseh sijajih (od mat do visokega sijaja), v standardnih niansah ali v niansah s specialnimi učinki.K projektu vedno pristopimo individualno in poslušamo predloge ter zahteve naših naročnikov. Skupaj s partnerji in tehnologi v Vottelerju skušamo vedno znova najti inovativne oblikovne in premazne rešitev za letalski in ladijski sektor (privatna letala, mega jahte in križarke).",
+  "seo": {
+    "title": "Specialni produkti",
+    "description": "Votteler nudi širok spekter visokokvalitetnih premazov, ki imajo tudi IMO certifikate. Premazi so dobavljivi v vseh sijajih (od mat do visokega sijaja), v standardnih niansah ali v",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__zahtevne-povrsine__specialni-produkti.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/specialni-produkti/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/specialni-produkti/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:challenging-surfaces",
+  "order": 30,
+  "image": {
+    "src": "/media/categories/special-products.jpg",
+    "alt": "Specialni produkti",
+    "width": 719,
+    "height": 480
+  }
+}

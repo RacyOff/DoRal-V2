@@ -1,0 +1,180 @@
+{
+  "generatedAt": "2026-12-13T18:54:32.736Z",
+  "categories": {
+    "totalRecords": 87,
+    "uniqueKeys": 29
+  },
+  "products": {
+    "totalRecords": 284,
+    "uniqueKeys": 104,
+    "byLocale": {
+      "sl": 104,
+      "en": 104,
+      "hr": 76
+    }
+  },
+  "assetsCopied": {
+    "uniqueFiles": 223,
+    "missingFromV1Public": []
+  },
+  "hrTranslationGaps": [
+    {
+      "translationKey": "product:pgsm-8400-soft-matt",
+      "enRoute": "/en/product/pgsm-8400-soft-matt/",
+      "missingTitle": false,
+      "missingSummary": true,
+      "missingDescription": false
+    },
+    {
+      "translationKey": "product:puridur-mehrschichtlack-33056",
+      "enRoute": "/en/product/puridur-mehrschichtlack-33056/",
+      "missingTitle": false,
+      "missingSummary": false,
+      "missingDescription": false
+    },
+    {
+      "translationKey": "product:variopur-plus-33800-6-pigm",
+      "enRoute": "/en/product/variopur-plus-33800-6-pigm/",
+      "missingTitle": false,
+      "missingSummary": false,
+      "missingDescription": true
+    },
+    {
+      "translationKey": "product:variopur-primo-33055-6-pigm",
+      "enRoute": "/en/product/variopur-primo-33055-6-pigm/",
+      "missingTitle": false,
+      "missingSummary": false,
+      "missingDescription": false
+    },
+    {
+      "translationKey": "product:puridur-karat-33550",
+      "enRoute": "/en/product/puridur-karat-33550/",
+      "missingTitle": false,
+      "missingSummary": false,
+      "missingDescription": false
+    },
+    {
+      "translationKey": "product:aquawood-intermedio-iso-for-spraying",
+      "enRoute": "/en/product/aquawood-intermedio-iso-for-spraying/",
+      "missingTitle": false,
+      "missingSummary": false,
+      "missingDescription": true
+    },
+    {
+      "translationKey": "product:aquawood-intermedio-for-dipping",
+      "enRoute": "/en/product/aquawood-intermedio-for-dipping/",
+      "missingTitle": false,
+      "missingSummary": false,
+      "missingDescription": true
+    },
+    {
+      "translationKey": "product:aquawood-intercare-iso",
+      "enRoute": "/en/product/aquawood-intercare-iso/",
+      "missingTitle": false,
+      "missingSummary": false,
+      "missingDescription": true
+    },
+    {
+      "translationKey": "product:aquawood-finapro",
+      "enRoute": "/en/product/aquawood-finapro/",
+      "missingTitle": false,
+      "missingSummary": false,
+      "missingDescription": true
+    },
+    {
+      "translationKey": "product:aquawood-covapro",
+      "enRoute": "/en/product/aquawood-covapro/",
+      "missingTitle": false,
+      "missingSummary": false,
+      "missingDescription": true
+    },
+    {
+      "translationKey": "product:aquawood-dsl-carat",
+      "enRoute": "/en/product/aquawood-dsl-carat/",
+      "missingTitle": false,
+      "missingSummary": false,
+      "missingDescription": true
+    },
+    {
+      "translationKey": "product:aquawood-fineline",
+      "enRoute": "/en/product/aouawood-fineline/",
+      "missingTitle": false,
+      "missingSummary": false,
+      "missingDescription": true
+    },
+    {
+      "translationKey": "product:aquawood-larchenol-sq-tq",
+      "enRoute": "/en/product/aquawood-larchenol-sq-tq/",
+      "missingTitle": false,
+      "missingSummary": false,
+      "missingDescription": true
+    },
+    {
+      "translationKey": "product:aquawood-nativa",
+      "enRoute": "/en/product/aquawood-nativa/",
+      "missingTitle": false,
+      "missingSummary": false,
+      "missingDescription": true
+    },
+    {
+      "translationKey": "product:aquawood-primo",
+      "enRoute": "/en/product/aquawood-primo/",
+      "missingTitle": false,
+      "missingSummary": false,
+      "missingDescription": true
+    },
+    {
+      "translationKey": "product:pflegenset-smart",
+      "enRoute": "/en/product/pflegenset-smart/",
+      "missingTitle": false,
+      "missingSummary": false,
+      "missingDescription": true
+    },
+    {
+      "translationKey": "product:aquawood-primo-primer",
+      "enRoute": "/en/product/aqauawood-primo/",
+      "missingTitle": false,
+      "missingSummary": false,
+      "missingDescription": true
+    },
+    {
+      "translationKey": "product:pflegenset-maintenance-set-for-the-front-door",
+      "enRoute": "/en/product/pflegenset-maintenance-set-for-the-front-door/",
+      "missingTitle": false,
+      "missingSummary": false,
+      "missingDescription": true
+    },
+    {
+      "translationKey": "product:pullex-3-in-1",
+      "enRoute": "/en/product/pullex-3-in-1/",
+      "missingTitle": true,
+      "missingSummary": false,
+      "missingDescription": false
+    },
+    {
+      "translationKey": "product:interthane-990",
+      "enRoute": "/en/product/interthane-990/",
+      "missingTitle": false,
+      "missingSummary": true,
+      "missingDescription": true
+    },
+    {
+      "translationKey": "product:intertline-2981",
+      "enRoute": "/en/product/intertline-2981/",
+      "missingTitle": true,
+      "missingSummary": false,
+      "missingDescription": false
+    },
+    {
+      "translationKey": "product:interthane-3230-sg",
+      "enRoute": "/en/product/interthane-3230-sg/",
+      "missingTitle": false,
+      "missingSummary": true,
+      "missingDescription": true
+    }
+  ],
+  "validationSummary": {
+    "errors": 0,
+    "warnings": 69
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "entityId": "product:pullex-holzol:sl",
+  "translationKey": "product:pullex-holzol",
+  "locale": "sl",
+  "status": "review",
+  "title": "Pullex Holzöl",
+  "slug": "pullex-holzol",
+  "description": "Pullex Holzöl je specialno olje z visoko vsebnostjo suhih snovi na osnovi modificiranih vrst olj. Olje vsebuje posebne UV – absorberje in se zelo dobro vpije v les. Uporablja se za premazovanje zunanjega lesa (lesene hiše, balkoni, lesene fasade, ograje …). Poleg treh osnovnih tonov (Farblos, Larche in Natur) se olje lahko pigmentira tudi v široko paleto barvnih odtenkov. Ni primerno za brizganje!",
+  "seo": {
+    "title": "Pullex Holzöl",
+    "description": "Specialno olje za les za zunanje površine",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__pullex-holzol.html",
+      "sourceUrl": "https://doral.si/izdelek/pullex-holzol/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/pullex-holzol/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/pullex-holzol/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/pullex-holzol/"
+    }
+  ],
+  "categoryKeys": ["category:solvent-materials-pullex"],
+  "summary": "Specialno olje za les za zunanje površine",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "750 ml, 2,5 l, 10 L"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "50520 ff"
+    },
+    {
+      "label": "Čiščenje orodja",
+      "value": "Adlerol Aromatenfrei"
+    },
+    {
+      "label": "Čas sušenja",
+      "value": "12 ur (čas sušenja je odvisen od podlage, debeline nanosa, temperature, pretočnosti zraka in relativne zračne vlage...)"
+    },
+    {
+      "label": "Poraba in način nanosa",
+      "value": "15-20 m2/l, 2 nanosa"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-pulex-holzol-kantica-1024x1024-1.jpg",
+      "alt": "Pullex Holzöl",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:pullex-holzoel-teh-si",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/pullex-holzoel-teh-si.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 321710
+    },
+    {
+      "id": "document:letak-pullex-holzol",
+      "label": "Letak (SI)",
+      "href": "/documents/letak-pullex-holzol.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 556154
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

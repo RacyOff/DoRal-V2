@@ -1,0 +1,41 @@
+{
+  "entityId": "category:transport-mechanical-engineering-mining:hr",
+  "translationKey": "category:transport-mechanical-engineering-mining",
+  "locale": "hr",
+  "status": "review",
+  "title": "Transport, strojarstvo i rudarstvo",
+  "slug": "transport-mechanical-engineering-mining",
+  "description": null,
+  "seo": {
+    "title": "Transport, strojarstvo i rudarstvo",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/lib/internationalization.mjs",
+      "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-metal/transport-mechanical-engineering-mining/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product-category/paints-and-coatings-for-metal/transport-mechanical-engineering-mining/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:paints-and-coatings-for-metal",
+  "order": 60,
+  "image": {
+    "src": "/media/categories/transport-mechanical-engineering-mining.jpg",
+    "alt": "Transport, strojarstvo i rudarstvo",
+    "width": 800,
+    "height": 722
+  }
+}

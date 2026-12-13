@@ -1,0 +1,56 @@
+{
+  "entityId": "product:polyurethane-transparent-topcoat-vertical-vpur525020:hr",
+  "translationKey": "product:polyurethane-transparent-topcoat-vertical-vpur525020",
+  "locale": "hr",
+  "status": "review",
+  "title": "Poliuretanski prozirni završni sloj – okomiti VPUR525020",
+  "slug": "polyurethane-transparent-topcoat-vertical-vpur525020",
+  "description": "Završni premaz VPUR525020 izrađen je na bazi alkidnih smola. Pogodan je za premazivanje svih drvenih površina. Ima izvrsna svojstva popunjavanja, pogodan za okomito nanošenje, stvara efekt satenske boje na površini.",
+  "seo": {
+    "title": "Poliuretanski prozirni završni sloj – okomiti VPUR525020",
+    "description": "Poliuretanski prozirni završni premaz – okomiti",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "summary", "description", "features"],
+      "sourcePath": "src/lib/hr-generated-translations.mjs",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "Extracted from V1 Croatian mappings; requires human review."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/polyurethane-transparent-topcoat-vertical-vpur525020/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "VPUR525020",
+  "categoryKeys": ["category:polyurethane-coatings"],
+  "summary": "Poliuretanski prozirni završni premaz – okomiti",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "5 l; 25 l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/icro-koncni-lak-1024x1024-1-1-1.jpg",
+      "alt": "Poliuretanski prozirni završni sloj – okomiti VPUR525020",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

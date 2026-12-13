@@ -1,0 +1,42 @@
+{
+  "entityId": "category:polyurethane-acrylic-coatings:sl",
+  "translationKey": "category:polyurethane-acrylic-coatings",
+  "locale": "sl",
+  "status": "review",
+  "title": "Poliuretanski akrilni premazi",
+  "slug": "pu-akrilni-premazi",
+  "description": "Poleg premazov za les ponujamo tudi poliuretanske akrilne premaze, ki jih odlikuje visoka odpornost na obrabo in UV žarke. Dobro ščitijo pred praskami in odrgninami in imajo kratek čas sušenja.",
+  "seo": {
+    "title": "Poliuretanski akrilni premazi",
+    "description": "Poleg premazov za les ponujamo tudi poliuretanske akrilne premaze, ki jih odlikuje visoka odpornost na obrabo in UV žarke. Dobro ščitijo pred praskami in odrgninami in imajo kratek",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/kategorija-izdelka__barve-in-premazi-za-les__notranji-premazi__zahtevne-povrsine__pu-akrilni-premazi.html",
+      "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/pu-akrilni-premazi/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/kategorija-izdelka/barve-in-premazi-za-les/notranji-premazi/zahtevne-povrsine/pu-akrilni-premazi/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:challenging-surfaces",
+  "order": 20,
+  "image": {
+    "src": "/media/categories/polyurethane-acrylic-coatings.jpg",
+    "alt": "Poliuretanski akrilni premazi",
+    "width": 1024,
+    "height": 683
+  }
+}

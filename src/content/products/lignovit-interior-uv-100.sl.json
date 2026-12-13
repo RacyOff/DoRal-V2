@@ -1,0 +1,94 @@
+{
+  "entityId": "product:lignovit-interior-uv-100:sl",
+  "translationKey": "product:lignovit-interior-uv-100",
+  "locale": "sl",
+  "status": "review",
+  "title": "Lignovit Interior UV 100",
+  "slug": "lignovit-interior-uv-100",
+  "description": "Lesene konstrukcije so izredno priljubljene za gradnjo, saj so okolju prijazne, ustvarjajo dobro klimo za življenje ter omogočajo hitro postavitev. Les je vedno bolj uporablja, ne samo v zunanjih, ampak tudi v notranjih prostorih (stropni in stenski elementi). Lignovit Interior UV 100 je razvit posebej za notranjo uporabo. UV filtri v premazu Lignovit Interior UV 100 poskrbijo za absorbcijo UV sevanja in stabilizirajo lignin v lesu, zato da le-ta ne porumeni. Naraven videz lesa iglavcev se tako ohrani dolgo časa. Lignovit UV 100 je na vodni osnovi in brez vonja.",
+  "seo": {
+    "title": "Lignovit Interior UV 100",
+    "description": "Premaz za notranje prostore",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Bulk migrated from V1 mirrored product catalog; awaiting editorial approval."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/izdelek__lignovit-interior-uv-100.html",
+      "sourceUrl": "https://doral.si/izdelek/lignovit-interior-uv-100/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/izdelek/lignovit-interior-uv-100/",
+      "disposition": "pending"
+    },
+    {
+      "path": "/product/lignovit-interior-uv-100/",
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/lignovit-interior-uv-100/"
+    }
+  ],
+  "categoryKeys": [
+    "category:water-based-coatings",
+    "category:water-materials-lignovit"
+  ],
+  "summary": "Premaz za notranje prostore",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "4 L, 18 L"
+    },
+    {
+      "label": "Št. artikla",
+      "value": "natur 53229"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/barva-lingovit-interior-uv100.jpg",
+      "alt": "Lignovit Interior UV 100",
+      "width": 420,
+      "height": 420
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:lignovit-interior-uv-100-teh-si-3",
+      "label": "Tehnični list (SI)",
+      "href": "/documents/lignovit-interior-uv-100-teh-si-3.pdf",
+      "kind": "datasheet",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 321446
+    },
+    {
+      "id": "document:letak-lignovit-interior-uv-100-ng-2",
+      "label": "Letak (SI)",
+      "href": "/documents/letak-lignovit-interior-uv-100-ng-2.pdf",
+      "kind": "brochure",
+      "language": "sl",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 6503071
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

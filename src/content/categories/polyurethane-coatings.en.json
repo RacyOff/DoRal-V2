@@ -1,0 +1,42 @@
+{
+  "entityId": "category:polyurethane-coatings:en",
+  "translationKey": "category:polyurethane-coatings",
+  "locale": "en",
+  "status": "review",
+  "title": "Polyurethane coatings",
+  "slug": "polyurethane-coatings",
+  "description": "Classic 2K polyurethane coatings are a constant in the furniture industry. They contain a high proportion of dry matter, which allows us to achieve a quality surface with a smaller number of applications. PU coatings are available in transparent and covering versions for various purposes (general furniture, stairs, chairs, kitchen fronts, etc.). Structural PU coatings are also more and more in trend, which greatly improve mechanical resistance and contribute to an easier way of spraying.",
+  "seo": {
+    "title": "Polyurethane coatings",
+    "description": "Classic 2K polyurethane coatings are a constant in the furniture industry. They contain a high proportion of dry matter, which allows us to achieve a quality surface with a smaller",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/en__product-category__paints-and-coatings-for-wood__internal-coatings__general-use__polyurethane-coatings.html",
+      "sourceUrl": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/polyurethane-coatings/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/polyurethane-coatings/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:general-use",
+  "order": 20,
+  "image": {
+    "src": "/media/categories/polyurethane-coatings.jpg",
+    "alt": "Polyurethane coatings",
+    "width": 520,
+    "height": 350
+  }
+}

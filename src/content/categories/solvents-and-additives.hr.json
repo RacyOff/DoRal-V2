@@ -1,0 +1,42 @@
+{
+  "entityId": "category:solvents-and-additives:hr",
+  "translationKey": "category:solvents-and-additives",
+  "locale": "hr",
+  "status": "review",
+  "title": "Otapala i dodatci",
+  "slug": "solvents-and-additives",
+  "description": "U našem prodajnom programu pronaći ćete široku ponudu odabranih otapala i razrjeđivača. Talijanska tvrtka SOLVEPI, osim otapala i razrjeđivača, proizvodi i široku paletu abraziva po zahtjevima kupaca, koje također možete pronaći na našim policama.",
+  "seo": {
+    "title": "Otapala i dodatci",
+    "description": "U našem prodajnom programu pronaći ćete široku ponudu odabranih otapala i razrjeđivača. Talijanska tvrtka SOLVEPI, osim otapala i razrjeđivača, proizvodi i široku paletu abraziva p",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Extracted from V1 mirrored category archive; awaiting editorial review."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": ["title", "slug", "parentKey", "order", "legacyRoutes"],
+      "sourcePath": "src/lib/internationalization.mjs",
+      "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/solvents-and-additives/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product-category/paints-and-coatings-for-wood/internal-coatings/general-use/solvents-and-additives/",
+      "disposition": "pending"
+    }
+  ],
+  "parentKey": "category:general-use",
+  "order": 40,
+  "image": {
+    "src": "/media/categories/solvents-and-additives.jpg",
+    "alt": "Otapala i dodatci",
+    "width": 520,
+    "height": 350
+  }
+}
