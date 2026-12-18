@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-interchar-404-letak-1:sl",
+  "translationKey": "publication:v1-interchar-404-letak-1",
+  "locale": "sl",
+  "status": "review",
+  "title": "Interchar 404",
+  "slug": "v1-interchar-404-letak-1",
+  "description": "Prenos gradiva: Interchar 404.",
+  "seo": {
+    "title": "Interchar 404",
+    "description": "Prenos gradiva: Interchar 404.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-interchar-404-letak-1",
+    "label": "Letak Interchar 404",
+    "href": "/documents/interchar-404-letak.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 8426841
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/interchar-404-letak.webp",
+    "alt": "Naslovnica gradiva Interchar 404",
+    "width": 450,
+    "height": 515
+  }
+}

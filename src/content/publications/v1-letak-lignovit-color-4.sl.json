@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-letak-lignovit-color-4:sl",
+  "translationKey": "publication:v1-letak-lignovit-color-4",
+  "locale": "sl",
+  "status": "review",
+  "title": "Lignovit color",
+  "slug": "v1-letak-lignovit-color-4",
+  "description": "Prenos gradiva: Lignovit color.",
+  "seo": {
+    "title": "Lignovit color",
+    "description": "Prenos gradiva: Lignovit color.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-letak-lignovit-color-4",
+    "label": "Letak Lignovit color",
+    "href": "/documents/letak-lignovit-color-2.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 1325386
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/letak-lignovit-color-2.webp",
+    "alt": "Naslovnica gradiva Lignovit color",
+    "width": 450,
+    "height": 515
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-intergard-345-letak-1:sl",
+  "translationKey": "publication:v1-intergard-345-letak-1",
+  "locale": "sl",
+  "status": "review",
+  "title": "Intergard 345",
+  "slug": "v1-intergard-345-letak-1",
+  "description": "Prenos gradiva: Intergard 345.",
+  "seo": {
+    "title": "Intergard 345",
+    "description": "Prenos gradiva: Intergard 345.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-intergard-345-letak-1",
+    "label": "Letak Intergard 345",
+    "href": "/documents/intergard-345-letak.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 4208106
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/intergard-345-letak.webp",
+    "alt": "Naslovnica gradiva Intergard 345",
+    "width": 450,
+    "height": 515
+  }
+}

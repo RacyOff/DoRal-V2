@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-ip0366-mr-market-brochure-4pp-uk-lr:sl",
+  "translationKey": "publication:v1-ip0366-mr-market-brochure-4pp-uk-lr",
+  "locale": "sl",
+  "status": "review",
+  "title": "Brošura M&R Market",
+  "slug": "v1-ip0366-mr-market-brochure-4pp-uk-lr",
+  "description": "Prenos gradiva: Brošura M&R Market.",
+  "seo": {
+    "title": "Brošura M&R Market",
+    "description": "Prenos gradiva: Brošura M&R Market.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-ip0366-mr-market-brochure-4pp-uk-lr",
+    "label": "Brošura M&R Market",
+    "href": "/documents/v1-ip0366-mr-market-brochure-4pp-uk-lr.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 290114
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/v1-ip0366-mr-market-brochure-4pp-uk-lr.jpg",
+    "alt": "Naslovnica gradiva Brošura M&R Market",
+    "width": 450,
+    "height": 515
+  }
+}

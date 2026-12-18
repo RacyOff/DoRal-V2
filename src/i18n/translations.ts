@@ -24,7 +24,6 @@ export const ui = {
     footerTagline:
       "Svetovanje in prodaja profesionalnih premaznih sistemov za les, kovino in letalstvo.",
     rightsReserved: "Vse pravice pridržane.",
-    v2PreviewBadge: "V2 predogled",
     carousel: {
       previous: "Prejšnji",
       next: "Naslednji",
@@ -79,7 +78,6 @@ export const ui = {
     footerTagline:
       "Consulting and supply of professional coating systems for wood, metal, and aerospace.",
     rightsReserved: "All rights reserved.",
-    v2PreviewBadge: "V2 preview",
     carousel: {
       previous: "Previous",
       next: "Next",
@@ -134,7 +132,6 @@ export const ui = {
     footerTagline:
       "Savjetovanje i prodaja profesionalnih premaznih sustava za drvo, metal i zrakoplovstvo.",
     rightsReserved: "Sva prava pridržana.",
-    v2PreviewBadge: "V2 pregled",
     carousel: {
       previous: "Prethodno",
       next: "Sljedeće",

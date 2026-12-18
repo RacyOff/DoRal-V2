@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-intergard-1251-grey-part-a:sl",
+  "translationKey": "publication:v1-intergard-1251-grey-part-a",
+  "locale": "sl",
+  "status": "review",
+  "title": "Intergard 1251",
+  "slug": "v1-intergard-1251-grey-part-a",
+  "description": "Prenos gradiva: Intergard 1251.",
+  "seo": {
+    "title": "Intergard 1251",
+    "description": "Prenos gradiva: Intergard 1251.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-intergard-1251-grey-part-a",
+    "label": "Letak Intergard 1251",
+    "href": "/documents/v1-intergard-1251-grey-part-a.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 281385
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/v1-intergard-1251-grey-part-a.jpg",
+    "alt": "Naslovnica gradiva Intergard 1251",
+    "width": 450,
+    "height": 515
+  }
+}

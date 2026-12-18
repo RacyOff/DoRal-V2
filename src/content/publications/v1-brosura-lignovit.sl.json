@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-brosura-lignovit:sl",
+  "translationKey": "publication:v1-brosura-lignovit",
+  "locale": "sl",
+  "status": "review",
+  "title": "Brošura Lignovit",
+  "slug": "v1-brosura-lignovit",
+  "description": "Prenos gradiva: Brošura Lignovit.",
+  "seo": {
+    "title": "Brošura Lignovit",
+    "description": "Prenos gradiva: Brošura Lignovit.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-brosura-lignovit",
+    "label": "Brošura Lignovit",
+    "href": "/documents/v1-brosura-lignovit.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 3073533
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/v1-brosura-lignovit.jpg",
+    "alt": "Naslovnica gradiva Brošura Lignovit",
+    "width": 450,
+    "height": 515
+  }
+}

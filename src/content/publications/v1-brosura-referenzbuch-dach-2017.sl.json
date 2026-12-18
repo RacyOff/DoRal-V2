@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-brosura-referenzbuch-dach-2017:sl",
+  "translationKey": "publication:v1-brosura-referenzbuch-dach-2017",
+  "locale": "sl",
+  "status": "review",
+  "title": "Brošura Referenzbuch",
+  "slug": "v1-brosura-referenzbuch-dach-2017",
+  "description": "Prenos gradiva: Brošura Referenzbuch.",
+  "seo": {
+    "title": "Brošura Referenzbuch",
+    "description": "Prenos gradiva: Brošura Referenzbuch.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-brosura-referenzbuch-dach-2017",
+    "label": "Brošura Referenzbuch",
+    "href": "/documents/v1-brosura-referenzbuch-dach-2017.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 6306559
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/v1-brosura-referenzbuch-dach-2017.jpg",
+    "alt": "Naslovnica gradiva Brošura Referenzbuch",
+    "width": 450,
+    "height": 515
+  }
+}

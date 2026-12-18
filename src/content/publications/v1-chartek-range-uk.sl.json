@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-chartek-range-uk:sl",
+  "translationKey": "publication:v1-chartek-range-uk",
+  "locale": "sl",
+  "status": "review",
+  "title": "Brošura Chartek",
+  "slug": "v1-chartek-range-uk",
+  "description": "Prenos gradiva: Brošura Chartek.",
+  "seo": {
+    "title": "Brošura Chartek",
+    "description": "Prenos gradiva: Brošura Chartek.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-chartek-range-uk",
+    "label": "Brošura Chartek",
+    "href": "/documents/v1-chartek-range-uk.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 342276
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/v1-chartek-range-uk.jpg",
+    "alt": "Naslovnica gradiva Brošura Chartek",
+    "width": 450,
+    "height": 515
+  }
+}

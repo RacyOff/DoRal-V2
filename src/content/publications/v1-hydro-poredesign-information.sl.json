@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-hydro-poredesign-information:sl",
+  "translationKey": "publication:v1-hydro-poredesign-information",
+  "locale": "sl",
+  "status": "review",
+  "title": "Brošura Hydro poreDesign",
+  "slug": "v1-hydro-poredesign-information",
+  "description": "Prenos gradiva: Brošura Hydro poreDesign.",
+  "seo": {
+    "title": "Brošura Hydro poreDesign",
+    "description": "Prenos gradiva: Brošura Hydro poreDesign.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-hydro-poredesign-information",
+    "label": "Brošura Hydro poreDesign",
+    "href": "/documents/v1-hydro-poredesign-information.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 649723
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/v1-hydro-poredesign-information.jpg",
+    "alt": "Naslovnica gradiva Brošura Hydro poreDesign",
+    "width": 450,
+    "height": 515
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-brosura-wave-and-tidal-brochure-uk-lr:sl",
+  "translationKey": "publication:v1-brosura-wave-and-tidal-brochure-uk-lr",
+  "locale": "sl",
+  "status": "review",
+  "title": "Brošura Wave and Tidal Assets",
+  "slug": "v1-brosura-wave-and-tidal-brochure-uk-lr",
+  "description": "Prenos gradiva: Brošura Wave and Tidal Assets.",
+  "seo": {
+    "title": "Brošura Wave and Tidal Assets",
+    "description": "Prenos gradiva: Brošura Wave and Tidal Assets.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-brosura-wave-and-tidal-brochure-uk-lr",
+    "label": "Brošura Wave and Tidal Assets",
+    "href": "/documents/v1-brosura-wave-and-tidal-brochure-uk-lr.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 2221477
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/v1-brosura-wave-and-tidal-brochure-uk-lr.jpg",
+    "alt": "Naslovnica gradiva Brošura Wave and Tidal Assets",
+    "width": 450,
+    "height": 515
+  }
+}

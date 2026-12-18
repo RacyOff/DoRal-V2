@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-soft-matt-1:sl",
+  "translationKey": "publication:v1-soft-matt-1",
+  "locale": "sl",
+  "status": "review",
+  "title": "Soft matt",
+  "slug": "v1-soft-matt-1",
+  "description": "Prenos gradiva: Soft matt.",
+  "seo": {
+    "title": "Soft matt",
+    "description": "Prenos gradiva: Soft matt.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-soft-matt-1",
+    "label": "Letak Soft matt",
+    "href": "/documents/v1-soft-matt-1.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 533157
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/v1-soft-matt-1.jpg",
+    "alt": "Naslovnica gradiva Soft matt",
+    "width": 450,
+    "height": 515
+  }
+}

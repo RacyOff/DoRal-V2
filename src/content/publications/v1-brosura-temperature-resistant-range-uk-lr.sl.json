@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-brosura-temperature-resistant-range-uk-lr:sl",
+  "translationKey": "publication:v1-brosura-temperature-resistant-range-uk-lr",
+  "locale": "sl",
+  "status": "review",
+  "title": "Brošura Temperature resistant Coatings",
+  "slug": "v1-brosura-temperature-resistant-range-uk-lr",
+  "description": "Prenos gradiva: Brošura Temperature resistant Coatings.",
+  "seo": {
+    "title": "Brošura Temperature resistant Coatings",
+    "description": "Prenos gradiva: Brošura Temperature resistant Coatings.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-brosura-temperature-resistant-range-uk-lr",
+    "label": "Brošura Temperature resistant Coatings",
+    "href": "/documents/v1-brosura-temperature-resistant-range-uk-lr.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 296861
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/v1-brosura-temperature-resistant-range-uk-lr.jpg",
+    "alt": "Naslovnica gradiva Brošura Temperature resistant Coatings",
+    "width": 450,
+    "height": 515
+  }
+}

@@ -245,24 +245,6 @@ a {
   text-decoration: underline;
 }
 
-.badge {
-  background: var(--color-surface-soft);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-sm);
-  color: var(--color-navy);
-  display: inline-flex;
-  font-family: var(--font-display);
-  font-size: 0.78rem;
-  font-weight: 700;
-  padding: 0.28rem 0.75rem;
-}
-
-.badge--review {
-  background: #fff7e0;
-  border-color: #eed27a;
-  color: #6b4e00;
-}
-
 .skip-link {
   background: var(--color-navy-deep);
   color: #ffffff;

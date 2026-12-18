@@ -19,18 +19,25 @@ interface Props {
 }
 
 const { label, actionLabel, cards } = Astro.props;
+const hasImages = cards.some((card) => card.image);
 ---
 
-<div class="divider-panel" aria-label={label}>
+<div
+  class:list={["divider-panel", !hasImages && "divider-panel--compact"]}
+  aria-label={label}
+>
   <div
     class:list={[
       "divider-grid",
+      !hasImages && "divider-grid--compact",
       cards.length === 1 && "divider-grid--single",
       cards.length === 2 && "divider-grid--two",
     ]}
   >
-    {cards.map((card) => (
-      <article class="divider-card">
+    {cards.map((card, index) => (
+      <article
+        class:list={["divider-card", !hasImages && "divider-card--compact"]}
+      >
         {card.image && (
           <a class="divider-card__media" href={card.href}>
             <img
@@ -41,6 +48,11 @@ const { label, actionLabel, cards } = Astro.props;
               loading="lazy"
             />
           </a>
+        )}
+        {!hasImages && (
+          <span class="divider-card__number" aria-hidden="true">
+            {String(index + 1).padStart(2, "0")}
+          </span>
         )}
         <h2>
           <a href={card.href}>{card.title}</a>
@@ -63,6 +75,12 @@ const { label, actionLabel, cards } = Astro.props;
     padding: clamp(2rem, 5vw, 4.25rem) clamp(1.5rem, 5vw, 4.5rem);
   }
 
+  .divider-panel--compact {
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+  }
+
   .divider-grid {
     display: grid;
     gap: clamp(1.75rem, 3vw, 2.5rem);
@@ -78,10 +96,57 @@ const { label, actionLabel, cards } = Astro.props;
     grid-template-columns: minmax(0, 26rem);
   }
 
+  .divider-grid--compact {
+    gap: clamp(0.75rem, 1.5vw, 1.25rem);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .divider-grid--compact.divider-grid--two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .divider-card {
     display: flex;
     flex-direction: column;
     min-width: 0;
+  }
+
+  .divider-card--compact {
+    background: var(--color-surface-soft);
+    border: 1px solid var(--color-border);
+    min-height: 11rem;
+    overflow: hidden;
+    padding: clamp(1.35rem, 3vw, 2rem);
+    position: relative;
+    transition:
+      background-color 180ms ease,
+      border-color 180ms ease,
+      transform 180ms ease;
+  }
+
+  .divider-card--compact::before {
+    background: var(--color-red);
+    content: "";
+    height: 0.25rem;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+  }
+
+  .divider-card--compact:hover {
+    background: #ffffff;
+    border-color: var(--color-navy-deep);
+    transform: translateY(-0.2rem);
+  }
+
+  .divider-card__number {
+    color: var(--color-red);
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    margin-bottom: 1.6rem;
   }
 
   .divider-card__media {
@@ -116,6 +181,11 @@ const { label, actionLabel, cards } = Astro.props;
     text-decoration: none;
   }
 
+  .divider-card--compact h2 {
+    color: var(--color-navy-deep);
+    font-size: clamp(1.25rem, 2vw, 1.55rem);
+  }
+
   .divider-card__link {
     align-items: center;
     align-self: flex-start;
@@ -148,9 +218,21 @@ const { label, actionLabel, cards } = Astro.props;
     color: var(--color-red);
   }
 
+  .divider-card--compact .divider-card__link {
+    border-bottom-color: var(--color-navy-deep);
+    color: var(--color-navy-deep);
+  }
+
+  .divider-card--compact:hover .divider-card__link {
+    border-bottom-color: var(--color-red);
+    color: var(--color-red);
+  }
+
   @media (max-width: 64rem) {
     .divider-grid,
-    .divider-grid--two {
+    .divider-grid--two,
+    .divider-grid--compact,
+    .divider-grid--compact.divider-grid--two {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
   }
@@ -158,7 +240,9 @@ const { label, actionLabel, cards } = Astro.props;
   @media (max-width: 40rem) {
     .divider-grid,
     .divider-grid--two,
-    .divider-grid--single {
+    .divider-grid--single,
+    .divider-grid--compact,
+    .divider-grid--compact.divider-grid--two {
       grid-template-columns: 1fr;
     }
   }

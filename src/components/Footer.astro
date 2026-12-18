@@ -71,25 +71,25 @@ const year = new Date().getFullYear();
     </div>
 
     <div class="certifications-strip" aria-label={t.certificationsLabel}>
-      <div class="cert-card cert-card--sprite-left">
+      <div class="cert-card cert-card--light cert-card--silver">
         <img
-          src="/media/brand/silver-aaa-2021-2022.png"
+          src="/media/brand/silver-aaa-2021.png"
           alt={t.certificationAlts[0]}
-          width="400"
+          width="200"
           height="123"
           loading="lazy"
         />
       </div>
-      <div class="cert-card cert-card--sprite-right">
+      <div class="cert-card cert-card--light cert-card--silver">
         <img
-          src="/media/brand/silver-aaa-2021-2022.png"
+          src="/media/brand/silver-aaa-2022.png"
           alt={t.certificationAlts[1]}
-          width="400"
+          width="200"
           height="123"
           loading="lazy"
         />
       </div>
-      <div class="cert-card cert-card--light">
+      <div class="cert-card cert-card--light cert-card--gold">
         <img
           src="/media/brand/gold-aaa-2023.png"
           alt={t.certificationAlts[2]}
@@ -98,7 +98,7 @@ const year = new Date().getFullYear();
           loading="lazy"
         />
       </div>
-      <div class="cert-card cert-card--light">
+      <div class="cert-card cert-card--light cert-card--gold">
         <img
           src="/media/brand/gold-aaa-2024.png"
           alt={t.certificationAlts[3]}
@@ -107,7 +107,7 @@ const year = new Date().getFullYear();
           loading="lazy"
         />
       </div>
-      <div class="cert-card cert-card--light">
+      <div class="cert-card cert-card--light cert-card--platinum">
         <img
           src="/media/brand/platinum-aaa-2025.png"
           alt={t.certificationAlts[4]}
@@ -124,15 +124,14 @@ const year = new Date().getFullYear();
       <p>
         DO-RAL © {year}. {t.rightsReserved}
       </p>
-      <span class="badge">{t.v2PreviewBadge}</span>
     </div>
   </div>
 </footer>
 
 <style>
   .site-footer {
-    background: var(--color-navy-deep);
-    color: #d4e0e8;
+    background: #ffffff;
+    color: var(--color-text-muted);
     margin-top: auto;
   }
 
@@ -145,28 +144,26 @@ const year = new Date().getFullYear();
   }
 
   .footer-brand img {
-    background: #ffffff;
     height: 3.1rem;
     margin-bottom: 1.15rem;
-    padding: 0.35rem 0.65rem;
     width: auto;
   }
 
   .footer-address {
-    color: #ffffff;
+    color: var(--color-navy-deep);
     font-weight: 700;
     margin: 0 0 0.6rem;
   }
 
   .footer-tagline {
-    color: #b7c8d4;
+    color: var(--color-text-muted);
     font-size: 0.9375rem;
     margin: 0;
     max-width: 22rem;
   }
 
   h3 {
-    color: #ffffff;
+    color: var(--color-navy-deep);
     font-size: 0.875rem;
     letter-spacing: 0.1em;
     margin: 0 0 1rem;
@@ -182,7 +179,7 @@ const year = new Date().getFullYear();
   }
 
   .footer-list a {
-    color: #e9f0f5;
+    color: var(--color-text-muted);
     text-decoration: none;
   }
 
@@ -192,6 +189,7 @@ const year = new Date().getFullYear();
   }
 
   .certifications-strip {
+    align-items: center;
     display: grid;
     gap: clamp(0.6rem, 1.5vw, 1.25rem);
     grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -201,14 +199,17 @@ const year = new Date().getFullYear();
   }
 
   .cert-card {
+    align-items: center;
     aspect-ratio: 200 / 123;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
     overflow: hidden;
     position: relative;
   }
 
   .cert-card--light {
-    background: #ffffff;
-    padding: 0.35rem;
+    padding: 0;
   }
 
   .cert-card img {
@@ -217,23 +218,29 @@ const year = new Date().getFullYear();
     width: 100%;
   }
 
-  .cert-card--sprite-left img,
-  .cert-card--sprite-right img {
+  .cert-card--light img {
     height: 100%;
-    left: 0;
+    max-height: none;
     max-width: none;
-    object-fit: fill;
-    position: absolute;
-    top: 0;
-    width: 200%;
+    width: 100%;
   }
 
-  .cert-card--sprite-right img {
-    left: -100%;
+  .cert-card--gold img {
+    transform: scale(1.15);
+  }
+
+  .cert-card--silver img {
+    transform: scale(0.9);
+  }
+
+  .cert-card--platinum img {
+    transform: scale(1.1);
   }
 
   .footer-bottom {
-    border-top: 1px solid rgb(255 255 255 / 0.12);
+    background: var(--color-navy-deep);
+    border-top: 0;
+    color: #d4e0e8;
     font-size: 0.875rem;
     padding-block: 1.25rem;
   }
@@ -248,12 +255,6 @@ const year = new Date().getFullYear();
 
   .bottom-inner p {
     margin: 0;
-  }
-
-  .footer-bottom .badge {
-    background: rgb(255 255 255 / 0.08);
-    border-color: rgb(255 255 255 / 0.22);
-    color: #e9f0f5;
   }
 
   @media (max-width: 58rem) {

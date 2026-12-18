@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-brosura-coatings-for-wind-power-uk:sl",
+  "translationKey": "publication:v1-brosura-coatings-for-wind-power-uk",
+  "locale": "sl",
+  "status": "review",
+  "title": "Brošura Coatings for Wind Power Assets",
+  "slug": "v1-brosura-coatings-for-wind-power-uk",
+  "description": "Prenos gradiva: Brošura Coatings for Wind Power Assets.",
+  "seo": {
+    "title": "Brošura Coatings for Wind Power Assets",
+    "description": "Prenos gradiva: Brošura Coatings for Wind Power Assets.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-brosura-coatings-for-wind-power-uk",
+    "label": "Brošura Coatings for Wind Power Assets",
+    "href": "/documents/v1-brosura-coatings-for-wind-power-uk.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 817662
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/v1-brosura-coatings-for-wind-power-uk.jpg",
+    "alt": "Naslovnica gradiva Brošura Coatings for Wind Power Assets",
+    "width": 450,
+    "height": 515
+  }
+}

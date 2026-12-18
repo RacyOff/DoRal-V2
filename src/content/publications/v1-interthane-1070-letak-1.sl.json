@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-interthane-1070-letak-1:sl",
+  "translationKey": "publication:v1-interthane-1070-letak-1",
+  "locale": "sl",
+  "status": "review",
+  "title": "Interthane 1070",
+  "slug": "v1-interthane-1070-letak-1",
+  "description": "Prenos gradiva: Interthane 1070.",
+  "seo": {
+    "title": "Interthane 1070",
+    "description": "Prenos gradiva: Interthane 1070.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-interthane-1070-letak-1",
+    "label": "Letak Interthane 1070",
+    "href": "/documents/interthane-1070-letak.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 5470029
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/interthane-1070-letak.webp",
+    "alt": "Naslovnica gradiva Interthane 1070",
+    "width": 450,
+    "height": 515
+  }
+}

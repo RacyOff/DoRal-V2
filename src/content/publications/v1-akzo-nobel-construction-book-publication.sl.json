@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-akzo-nobel-construction-book-publication:sl",
+  "translationKey": "publication:v1-akzo-nobel-construction-book-publication",
+  "locale": "sl",
+  "status": "review",
+  "title": "Brošura Protective Coatings presentation",
+  "slug": "v1-akzo-nobel-construction-book-publication",
+  "description": "Prenos gradiva: Brošura Protective Coatings presentation.",
+  "seo": {
+    "title": "Brošura Protective Coatings presentation",
+    "description": "Prenos gradiva: Brošura Protective Coatings presentation.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-akzo-nobel-construction-book-publication",
+    "label": "Brošura Protective Coatings presentation",
+    "href": "/documents/v1-akzo-nobel-construction-book-publication.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 5963195
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/v1-akzo-nobel-construction-book-publication.jpg",
+    "alt": "Naslovnica gradiva Brošura Protective Coatings presentation",
+    "width": 450,
+    "height": 515
+  }
+}

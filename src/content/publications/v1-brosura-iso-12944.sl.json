@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-brosura-iso-12944:sl",
+  "translationKey": "publication:v1-brosura-iso-12944",
+  "locale": "sl",
+  "status": "review",
+  "title": "Brošura ISO 12944",
+  "slug": "v1-brosura-iso-12944",
+  "description": "Prenos gradiva: Brošura ISO 12944.",
+  "seo": {
+    "title": "Brošura ISO 12944",
+    "description": "Prenos gradiva: Brošura ISO 12944.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-brosura-iso-12944",
+    "label": "Brošura ISO 12944",
+    "href": "/documents/v1-brosura-iso-12944.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 187978
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/v1-brosura-iso-12944.jpg",
+    "alt": "Naslovnica gradiva Brošura ISO 12944",
+    "width": 450,
+    "height": 515
+  }
+}

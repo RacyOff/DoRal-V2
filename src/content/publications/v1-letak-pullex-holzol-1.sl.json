@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-letak-pullex-holzol-1:sl",
+  "translationKey": "publication:v1-letak-pullex-holzol-1",
+  "locale": "sl",
+  "status": "review",
+  "title": "Pullex Holzol",
+  "slug": "v1-letak-pullex-holzol-1",
+  "description": "Prenos gradiva: Pullex Holzol.",
+  "seo": {
+    "title": "Pullex Holzol",
+    "description": "Prenos gradiva: Pullex Holzol.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-letak-pullex-holzol-1",
+    "label": "Letak Pullex Holzol",
+    "href": "/documents/letak-pullex-holzol.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 556154
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/letak-pullex-holzol.webp",
+    "alt": "Naslovnica gradiva Pullex Holzol",
+    "width": 450,
+    "height": 515
+  }
+}

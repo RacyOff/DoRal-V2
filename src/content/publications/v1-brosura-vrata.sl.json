@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-brosura-vrata:sl",
+  "translationKey": "publication:v1-brosura-vrata",
+  "locale": "sl",
+  "status": "review",
+  "title": "Brošura vrata",
+  "slug": "v1-brosura-vrata",
+  "description": "Prenos gradiva: Brošura vrata.",
+  "seo": {
+    "title": "Brošura vrata",
+    "description": "Prenos gradiva: Brošura vrata.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-brosura-vrata",
+    "label": "Brošura vrata",
+    "href": "/documents/v1-brosura-vrata.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 1870353
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/v1-brosura-vrata.jpg",
+    "alt": "Naslovnica gradiva Brošura vrata",
+    "width": 450,
+    "height": 515
+  }
+}

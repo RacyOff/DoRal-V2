@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-brosura-oil-gas-and-chemical-processing-downstream-4pp-lr:sl",
+  "translationKey": "publication:v1-brosura-oil-gas-and-chemical-processing-downstream-4pp-lr",
+  "locale": "sl",
+  "status": "review",
+  "title": "Brošura Oil, Gas and Chemical Processing",
+  "slug": "v1-brosura-oil-gas-and-chemical-processing-downstream-4pp-lr",
+  "description": "Prenos gradiva: Brošura Oil, Gas and Chemical Processing.",
+  "seo": {
+    "title": "Brošura Oil, Gas and Chemical Processing",
+    "description": "Prenos gradiva: Brošura Oil, Gas and Chemical Processing.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-brosura-oil-gas-and-chemical-processing-downstream-4pp-lr",
+    "label": "Brošura Oil, Gas and Chemical Processing",
+    "href": "/documents/v1-brosura-oil-gas-and-chemical-processing-downstream-4pp-lr.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 208132
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/v1-brosura-oil-gas-and-chemical-processing-downstream-4pp-lr.jpg",
+    "alt": "Naslovnica gradiva Brošura Oil, Gas and Chemical Processing",
+    "width": 450,
+    "height": 515
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-letak-puridur-saphir-1:sl",
+  "translationKey": "publication:v1-letak-puridur-saphir-1",
+  "locale": "sl",
+  "status": "review",
+  "title": "Puridur Saphir",
+  "slug": "v1-letak-puridur-saphir-1",
+  "description": "Prenos gradiva: Puridur Saphir.",
+  "seo": {
+    "title": "Puridur Saphir",
+    "description": "Prenos gradiva: Puridur Saphir.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-letak-puridur-saphir-1",
+    "label": "Letak Puridur Saphir",
+    "href": "/documents/letak-puridur-saphir.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 649734
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/letak-puridur-saphir.webp",
+    "alt": "Naslovnica gradiva Puridur Saphir",
+    "width": 450,
+    "height": 515
+  }
+}

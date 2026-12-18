@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-letak-lignovit-platin-1:sl",
+  "translationKey": "publication:v1-letak-lignovit-platin-1",
+  "locale": "sl",
+  "status": "review",
+  "title": "Lignovit Platin",
+  "slug": "v1-letak-lignovit-platin-1",
+  "description": "Prenos gradiva: Lignovit Platin.",
+  "seo": {
+    "title": "Lignovit Platin",
+    "description": "Prenos gradiva: Lignovit Platin.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-letak-lignovit-platin-1",
+    "label": "Letak Lignovit Platin",
+    "href": "/documents/letak-lignovit-platin-1.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 710199
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/letak-lignovit-platin-1.webp",
+    "alt": "Naslovnica gradiva Lignovit Platin",
+    "width": 450,
+    "height": 515
+  }
+}

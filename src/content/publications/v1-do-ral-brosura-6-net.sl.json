@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-do-ral-brosura-6-net:sl",
+  "translationKey": "publication:v1-do-ral-brosura-6-net",
+  "locale": "sl",
+  "status": "review",
+  "title": "Brošura International",
+  "slug": "v1-do-ral-brosura-6-net",
+  "description": "Prenos gradiva: Brošura International.",
+  "seo": {
+    "title": "Brošura International",
+    "description": "Prenos gradiva: Brošura International.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-do-ral-brosura-6-net",
+    "label": "Brošura International",
+    "href": "/documents/v1-do-ral-brosura-6-net.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 1145173
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/v1-do-ral-brosura-6-net.jpg",
+    "alt": "Naslovnica gradiva Brošura International",
+    "width": 800,
+    "height": 800
+  }
+}

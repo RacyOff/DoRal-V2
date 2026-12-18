@@ -46,9 +46,6 @@ const subcategoryCards = subcategories.map((subcategory) => ({
     <header class="category-header">
       <div class="category-title-row">
         <h1>{category.data.title}</h1>
-        {category.data.status === "review" && (
-          <span class="badge badge--review">{t.v2PreviewBadge}</span>
-        )}
       </div>
 
       {category.data.description && (

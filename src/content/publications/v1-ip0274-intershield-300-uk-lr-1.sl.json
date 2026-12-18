@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-ip0274-intershield-300-uk-lr-1:sl",
+  "translationKey": "publication:v1-ip0274-intershield-300-uk-lr-1",
+  "locale": "sl",
+  "status": "review",
+  "title": "Intershield 300",
+  "slug": "v1-ip0274-intershield-300-uk-lr-1",
+  "description": "Prenos gradiva: Intershield 300.",
+  "seo": {
+    "title": "Intershield 300",
+    "description": "Prenos gradiva: Intershield 300.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-ip0274-intershield-300-uk-lr-1",
+    "label": "Letak Intershield 300",
+    "href": "/documents/ip0274-intershield-300-uk-lr.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 167159
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/ip0274-intershield-300-uk-lr.webp",
+    "alt": "Naslovnica gradiva Intershield 300",
+    "width": 450,
+    "height": 515
+  }
+}

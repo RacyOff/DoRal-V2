@@ -1,0 +1,54 @@
+{
+  "entityId": "publication:v1-brosura-windows-news:sl",
+  "translationKey": "publication:v1-brosura-windows-news",
+  "locale": "sl",
+  "status": "review",
+  "title": "Brošura premazi Lignovit in Pullex",
+  "slug": "v1-brosura-windows-news",
+  "description": "Prenos gradiva: Brošura premazi Lignovit in Pullex.",
+  "seo": {
+    "title": "Brošura premazi Lignovit in Pullex",
+    "description": "Prenos gradiva: Brošura premazi Lignovit in Pullex.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Gradivo je uvoženo iz V1 strani Brošure in letaki."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "document",
+        "categoryKeys",
+        "cover"
+      ],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:v1-brosura-windows-news",
+    "label": "Brošura premazi Lignovit in Pullex",
+    "href": "/documents/v1-brosura-windows-news.pdf",
+    "kind": "brochure",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 600723
+  },
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/v1-brosura-windows-news.jpg",
+    "alt": "Naslovnica gradiva Brošura premazi Lignovit in Pullex",
+    "width": 450,
+    "height": 515
+  }
+}
