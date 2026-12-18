@@ -113,6 +113,27 @@ const mobileItems = renderMobileItems(menuItems);
   </div>
 </header>
 
+<script>
+  const siteHeader = document.querySelector<HTMLElement>(".site-header");
+
+  if (siteHeader) {
+    const updateHeaderHeight = () => {
+      const height = siteHeader.getBoundingClientRect().height;
+      document.documentElement.style.setProperty(
+        "--site-header-height",
+        `${height}px`,
+      );
+    };
+
+    updateHeaderHeight();
+    new ResizeObserver(updateHeaderHeight).observe(siteHeader);
+    window.addEventListener("resize", updateHeaderHeight, { passive: true });
+    window.visualViewport?.addEventListener("resize", updateHeaderHeight, {
+      passive: true,
+    });
+  }
+</script>
+
 <style>
   .site-header {
     background: #ffffff;

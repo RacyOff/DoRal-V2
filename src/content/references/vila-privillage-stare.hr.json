@@ -1,0 +1,94 @@
+{
+  "entityId": "reference:vila-privillage-stare:hr",
+  "translationKey": "reference:vila-privillage-stare",
+  "locale": "hr",
+  "status": "published",
+  "title": "Apartmaji Privillage - Stare",
+  "slug": "vila-privillage-stare",
+  "description": "Material used: Pullex Holzol Project: Apartmaji Privillage – Stare Location: Ukanc Year of manufacture: 2024 Links to the website and articles in the media: Official website",
+  "seo": {
+    "title": "Apartmaji Privillage - Stare",
+    "description": "Material used: Pullex Holzol Project: Apartmaji Privillage – Stare Location: Ukanc Year of manufacture: 2024 Links to the website and articles in the media: Official website",
+    "noindex": false,
+    "socialImage": "/media/references/vila-privillage-stare/01-Stare-avgust-2023-Foto-Ziga-Intihar-173-scaled.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/en__portfolio__vila-privillage-stare.html",
+      "sourceUrl": "https://doral.si/hr/portfolio/vila-privillage-stare/",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/portfolio/vila-privillage-stare/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "wood",
+  "order": 11,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Material used",
+      "value": "Pullex Holzol",
+      "href": "/hr/product/pullex-holzol/"
+    },
+    {
+      "label": "Project",
+      "value": "Apartmaji Privillage – Stare"
+    },
+    {
+      "label": "Location",
+      "value": "Ukanc"
+    },
+    {
+      "label": "Year of manufacture",
+      "value": "2024"
+    }
+  ],
+  "links": [
+    {
+      "label": "Official website",
+      "href": "https://privillage-stare.com/luksuzna-alpska-vila-bohinj/"
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/references/vila-privillage-stare/01-Stare-avgust-2023-Foto-Ziga-Intihar-173-scaled.jpg",
+      "alt": "Apartmaji Privillage - Stare",
+      "width": 2560,
+      "height": 1707
+    },
+    {
+      "src": "/media/references/vila-privillage-stare/02-Stare-nocne-2022-Foto_Ziga_Intihar-155-scaled.jpg",
+      "alt": "Stare nocne 2022 - Foto_Ziga_Intihar-155",
+      "width": 2560,
+      "height": 1707
+    },
+    {
+      "src": "/media/references/vila-privillage-stare/03-Stare-avgust-2023-Foto-Ziga-Intihar-101-scaled.jpg",
+      "alt": "Stare - avgust 2023 - Foto Ziga Intihar-101",
+      "width": 2560,
+      "height": 1707
+    }
+  ]
+}

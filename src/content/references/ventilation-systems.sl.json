@@ -1,0 +1,72 @@
+{
+  "entityId": "reference:ventilation-systems:sl",
+  "translationKey": "reference:ventilation-systems",
+  "locale": "sl",
+  "status": "published",
+  "title": "Ventilacijski sistemi",
+  "slug": "ventilacijski-sistemi",
+  "description": "Projekt: Ventilacijski sistemi Uporabljen material: Intergard 345 Leto izdelave: 2020",
+  "seo": {
+    "title": "Ventilacijski sistemi",
+    "description": "Projekt: Ventilacijski sistemi Uporabljen material: Intergard 345 Leto izdelave: 2020",
+    "noindex": false,
+    "socialImage": "/media/references/ventilation-systems/01-ventilacijski.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/portfolio__ventilacijski-sistemi.html",
+      "sourceUrl": "https://doral.si/portfolio/ventilacijski-sistemi/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/portfolio/ventilacijski-sistemi/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "metal",
+  "order": 5,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Projekt",
+      "value": "Ventilacijski sistemi"
+    },
+    {
+      "label": "Uporabljen material",
+      "value": "Intergard 345"
+    },
+    {
+      "label": "Leto izdelave",
+      "value": "2020"
+    }
+  ],
+  "links": [],
+  "images": [
+    {
+      "src": "/media/references/ventilation-systems/01-ventilacijski.jpg",
+      "alt": "Ventilacijski sistemi",
+      "width": 723,
+      "height": 441
+    }
+  ]
+}

@@ -3,11 +3,11 @@
   "translationKey": "category:solvent-materials-pullex",
   "locale": "sl",
   "status": "review",
-  "title": "Topilni materiali Pullex",
+  "title": "Topilni materiali – Pullex",
   "slug": "topilni-materiali-pullex",
   "description": null,
   "seo": {
-    "title": "Topilni materiali Pullex",
+    "title": "Topilni materiali – Pullex",
     "noindex": true
   },
   "migration": {
@@ -34,7 +34,7 @@
   "order": 10,
   "image": {
     "src": "/media/categories/solvent-materials-pullex.jpg",
-    "alt": "Topilni materiali Pullex",
+    "alt": "Topilni materiali – Pullex",
     "width": 384,
     "height": 438
   }

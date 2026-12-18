@@ -3,11 +3,11 @@
   "translationKey": "category:water-materials-lignovit",
   "locale": "en",
   "status": "review",
-  "title": "Water materials Lignovit",
+  "title": "Water-based materials – Lignovit",
   "slug": "water-materials-lignovit",
   "description": null,
   "seo": {
-    "title": "Water materials Lignovit",
+    "title": "Water-based materials – Lignovit",
     "noindex": true
   },
   "migration": {
@@ -34,7 +34,7 @@
   "order": 20,
   "image": {
     "src": "/media/categories/water-materials-lignovit.jpg",
-    "alt": "Water materials Lignovit",
+    "alt": "Water-based materials – Lignovit",
     "width": 384,
     "height": 438
   }

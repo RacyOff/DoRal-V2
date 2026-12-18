@@ -1,0 +1,89 @@
+{
+  "entityId": "reference:joze-pucnik-airport:en",
+  "translationKey": "reference:joze-pucnik-airport",
+  "locale": "en",
+  "status": "published",
+  "title": "Jože Pučnik Airport",
+  "slug": "joze-pucnik-airport",
+  "description": "Project: Letališče Jožeta Pučnika Material used: Intergard 2509 , Interchar 404, Interthane 870 Location: Brnik Year of manufacture: 2021 Links to the website and articles in the media: Official website Siol.net Delo.si",
+  "seo": {
+    "title": "Jože Pučnik Airport",
+    "description": "Project: Letališče Jožeta Pučnika Material used: Intergard 2509 , Interchar 404, Interthane 870 Location: Brnik Year of manufacture: 2021 Links to the website and articles in th…",
+    "noindex": false,
+    "socialImage": "/media/references/joze-pucnik-airport/01-ljubljana-letalisce.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/en__portfolio__joze-pucnik-airport.html",
+      "sourceUrl": "https://doral.si/en/portfolio/joze-pucnik-airport/",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/portfolio/joze-pucnik-airport/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "metal",
+  "order": 1,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Project",
+      "value": "Letališče Jožeta Pučnika"
+    },
+    {
+      "label": "Material used",
+      "value": "Intergard 2509 , Interchar 404, Interthane 870"
+    },
+    {
+      "label": "Location",
+      "value": "Brnik"
+    },
+    {
+      "label": "Year of manufacture",
+      "value": "2021"
+    }
+  ],
+  "links": [
+    {
+      "label": "Official website",
+      "href": "https://www.lju-airport.si/sl/informacije/novice/nov-terminal-ljubljanskega-letalisca-odprl-vrata-za-potnike/"
+    },
+    {
+      "label": "Siol.net",
+      "href": "https://siol.net/digisvet/novice/nov-potniski-terminal-na-letaliscu-jozeta-pucnika-je-pripravljen-foto-video-554747"
+    },
+    {
+      "label": "Delo.si",
+      "href": "https://www.delo.si/magazin/zanimivosti/letalisce-brnik-po-prenovi-kot-film-o-sloveniji/"
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/references/joze-pucnik-airport/01-ljubljana-letalisce.jpg",
+      "alt": "Jože Pučnik Airport",
+      "width": 723,
+      "height": 441
+    }
+  ]
+}

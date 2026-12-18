@@ -1,0 +1,72 @@
+{
+  "entityId": "reference:agricultural-machinery:en",
+  "translationKey": "reference:agricultural-machinery",
+  "locale": "en",
+  "status": "published",
+  "title": "Agricultural machinery",
+  "slug": "agricultural-machinery",
+  "description": "Project: Agricultural machinery Material used: Intergard 251HS, Interhane 990 Year of manufacture: 2020",
+  "seo": {
+    "title": "Agricultural machinery",
+    "description": "Project: Agricultural machinery Material used: Intergard 251HS, Interhane 990 Year of manufacture: 2020",
+    "noindex": false,
+    "socialImage": "/media/references/agricultural-machinery/01-kmetijska-meh.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/en__portfolio__agricultural-machinery.html",
+      "sourceUrl": "https://doral.si/en/portfolio/agricultural-machinery/",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/portfolio/agricultural-machinery/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "metal",
+  "order": 4,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Project",
+      "value": "Agricultural machinery"
+    },
+    {
+      "label": "Material used",
+      "value": "Intergard 251HS, Interhane 990"
+    },
+    {
+      "label": "Year of manufacture",
+      "value": "2020"
+    }
+  ],
+  "links": [],
+  "images": [
+    {
+      "src": "/media/references/agricultural-machinery/01-kmetijska-meh.jpg",
+      "alt": "Agricultural machinery",
+      "width": 723,
+      "height": 441
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "entityId": "reference:doors-doors:en",
+  "translationKey": "reference:doors-doors",
+  "locale": "en",
+  "status": "published",
+  "title": "Doors \"Doors\"",
+  "slug": "doors-doors",
+  "description": "Project: Doors “Doors” Material used: Aquawood Protor (base, finish, covering, and glaze) Links to the website and articles in the media: Official website",
+  "seo": {
+    "title": "Doors \"Doors\"",
+    "description": "Project: Doors “Doors” Material used: Aquawood Protor (base, finish, covering, and glaze) Links to the website and articles in the media: Official website",
+    "noindex": false,
+    "socialImage": "/media/references/doors-doors/01-doors_okna_vrata.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/en__portfolio__doors-doors.html",
+      "sourceUrl": "https://doral.si/en/portfolio/doors-doors/",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/portfolio/doors-doors/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "wood",
+  "order": 6,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Project",
+      "value": "Doors “Doors”"
+    },
+    {
+      "label": "Material used",
+      "value": "Aquawood Protor (base, finish, covering, and glaze)"
+    }
+  ],
+  "links": [
+    {
+      "label": "Official website",
+      "href": "https://www.doors.si/"
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/references/doors-doors/01-doors_okna_vrata.jpg",
+      "alt": "Doors \"Doors\"",
+      "width": 723,
+      "height": 441
+    },
+    {
+      "src": "/media/references/doors-doors/02-BILD_183-1.jpg",
+      "alt": "BILD_183",
+      "width": 1500,
+      "height": 1185
+    },
+    {
+      "src": "/media/references/doors-doors/03-BILD_51-1.jpg",
+      "alt": "BILD_51",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "src": "/media/references/doors-doors/04-BILD_50.jpg",
+      "alt": "BILD_50",
+      "width": 1500,
+      "height": 2000
+    },
+    {
+      "src": "/media/references/doors-doors/05-BILD_49.jpg",
+      "alt": "BILD_49",
+      "width": 1500,
+      "height": 2000
+    },
+    {
+      "src": "/media/references/doors-doors/06-BILD_48.jpg",
+      "alt": "BILD_48",
+      "width": 1500,
+      "height": 1125
+    },
+    {
+      "src": "/media/references/doors-doors/07-BILD_47.jpg",
+      "alt": "BILD_47",
+      "width": 1479,
+      "height": 2000
+    },
+    {
+      "src": "/media/references/doors-doors/08-BILD_46-1.jpg",
+      "alt": "BILD_46",
+      "width": 1500,
+      "height": 2000
+    },
+    {
+      "src": "/media/references/doors-doors/09-BILD_45.jpg",
+      "alt": "BILD_45",
+      "width": 1500,
+      "height": 1125
+    },
+    {
+      "src": "/media/references/doors-doors/10-BILD_44-1.jpg",
+      "alt": "BILD_44",
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "src": "/media/references/doors-doors/11-BILD_43.jpg",
+      "alt": "BILD_43",
+      "width": 1606,
+      "height": 2318
+    },
+    {
+      "src": "/media/references/doors-doors/12-BILD_42.jpg",
+      "alt": "BILD_42",
+      "width": 1691,
+      "height": 2441
+    },
+    {
+      "src": "/media/references/doors-doors/13-BILD_41-1.jpg",
+      "alt": "BILD_41",
+      "width": 2048,
+      "height": 1365
+    },
+    {
+      "src": "/media/references/doors-doors/14-BILD_1-1.jpg",
+      "alt": "BILD_1",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "src": "/media/references/doors-doors/15-BILD_6-1.jpg",
+      "alt": "BILD_6",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "src": "/media/references/doors-doors/16-BILD_19.jpg",
+      "alt": "BILD_19",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "src": "/media/references/doors-doors/17-BILD_30.jpg",
+      "alt": "BILD_30",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "src": "/media/references/doors-doors/18-BILD_39-1.jpg",
+      "alt": "BILD_39",
+      "width": 2048,
+      "height": 1365
+    }
+  ]
+}

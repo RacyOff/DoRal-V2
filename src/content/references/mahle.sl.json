@@ -1,0 +1,76 @@
+{
+  "entityId": "reference:mahle:sl",
+  "translationKey": "reference:mahle",
+  "locale": "sl",
+  "status": "published",
+  "title": "Mahle",
+  "slug": "mahle",
+  "description": "Projekt: Konstrukcija Mahle Uporabljen material: Intergard 2509, Interchar 1260 Lokacija: Nova Gorica Leto izdelave: 2019",
+  "seo": {
+    "title": "Mahle",
+    "description": "Projekt: Konstrukcija Mahle Uporabljen material: Intergard 2509, Interchar 1260 Lokacija: Nova Gorica Leto izdelave: 2019",
+    "noindex": false,
+    "socialImage": "/media/references/mahle/01-mahle.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/portfolio__mahle.html",
+      "sourceUrl": "https://doral.si/portfolio/mahle/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/portfolio/mahle/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "metal",
+  "order": 2,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Projekt",
+      "value": "Konstrukcija Mahle"
+    },
+    {
+      "label": "Uporabljen material",
+      "value": "Intergard 2509, Interchar 1260"
+    },
+    {
+      "label": "Lokacija",
+      "value": "Nova Gorica"
+    },
+    {
+      "label": "Leto izdelave",
+      "value": "2019"
+    }
+  ],
+  "links": [],
+  "images": [
+    {
+      "src": "/media/references/mahle/01-mahle.jpg",
+      "alt": "Mahle",
+      "width": 723,
+      "height": 441
+    }
+  ]
+}

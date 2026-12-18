@@ -3,11 +3,11 @@
   "translationKey": "category:solvent-materials-pullex",
   "locale": "en",
   "status": "review",
-  "title": "Solvent materials Pullex",
+  "title": "Solvent materials – Pullex",
   "slug": "solvent-materials-pullex",
   "description": null,
   "seo": {
-    "title": "Solvent materials Pullex",
+    "title": "Solvent materials – Pullex",
     "noindex": true
   },
   "migration": {
@@ -34,7 +34,7 @@
   "order": 10,
   "image": {
     "src": "/media/categories/solvent-materials-pullex.jpg",
-    "alt": "Solvent materials Pullex",
+    "alt": "Solvent materials – Pullex",
     "width": 384,
     "height": 438
   }

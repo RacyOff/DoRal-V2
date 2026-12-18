@@ -1,0 +1,80 @@
+{
+  "entityId": "reference:marine-coatings-tehnomont-pula:hr",
+  "translationKey": "reference:marine-coatings-tehnomont-pula",
+  "locale": "hr",
+  "status": "published",
+  "title": "Marine coatings: Tehnomont Pula",
+  "slug": "marine-coatings-tehnomont-pula",
+  "description": "Project: Tehnomont Pula Year: 2022/23",
+  "seo": {
+    "title": "Marine coatings: Tehnomont Pula",
+    "description": "Project: Tehnomont Pula Year: 2022/23",
+    "noindex": false,
+    "socialImage": "/media/references/marine-coatings-tehnomont-pula/01-pula.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/en__portfolio__marine-coatings-tehnomont-pula.html",
+      "sourceUrl": "https://doral.si/hr/portfolio/marine-coatings-tehnomont-pula/",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/portfolio/marine-coatings-tehnomont-pula/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "metal",
+  "order": 6,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Project",
+      "value": "Tehnomont Pula"
+    },
+    {
+      "label": "Year",
+      "value": "2022/23"
+    }
+  ],
+  "links": [],
+  "images": [
+    {
+      "src": "/media/references/marine-coatings-tehnomont-pula/01-pula.jpg",
+      "alt": "Marine coatings: Tehnomont Pula",
+      "width": 723,
+      "height": 441
+    },
+    {
+      "src": "/media/references/marine-coatings-tehnomont-pula/02-IMG_5019-scaled.jpg",
+      "alt": "IMG_5019",
+      "width": 1920,
+      "height": 2560
+    },
+    {
+      "src": "/media/references/marine-coatings-tehnomont-pula/03-IMG_5015-1-scaled.jpg",
+      "alt": "IMG_5015",
+      "width": 1920,
+      "height": 2560
+    }
+  ]
+}

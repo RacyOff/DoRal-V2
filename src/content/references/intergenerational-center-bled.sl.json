@@ -1,0 +1,102 @@
+{
+  "entityId": "reference:intergenerational-center-bled:sl",
+  "translationKey": "reference:intergenerational-center-bled",
+  "locale": "sl",
+  "status": "published",
+  "title": "Medgeneracijski center Bled",
+  "slug": "medgeneracijski-center-bled",
+  "description": "Uporabljen material: Pullex 3 v 1 Projekt: Medgeneracijski center Vezenine Bled Lokacija: Radovljica Leto izdelave: 2021 Povezave na spletno stran in prispevke v medijih: Uradna spletna stran Odprte hiše Slovenije Spletna stran Gužič – Trplan Arhitekti",
+  "seo": {
+    "title": "Medgeneracijski center Bled",
+    "description": "Uporabljen material: Pullex 3 v 1 Projekt: Medgeneracijski center Vezenine Bled Lokacija: Radovljica Leto izdelave: 2021 Povezave na spletno stran in prispevke v medijih: Uradna…",
+    "noindex": false,
+    "socialImage": "/media/references/intergenerational-center-bled/01-center_bled.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/portfolio__medgeneracijski-center-bled.html",
+      "sourceUrl": "https://doral.si/portfolio/medgeneracijski-center-bled/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/portfolio/medgeneracijski-center-bled/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "wood",
+  "order": 5,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Uporabljen material",
+      "value": "Pullex 3 v 1",
+      "href": "/izdelek/pullex-3-v-1-lasure/"
+    },
+    {
+      "label": "Projekt",
+      "value": "Medgeneracijski center Vezenine Bled"
+    },
+    {
+      "label": "Lokacija",
+      "value": "Radovljica"
+    },
+    {
+      "label": "Leto izdelave",
+      "value": "2021"
+    }
+  ],
+  "links": [
+    {
+      "label": "Uradna spletna stran",
+      "href": "https://lu-r.si/izobrazevanja/medgeneracijski-programi/medgeneracijski-center-bled/"
+    },
+    {
+      "label": "Odprte hiše Slovenije",
+      "href": "https://www.odprtehiseslovenije.org/objekt/center-vezenine-bled/"
+    },
+    {
+      "label": "Spletna stran Gužič – Trplan Arhitekti",
+      "href": "https://www.gtarhitekti.si/sl/projekti/javni-objekti/medgeneracijski-center-vezenine-bled"
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/references/intergenerational-center-bled/01-center_bled.jpg",
+      "alt": "Medgeneracijski center Bled",
+      "width": 723,
+      "height": 441
+    },
+    {
+      "src": "/media/references/intergenerational-center-bled/02-vezenine_bled.jpg",
+      "alt": "vezenine_bled",
+      "width": 1348,
+      "height": 800
+    },
+    {
+      "src": "/media/references/intergenerational-center-bled/03-vezenine_bled2.jpg",
+      "alt": "vezenine_bled2",
+      "width": 1348,
+      "height": 800
+    }
+  ]
+}

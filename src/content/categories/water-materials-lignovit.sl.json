@@ -3,11 +3,11 @@
   "translationKey": "category:water-materials-lignovit",
   "locale": "sl",
   "status": "review",
-  "title": "Vodni materiali Lignovit",
+  "title": "Vodni materiali – Lignovit",
   "slug": "vodni-materiali-lignovit",
   "description": null,
   "seo": {
-    "title": "Vodni materiali Lignovit",
+    "title": "Vodni materiali – Lignovit",
     "noindex": true
   },
   "migration": {
@@ -34,7 +34,7 @@
   "order": 20,
   "image": {
     "src": "/media/categories/water-materials-lignovit.jpg",
-    "alt": "Vodni materiali Lignovit",
+    "alt": "Vodni materiali – Lignovit",
     "width": 384,
     "height": 438
   }

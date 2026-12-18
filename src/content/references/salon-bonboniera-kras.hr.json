@@ -1,0 +1,106 @@
+{
+  "entityId": "reference:salon-bonboniera-kras:hr",
+  "translationKey": "reference:salon-bonboniera-kras",
+  "locale": "hr",
+  "status": "published",
+  "title": "Salon \"Bonboniera Kraš\"",
+  "slug": "salon-bonboniera-kras",
+  "description": "Material used: Puridur Saphir Project: Salon »Bonboniera Kraš« Location: Ljubljana Year of construction: 2018 Links to the website and media articles: Uporabnastran.si (Useful website)",
+  "seo": {
+    "title": "Salon \"Bonboniera Kraš\"",
+    "description": "Material used: Puridur Saphir Project: Salon »Bonboniera Kraš« Location: Ljubljana Year of construction: 2018 Links to the website and media articles: Uporabnastran.si (Useful w…",
+    "noindex": false,
+    "socialImage": "/media/references/salon-bonboniera-kras/01-bonboniera_kras.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/en__portfolio__salon-bonboniera-kras.html",
+      "sourceUrl": "https://doral.si/hr/portfolio/salon-bonboniera-kras/",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/portfolio/salon-bonboniera-kras/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "wood",
+  "order": 10,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Material used",
+      "value": "Puridur Saphir",
+      "href": "/hr/product/puridur-saphir-33560/"
+    },
+    {
+      "label": "Project",
+      "value": "Salon »Bonboniera Kraš«"
+    },
+    {
+      "label": "Location",
+      "value": "Ljubljana"
+    },
+    {
+      "label": "Year of construction",
+      "value": "2018"
+    }
+  ],
+  "links": [
+    {
+      "label": "Uporabnastran.si (Useful website)",
+      "href": "https://www.blog.uporabnastran.si/2018/03/19/bonboniera-kras-na-slovenski-cesti-28-ljubljana-je-odprla-svoja-vrata-v-kratkem-bodo-ponudili-tudi-spominke-s-tematiko-ljubljane/"
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/references/salon-bonboniera-kras/01-bonboniera_kras.jpg",
+      "alt": "Salon \"Bonboniera Kraš\"",
+      "width": 723,
+      "height": 441
+    },
+    {
+      "src": "/media/references/salon-bonboniera-kras/02-IMG_1109.jpg",
+      "alt": "IMG_1109",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "src": "/media/references/salon-bonboniera-kras/03-IMG_1113.jpg",
+      "alt": "IMG_1113",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "src": "/media/references/salon-bonboniera-kras/04-IMG_1115.jpg",
+      "alt": "IMG_1115",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "src": "/media/references/salon-bonboniera-kras/05-Kras-Bonboniera_otvoritev-ljubljana-slovenska-cesta-3-540x376-1.jpg",
+      "alt": "Kras-Bonboniera_otvoritev-ljubljana-slovenska-cesta-3-540x376",
+      "width": 540,
+      "height": 376
+    }
+  ]
+}

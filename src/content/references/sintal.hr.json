@@ -1,0 +1,82 @@
+{
+  "entityId": "reference:sintal:hr",
+  "translationKey": "reference:sintal",
+  "locale": "hr",
+  "status": "published",
+  "title": "Sintal",
+  "slug": "sintal",
+  "description": "Project: Sintal Material used:: Intergard 2509 , Interchar 1260 Location: Koper Year of manufacture: 2021",
+  "seo": {
+    "title": "Sintal",
+    "description": "Project: Sintal Material used:: Intergard 2509 , Interchar 1260 Location: Koper Year of manufacture: 2021",
+    "noindex": false,
+    "socialImage": "/media/references/sintal/01-sintal_referenca.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/en__portfolio__sintal.html",
+      "sourceUrl": "https://doral.si/hr/portfolio/sintal/",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/portfolio/sintal/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "metal",
+  "order": 7,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Project",
+      "value": "Sintal"
+    },
+    {
+      "label": "Material used",
+      "value": "Intergard 2509 , Interchar 1260"
+    },
+    {
+      "label": "Location",
+      "value": "Koper"
+    },
+    {
+      "label": "Year of manufacture",
+      "value": "2021"
+    }
+  ],
+  "links": [],
+  "images": [
+    {
+      "src": "/media/references/sintal/01-sintal_referenca.jpg",
+      "alt": "Sintal",
+      "width": 723,
+      "height": 441
+    },
+    {
+      "src": "/media/references/sintal/02-sintal_referenca.png",
+      "alt": "sintal_referenca",
+      "width": 1014,
+      "height": 833
+    }
+  ]
+}

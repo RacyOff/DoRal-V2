@@ -1,0 +1,72 @@
+{
+  "entityId": "reference:agricultural-machinery:sl",
+  "translationKey": "reference:agricultural-machinery",
+  "locale": "sl",
+  "status": "published",
+  "title": "Kmetijska mehanizacija",
+  "slug": "kmetijska-mehanizacija",
+  "description": "Projekt: Kmetijska mehanizacija Uporabljen material: Intergard 251HS, Interthane 990 Leto izdelave: 2020",
+  "seo": {
+    "title": "Kmetijska mehanizacija",
+    "description": "Projekt: Kmetijska mehanizacija Uporabljen material: Intergard 251HS, Interthane 990 Leto izdelave: 2020",
+    "noindex": false,
+    "socialImage": "/media/references/agricultural-machinery/01-kmetijska-meh.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/portfolio__kmetijska-mehanizacija.html",
+      "sourceUrl": "https://doral.si/portfolio/kmetijska-mehanizacija/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/portfolio/kmetijska-mehanizacija/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "metal",
+  "order": 4,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Projekt",
+      "value": "Kmetijska mehanizacija"
+    },
+    {
+      "label": "Uporabljen material",
+      "value": "Intergard 251HS, Interthane 990"
+    },
+    {
+      "label": "Leto izdelave",
+      "value": "2020"
+    }
+  ],
+  "links": [],
+  "images": [
+    {
+      "src": "/media/references/agricultural-machinery/01-kmetijska-meh.jpg",
+      "alt": "Kmetijska mehanizacija",
+      "width": 723,
+      "height": 441
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "entityId": "reference:lesko-windows:hr",
+  "translationKey": "reference:lesko-windows",
+  "locale": "hr",
+  "status": "published",
+  "title": "Lesko Windows",
+  "slug": "lesko-windows",
+  "description": "Material used: premazi Lignovit in Aquawood Project: Okna Lesko Links to the website and media articles: Official website",
+  "seo": {
+    "title": "Lesko Windows",
+    "description": "Material used: premazi Lignovit in Aquawood Project: Okna Lesko Links to the website and media articles: Official website",
+    "noindex": false,
+    "socialImage": "/media/references/lesko-windows/01-lesko_prikazna.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/en__portfolio__lesko-windows.html",
+      "sourceUrl": "https://doral.si/hr/portfolio/lesko-windows/",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/portfolio/lesko-windows/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "wood",
+  "order": 4,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Material used",
+      "value": "premazi Lignovit in Aquawood"
+    },
+    {
+      "label": "Project",
+      "value": "Okna Lesko"
+    }
+  ],
+  "links": [
+    {
+      "label": "Official website",
+      "href": "https://lesko.si/"
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/references/lesko-windows/01-lesko_prikazna.jpg",
+      "alt": "Lesko Windows",
+      "width": 723,
+      "height": 441
+    },
+    {
+      "src": "/media/references/lesko-windows/02-lesko_ziri_1-24.jpg",
+      "alt": "lesko_ziri_1 (24)",
+      "width": 392,
+      "height": 590
+    },
+    {
+      "src": "/media/references/lesko-windows/03-lesko_ziri_1-23.jpg",
+      "alt": "lesko_ziri_1 (23)",
+      "width": 867,
+      "height": 593
+    },
+    {
+      "src": "/media/references/lesko-windows/04-lesko_ziri_1-22.jpg",
+      "alt": "lesko_ziri_1 (22)",
+      "width": 1007,
+      "height": 660
+    },
+    {
+      "src": "/media/references/lesko-windows/05-lesko_ziri_1-21.jpg",
+      "alt": "lesko_ziri_1 (21)",
+      "width": 1020,
+      "height": 670
+    },
+    {
+      "src": "/media/references/lesko-windows/06-lesko_ziri_1-20.jpg",
+      "alt": "lesko_ziri_1 (20)",
+      "width": 497,
+      "height": 492
+    },
+    {
+      "src": "/media/references/lesko-windows/07-lesko_ziri_1-19.jpg",
+      "alt": "lesko_ziri_1 (19)",
+      "width": 983,
+      "height": 652
+    },
+    {
+      "src": "/media/references/lesko-windows/08-lesko_ziri_1-18.jpg",
+      "alt": "lesko_ziri_1 (18)",
+      "width": 978,
+      "height": 668
+    },
+    {
+      "src": "/media/references/lesko-windows/09-lesko_ziri_1-17.jpg",
+      "alt": "lesko_ziri_1 (17)",
+      "width": 1007,
+      "height": 669
+    },
+    {
+      "src": "/media/references/lesko-windows/10-lesko_ziri_1-16.jpg",
+      "alt": "lesko_ziri_1 (16)",
+      "width": 1011,
+      "height": 668
+    },
+    {
+      "src": "/media/references/lesko-windows/11-lesko_ziri_1-15.jpg",
+      "alt": "lesko_ziri_1 (15)",
+      "width": 871,
+      "height": 624
+    },
+    {
+      "src": "/media/references/lesko-windows/12-lesko_ziri_1-14.jpg",
+      "alt": "lesko_ziri_1 (14)",
+      "width": 995,
+      "height": 662
+    },
+    {
+      "src": "/media/references/lesko-windows/13-lesko_ziri_1-13.jpg",
+      "alt": "lesko_ziri_1 (13)",
+      "width": 790,
+      "height": 589
+    },
+    {
+      "src": "/media/references/lesko-windows/14-lesko_ziri_1-2.jpg",
+      "alt": "lesko_ziri_1 (2)",
+      "width": 1015,
+      "height": 722
+    },
+    {
+      "src": "/media/references/lesko-windows/15-lesko_ziri_1-1.png",
+      "alt": "lesko_ziri_1 (1)",
+      "width": 634,
+      "height": 637
+    },
+    {
+      "src": "/media/references/lesko-windows/16-lesko_ziri_1-3.jpg",
+      "alt": "lesko_ziri_1 (3)",
+      "width": 831,
+      "height": 450
+    },
+    {
+      "src": "/media/references/lesko-windows/17-lesko_ziri_1-5.jpg",
+      "alt": "lesko_ziri_1 (5)",
+      "width": 993,
+      "height": 652
+    },
+    {
+      "src": "/media/references/lesko-windows/18-lesko_ziri_1-6.jpg",
+      "alt": "lesko_ziri_1 (6)",
+      "width": 525,
+      "height": 784
+    },
+    {
+      "src": "/media/references/lesko-windows/19-lesko_ziri_1-7.jpg",
+      "alt": "lesko_ziri_1 (7)",
+      "width": 1011,
+      "height": 444
+    },
+    {
+      "src": "/media/references/lesko-windows/20-lesko_ziri_1-8.jpg",
+      "alt": "lesko_ziri_1 (8)",
+      "width": 430,
+      "height": 631
+    },
+    {
+      "src": "/media/references/lesko-windows/21-lesko_ziri_1-9.jpg",
+      "alt": "lesko_ziri_1 (9)",
+      "width": 982,
+      "height": 654
+    },
+    {
+      "src": "/media/references/lesko-windows/22-lesko_ziri_1-10.jpg",
+      "alt": "lesko_ziri_1 (10)",
+      "width": 520,
+      "height": 753
+    },
+    {
+      "src": "/media/references/lesko-windows/23-lesko_ziri_1-11.jpg",
+      "alt": "lesko_ziri_1 (11)",
+      "width": 989,
+      "height": 648
+    }
+  ]
+}

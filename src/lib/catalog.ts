@@ -182,17 +182,58 @@ export function getChildCategories(
     .sort((a, b) => a.data.order - b.data.order);
 }
 
+const sourceProductOrder: Record<string, readonly string[]> = {
+  "category:water-materials-lignovit": [
+    "product:lignovit-primo",
+    "product:lignovit-lasur",
+    "product:lignovit-plus",
+    "product:lignovit-spritzfertig-ng",
+    "product:lignovit-sperrgrund",
+    "product:lignovit-color-stq-1",
+    "product:lignovit-ultramatt",
+    "product:lignovit-platin",
+    "product:lignovit-terra",
+    "product:lignovit-protect-system",
+    "product:lignovit-interior-uv-100",
+  ],
+  "category:solvent-materials-pullex": [
+    "product:pullex-impragnier-grund",
+    "product:pullex-plus-lasur",
+    "product:pullex-3-in-1",
+    "product:pullex-holzol",
+    "product:pullex-silverwood",
+    "product:pullex-bodenol",
+    "product:pullex-teakol",
+  ],
+};
+
 export function getCategoryProducts(
   products: CatalogProduct[],
   category: CatalogCategory,
 ): CatalogProduct[] {
-  return products
-    .filter(
-      (item) =>
-        item.data.locale === category.data.locale &&
-        item.data.categoryKeys.includes(category.data.translationKey),
-    )
-    .sort((a, b) => a.data.title.localeCompare(b.data.title));
+  const categoryProducts = products.filter(
+    (item) =>
+      item.data.locale === category.data.locale &&
+      item.data.categoryKeys.includes(category.data.translationKey),
+  );
+  const orderedKeys = sourceProductOrder[category.data.translationKey];
+
+  if (!orderedKeys) {
+    return categoryProducts.sort((a, b) =>
+      a.data.title.localeCompare(b.data.title),
+    );
+  }
+
+  const orderByKey = new Map(orderedKeys.map((key, index) => [key, index]));
+  return categoryProducts.sort((a, b) => {
+    const aOrder = orderByKey.get(a.data.translationKey);
+    const bOrder = orderByKey.get(b.data.translationKey);
+    if (aOrder !== undefined || bOrder !== undefined) {
+      return (aOrder ?? Number.MAX_SAFE_INTEGER) -
+        (bOrder ?? Number.MAX_SAFE_INTEGER);
+    }
+    return a.data.title.localeCompare(b.data.title);
+  });
 }
 
 export function resolveProductImages(

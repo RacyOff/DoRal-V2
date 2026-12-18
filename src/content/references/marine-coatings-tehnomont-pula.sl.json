@@ -1,0 +1,80 @@
+{
+  "entityId": "reference:marine-coatings-tehnomont-pula:sl",
+  "translationKey": "reference:marine-coatings-tehnomont-pula",
+  "locale": "sl",
+  "status": "published",
+  "title": "Marine premazi: Tehnomont Pula",
+  "slug": "marine-premazi-tehnomont-pula",
+  "description": "Projekt: Tehnomont Pula Leto: 2022/23",
+  "seo": {
+    "title": "Marine premazi: Tehnomont Pula",
+    "description": "Projekt: Tehnomont Pula Leto: 2022/23",
+    "noindex": false,
+    "socialImage": "/media/references/marine-coatings-tehnomont-pula/01-pula.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/portfolio__marine-premazi-tehnomont-pula.html",
+      "sourceUrl": "https://doral.si/portfolio/marine-premazi-tehnomont-pula/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/portfolio/marine-premazi-tehnomont-pula/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "metal",
+  "order": 6,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Projekt",
+      "value": "Tehnomont Pula"
+    },
+    {
+      "label": "Leto",
+      "value": "2022/23"
+    }
+  ],
+  "links": [],
+  "images": [
+    {
+      "src": "/media/references/marine-coatings-tehnomont-pula/01-pula.jpg",
+      "alt": "Marine premazi: Tehnomont Pula",
+      "width": 723,
+      "height": 441
+    },
+    {
+      "src": "/media/references/marine-coatings-tehnomont-pula/02-IMG_5019-scaled.jpg",
+      "alt": "IMG_5019",
+      "width": 1920,
+      "height": 2560
+    },
+    {
+      "src": "/media/references/marine-coatings-tehnomont-pula/03-IMG_5015-1-scaled.jpg",
+      "alt": "IMG_5015",
+      "width": 1920,
+      "height": 2560
+    }
+  ]
+}

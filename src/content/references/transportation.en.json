@@ -1,0 +1,90 @@
+{
+  "entityId": "reference:transportation:en",
+  "translationKey": "reference:transportation",
+  "locale": "en",
+  "status": "published",
+  "title": "Transportation",
+  "slug": "transportation",
+  "description": "Project: Transport Materials used: Intergard 2509, Interthane 870 Year of construction: 2021",
+  "seo": {
+    "title": "Transportation",
+    "description": "Project: Transport Materials used: Intergard 2509, Interthane 870 Year of construction: 2021",
+    "noindex": false,
+    "socialImage": "/media/references/transportation/01-innofreight.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/en__portfolio__transportation.html",
+      "sourceUrl": "https://doral.si/en/portfolio/transportation/",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/portfolio/transportation/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "metal",
+  "order": 3,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-metal"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Project",
+      "value": "Transport"
+    },
+    {
+      "label": "Materials used",
+      "value": "Intergard 2509, Interthane 870"
+    },
+    {
+      "label": "Year of construction",
+      "value": "2021"
+    }
+  ],
+  "links": [],
+  "images": [
+    {
+      "src": "/media/references/transportation/01-innofreight.jpg",
+      "alt": "Transportation",
+      "width": 723,
+      "height": 441
+    },
+    {
+      "src": "/media/references/transportation/02-20200611_151534-scaled-1.jpg",
+      "alt": "20200611_151534-scaled",
+      "width": 2560,
+      "height": 1920
+    },
+    {
+      "src": "/media/references/transportation/03-innofreight1.jpg",
+      "alt": "innofreight1",
+      "width": 723,
+      "height": 441
+    },
+    {
+      "src": "/media/references/transportation/04-cisterna.jpg",
+      "alt": "cisterna",
+      "width": 723,
+      "height": 441
+    }
+  ]
+}

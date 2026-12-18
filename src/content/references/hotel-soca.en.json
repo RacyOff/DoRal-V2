@@ -1,0 +1,132 @@
+{
+  "entityId": "reference:hotel-soca:en",
+  "translationKey": "reference:hotel-soca",
+  "locale": "en",
+  "status": "published",
+  "title": "Hotel Soča",
+  "slug": "hotel-soca",
+  "description": "Material used: Pullex Silverwood Project: Hotel Soča Location: Ledina, Bovec Year of manufacture: 2020 Links to the website and articles in the media: Official website Delo.si Novimatajur.it Revija Outsider Sono Arhitekti Youtube",
+  "seo": {
+    "title": "Hotel Soča",
+    "description": "Material used: Pullex Silverwood Project: Hotel Soča Location: Ledina, Bovec Year of manufacture: 2020 Links to the website and articles in the media: Official website Delo.si N…",
+    "noindex": false,
+    "socialImage": "/media/references/hotel-soca/01-hotel_soca.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/en__portfolio__hotel-soca.html",
+      "sourceUrl": "https://doral.si/en/portfolio/hotel-soca/",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/portfolio/hotel-soca/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "wood",
+  "order": 3,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Material used",
+      "value": "Pullex Silverwood",
+      "href": "/en/product/pullex-silverwood/"
+    },
+    {
+      "label": "Project",
+      "value": "Hotel Soča"
+    },
+    {
+      "label": "Location",
+      "value": "Ledina, Bovec"
+    },
+    {
+      "label": "Year of manufacture",
+      "value": "2020"
+    }
+  ],
+  "links": [
+    {
+      "label": "Official website",
+      "href": "https://www.hotelsoca.si/"
+    },
+    {
+      "label": "Delo.si",
+      "href": "https://www.delo.si/magazin/zanimivosti/novi-bovski-hotel-soca-zgrajen-in-odprt-v-casu-pandemije/"
+    },
+    {
+      "label": "Novimatajur.it",
+      "href": "https://novimatajur.it/attualita/hotel-soca-daje-upanje-v-pososko-hotelirstvo.html"
+    },
+    {
+      "label": "Revija Outsider",
+      "href": "https://outsider.si/sono-arhitekti-sportni-hotel-soca/"
+    },
+    {
+      "label": "Sono Arhitekti",
+      "href": "https://sono.si/projekti/sportni-hotel-soca/%20"
+    },
+    {
+      "label": "Youtube",
+      "href": "https://www.youtube.com/watch?v=JTNRvadgn9w"
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/references/hotel-soca/01-hotel_soca.jpg",
+      "alt": "Hotel Soča",
+      "width": 723,
+      "height": 441
+    },
+    {
+      "src": "/media/references/hotel-soca/02-hotel_soca3.jpg",
+      "alt": "hotel_soca3",
+      "width": 1500,
+      "height": 998
+    },
+    {
+      "src": "/media/references/hotel-soca/03-hotel_soca2.jpg",
+      "alt": "hotel_soca2",
+      "width": 1500,
+      "height": 998
+    },
+    {
+      "src": "/media/references/hotel-soca/04-hotel_soca-1.jpg",
+      "alt": "hotel_soca",
+      "width": 1500,
+      "height": 998
+    },
+    {
+      "src": "/media/references/hotel-soca/05-KAM6476-2101.png",
+      "alt": "KAM6476-2101",
+      "width": 1000,
+      "height": 665
+    },
+    {
+      "src": "/media/references/hotel-soca/06-hotel_soca5.jpg",
+      "alt": "hotel_soca5",
+      "width": 1138,
+      "height": 749
+    }
+  ]
+}

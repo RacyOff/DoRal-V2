@@ -1,0 +1,105 @@
+{
+  "entityId": "reference:terme-dobrna-spa:sl",
+  "translationKey": "reference:terme-dobrna-spa",
+  "locale": "sl",
+  "status": "published",
+  "title": "Terme Dobrna",
+  "slug": "terme-dobrna",
+  "description": "Uporabljen material: Aquawood Fineline Projekt: Terme Dobrna Lokacija: Dobrna Leto izdelave: 2021 Povezave na spletno stran in prispevke v medijih: Uradna spletna stran",
+  "seo": {
+    "title": "Terme Dobrna",
+    "description": "Uporabljen material: Aquawood Fineline Projekt: Terme Dobrna Lokacija: Dobrna Leto izdelave: 2021 Povezave na spletno stran in prispevke v medijih: Uradna spletna stran",
+    "noindex": false,
+    "socialImage": "/media/references/terme-dobrna-spa/01-terme_dobrna_prikazna.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/portfolio__terme-dobrna.html",
+      "sourceUrl": "https://doral.si/portfolio/terme-dobrna/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/portfolio/terme-dobrna/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "wood",
+  "order": 7,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Uporabljen material",
+      "value": "Aquawood Fineline"
+    },
+    {
+      "label": "Projekt",
+      "value": "Terme Dobrna"
+    },
+    {
+      "label": "Lokacija",
+      "value": "Dobrna"
+    },
+    {
+      "label": "Leto izdelave",
+      "value": "2021"
+    }
+  ],
+  "links": [
+    {
+      "label": "Uradna spletna stran",
+      "href": "https://www.terme-dobrna.si/"
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/references/terme-dobrna-spa/01-terme_dobrna_prikazna.jpg",
+      "alt": "Terme Dobrna",
+      "width": 723,
+      "height": 441
+    },
+    {
+      "src": "/media/references/terme-dobrna-spa/02-20220609_115054-scaled.jpg",
+      "alt": "20220609_115054",
+      "width": 1244,
+      "height": 2560
+    },
+    {
+      "src": "/media/references/terme-dobrna-spa/03-20220609_115153-scaled.jpg",
+      "alt": "20220609_115153",
+      "width": 1351,
+      "height": 2560
+    },
+    {
+      "src": "/media/references/terme-dobrna-spa/04-20220609_115143-scaled.jpg",
+      "alt": "20220609_115143",
+      "width": 1244,
+      "height": 2560
+    },
+    {
+      "src": "/media/references/terme-dobrna-spa/05-20220609_114634.jpg",
+      "alt": "20220609_114634",
+      "width": 1392,
+      "height": 2322
+    }
+  ]
+}

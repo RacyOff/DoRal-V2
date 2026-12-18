@@ -1,5 +1,6 @@
 ---
 import DividerCards from "@/components/DividerCards.astro";
+import { homepageContent } from "@/data/homepage";
 import { ui } from "@/i18n/translations";
 import {
   resolveCategoryImage,
@@ -20,44 +21,133 @@ const { locale, category, breadcrumbs, subcategories, products } = Astro.props;
 const t = ui[locale];
 const hasSubcategories = subcategories.length > 0;
 const hasProducts = products.length > 0;
-const subcategoryCards = subcategories.map((subcategory) => ({
-  title: subcategory.data.title,
-  href: subcategory.href,
-  image: resolveCategoryImage(subcategory),
-}));
+const categoryKey = category.data.translationKey;
+const isWoodExteriorLanding =
+  categoryKey ===
+  "category:wooden-houses-balconies-canopies-and-garden-furniture";
+const isWoodExteriorProducts =
+  categoryKey === "category:water-materials-lignovit" ||
+  categoryKey === "category:solvent-materials-pullex";
+const isWoodExteriorShowcase =
+  isWoodExteriorLanding || isWoodExteriorProducts;
+const isMetalLanding =
+  categoryKey === "category:paints-and-coatings-for-metal";
+const heroImage = isWoodExteriorLanding
+  ? "/media/categories/wood-exterior-landing-hero.jpg"
+  : isWoodExteriorProducts
+    ? "/media/categories/wood-exterior-products-hero.jpg"
+    : undefined;
+const pullexDescriptions: Record<Locale, string> = {
+  sl: "Družina Pullex je zasnovana za uporabo profesionalcev kot tudi “domačih mojstrov”. Premazi Pullex so idealni predvsem za prenovo že premazanih lesenih fasad, zunanjega vrtnega pohištva, lesenih ograj ter ostalih lesenih izdelkov, ki so izpostavljeni vremenskim vplivom. Premazi Pullex so na osnovi topil, enostavni za nanašanje in dobro vpojni v les, zaradi česar se skozi čas ne bodo začeli luščiti.",
+  en: "The Pullex family is designed for use by professionals as well as “do-it-yourself enthusiasts.” Pullex coatings are ideal for renovating previously coated wooden facades, outdoor garden furniture, wooden fences, and other wooden products exposed to weather conditions. Pullex coatings are solvent-based, easy to apply, and have good absorbency into the wood, ensuring they will not start peeling over time.",
+  hr: "Obitelj Pullex namijenjena je profesionalcima, kao i kućnim majstorima. Pullex premazi idealni su za obnovu već premazanih drvenih fasada, vanjskog vrtnog namještaja, drvenih ograda i drugih drvenih proizvoda izloženih vremenskim utjecajima. Pullex premazi su na bazi otapala, jednostavni za nanošenje i dobro se upijaju u drvo, zbog čega se s vremenom neće početi ljuštiti.",
+};
+const displayedSubcategories = isWoodExteriorLanding
+  ? [...subcategories].sort((a, b) => {
+      const sourceOrder = [
+        "category:water-materials-lignovit",
+        "category:solvent-materials-pullex",
+      ];
+      return (
+        sourceOrder.indexOf(a.data.translationKey) -
+        sourceOrder.indexOf(b.data.translationKey)
+      );
+    })
+  : subcategories;
+const subcategoryCards = isMetalLanding
+  ? homepageContent[locale].metalSection.sectors.map((sector) => ({
+      title: sector.title,
+      href: sector.ctaHref,
+      image: {
+        src: sector.image,
+        alt: sector.imageAlt,
+        width: 800,
+        height: 722,
+      },
+    }))
+  : displayedSubcategories.map((subcategory) => ({
+      title: subcategory.data.title,
+      href: subcategory.href,
+      image: resolveCategoryImage(subcategory),
+      description: isWoodExteriorLanding
+        ? subcategory.data.translationKey === "category:water-materials-lignovit"
+          ? category.data.description ?? undefined
+          : subcategory.data.translationKey === "category:solvent-materials-pullex"
+            ? pullexDescriptions[locale]
+            : undefined
+        : undefined,
+    }));
 ---
 
-<section class="category-page">
-  <div class="container">
-    <nav aria-label={t.breadcrumbs}>
-      <ol class="breadcrumbs">
-        {breadcrumbs.map((crumb, index) => (
-          <li>
-            {index === breadcrumbs.length - 1 ? (
-              <span aria-current="page">{crumb.label}</span>
-            ) : (
-              <a href={crumb.href}>{crumb.label}</a>
-            )}
-          </li>
-        ))}
-      </ol>
-    </nav>
-
-    <header class="category-header">
-      <div class="category-title-row">
+<section
+  class:list={[
+    "category-page",
+    isWoodExteriorShowcase && "category-page--showcase",
+  ]}
+  style={heroImage ? `--category-hero-image: url("${heroImage}")` : undefined}
+>
+  {isWoodExteriorShowcase && (
+    <header
+      class:list={[
+        "category-hero",
+        isWoodExteriorLanding
+          ? "category-hero--landing"
+          : "category-hero--products",
+      ]}
+    >
+      <div class="container category-hero__inner">
         <h1>{category.data.title}</h1>
       </div>
-
-      {category.data.description && (
-        <p class="category-description">{category.data.description}</p>
-      )}
     </header>
+  )}
+
+  <div
+    class:list={[
+      "container",
+      isWoodExteriorShowcase && "category-content--showcase",
+      isWoodExteriorProducts && "category-content--products",
+    ]}
+  >
+    {!isWoodExteriorShowcase && (
+      <>
+        <nav aria-label={t.breadcrumbs}>
+          <ol class="breadcrumbs">
+            {breadcrumbs.map((crumb, index) => (
+              <li>
+                {index === breadcrumbs.length - 1 ? (
+                  <span aria-current="page">{crumb.label}</span>
+                ) : (
+                  <a href={crumb.href}>{crumb.label}</a>
+                )}
+              </li>
+            ))}
+          </ol>
+        </nav>
+
+        <header class="category-header">
+          <div class="category-title-row">
+            <h1>{category.data.title}</h1>
+          </div>
+
+          {category.data.description && (
+            <p class="category-description">{category.data.description}</p>
+          )}
+        </header>
+      </>
+    )}
 
     {hasSubcategories && (
       <DividerCards
         label={t.catalog.subcategories}
         actionLabel={t.catalog.viewCategory}
         cards={subcategoryCards}
+        variant={
+          isWoodExteriorLanding
+            ? "feature"
+            : isMetalLanding
+              ? "metal"
+              : "default"
+        }
       />
     )}
 
@@ -109,6 +199,51 @@ const subcategoryCards = subcategories.map((subcategory) => ({
 <style>
   .category-page {
     padding-block: clamp(2.5rem, 5vw, 4.5rem) clamp(4rem, 7vw, 6.5rem);
+  }
+
+  .category-page--showcase {
+    background: var(--color-surface-soft);
+    padding-block: 0 clamp(4rem, 7vw, 6.5rem);
+  }
+
+  .category-hero {
+    background:
+      linear-gradient(rgb(255 255 255 / 0.52), rgb(255 255 255 / 0.52)),
+      var(--category-hero-image) center / cover no-repeat;
+  }
+
+  .category-hero--landing {
+    min-height: clamp(14rem, 25vw, 18.5rem);
+  }
+
+  .category-hero--products {
+    min-height: clamp(10rem, 16vw, 13rem);
+  }
+
+  .category-hero__inner {
+    align-items: flex-end;
+    display: flex;
+    min-height: inherit;
+    padding-bottom: clamp(3rem, 6vw, 5rem);
+  }
+
+  .category-hero h1 {
+    color: var(--color-navy-deep);
+    font-size: clamp(2.25rem, 4.3vw, 3.75rem);
+    line-height: 1.08;
+    max-width: 68rem;
+  }
+
+  .category-content--showcase {
+    margin-top: -1.75rem;
+    position: relative;
+    z-index: 1;
+  }
+
+  .category-content--products {
+    background: #ffffff;
+    box-shadow: 0 16px 38px rgb(5 28 44 / 0.18);
+    padding: clamp(2rem, 4vw, 3rem);
   }
 
   .category-header {
@@ -242,6 +377,14 @@ const subcategoryCards = subcategories.map((subcategory) => ({
   }
 
   @media (max-width: 40rem) {
+    .category-hero__inner {
+      padding-bottom: 3.25rem;
+    }
+
+    .category-content--showcase {
+      margin-top: -1.25rem;
+    }
+
     .product-grid {
       grid-template-columns: 1fr;
     }

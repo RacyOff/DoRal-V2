@@ -1,0 +1,80 @@
+{
+  "entityId": "reference:rakican-sports-hall:en",
+  "translationKey": "reference:rakican-sports-hall",
+  "locale": "en",
+  "status": "published",
+  "title": "Rakičan Sports Hall",
+  "slug": "rakican-sports-hall",
+  "description": "The new sports hall in Rakičan near Murska Sobota features timber facade cladding protected with the NORFLAM® W310 NT Deco fire-retardant coating.",
+  "seo": {
+    "title": "Rakičan Sports Hall",
+    "description": "The new sports hall in Rakičan near Murska Sobota features timber facade cladding protected with the NORFLAM® W310 NT Deco fire-retardant coating.",
+    "noindex": false,
+    "socialImage": "/media/references/rakican-sports-hall/01-sportna-dvorana-rakican.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/en/portfolio/rakican-sports-hall/",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/portfolio/rakican-sports-hall/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "wood",
+  "order": 1,
+  "lead": "The new sports hall in Rakičan near Murska Sobota features timber facade cladding protected with the NORFLAM® W310 NT Deco fire-retardant coating.",
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Material used",
+      "value": "NORFLAM® W310 NT Deco",
+      "href": "/en/product/norflam-w310-nt-deco/"
+    },
+    {
+      "label": "Project",
+      "value": "Rakičan Sports Hall"
+    },
+    {
+      "label": "Location",
+      "value": "Rakičan, Murska Sobota"
+    },
+    {
+      "label": "Year completed",
+      "value": "2026"
+    }
+  ],
+  "links": [],
+  "photoCredit": "Pomurec.com",
+  "completedYear": 2026,
+  "images": [
+    {
+      "src": "/media/references/rakican-sports-hall/01-sportna-dvorana-rakican.jpg",
+      "alt": "New Rakičan Sports Hall with timber facade protected by NORFLAM W310 NT Deco",
+      "width": 960,
+      "height": 720
+    }
+  ]
+}

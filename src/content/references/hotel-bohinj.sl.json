@@ -1,0 +1,136 @@
+{
+  "entityId": "reference:hotel-bohinj:sl",
+  "translationKey": "reference:hotel-bohinj",
+  "locale": "sl",
+  "status": "published",
+  "title": "Hotel Bohinj",
+  "slug": "hotel-bohinj",
+  "description": "Uporabljen material: Pullex Silverwood Projekt: Hotel Bohinj Lokacija: Bohinj Leto izdelave: 2021 Povezave na spletno stran in prispevke v medijih: Uradna spletna stran Odprte hiše Ofis arhitekti Siol.net",
+  "seo": {
+    "title": "Hotel Bohinj",
+    "description": "Uporabljen material: Pullex Silverwood Projekt: Hotel Bohinj Lokacija: Bohinj Leto izdelave: 2021 Povezave na spletno stran in prispevke v medijih: Uradna spletna stran Odprte h…",
+    "noindex": false,
+    "socialImage": "/media/references/hotel-bohinj/01-hotel-bohinj.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/portfolio__hotel-bohinj.html",
+      "sourceUrl": "https://doral.si/portfolio/hotel-bohinj/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/portfolio/hotel-bohinj/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "wood",
+  "order": 2,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Uporabljen material",
+      "value": "Pullex Silverwood",
+      "href": "/izdelek/pullex-silverwood/"
+    },
+    {
+      "label": "Projekt",
+      "value": "Hotel Bohinj"
+    },
+    {
+      "label": "Lokacija",
+      "value": "Bohinj"
+    },
+    {
+      "label": "Leto izdelave",
+      "value": "2021"
+    }
+  ],
+  "links": [
+    {
+      "label": "Uradna spletna stran",
+      "href": "https://hotelbohinj.si/"
+    },
+    {
+      "label": "Odprte hiše",
+      "href": "https://www.odprtehiseslovenije.org/objekt/hotel-bohinj/"
+    },
+    {
+      "label": "Ofis arhitekti",
+      "href": "https://outsider.si/ofis-hotel-bohinj/"
+    },
+    {
+      "label": "Siol.net",
+      "href": "https://siol.net/trendi/potovanja/tako-je-videti-prvi-hotel-kriptomilijonarja-damiana-merlaka-foto-557056"
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/references/hotel-bohinj/01-hotel-bohinj.jpg",
+      "alt": "Hotel Bohinj",
+      "width": 723,
+      "height": 441
+    },
+    {
+      "src": "/media/references/hotel-bohinj/02-bohinj_ECO_prva_web.jpg",
+      "alt": "bohinj_ECO_prva_web",
+      "width": 1299,
+      "height": 788
+    },
+    {
+      "src": "/media/references/hotel-bohinj/03-bohinj_new.jpg",
+      "alt": "bohinj_new",
+      "width": 750,
+      "height": 500
+    },
+    {
+      "src": "/media/references/hotel-bohinj/04-hotel-bohinj.jpg",
+      "alt": "hotel-bohinj",
+      "width": 700,
+      "height": 306
+    },
+    {
+      "src": "/media/references/hotel-bohinj/05-Hotel_Bohinj_Reference-1.jpg",
+      "alt": "Hotel_Bohinj_Reference-(1)",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/media/references/hotel-bohinj/06-Hotel_Bohinj_Reference-2.jpg",
+      "alt": "Hotel_Bohinj_Reference-2",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/media/references/hotel-bohinj/07-Hotel_Bohinj_Reference-4.jpg",
+      "alt": "Hotel_Bohinj_Reference-4",
+      "width": 1000,
+      "height": 1500
+    },
+    {
+      "src": "/media/references/hotel-bohinj/08-Hotel_Bohinj_Reference-3.jpg",
+      "alt": "Hotel_Bohinj_Reference-3",
+      "width": 1200,
+      "height": 800
+    }
+  ]
+}

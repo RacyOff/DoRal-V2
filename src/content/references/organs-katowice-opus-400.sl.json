@@ -1,0 +1,102 @@
+{
+  "entityId": "reference:organs-katowice-opus-400:sl",
+  "translationKey": "reference:organs-katowice-opus-400",
+  "locale": "sl",
+  "status": "published",
+  "title": "Orgle (Opus 400)",
+  "slug": "orgle-opus-400",
+  "description": "Uporabljen material: Puridur Saphir Projekt: Orgle Katowice Lokacija: Katowice, Poljska Leto izdelave: 2023 Povezave na spletno stran in prispevke v medijih: Uradna spletna stran Classical-music.com Orglarstvo Škrabl",
+  "seo": {
+    "title": "Orgle (Opus 400)",
+    "description": "Uporabljen material: Puridur Saphir Projekt: Orgle Katowice Lokacija: Katowice, Poljska Leto izdelave: 2023 Povezave na spletno stran in prispevke v medijih: Uradna spletna stra…",
+    "noindex": false,
+    "socialImage": "/media/references/organs-katowice-opus-400/01-organs_katowice.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/portfolio__orgle-opus-400.html",
+      "sourceUrl": "https://doral.si/portfolio/orgle-opus-400/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/portfolio/orgle-opus-400/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "wood",
+  "order": 9,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Uporabljen material",
+      "value": "Puridur Saphir",
+      "href": "/izdelek/puridur-saphir-33560/"
+    },
+    {
+      "label": "Projekt",
+      "value": "Orgle Katowice"
+    },
+    {
+      "label": "Lokacija",
+      "value": "Katowice, Poljska"
+    },
+    {
+      "label": "Leto izdelave",
+      "value": "2023"
+    }
+  ],
+  "links": [
+    {
+      "label": "Uradna spletna stran",
+      "href": "https://organy.nospr.org.pl/en/"
+    },
+    {
+      "label": "Classical-music.com",
+      "href": "https://www.classical-music.com/news/europes-biggest-new-concert-hall-organ-launches/"
+    },
+    {
+      "label": "Orglarstvo Škrabl",
+      "href": "https://skrabl.com/projekti/?lang=sl"
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/references/organs-katowice-opus-400/01-organs_katowice.jpg",
+      "alt": "Orgle (Opus 400)",
+      "width": 723,
+      "height": 441
+    },
+    {
+      "src": "/media/references/organs-katowice-opus-400/02-NOSPR_organy_duze-3-scaled.jpg",
+      "alt": "NOSPR_organy_duze-3",
+      "width": 2560,
+      "height": 1707
+    },
+    {
+      "src": "/media/references/organs-katowice-opus-400/03-NOSPR_organy_duze-7-scaled.jpg",
+      "alt": "NOSPR_organy_duze-7",
+      "width": 2560,
+      "height": 1707
+    }
+  ]
+}

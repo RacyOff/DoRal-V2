@@ -1,0 +1,94 @@
+{
+  "entityId": "reference:vila-pavlina:hr",
+  "translationKey": "reference:vila-pavlina",
+  "locale": "hr",
+  "status": "published",
+  "title": "Vila Pavlina",
+  "slug": "vila-pavlina",
+  "description": "Material used: Pullex Silverwood Project: Vila Pavlina Location: Kranjska Gora Year of manufacture: 2022 Links to the website and media articles: Delo.si",
+  "seo": {
+    "title": "Vila Pavlina",
+    "description": "Material used: Pullex Silverwood Project: Vila Pavlina Location: Kranjska Gora Year of manufacture: 2022 Links to the website and media articles: Delo.si",
+    "noindex": false,
+    "socialImage": "/media/references/vila-pavlina/01-vila_pavlina.jpg"
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Reference content and media imported from the read-only V1 repository."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "sector",
+        "facts",
+        "links",
+        "images"
+      ],
+      "sourcePath": "src/data/mirrored/en__portfolio__vila-pavlina.html",
+      "sourceUrl": "https://doral.si/hr/portfolio/vila-pavlina/",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/portfolio/vila-pavlina/",
+      "disposition": "canonical"
+    }
+  ],
+  "sector": "wood",
+  "order": 8,
+  "categoryKeys": [
+    "category:paints-and-coatings-for-wood"
+  ],
+  "productKeys": [],
+  "facts": [
+    {
+      "label": "Material used",
+      "value": "Pullex Silverwood",
+      "href": "/izdelek/pullex-silverwood/"
+    },
+    {
+      "label": "Project",
+      "value": "Vila Pavlina"
+    },
+    {
+      "label": "Location",
+      "value": "Kranjska Gora"
+    },
+    {
+      "label": "Year of manufacture",
+      "value": "2022"
+    }
+  ],
+  "links": [
+    {
+      "label": "Delo.si",
+      "href": "https://www.delo.si/magazin/zanimivosti/hisa-ki-je-v-kranjsko-goro-prinesla-umetniski-izraz/"
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/references/vila-pavlina/01-vila_pavlina.jpg",
+      "alt": "Vila Pavlina",
+      "width": 723,
+      "height": 441
+    },
+    {
+      "src": "/media/references/vila-pavlina/02-3.jpeg",
+      "alt": "3",
+      "width": 700,
+      "height": 700
+    },
+    {
+      "src": "/media/references/vila-pavlina/03-2.jpg",
+      "alt": "2",
+      "width": 546,
+      "height": 768
+    }
+  ]
+}
