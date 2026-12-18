@@ -1,4 +1,5 @@
 ---
+import DividerCards from "@/components/DividerCards.astro";
 import { ui } from "@/i18n/translations";
 import {
   resolveCategoryImage,
@@ -19,6 +20,11 @@ const { locale, category, breadcrumbs, subcategories, products } = Astro.props;
 const t = ui[locale];
 const hasSubcategories = subcategories.length > 0;
 const hasProducts = products.length > 0;
+const subcategoryCards = subcategories.map((subcategory) => ({
+  title: subcategory.data.title,
+  href: subcategory.href,
+  image: resolveCategoryImage(subcategory),
+}));
 ---
 
 <section class="category-page">
@@ -51,48 +57,11 @@ const hasProducts = products.length > 0;
     </header>
 
     {hasSubcategories && (
-      <div class="category-panel" aria-label={t.catalog.subcategories}>
-        <div
-          class:list={[
-            "subcategory-grid",
-            subcategories.length === 1 && "subcategory-grid--single",
-            subcategories.length === 2 && "subcategory-grid--two",
-          ]}
-        >
-          {subcategories.map((sub) => {
-            const image = resolveCategoryImage(sub);
-            return (
-              <article class="subcategory-card">
-                {image && (
-                  <a class="subcategory-card__media" href={sub.href}>
-                    <img
-                      src={image.src}
-                      alt={image.alt}
-                      width={image.width}
-                      height={image.height}
-                      loading="lazy"
-                    />
-                  </a>
-                )}
-                <h2>
-                  <a href={sub.href}>{sub.data.title}</a>
-                </h2>
-                <a class="subcategory-card__link" href={sub.href}>
-                  <span>{t.catalog.viewCategory}</span>
-                  <svg
-                    viewBox="0 0 13 13"
-                    width="11"
-                    height="11"
-                    aria-hidden="true"
-                  >
-                    <path d="M1 1l10 10M3 11h8V3" />
-                  </svg>
-                </a>
-              </article>
-            );
-          })}
-        </div>
-      </div>
+      <DividerCards
+        label={t.catalog.subcategories}
+        actionLabel={t.catalog.viewCategory}
+        cards={subcategoryCards}
+      />
     )}
 
     {hasProducts && (
@@ -168,97 +137,6 @@ const hasProducts = products.length > 0;
     font-size: 1.08rem;
     margin: 1rem 0 0;
     max-width: 48rem;
-  }
-
-  .category-panel {
-    background: var(--color-navy-deep);
-    box-shadow: var(--shadow-lg);
-    padding: clamp(2rem, 5vw, 4.25rem) clamp(1.5rem, 5vw, 4.5rem);
-  }
-
-  .subcategory-grid {
-    display: grid;
-    gap: clamp(1.75rem, 3vw, 2.5rem);
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    justify-content: center;
-  }
-
-  .subcategory-grid--two {
-    grid-template-columns: repeat(2, minmax(0, 26rem));
-  }
-
-  .subcategory-grid--single {
-    grid-template-columns: minmax(0, 26rem);
-  }
-
-  .subcategory-card {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-  }
-
-  .subcategory-card__media {
-    display: block;
-    margin-bottom: 1.15rem;
-    overflow: hidden;
-  }
-
-  .subcategory-card__media img {
-    aspect-ratio: 520 / 350;
-    object-fit: cover;
-    transition:
-      transform 260ms ease,
-      filter 260ms ease;
-    width: 100%;
-  }
-
-  .subcategory-card:hover .subcategory-card__media img {
-    filter: brightness(0.86);
-    transform: scale(1.02);
-  }
-
-  .subcategory-card h2 {
-    color: #ffffff;
-    font-size: clamp(1.2rem, 1.8vw, 1.45rem);
-    font-weight: 700;
-    margin: 0 0 0.85rem;
-  }
-
-  .subcategory-card h2 a {
-    color: inherit;
-    text-decoration: none;
-  }
-
-  .subcategory-card__link {
-    align-items: center;
-    align-self: flex-start;
-    border-bottom: 1px solid rgb(255 255 255 / 0.65);
-    color: #ffffff;
-    display: inline-flex;
-    font-family: var(--font-display);
-    font-size: 0.8125rem;
-    font-weight: 700;
-    gap: 1.1rem;
-    letter-spacing: 0.08em;
-    margin-top: auto;
-    padding-bottom: 0.55rem;
-    text-decoration: none;
-    text-transform: uppercase;
-    transition:
-      border-color 150ms ease,
-      color 150ms ease;
-  }
-
-  .subcategory-card__link svg {
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.8;
-  }
-
-  .subcategory-card__link:hover,
-  .subcategory-card h2 a:hover {
-    border-color: var(--color-red);
-    color: var(--color-red);
   }
 
   .products-section--spaced {
@@ -361,17 +239,12 @@ const hasProducts = products.length > 0;
   }
 
   @media (max-width: 64rem) {
-    .subcategory-grid,
-    .subcategory-grid--two,
     .product-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
   }
 
   @media (max-width: 40rem) {
-    .subcategory-grid,
-    .subcategory-grid--two,
-    .subcategory-grid--single,
     .product-grid {
       grid-template-columns: 1fr;
     }

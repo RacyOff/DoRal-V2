@@ -1,0 +1,48 @@
+{
+  "entityId": "page:wood-brochures:hr",
+  "translationKey": "page:wood-brochures",
+  "locale": "hr",
+  "status": "review",
+  "title": "Drvo – brošure, letci i karte boja",
+  "navigationTitle": "Brošure",
+  "slug": "brosure",
+  "description": "Pregledajte i preuzmite brošure za premaze i zaštitu drvenih površina.",
+  "eyebrow": "Premazi za drvo",
+  "contentHeading": "Brošure",
+  "documentFilter": { "sector": "wood", "type": "brochure" },
+  "seo": {
+    "title": "Brošure za drvo",
+    "description": "Brošure za premaze i zaštitu drvenih površina.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Dinamična završna stranica dokumenata."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "navigationTitle",
+        "slug",
+        "description",
+        "eyebrow",
+        "contentHeading",
+        "documentFilter",
+        "seo",
+        "pageType",
+        "sections",
+        "parentKey",
+        "order"
+      ],
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "pageType": "general",
+  "sections": [],
+  "parentKey": "page:brochures-and-flyers-wood",
+  "order": 10
+}

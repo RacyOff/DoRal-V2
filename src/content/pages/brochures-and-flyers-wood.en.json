@@ -1,0 +1,48 @@
+{
+  "entityId": "page:brochures-and-flyers-wood:en",
+  "translationKey": "page:brochures-and-flyers-wood",
+  "locale": "en",
+  "status": "review",
+  "title": "Wood",
+  "slug": "wood",
+  "description": "Brochures, flyers and colour charts for coatings and protection of wooden surfaces.",
+  "seo": {
+    "title": "Brochures and flyers for wood",
+    "description": "Presentation materials for coatings and protection of wooden surfaces.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Added as a child of the brochures and flyers divider page."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "seo",
+        "pageType",
+        "sections",
+        "parentKey",
+        "order",
+        "image"
+      ],
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z",
+      "note": "English version of the wood publications page."
+    }
+  ],
+  "legacyRoutes": [],
+  "pageType": "general",
+  "sections": [],
+  "parentKey": "page:brochures-and-flyers",
+  "order": 10,
+  "image": {
+    "src": "/media/categories/paints-and-coatings-for-wood.jpg",
+    "alt": "Wooden surface",
+    "width": 520,
+    "height": 350
+  }
+}

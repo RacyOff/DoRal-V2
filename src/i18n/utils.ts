@@ -36,3 +36,9 @@ export function productUrl(locale: Locale, slug: string): string {
   const normalized = slug.replace(/^\/+|\/+$/g, "");
   return `${productBasePath(locale)}/${normalized}/`;
 }
+
+export function pageUrl(locale: Locale, slugPath: string): string {
+  const normalized = slugPath.replace(/^\/+|\/+$/g, "");
+  const localePrefix = locale === "sl" ? "" : `/${locale}`;
+  return `${localePrefix}/${normalized}/`;
+}

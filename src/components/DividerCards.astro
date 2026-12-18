@@ -1,0 +1,165 @@
+---
+interface CardImage {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+}
+
+interface Card {
+  title: string;
+  href: string;
+  image?: CardImage;
+}
+
+interface Props {
+  label: string;
+  actionLabel: string;
+  cards: Card[];
+}
+
+const { label, actionLabel, cards } = Astro.props;
+---
+
+<div class="divider-panel" aria-label={label}>
+  <div
+    class:list={[
+      "divider-grid",
+      cards.length === 1 && "divider-grid--single",
+      cards.length === 2 && "divider-grid--two",
+    ]}
+  >
+    {cards.map((card) => (
+      <article class="divider-card">
+        {card.image && (
+          <a class="divider-card__media" href={card.href}>
+            <img
+              src={card.image.src}
+              alt={card.image.alt}
+              width={card.image.width}
+              height={card.image.height}
+              loading="lazy"
+            />
+          </a>
+        )}
+        <h2>
+          <a href={card.href}>{card.title}</a>
+        </h2>
+        <a class="divider-card__link" href={card.href}>
+          <span>{actionLabel}</span>
+          <svg viewBox="0 0 13 13" width="11" height="11" aria-hidden="true">
+            <path d="M1 1l10 10M3 11h8V3" />
+          </svg>
+        </a>
+      </article>
+    ))}
+  </div>
+</div>
+
+<style>
+  .divider-panel {
+    background: var(--color-navy-deep);
+    box-shadow: var(--shadow-lg);
+    padding: clamp(2rem, 5vw, 4.25rem) clamp(1.5rem, 5vw, 4.5rem);
+  }
+
+  .divider-grid {
+    display: grid;
+    gap: clamp(1.75rem, 3vw, 2.5rem);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    justify-content: center;
+  }
+
+  .divider-grid--two {
+    grid-template-columns: repeat(2, minmax(0, 26rem));
+  }
+
+  .divider-grid--single {
+    grid-template-columns: minmax(0, 26rem);
+  }
+
+  .divider-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .divider-card__media {
+    display: block;
+    margin-bottom: 1.15rem;
+    overflow: hidden;
+  }
+
+  .divider-card__media img {
+    aspect-ratio: 520 / 350;
+    object-fit: cover;
+    transition:
+      transform 260ms ease,
+      filter 260ms ease;
+    width: 100%;
+  }
+
+  .divider-card:hover .divider-card__media img {
+    filter: brightness(0.86);
+    transform: scale(1.02);
+  }
+
+  .divider-card h2 {
+    color: #ffffff;
+    font-size: clamp(1.2rem, 1.8vw, 1.45rem);
+    font-weight: 700;
+    margin: 0 0 0.85rem;
+  }
+
+  .divider-card h2 a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .divider-card__link {
+    align-items: center;
+    align-self: flex-start;
+    border-bottom: 1px solid rgb(255 255 255 / 0.65);
+    color: #ffffff;
+    display: inline-flex;
+    font-family: var(--font-display);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    gap: 1.1rem;
+    letter-spacing: 0.08em;
+    margin-top: auto;
+    padding-bottom: 0.55rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition:
+      border-color 150ms ease,
+      color 150ms ease;
+  }
+
+  .divider-card__link svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+  }
+
+  .divider-card__link:hover,
+  .divider-card h2 a:hover {
+    border-color: var(--color-red);
+    color: var(--color-red);
+  }
+
+  @media (max-width: 64rem) {
+    .divider-grid,
+    .divider-grid--two {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 40rem) {
+    .divider-grid,
+    .divider-grid--two,
+    .divider-grid--single {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

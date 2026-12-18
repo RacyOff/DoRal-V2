@@ -3,11 +3,11 @@
   "translationKey": "category:internal-fire-protection-for-wood",
   "locale": "en",
   "status": "review",
-  "title": "Fire protection for wood",
+  "title": "Interior fire protection for wood",
   "slug": "interior-fire-protection-for-wood",
   "description": "Transparent coatings and impregnation systems for professional fire protection of interior wooden surfaces, including NORFLAM® and ADLER Pyrolan.",
   "seo": {
-    "title": "Fire protection for wood",
+    "title": "Interior fire protection for wood",
     "description": "Transparent coatings and impregnation systems for professional fire protection of interior wooden surfaces, including NORFLAM® and ADLER Pyrolan.",
     "noindex": true
   },
@@ -23,6 +23,12 @@
       "sourceUrl": "https://doral.si/en/product-category/paints-and-coatings-for-wood/internal-coatings/fire-protection-for-wood/",
       "sourceLocale": "en",
       "observedAt": "2026-09-17T15:30:56.323Z"
+    },
+    {
+      "kind": "editorial",
+      "fields": ["title", "parentKey", "image"],
+      "observedAt": "2026-12-18T12:00:00.000Z",
+      "note": "Linked under the fire-protection separator page."
     }
   ],
   "legacyRoutes": [
@@ -31,11 +37,11 @@
       "disposition": "pending"
     }
   ],
-  "parentKey": "category:internal-coatings",
+  "parentKey": "category:fire-protection-for-wood",
   "order": 30,
   "image": {
     "src": "/media/categories/challenging-surfaces.jpg",
-    "alt": "Fire protection for wood",
+    "alt": "Interior fire protection for wood",
     "width": 520,
     "height": 350
   }

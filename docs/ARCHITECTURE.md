@@ -43,6 +43,19 @@ Route generation will use the content record's locale and slug. Central route
 helpers own language prefixes. No component should concatenate `/en` or `/hr`
 manually.
 
+Category and general-page hierarchies use the same `parentKey` and `order`
+pattern. Their routes are assembled from the parent chain, breadcrumbs are
+derived from the same data, and divider pages share `DividerCards.astro` for a
+consistent two-card or multi-card layout. Product categories retain their
+localized category prefixes, while general pages keep clean paths such as
+`/brosure-in-letaki/`.
+
+Terminal brochure, flyer, and colour-chart pages set a `documentFilter` on the
+page record. The route loader derives their cards from product and publication
+content, classifies the existing document links, removes duplicate downloads,
+and resolves the matching generated cover image. This keeps all three locales
+on one publication template without maintaining card lists in page components.
+
 The eventual route map is a data artifact with these statuses: `pending`,
 `canonical`, `redirect`, `retired`, or `excluded`. Inventory candidates remain
 `pending` until a reviewed decision is recorded.

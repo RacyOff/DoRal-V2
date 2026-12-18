@@ -1,0 +1,47 @@
+{
+  "entityId": "page:brochures-and-flyers-wood:sl",
+  "translationKey": "page:brochures-and-flyers-wood",
+  "locale": "sl",
+  "status": "review",
+  "title": "Les",
+  "slug": "les",
+  "description": "Brošure, letaki in barvne karte za premaze ter zaščito lesenih površin.",
+  "seo": {
+    "title": "Brošure in letaki za les",
+    "description": "Predstavitveno gradivo za premaze in zaščito lesenih površin.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Dodana podstran razdelilne strani za brošure in letake."
+  },
+  "provenance": [
+    {
+      "kind": "editorial",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "seo",
+        "pageType",
+        "sections",
+        "parentKey",
+        "order",
+        "image"
+      ],
+      "observedAt": "2026-12-18T12:00:00.000Z",
+      "note": "Podstran za gradivo s področja lesa."
+    }
+  ],
+  "legacyRoutes": [],
+  "pageType": "general",
+  "sections": [],
+  "parentKey": "page:brochures-and-flyers",
+  "order": 10,
+  "image": {
+    "src": "/media/categories/paints-and-coatings-for-wood.jpg",
+    "alt": "Lesena površina",
+    "width": 520,
+    "height": 350
+  }
+}

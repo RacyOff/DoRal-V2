@@ -1,0 +1,48 @@
+{
+  "entityId": "page:brochures-and-flyers-metal:en",
+  "translationKey": "page:brochures-and-flyers-metal",
+  "locale": "en",
+  "status": "review",
+  "title": "Metal",
+  "slug": "metal",
+  "description": "Brochures and flyers for industrial coatings and protection of metal surfaces.",
+  "seo": {
+    "title": "Brochures and flyers for metal",
+    "description": "Presentation materials for industrial coatings and protection of metal surfaces.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Added as a child of the brochures and flyers divider page."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "seo",
+        "pageType",
+        "sections",
+        "parentKey",
+        "order",
+        "image"
+      ],
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z",
+      "note": "English version of the metal publications page."
+    }
+  ],
+  "legacyRoutes": [],
+  "pageType": "general",
+  "sections": [],
+  "parentKey": "page:brochures-and-flyers",
+  "order": 20,
+  "image": {
+    "src": "/media/categories/paints-and-coatings-for-metal.jpg",
+    "alt": "Metal construction",
+    "width": 600,
+    "height": 542
+  }
+}

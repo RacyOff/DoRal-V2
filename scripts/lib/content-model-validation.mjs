@@ -181,7 +181,11 @@ export function validateContentRecords(records, initialIssues = []) {
       variants.set(variantKey, record);
     }
 
-    const slugKey = `${collection}|${data.locale}|${data.slug}`;
+    const slugScope =
+      collection === "categories" || collection === "pages"
+        ? (data.parentKey ?? "root")
+        : "global";
+    const slugKey = `${collection}|${data.locale}|${slugScope}|${data.slug}`;
     if (slugs.has(slugKey)) {
       issues.push(
         issue(
@@ -293,74 +297,89 @@ export function validateContentRecords(records, initialIssues = []) {
     }
   }
 
-  const categoryParents = new Map();
-  for (const record of records.filter(
-    (candidate) => candidate.collection === "categories",
-  )) {
-    const key = record.data.translationKey;
-    const parentKey = record.data.parentKey;
-    if (!parentKey) continue;
+  const validateHierarchy = ({ collection, label, parentPrefix }) => {
+    const parents = new Map();
+    const knownKeys = keysByCollection.get(collection);
 
-    if (!keysByCollection.get("categories").has(parentKey)) {
-      issues.push(
-        issue(
-          "error",
-          "missing-category-parent",
-          record,
-          `parentKey references missing category ${parentKey}`,
-        ),
-      );
-    }
+    for (const record of records.filter(
+      (candidate) => candidate.collection === collection,
+    )) {
+      const key = record.data.translationKey;
+      const parentKey = record.data.parentKey;
+      if (!parentKey) continue;
 
-    if (key === parentKey) {
-      issues.push(
-        issue(
-          "error",
-          "category-cycle",
-          record,
-          "A category cannot be its own parent.",
-        ),
-      );
-    }
-
-    if (categoryParents.has(key) && categoryParents.get(key) !== parentKey) {
-      issues.push(
-        issue(
-          "error",
-          "inconsistent-category-parent",
-          record,
-          `Localized variants disagree on the parent of ${key}.`,
-        ),
-      );
-    } else {
-      categoryParents.set(key, parentKey);
-    }
-  }
-
-  for (const [start] of categoryParents) {
-    const seen = new Set();
-    let current = start;
-    while (categoryParents.has(current)) {
-      if (seen.has(current)) {
-        const record = records.find(
-          (candidate) =>
-            candidate.collection === "categories" &&
-            candidate.data.translationKey === start,
-        );
+      if (!knownKeys.has(parentKey)) {
         issues.push(
           issue(
             "error",
-            "category-cycle",
+            `missing-${parentPrefix}-parent`,
             record,
-            `Category hierarchy contains a cycle at ${current}.`,
+            `parentKey references missing ${label} ${parentKey}`,
           ),
         );
-        break;
       }
-      seen.add(current);
-      current = categoryParents.get(current);
+
+      if (key === parentKey) {
+        issues.push(
+          issue(
+            "error",
+            `${parentPrefix}-cycle`,
+            record,
+            `A ${label} cannot be its own parent.`,
+          ),
+        );
+      }
+
+      if (parents.has(key) && parents.get(key) !== parentKey) {
+        issues.push(
+          issue(
+            "error",
+            `inconsistent-${parentPrefix}-parent`,
+            record,
+            `Localized variants disagree on the parent of ${key}.`,
+          ),
+        );
+      } else {
+        parents.set(key, parentKey);
+      }
     }
-  }
+
+    for (const [start] of parents) {
+      const seen = new Set();
+      let current = start;
+      while (parents.has(current)) {
+        if (seen.has(current)) {
+          const record = records.find(
+            (candidate) =>
+              candidate.collection === collection &&
+              candidate.data.translationKey === start,
+          );
+          issues.push(
+            issue(
+              "error",
+              `${parentPrefix}-cycle`,
+              record,
+              `${label[0].toUpperCase()}${label.slice(1)} hierarchy contains a cycle at ${current}.`,
+            ),
+          );
+          break;
+        }
+        seen.add(current);
+        current = parents.get(current);
+      }
+    }
+  };
+
+  validateHierarchy({
+    collection: "categories",
+    label: "category",
+    parentPrefix: "category",
+  });
+  validateHierarchy({
+    collection: "pages",
+    label: "page",
+    parentPrefix: "page",
+  });
 
   const translationGroups = new Map();
   for (const record of records) {

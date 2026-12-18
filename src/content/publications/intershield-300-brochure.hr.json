@@ -1,0 +1,53 @@
+{
+  "entityId": "publication:intershield-300-brochure:hr",
+  "translationKey": "publication:intershield-300-brochure",
+  "locale": "hr",
+  "status": "review",
+  "title": "Brošura Intershield 300",
+  "slug": "intershield-300-brosura",
+  "description": "Prezentacijska brošura za zaštitni premaz Intershield 300.",
+  "seo": {
+    "title": "Brošura Intershield 300",
+    "description": "Prezentacijska brošura za zaštitni premaz Intershield 300.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Postojeći PDF dodan je u dinamični popis publikacija."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "seo",
+        "document",
+        "categoryKeys",
+        "productKeys",
+        "cover"
+      ],
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "document": {
+    "id": "document:brochure-intershield300",
+    "label": "Brošura Intershield 300",
+    "href": "/documents/brochure-intershield300.pdf",
+    "kind": "brochure",
+    "language": "en",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 6990868
+  },
+  "categoryKeys": ["category:ship-program"],
+  "productKeys": [],
+  "cover": {
+    "src": "/media/publications/brochure-intershield300.webp",
+    "alt": "Naslovnica brošure Intershield 300",
+    "width": 520,
+    "height": 720
+  }
+}

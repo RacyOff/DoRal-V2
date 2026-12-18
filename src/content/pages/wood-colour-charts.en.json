@@ -1,0 +1,45 @@
+{
+  "entityId": "page:wood-colour-charts:en",
+  "translationKey": "page:wood-colour-charts",
+  "locale": "en",
+  "status": "review",
+  "title": "Wood – brochures, flyers and colour charts",
+  "navigationTitle": "Colour charts",
+  "slug": "colour-charts",
+  "description": "Browse and download colour charts for coatings of wooden surfaces.",
+  "eyebrow": "Wood coatings",
+  "contentHeading": "Colour charts",
+  "documentFilter": { "sector": "wood", "type": "colour-chart" },
+  "seo": {
+    "title": "Colour charts for wood",
+    "description": "Colour charts for coatings of wooden surfaces.",
+    "noindex": true
+  },
+  "migration": { "state": "review", "note": "Dynamic document leaf page." },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "navigationTitle",
+        "slug",
+        "description",
+        "eyebrow",
+        "contentHeading",
+        "documentFilter",
+        "seo",
+        "pageType",
+        "sections",
+        "parentKey",
+        "order"
+      ],
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "pageType": "general",
+  "sections": [],
+  "parentKey": "page:brochures-and-flyers-wood",
+  "order": 30
+}

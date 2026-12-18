@@ -1,0 +1,41 @@
+{
+  "entityId": "page:brochures-and-flyers:hr",
+  "translationKey": "page:brochures-and-flyers",
+  "locale": "hr",
+  "status": "review",
+  "title": "Brošure i letci",
+  "slug": "brosure-i-letci",
+  "description": "Odaberite područje i pregledajte brošure, letke te ostale prezentacijske materijale za drvo ili metal.",
+  "seo": {
+    "title": "Brošure i letci",
+    "description": "Brošure, letci i prezentacijski materijali za premaze za drvo i metal.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Stranica je dodana kao prijevod razdjelne stranice za drvo i metal."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "seo",
+        "pageType",
+        "sections",
+        "parentKey",
+        "order"
+      ],
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z",
+      "note": "Hrvatska inačica slovenske razdjelne stranice."
+    }
+  ],
+  "legacyRoutes": [],
+  "pageType": "general",
+  "sections": [],
+  "parentKey": null,
+  "order": 10
+}

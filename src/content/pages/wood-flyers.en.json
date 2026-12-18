@@ -1,0 +1,45 @@
+{
+  "entityId": "page:wood-flyers:en",
+  "translationKey": "page:wood-flyers",
+  "locale": "en",
+  "status": "review",
+  "title": "Wood – brochures, flyers and colour charts",
+  "navigationTitle": "Flyers",
+  "slug": "flyers",
+  "description": "Browse and download flyers for coatings and protection of wooden surfaces.",
+  "eyebrow": "Wood coatings",
+  "contentHeading": "Flyers",
+  "documentFilter": { "sector": "wood", "type": "flyer" },
+  "seo": {
+    "title": "Flyers for wood",
+    "description": "Flyers for coatings and protection of wooden surfaces.",
+    "noindex": true
+  },
+  "migration": { "state": "review", "note": "Dynamic document leaf page." },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "navigationTitle",
+        "slug",
+        "description",
+        "eyebrow",
+        "contentHeading",
+        "documentFilter",
+        "seo",
+        "pageType",
+        "sections",
+        "parentKey",
+        "order"
+      ],
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "pageType": "general",
+  "sections": [],
+  "parentKey": "page:brochures-and-flyers-wood",
+  "order": 20
+}

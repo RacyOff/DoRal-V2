@@ -1,0 +1,146 @@
+---
+import type { PageDocumentCard } from "@/lib/site-pages";
+
+interface Props {
+  eyebrow?: string;
+  heading: string;
+  downloadLabel: string;
+  emptyLabel: string;
+  documents: PageDocumentCard[];
+}
+
+const { eyebrow, heading, downloadLabel, emptyLabel, documents } = Astro.props;
+---
+
+<section class="publications" aria-labelledby="publication-heading">
+  <header class="publications__header">
+    {eyebrow && <p class="publications__eyebrow">{eyebrow}</p>}
+    <h2 id="publication-heading">{heading}</h2>
+  </header>
+
+  {documents.length > 0 ? (
+    <div class="publications__grid">
+      {documents.map((document) => (
+        <article class="publication-card">
+          <a class="publication-card__cover" href={document.href} download>
+            <img
+              src={document.image}
+              alt={document.title}
+              width="520"
+              height="720"
+              loading="lazy"
+            />
+          </a>
+          <h3>{document.title}</h3>
+          <a class="publication-card__download" href={document.href} download>
+            {downloadLabel}
+          </a>
+        </article>
+      ))}
+    </div>
+  ) : (
+    <p class="publications__empty">{emptyLabel}</p>
+  )}
+</section>
+
+<style>
+  .publications {
+    padding-top: clamp(2.25rem, 5vw, 4.5rem);
+  }
+
+  .publications__header {
+    margin-bottom: clamp(2rem, 4vw, 3.5rem);
+  }
+
+  .publications__eyebrow {
+    color: var(--color-red);
+    font-size: 1rem;
+    margin: 0 0 0.65rem;
+  }
+
+  .publications h2 {
+    color: #000000;
+    font-size: clamp(2rem, 3.4vw, 2.75rem);
+    margin: 0;
+  }
+
+  .publications__grid {
+    display: grid;
+    gap: clamp(3rem, 6vw, 5.5rem) clamp(1.75rem, 4vw, 3.75rem);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .publication-card {
+    align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .publication-card__cover {
+    align-items: center;
+    display: flex;
+    height: clamp(15rem, 24vw, 21rem);
+    justify-content: center;
+    margin-bottom: 1.75rem;
+    width: 100%;
+  }
+
+  .publication-card__cover img {
+    filter: drop-shadow(0 5px 5px rgb(0 24 40 / 0.18));
+    height: 100%;
+    object-fit: contain;
+    transition: transform 180ms ease;
+    width: 100%;
+  }
+
+  .publication-card__cover:hover img {
+    transform: translateY(-0.25rem);
+  }
+
+  .publication-card h3 {
+    color: #000000;
+    font-size: 1.08rem;
+    line-height: 1.35;
+    margin: 0 0 1rem;
+  }
+
+  .publication-card__download {
+    background: var(--color-navy-deep);
+    color: #ffffff;
+    display: inline-flex;
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    font-weight: 800;
+    margin-top: auto;
+    padding: 0.7rem 0.85rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: background-color 150ms ease;
+  }
+
+  .publication-card__download:hover {
+    background: var(--color-red);
+  }
+
+  .publications__empty {
+    color: var(--color-text-muted);
+    margin: 0;
+  }
+
+  @media (max-width: 64rem) {
+    .publications__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 38rem) {
+    .publications__grid {
+      grid-template-columns: 1fr;
+    }
+
+    .publication-card__cover {
+      height: 19rem;
+    }
+  }
+</style>

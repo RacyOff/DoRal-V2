@@ -1,0 +1,48 @@
+{
+  "entityId": "page:metal-flyers:hr",
+  "translationKey": "page:metal-flyers",
+  "locale": "hr",
+  "status": "review",
+  "title": "Metal – brošure i letci",
+  "navigationTitle": "Letci",
+  "slug": "letci",
+  "description": "Pregledajte i preuzmite letke za industrijske premaze i zaštitu metalnih površina.",
+  "eyebrow": "Premazi za metal",
+  "contentHeading": "Letci",
+  "documentFilter": { "sector": "metal", "type": "flyer" },
+  "seo": {
+    "title": "Letci za metal",
+    "description": "Letci za industrijske premaze i zaštitu metalnih površina.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Dinamična završna stranica dokumenata."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "navigationTitle",
+        "slug",
+        "description",
+        "eyebrow",
+        "contentHeading",
+        "documentFilter",
+        "seo",
+        "pageType",
+        "sections",
+        "parentKey",
+        "order"
+      ],
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "pageType": "general",
+  "sections": [],
+  "parentKey": "page:brochures-and-flyers-metal",
+  "order": 20
+}

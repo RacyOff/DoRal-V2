@@ -1,0 +1,109 @@
+---
+import DividerCards from "@/components/DividerCards.astro";
+import PublicationGrid from "@/components/PublicationGrid.astro";
+import { ui } from "@/i18n/translations";
+import type { PageDocumentCard, SitePageEntry } from "@/lib/site-pages";
+import type { Locale } from "@/types/site";
+
+interface Props {
+  locale: Locale;
+  page: SitePageEntry;
+  breadcrumbs: { label: string; href: string }[];
+  childPages: SitePageEntry[];
+  documents: PageDocumentCard[];
+}
+
+const { locale, page, breadcrumbs, childPages, documents } = Astro.props;
+const t = ui[locale];
+const cards = childPages.map((child) => ({
+  title: child.data.navigationTitle ?? child.data.title,
+  href: child.href,
+  image: child.data.image,
+}));
+const labels = {
+  sl: { download: "Prenesi", empty: "Gradiva bodo dodana kmalu." },
+  en: { download: "Download", empty: "Materials will be added soon." },
+  hr: { download: "Preuzmi", empty: "Materijali će biti dodani uskoro." },
+}[locale];
+---
+
+<section class="page-index">
+  <div class="container">
+    <nav aria-label={t.breadcrumbs}>
+      <ol class="breadcrumbs">
+        {breadcrumbs.map((crumb, index) => (
+          <li>
+            {index === breadcrumbs.length - 1 ? (
+              <span aria-current="page">{crumb.label}</span>
+            ) : (
+              <a href={crumb.href}>{crumb.label}</a>
+            )}
+          </li>
+        ))}
+      </ol>
+    </nav>
+
+    <header class="page-header">
+      <div class="page-title-row">
+        <h1>{page.data.title}</h1>
+        {page.data.status === "review" && (
+          <span class="badge badge--review">{t.v2PreviewBadge}</span>
+        )}
+      </div>
+      <p class="page-description">{page.data.description}</p>
+    </header>
+
+    {cards.length > 0 && (
+      <DividerCards
+        label={page.data.title}
+        actionLabel={t.catalog.viewCategory}
+        cards={cards}
+      />
+    )}
+
+    {page.data.documentFilter && (
+      <PublicationGrid
+        eyebrow={page.data.eyebrow}
+        heading={
+          page.data.contentHeading ??
+          page.data.navigationTitle ??
+          page.data.title
+        }
+        downloadLabel={labels.download}
+        emptyLabel={labels.empty}
+        documents={documents}
+      />
+    )}
+  </div>
+</section>
+
+<style>
+  .page-index {
+    padding-block: clamp(2.5rem, 5vw, 4.5rem) clamp(4rem, 7vw, 6.5rem);
+  }
+
+  .page-header {
+    margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
+  }
+
+  .page-title-row {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1rem;
+  }
+
+  h1 {
+    color: var(--color-navy-deep);
+    font-size: clamp(2rem, 4.2vw, 3.15rem);
+    font-weight: 800;
+    margin: 0;
+  }
+
+  .page-description {
+    color: var(--color-text-muted);
+    font-size: 1.08rem;
+    margin: 1rem 0 0;
+    max-width: 48rem;
+  }
+</style>

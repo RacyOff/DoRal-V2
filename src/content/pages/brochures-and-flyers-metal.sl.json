@@ -1,0 +1,47 @@
+{
+  "entityId": "page:brochures-and-flyers-metal:sl",
+  "translationKey": "page:brochures-and-flyers-metal",
+  "locale": "sl",
+  "status": "review",
+  "title": "Kovina",
+  "slug": "kovina",
+  "description": "Brošure in letaki za industrijske premaze ter zaščito kovinskih površin.",
+  "seo": {
+    "title": "Brošure in letaki za kovino",
+    "description": "Predstavitveno gradivo za industrijske premaze in zaščito kovinskih površin.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Dodana podstran razdelilne strani za brošure in letake."
+  },
+  "provenance": [
+    {
+      "kind": "editorial",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "seo",
+        "pageType",
+        "sections",
+        "parentKey",
+        "order",
+        "image"
+      ],
+      "observedAt": "2026-12-18T12:00:00.000Z",
+      "note": "Podstran za gradivo s področja kovine."
+    }
+  ],
+  "legacyRoutes": [],
+  "pageType": "general",
+  "sections": [],
+  "parentKey": "page:brochures-and-flyers",
+  "order": 20,
+  "image": {
+    "src": "/media/categories/paints-and-coatings-for-metal.jpg",
+    "alt": "Kovinska konstrukcija",
+    "width": 600,
+    "height": 542
+  }
+}

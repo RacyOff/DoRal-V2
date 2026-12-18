@@ -47,7 +47,15 @@ const validRecords = [
     },
   ],
   [teamMemberSchema, { ...base("team"), role: "Test role" }],
-  [pageSchema, { ...base("page"), pageType: "general" }],
+  [
+    pageSchema,
+    {
+      ...base("page"),
+      pageType: "general",
+      parentKey: null,
+      order: 10,
+    },
+  ],
 ];
 
 for (const [schema, record] of validRecords) {

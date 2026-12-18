@@ -3,11 +3,11 @@
   "translationKey": "category:internal-fire-protection-for-wood",
   "locale": "hr",
   "status": "review",
-  "title": "Protupožarna zaštita drva",
+  "title": "Unutarnja protupožarna zaštita drva",
   "slug": "interior-fire-protection-for-wood",
   "description": "Prozirni premazi i impregnacijski sustavi za profesionalnu protupožarnu zaštitu unutarnjih drvenih površina, uključujući NORFLAM® i ADLER Pyrolan.",
   "seo": {
-    "title": "Protupožarna zaštita drva",
+    "title": "Unutarnja protupožarna zaštita drva",
     "description": "Prozirni premazi i impregnacijski sustavi za profesionalnu protupožarnu zaštitu unutarnjih drvenih površina, uključujući NORFLAM® i ADLER Pyrolan.",
     "noindex": true
   },
@@ -23,6 +23,13 @@
       "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-wood/internal-coatings/fire-protection-for-wood/",
       "sourceLocale": "en",
       "observedAt": "2026-09-17T15:30:56.323Z"
+    },
+    {
+      "kind": "translation",
+      "fields": ["title", "parentKey", "image"],
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z",
+      "note": "Povezano sa stranicom razdjelnika za protupožarnu zaštitu drva."
     }
   ],
   "legacyRoutes": [
@@ -31,11 +38,11 @@
       "disposition": "pending"
     }
   ],
-  "parentKey": "category:internal-coatings",
+  "parentKey": "category:fire-protection-for-wood",
   "order": 30,
   "image": {
     "src": "/media/categories/challenging-surfaces.jpg",
-    "alt": "Protupožarna zaštita drva",
+    "alt": "Unutarnja protupožarna zaštita drva",
     "width": 520,
     "height": 350
   }

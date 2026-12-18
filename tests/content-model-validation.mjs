@@ -47,6 +47,12 @@ const invalidRecords = [
   localized("pages", "page:bad-source", "sl", {
     provenance: [{ fields: ["missingField"] }],
   }),
+  localized("pages", "page:parent", "sl", {
+    parentKey: "page:child",
+  }),
+  localized("pages", "page:child", "sl", {
+    parentKey: "page:parent",
+  }),
 ];
 
 const invalidIssues = validateContentRecords(invalidRecords);
@@ -64,6 +70,7 @@ for (const expectedCode of [
   "approved-without-provenance",
   "unknown-provenance-field",
   "category-cycle",
+  "page-cycle",
 ]) {
   assert(
     errorCodes.has(expectedCode),

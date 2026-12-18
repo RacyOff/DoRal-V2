@@ -1,0 +1,48 @@
+{
+  "entityId": "page:brochures-and-flyers-wood:hr",
+  "translationKey": "page:brochures-and-flyers-wood",
+  "locale": "hr",
+  "status": "review",
+  "title": "Drvo",
+  "slug": "drvo",
+  "description": "Brošure, letci i karte boja za premaze i zaštitu drvenih površina.",
+  "seo": {
+    "title": "Brošure i letci za drvo",
+    "description": "Prezentacijski materijali za premaze i zaštitu drvenih površina.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Dodano kao podstranica razdjelne stranice za brošure i letke."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "seo",
+        "pageType",
+        "sections",
+        "parentKey",
+        "order",
+        "image"
+      ],
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z",
+      "note": "Hrvatska inačica stranice za publikacije o drvu."
+    }
+  ],
+  "legacyRoutes": [],
+  "pageType": "general",
+  "sections": [],
+  "parentKey": "page:brochures-and-flyers",
+  "order": 10,
+  "image": {
+    "src": "/media/categories/paints-and-coatings-for-wood.jpg",
+    "alt": "Drvena površina",
+    "width": 520,
+    "height": 350
+  }
+}

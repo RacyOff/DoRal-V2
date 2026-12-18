@@ -1,0 +1,47 @@
+{
+  "entityId": "page:metal-brochures:sl",
+  "translationKey": "page:metal-brochures",
+  "locale": "sl",
+  "status": "review",
+  "title": "Kovina – brošure in letaki",
+  "navigationTitle": "Brošure",
+  "slug": "brosure",
+  "description": "Preglejte in prenesite brošure za industrijske premaze ter zaščito kovinskih površin.",
+  "eyebrow": "Premazi za kovino",
+  "contentHeading": "Brošure",
+  "documentFilter": { "sector": "metal", "type": "brochure" },
+  "seo": {
+    "title": "Brošure za kovino",
+    "description": "Brošure za industrijske premaze in zaščito kovinskih površin.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Dinamična končna stran dokumentov."
+  },
+  "provenance": [
+    {
+      "kind": "editorial",
+      "fields": [
+        "title",
+        "navigationTitle",
+        "slug",
+        "description",
+        "eyebrow",
+        "contentHeading",
+        "documentFilter",
+        "seo",
+        "pageType",
+        "sections",
+        "parentKey",
+        "order"
+      ],
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "pageType": "general",
+  "sections": [],
+  "parentKey": "page:brochures-and-flyers-metal",
+  "order": 10
+}

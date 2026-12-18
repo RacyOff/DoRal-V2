@@ -1,0 +1,10 @@
+---
+import PageRouteView from "@/components/routes/PageRouteView.astro";
+import { getPageStaticPathsForLocale } from "@/lib/site-pages";
+
+export async function getStaticPaths() {
+  return getPageStaticPathsForLocale("en");
+}
+---
+
+<PageRouteView locale="en" {...Astro.props} />

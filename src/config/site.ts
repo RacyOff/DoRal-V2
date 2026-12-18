@@ -1,4 +1,4 @@
-import { categoryUrl } from "@/i18n/utils";
+import { categoryUrl, pageUrl } from "@/i18n/utils";
 import type { Locale, LocalizedText } from "@/types/site";
 
 export const site = {
@@ -34,6 +34,14 @@ const cat = (locale: Locale, slPath: string, enPath: string) =>
 const homeAnchor = (locale: Locale, anchor: string) =>
   locale === "sl" ? `/#${anchor}` : `/${locale}/#${anchor}`;
 
+const page = (
+  locale: Locale,
+  slPath: string,
+  enPath: string,
+  hrPath = enPath,
+) =>
+  pageUrl(locale, locale === "sl" ? slPath : locale === "hr" ? hrPath : enPath);
+
 export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
   sl: [
     {
@@ -56,7 +64,7 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
                   label: "Notranja zaščita",
                   href: cat(
                     "sl",
-                    "barve-in-premazi-za-les/notranji-premazi/notranja-protipozarna-lesna-zascita",
+                    "barve-in-premazi-za-les/protipozarna-lesna-zascita/notranja-protipozarna-lesna-zascita",
                     "",
                   ),
                 },
@@ -64,7 +72,7 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
                   label: "Zunanja zaščita",
                   href: cat(
                     "sl",
-                    "barve-in-premazi-za-les/zunanji-premazi/zunanja-protipozarna-lesna-zascita",
+                    "barve-in-premazi-za-les/protipozarna-lesna-zascita/zunanja-protipozarna-lesna-zascita",
                     "",
                   ),
                 },
@@ -268,23 +276,38 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
     },
     {
       label: "Brošure in letaki",
-      href: homeAnchor("sl", "partnerji"),
+      href: page("sl", "brosure-in-letaki", ""),
       children: [
         {
           label: "Les",
-          href: cat("sl", "barve-in-premazi-za-les", ""),
+          href: page("sl", "brosure-in-letaki/les", ""),
           children: [
-            { label: "Brošure", href: homeAnchor("sl", "partnerji") },
-            { label: "Letaki", href: homeAnchor("sl", "partnerji") },
-            { label: "Barvne karte", href: homeAnchor("sl", "partnerji") },
+            {
+              label: "Brošure",
+              href: page("sl", "brosure-in-letaki/les/brosure", ""),
+            },
+            {
+              label: "Letaki",
+              href: page("sl", "brosure-in-letaki/les/letaki", ""),
+            },
+            {
+              label: "Barvne karte",
+              href: page("sl", "brosure-in-letaki/les/barvne-karte", ""),
+            },
           ],
         },
         {
           label: "Kovina",
-          href: cat("sl", "barve-in-premazi-za-kovino", ""),
+          href: page("sl", "brosure-in-letaki/kovina", ""),
           children: [
-            { label: "Brošure", href: homeAnchor("sl", "kovina") },
-            { label: "Letaki", href: homeAnchor("sl", "kovina") },
+            {
+              label: "Brošure",
+              href: page("sl", "brosure-in-letaki/kovina/brosure", ""),
+            },
+            {
+              label: "Letaki",
+              href: page("sl", "brosure-in-letaki/kovina/letaki", ""),
+            },
           ],
         },
       ],
@@ -324,7 +347,7 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
                   href: cat(
                     "en",
                     "",
-                    "paints-and-coatings-for-wood/internal-coatings/interior-fire-protection-for-wood",
+                    "paints-and-coatings-for-wood/fire-protection-for-wood/interior-fire-protection-for-wood",
                   ),
                 },
                 {
@@ -332,7 +355,7 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
                   href: cat(
                     "en",
                     "",
-                    "paints-and-coatings-for-wood/external-coatings/exterior-fire-protection-for-wood",
+                    "paints-and-coatings-for-wood/fire-protection-for-wood/exterior-fire-protection-for-wood",
                   ),
                 },
               ],
@@ -540,23 +563,38 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
     },
     {
       label: "Brochures and flyers",
-      href: homeAnchor("en", "partners"),
+      href: page("en", "", "brochures-and-flyers"),
       children: [
         {
           label: "Wood",
-          href: cat("en", "", "paints-and-coatings-for-wood"),
+          href: page("en", "", "brochures-and-flyers/wood"),
           children: [
-            { label: "Brochures", href: homeAnchor("en", "partners") },
-            { label: "Flyers", href: homeAnchor("en", "partners") },
-            { label: "Colour charts", href: homeAnchor("en", "partners") },
+            {
+              label: "Brochures",
+              href: page("en", "", "brochures-and-flyers/wood/brochures"),
+            },
+            {
+              label: "Flyers",
+              href: page("en", "", "brochures-and-flyers/wood/flyers"),
+            },
+            {
+              label: "Colour charts",
+              href: page("en", "", "brochures-and-flyers/wood/colour-charts"),
+            },
           ],
         },
         {
           label: "Metal",
-          href: cat("en", "", "paints-and-coatings-for-metal"),
+          href: page("en", "", "brochures-and-flyers/metal"),
           children: [
-            { label: "Brochures", href: homeAnchor("en", "metal") },
-            { label: "Flyers", href: homeAnchor("en", "metal") },
+            {
+              label: "Brochures",
+              href: page("en", "", "brochures-and-flyers/metal/brochures"),
+            },
+            {
+              label: "Flyers",
+              href: page("en", "", "brochures-and-flyers/metal/flyers"),
+            },
           ],
         },
       ],
@@ -596,7 +634,7 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
                   href: cat(
                     "hr",
                     "",
-                    "paints-and-coatings-for-wood/internal-coatings/interior-fire-protection-for-wood",
+                    "paints-and-coatings-for-wood/fire-protection-for-wood/interior-fire-protection-for-wood",
                   ),
                 },
                 {
@@ -604,7 +642,7 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
                   href: cat(
                     "hr",
                     "",
-                    "paints-and-coatings-for-wood/external-coatings/exterior-fire-protection-for-wood",
+                    "paints-and-coatings-for-wood/fire-protection-for-wood/exterior-fire-protection-for-wood",
                   ),
                 },
               ],
@@ -811,23 +849,38 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
     },
     {
       label: "Brošure i letci",
-      href: homeAnchor("hr", "partneri"),
+      href: page("hr", "", "", "brosure-i-letci"),
       children: [
         {
           label: "Drvo",
-          href: cat("hr", "", "paints-and-coatings-for-wood"),
+          href: page("hr", "", "", "brosure-i-letci/drvo"),
           children: [
-            { label: "Brošure", href: homeAnchor("hr", "partneri") },
-            { label: "Letci", href: homeAnchor("hr", "partneri") },
-            { label: "Karte boja", href: homeAnchor("hr", "partneri") },
+            {
+              label: "Brošure",
+              href: page("hr", "", "", "brosure-i-letci/drvo/brosure"),
+            },
+            {
+              label: "Letci",
+              href: page("hr", "", "", "brosure-i-letci/drvo/letci"),
+            },
+            {
+              label: "Karte boja",
+              href: page("hr", "", "", "brosure-i-letci/drvo/karte-boja"),
+            },
           ],
         },
         {
           label: "Metal",
-          href: cat("hr", "", "paints-and-coatings-for-metal"),
+          href: page("hr", "", "", "brosure-i-letci/metal"),
           children: [
-            { label: "Brošure", href: homeAnchor("hr", "metal") },
-            { label: "Letci", href: homeAnchor("hr", "metal") },
+            {
+              label: "Brošure",
+              href: page("hr", "", "", "brosure-i-letci/metal/brosure"),
+            },
+            {
+              label: "Letci",
+              href: page("hr", "", "", "brosure-i-letci/metal/letci"),
+            },
           ],
         },
       ],

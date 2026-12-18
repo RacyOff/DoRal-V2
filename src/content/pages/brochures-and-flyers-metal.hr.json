@@ -1,0 +1,48 @@
+{
+  "entityId": "page:brochures-and-flyers-metal:hr",
+  "translationKey": "page:brochures-and-flyers-metal",
+  "locale": "hr",
+  "status": "review",
+  "title": "Metal",
+  "slug": "metal",
+  "description": "Brošure i letci za industrijske premaze i zaštitu metalnih površina.",
+  "seo": {
+    "title": "Brošure i letci za metal",
+    "description": "Prezentacijski materijali za industrijske premaze i zaštitu metalnih površina.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Dodano kao podstranica razdjelne stranice za brošure i letke."
+  },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "slug",
+        "description",
+        "seo",
+        "pageType",
+        "sections",
+        "parentKey",
+        "order",
+        "image"
+      ],
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z",
+      "note": "Hrvatska inačica stranice za publikacije o metalu."
+    }
+  ],
+  "legacyRoutes": [],
+  "pageType": "general",
+  "sections": [],
+  "parentKey": "page:brochures-and-flyers",
+  "order": 20,
+  "image": {
+    "src": "/media/categories/paints-and-coatings-for-metal.jpg",
+    "alt": "Metalna konstrukcija",
+    "width": 600,
+    "height": 542
+  }
+}

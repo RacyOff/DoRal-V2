@@ -3,11 +3,11 @@
   "translationKey": "category:external-fire-protection-for-wood",
   "locale": "sl",
   "status": "review",
-  "title": "Protipožarna lesna zaščita",
+  "title": "Zunanja protipožarna lesna zaščita",
   "slug": "zunanja-protipozarna-lesna-zascita",
   "description": "Zunanja protipožarna zaščita združuje dokazano požarno učinkovitost in odpornost proti vremenskim vplivom za masivni in termično modificirani les.",
   "seo": {
-    "title": "Protipožarna lesna zaščita",
+    "title": "Zunanja protipožarna lesna zaščita",
     "description": "Zunanja protipožarna zaščita združuje dokazano požarno učinkovitost in odpornost proti vremenskim vplivom za masivni in termično modificirani les.",
     "noindex": true
   },
@@ -23,6 +23,12 @@
       "sourceUrl": "https://doral.si/kategorija-izdelka/barve-in-premazi-za-les/zunanji-premazi/protipozarna-lesna-zascita/",
       "sourceLocale": "sl",
       "observedAt": "2026-09-17T15:30:56.323Z"
+    },
+    {
+      "kind": "editorial",
+      "fields": ["title", "parentKey", "image"],
+      "observedAt": "2026-12-18T12:00:00.000Z",
+      "note": "Povezano z ločilno stranjo za protipožarno lesno zaščito."
     }
   ],
   "legacyRoutes": [
@@ -31,11 +37,11 @@
       "disposition": "pending"
     }
   ],
-  "parentKey": "category:external-coatings",
+  "parentKey": "category:fire-protection-for-wood",
   "order": 40,
   "image": {
     "src": "/media/categories/fire-protection-for-wood.jpg",
-    "alt": "Protipožarna lesna zaščita",
+    "alt": "Zunanja protipožarna lesna zaščita",
     "width": 2048,
     "height": 1317
   }

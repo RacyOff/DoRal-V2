@@ -1,0 +1,45 @@
+{
+  "entityId": "page:metal-brochures:en",
+  "translationKey": "page:metal-brochures",
+  "locale": "en",
+  "status": "review",
+  "title": "Metal – brochures and flyers",
+  "navigationTitle": "Brochures",
+  "slug": "brochures",
+  "description": "Browse and download brochures for industrial coatings and protection of metal surfaces.",
+  "eyebrow": "Metal coatings",
+  "contentHeading": "Brochures",
+  "documentFilter": { "sector": "metal", "type": "brochure" },
+  "seo": {
+    "title": "Brochures for metal",
+    "description": "Brochures for industrial coatings and protection of metal surfaces.",
+    "noindex": true
+  },
+  "migration": { "state": "review", "note": "Dynamic document leaf page." },
+  "provenance": [
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "navigationTitle",
+        "slug",
+        "description",
+        "eyebrow",
+        "contentHeading",
+        "documentFilter",
+        "seo",
+        "pageType",
+        "sections",
+        "parentKey",
+        "order"
+      ],
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ],
+  "legacyRoutes": [],
+  "pageType": "general",
+  "sections": [],
+  "parentKey": "page:brochures-and-flyers-metal",
+  "order": 10
+}

@@ -1,0 +1,51 @@
+{
+  "entityId": "page:brochures-and-flyers:en",
+  "translationKey": "page:brochures-and-flyers",
+  "locale": "en",
+  "status": "review",
+  "title": "Brochures and flyers",
+  "slug": "brochures-and-flyers",
+  "description": "Choose an area to browse brochures, flyers and other presentation materials for wood or metal.",
+  "seo": {
+    "title": "Brochures and flyers",
+    "description": "Brochures, flyers and presentation materials for wood and metal coatings.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "The V1 publications page is represented as a wood and metal divider page."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/en__brochures-and-flyers.html",
+      "sourceUrl": "https://doral.si/en/brochures-and-flyers/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    },
+    {
+      "kind": "editorial",
+      "fields": [
+        "description",
+        "seo",
+        "pageType",
+        "sections",
+        "parentKey",
+        "order"
+      ],
+      "observedAt": "2026-12-18T12:00:00.000Z",
+      "note": "Added a hierarchical divider page following the category pattern."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/brochures-and-flyers/",
+      "disposition": "canonical"
+    }
+  ],
+  "pageType": "general",
+  "sections": [],
+  "parentKey": null,
+  "order": 10
+}

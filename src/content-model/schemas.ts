@@ -293,6 +293,22 @@ export const pageSchema = addIdentityCheck("page", {
   ...localizedShape("page"),
   pageType: z.enum(["home", "contact", "legal", "general"]),
   sections: z.array(pageSectionSchema).default([]),
+  navigationTitle: z.string().min(1).optional(),
+  eyebrow: z.string().min(1).optional(),
+  contentHeading: z.string().min(1).optional(),
+  documentFilter: z
+    .object({
+      sector: z.enum(["wood", "metal"]),
+      type: z.enum(["brochure", "flyer", "colour-chart"]),
+    })
+    .optional(),
+  parentKey: z
+    .string()
+    .regex(new RegExp(`^page:${keyPart}$`))
+    .nullable()
+    .default(null),
+  order: z.number().int().default(0),
+  image: imageSchema.optional(),
 });
 
 export type Locale = (typeof supportedLocales)[number];

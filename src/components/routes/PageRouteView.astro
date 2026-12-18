@@ -1,0 +1,57 @@
+---
+import PagePage from "@/components/pages/PagePage.astro";
+import { site } from "@/config/site";
+import { ui } from "@/i18n/translations";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import {
+  getPageBreadcrumbs,
+  type PageDocumentCard,
+  type SitePageEntry,
+} from "@/lib/site-pages";
+import type { AlternateLink, Locale } from "@/types/site";
+
+interface Props {
+  locale: Locale;
+  page: SitePageEntry;
+  childPages: SitePageEntry[];
+  documents: PageDocumentCard[];
+  alternates: AlternateLink[];
+  allPages: SitePageEntry[];
+}
+
+const { locale, page, childPages, documents, alternates, allPages } =
+  Astro.props;
+const t = ui[locale];
+const breadcrumbs = getPageBreadcrumbs(allPages, page, t.catalog.home);
+const seoTitle = page.data.seo.title ?? page.data.title;
+const seoDescription = page.data.seo.description ?? page.data.description;
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: breadcrumbs.map((crumb, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: crumb.label,
+    item: new URL(crumb.href, site.url).toString(),
+  })),
+};
+---
+
+<BaseLayout
+  locale={locale}
+  title={seoTitle}
+  description={seoDescription}
+  canonicalPath={page.href}
+  alternates={alternates}
+  noindex={page.data.seo.noindex}
+  ogImage={page.data.image?.src}
+  jsonLd={breadcrumbJsonLd}
+>
+  <PagePage
+    locale={locale}
+    page={page}
+    breadcrumbs={breadcrumbs}
+    childPages={childPages}
+    documents={documents}
+  />
+</BaseLayout>

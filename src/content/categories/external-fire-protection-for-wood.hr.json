@@ -3,11 +3,11 @@
   "translationKey": "category:external-fire-protection-for-wood",
   "locale": "hr",
   "status": "review",
-  "title": "Protupožarna zaštita drva",
+  "title": "Vanjska protupožarna zaštita drva",
   "slug": "exterior-fire-protection-for-wood",
   "description": "Vanjska protupožarna zaštita koja spaja dokazanu požarnu učinkovitost i otpornost na vremenske uvjete za masivno i termički modificirano drvo.",
   "seo": {
-    "title": "Protupožarna zaštita drva",
+    "title": "Vanjska protupožarna zaštita drva",
     "description": "Vanjska protupožarna zaštita koja spaja dokazanu požarnu učinkovitost i otpornost na vremenske uvjete za masivno i termički modificirano drvo.",
     "noindex": true
   },
@@ -23,6 +23,13 @@
       "sourceUrl": "https://doral.si/hr/product-category/paints-and-coatings-for-wood/external-coatings/fire-protection-for-wood/",
       "sourceLocale": "en",
       "observedAt": "2026-09-17T15:30:56.323Z"
+    },
+    {
+      "kind": "translation",
+      "fields": ["title", "parentKey", "image"],
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-18T12:00:00.000Z",
+      "note": "Povezano sa stranicom razdjelnika za protupožarnu zaštitu drva."
     }
   ],
   "legacyRoutes": [
@@ -31,11 +38,11 @@
       "disposition": "pending"
     }
   ],
-  "parentKey": "category:external-coatings",
+  "parentKey": "category:fire-protection-for-wood",
   "order": 40,
   "image": {
     "src": "/media/categories/fire-protection-for-wood.jpg",
-    "alt": "Protupožarna zaštita drva",
+    "alt": "Vanjska protupožarna zaštita drva",
     "width": 2048,
     "height": 1317
   }

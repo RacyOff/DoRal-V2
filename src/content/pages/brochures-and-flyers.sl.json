@@ -1,0 +1,51 @@
+{
+  "entityId": "page:brochures-and-flyers:sl",
+  "translationKey": "page:brochures-and-flyers",
+  "locale": "sl",
+  "status": "review",
+  "title": "Brošure in letaki",
+  "slug": "brosure-in-letaki",
+  "description": "Izberite področje in preglejte brošure, letake ter drugo predstavitveno gradivo za les ali kovino.",
+  "seo": {
+    "title": "Brošure in letaki",
+    "description": "Brošure, letaki in predstavitveno gradivo za premaze za les in kovino.",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "V1 publikacijska stran je prenesena kot razdelilna stran za les in kovino."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": ["title", "slug", "legacyRoutes"],
+      "sourcePath": "src/data/mirrored/brosure-in-letaki.html",
+      "sourceUrl": "https://doral.si/brosure-in-letaki/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    },
+    {
+      "kind": "editorial",
+      "fields": [
+        "description",
+        "seo",
+        "pageType",
+        "sections",
+        "parentKey",
+        "order"
+      ],
+      "observedAt": "2026-12-18T12:00:00.000Z",
+      "note": "Dodana hierarhija razdelilne strani po enakem vzorcu kot pri kategorijah."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/brosure-in-letaki/",
+      "disposition": "canonical"
+    }
+  ],
+  "pageType": "general",
+  "sections": [],
+  "parentKey": null,
+  "order": 10
+}
