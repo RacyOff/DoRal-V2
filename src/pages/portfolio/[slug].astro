@@ -1,0 +1,10 @@
+---
+import ReferenceRouteView from "@/components/routes/ReferenceRouteView.astro";
+import { getReferenceStaticPathsForLocale } from "@/lib/references";
+
+export async function getStaticPaths() {
+  return getReferenceStaticPathsForLocale("sl");
+}
+---
+
+<ReferenceRouteView locale="sl" {...Astro.props} />

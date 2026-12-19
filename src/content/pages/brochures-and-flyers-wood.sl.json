@@ -5,15 +5,15 @@
   "status": "review",
   "title": "Les",
   "slug": "les",
-  "description": "Brošure, letaki in barvne karte za premaze ter zaščito lesenih površin.",
+  "description": "Brošure in barvne karte za premaze ter zaščito lesenih površin.",
   "seo": {
-    "title": "Brošure in letaki za les",
+    "title": "Brošure in barvne karte za les",
     "description": "Predstavitveno gradivo za premaze in zaščito lesenih površin.",
     "noindex": true
   },
   "migration": {
     "state": "review",
-    "note": "Dodana podstran razdelilne strani za brošure in letake."
+    "note": "Dodana podstran razdelilne strani za brošure in barvne karte."
   },
   "provenance": [
     {

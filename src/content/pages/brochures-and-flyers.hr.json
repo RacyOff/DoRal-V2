@@ -3,12 +3,12 @@
   "translationKey": "page:brochures-and-flyers",
   "locale": "hr",
   "status": "review",
-  "title": "Brošure i letci",
+  "title": "Brošure i karte boja",
   "slug": "brosure-i-letci",
-  "description": "Odaberite područje i pregledajte brošure, letke te ostale prezentacijske materijale za drvo ili metal.",
+  "description": "Odaberite područje i pregledajte brošure, karte boja te ostale prezentacijske materijale za drvo ili metal.",
   "seo": {
-    "title": "Brošure i letci",
-    "description": "Brošure, letci i prezentacijski materijali za premaze za drvo i metal.",
+    "title": "Brošure i karte boja",
+    "description": "Brošure, karte boja i prezentacijski materijali za premaze za drvo i metal.",
     "noindex": true
   },
   "migration": {

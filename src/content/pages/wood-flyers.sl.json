@@ -3,16 +3,17 @@
   "translationKey": "page:wood-flyers",
   "locale": "sl",
   "status": "review",
-  "title": "Les – brošure, letaki in barvne karte",
-  "navigationTitle": "Letaki",
+  "title": "Les – brošure in barvne karte",
+  "navigationTitle": "Barvne karte",
   "slug": "letaki",
-  "description": "Preglejte in prenesite letake za premaze ter zaščito lesenih površin.",
+  "description": "Preglejte in prenesite barvne karte za premaze ter zaščito lesenih površin.",
   "eyebrow": "Premazi za les",
-  "contentHeading": "Letaki",
+  "contentHeading": "Barvne karte",
+  "navigationHidden": true,
   "documentFilter": { "sector": "wood", "type": "flyer" },
   "seo": {
-    "title": "Letaki za les",
-    "description": "Letaki za premaze in zaščito lesenih površin.",
+    "title": "Barvne karte za les",
+    "description": "Barvne karte za premaze in zaščito lesenih površin.",
     "noindex": true
   },
   "migration": {

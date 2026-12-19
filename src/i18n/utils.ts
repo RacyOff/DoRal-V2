@@ -37,6 +37,17 @@ export function productUrl(locale: Locale, slug: string): string {
   return `${productBasePath(locale)}/${normalized}/`;
 }
 
+export function referenceUrl(locale: Locale, slug: string): string {
+  const normalized = slug.replace(/^\/+|\/+$/g, "");
+  const localePrefix = locale === "sl" ? "" : `/${locale}`;
+  return `${localePrefix}/portfolio/${normalized}/`;
+}
+
+export function referenceIndexUrl(locale: Locale): string {
+  if (locale === "sl") return "/reference/";
+  return locale === "en" ? "/en/references/" : "/hr/references/";
+}
+
 export function pageUrl(locale: Locale, slugPath: string): string {
   const normalized = slugPath.replace(/^\/+|\/+$/g, "");
   const localePrefix = locale === "sl" ? "" : `/${locale}`;

@@ -211,6 +211,31 @@ export const categorySchema = addIdentityCheck("category", {
     .default(null),
   order: z.number().int().default(0),
   image: imageSchema.optional(),
+  landingContent: z
+    .object({
+      eyebrow: z.string().min(1),
+      intro: z.object({
+        title: z.string().min(1),
+        paragraphs: z.array(z.string().min(1)).min(1),
+      }),
+      feature: z.object({
+        title: z.string().min(1),
+        paragraphs: z.array(z.string().min(1)).min(1),
+        image: imageSchema,
+        cta: z.object({
+          label: z.string().min(1),
+          href: z.string().startsWith("/"),
+        }),
+      }),
+      document: z.object({
+        title: z.string().min(1),
+        description: z.string().min(1),
+        src: z.string().startsWith("/"),
+        openLabel: z.string().min(1),
+        embedTitle: z.string().min(1),
+      }),
+    })
+    .optional(),
 }).superRefine((entry, context) => {
   if (entry.status === "published" && !entry.description) {
     context.addIssue({
@@ -223,6 +248,8 @@ export const categorySchema = addIdentityCheck("category", {
 
 export const referenceSchema = addIdentityCheck("reference", {
   ...localizedShape("reference"),
+  sector: z.enum(["wood", "metal"]),
+  order: z.number().int().default(0),
   categoryKeys: z
     .array(z.string().regex(new RegExp(`^category:${keyPart}$`)))
     .default([]),
@@ -236,6 +263,25 @@ export const referenceSchema = addIdentityCheck("reference", {
     })
     .optional(),
   completedYear: z.number().int().min(1900).max(2100).optional(),
+  lead: z.string().min(1).optional(),
+  photoCredit: z.string().min(1).optional(),
+  facts: z
+    .array(
+      z.object({
+        label: z.string().min(1),
+        value: z.string().min(1),
+        href: z.string().min(1).optional(),
+      }),
+    )
+    .default([]),
+  links: z
+    .array(
+      z.object({
+        label: z.string().min(1),
+        href: z.string().min(1),
+      }),
+    )
+    .default([]),
   images: z.array(imageSchema).default([]),
 });
 
@@ -300,8 +346,12 @@ export const pageSchema = addIdentityCheck("page", {
     .object({
       sector: z.enum(["wood", "metal"]),
       type: z.enum(["brochure", "flyer", "colour-chart"]),
+      additionalTypes: z
+        .array(z.enum(["brochure", "flyer", "colour-chart"]))
+        .default([]),
     })
     .optional(),
+  navigationHidden: z.boolean().default(false),
   parentKey: z
     .string()
     .regex(new RegExp(`^page:${keyPart}$`))

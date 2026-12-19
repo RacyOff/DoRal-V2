@@ -1,4 +1,4 @@
-import { categoryUrl } from "@/i18n/utils";
+import { categoryUrl, referenceUrl } from "@/i18n/utils";
 import type { Locale } from "@/types/site";
 
 export interface HomepagePartner {
@@ -32,6 +32,7 @@ export interface HomepageReference {
   image: string;
   imageAlt: string;
   ctaLabel: string;
+  ctaHref: string;
 }
 
 export interface HomepageStat {
@@ -72,6 +73,10 @@ export interface HomepageContent {
     title: string;
     paragraphs: readonly string[];
     anniversaryDisplay: string;
+    video: {
+      src: string;
+      title: string;
+    };
   };
   referencesSection: {
     eyebrow: string;
@@ -301,6 +306,10 @@ export const homepageContent: Record<Locale, HomepageContent> = {
         "V tem času smo uspešno zaključili že več kot 1.000 projektov in se uveljavili kot eno izmed vodilnih podjetij na področju profesionalnih barv in premazov pri nas.",
       ],
       anniversaryDisplay: "že 23 let",
+      video: {
+        src: "https://player.vimeo.com/video/830532022?color&autopause=0&loop=0&muted=0&title=1&portrait=0&byline=0&h=3d8aab3f91",
+        title: "Predstavitveni video podjetja DO-RAL",
+      },
     },
     referencesSection: {
       eyebrow: "Reference",
@@ -311,30 +320,35 @@ export const homepageContent: Record<Locale, HomepageContent> = {
           image: "/media/references/hotel-bohinj.jpg",
           imageAlt: "Hotel Bohinj",
           ctaLabel: "Poglej več",
+          ctaHref: referenceUrl("sl", "hotel-bohinj"),
         },
         {
           title: "Hotel Soča",
           image: "/media/references/hotel-soca.jpg",
           imageAlt: "Hotel Soča",
           ctaLabel: "Poglej več",
+          ctaHref: referenceUrl("sl", "hotel-soca"),
         },
         {
           title: "Okna Lesko",
           image: "/media/references/lesko-windows.jpg",
           imageAlt: "Okna Lesko",
           ctaLabel: "Poglej več",
+          ctaHref: referenceUrl("sl", "okna-lesko"),
         },
         {
           title: "Medgeneracijski center Bled",
           image: "/media/references/center-bled.jpg",
           imageAlt: "Medgeneracijski center Bled",
           ctaLabel: "Poglej več",
+          ctaHref: referenceUrl("sl", "medgeneracijski-center-bled"),
         },
         {
           title: "Vrata Doors",
           image: "/media/references/doors.jpg",
           imageAlt: "Vrata Doors",
           ctaLabel: "Poglej več",
+          ctaHref: referenceUrl("sl", "vrata-doors"),
         },
       ],
     },
@@ -585,6 +599,10 @@ export const homepageContent: Record<Locale, HomepageContent> = {
         "During this time, we have successfully completed more than 1,000 projects and established ourselves as one of the leading companies in the field of professional paints and coatings in our country.",
       ],
       anniversaryDisplay: "for 23 years",
+      video: {
+        src: "https://player.vimeo.com/video/830532022?color&autopause=0&loop=0&muted=0&title=1&portrait=0&byline=0&h=3d8aab3f91",
+        title: "DO-RAL company presentation video",
+      },
     },
     referencesSection: {
       eyebrow: "References",
@@ -595,30 +613,35 @@ export const homepageContent: Record<Locale, HomepageContent> = {
           image: "/media/references/hotel-bohinj.jpg",
           imageAlt: "Hotel Bohinj",
           ctaLabel: "Details",
+          ctaHref: referenceUrl("en", "hotel-bohinj"),
         },
         {
           title: "Hotel Soča",
           image: "/media/references/hotel-soca.jpg",
           imageAlt: "Hotel Soča",
           ctaLabel: "Details",
+          ctaHref: referenceUrl("en", "hotel-soca"),
         },
         {
           title: "Lesko Windows",
           image: "/media/references/lesko-windows.jpg",
           imageAlt: "Lesko Windows",
           ctaLabel: "Details",
+          ctaHref: referenceUrl("en", "lesko-windows"),
         },
         {
           title: "Intergenerational Center Bled",
           image: "/media/references/center-bled.jpg",
           imageAlt: "Intergenerational Center Bled",
           ctaLabel: "Details",
+          ctaHref: referenceUrl("en", "intergenerational-center-bled"),
         },
         {
           title: "Doors “Doors”",
           image: "/media/references/doors.jpg",
           imageAlt: "Doors “Doors”",
           ctaLabel: "Details",
+          ctaHref: referenceUrl("en", "doors-doors"),
         },
       ],
     },
@@ -869,6 +892,10 @@ export const homepageContent: Record<Locale, HomepageContent> = {
         "U tom smo razdoblju uspješno završili više od 1.000 projekata i etablirali se kao jedna od vodećih tvrtki na području profesionalnih boja i premaza u regiji.",
       ],
       anniversaryDisplay: "već 23 godine",
+      video: {
+        src: "https://player.vimeo.com/video/830532022?color&autopause=0&loop=0&muted=0&title=1&portrait=0&byline=0&h=3d8aab3f91",
+        title: "Predstavljanje tvrtke DO-RAL",
+      },
     },
     referencesSection: {
       eyebrow: "Reference",
@@ -879,30 +906,35 @@ export const homepageContent: Record<Locale, HomepageContent> = {
           image: "/media/references/hotel-bohinj.jpg",
           imageAlt: "Hotel Bohinj",
           ctaLabel: "Detalji",
+          ctaHref: referenceUrl("hr", "hotel-bohinj"),
         },
         {
           title: "Hotel Soča",
           image: "/media/references/hotel-soca.jpg",
           imageAlt: "Hotel Soča",
           ctaLabel: "Detalji",
+          ctaHref: referenceUrl("hr", "hotel-soca"),
         },
         {
           title: "Prozori Lesko",
           image: "/media/references/lesko-windows.jpg",
           imageAlt: "Prozori Lesko",
           ctaLabel: "Detalji",
+          ctaHref: referenceUrl("hr", "lesko-windows"),
         },
         {
           title: "Međugeneracijski centar Bled",
           image: "/media/references/center-bled.jpg",
           imageAlt: "Međugeneracijski centar Bled",
           ctaLabel: "Detalji",
+          ctaHref: referenceUrl("hr", "intergenerational-center-bled"),
         },
         {
           title: "Vrata Doors",
           image: "/media/references/doors.jpg",
           imageAlt: "Vrata Doors",
           ctaLabel: "Detalji",
+          ctaHref: referenceUrl("hr", "doors-doors"),
         },
       ],
     },

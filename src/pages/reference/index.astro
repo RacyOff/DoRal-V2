@@ -1,0 +1,8 @@
+---
+import ReferencesRouteView from "@/components/routes/ReferencesRouteView.astro";
+import { getReferencesForLocale } from "@/lib/references";
+
+const references = await getReferencesForLocale("sl");
+---
+
+<ReferencesRouteView locale="sl" references={references} />

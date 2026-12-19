@@ -5,15 +5,15 @@
   "status": "review",
   "title": "Metal",
   "slug": "metal",
-  "description": "Brošure i letci za industrijske premaze i zaštitu metalnih površina.",
+  "description": "Brošure i karte boja za industrijske premaze i zaštitu metalnih površina.",
   "seo": {
-    "title": "Brošure i letci za metal",
+    "title": "Brošure i karte boja za metal",
     "description": "Prezentacijski materijali za industrijske premaze i zaštitu metalnih površina.",
     "noindex": true
   },
   "migration": {
     "state": "review",
-    "note": "Dodano kao podstranica razdjelne stranice za brošure i letke."
+    "note": "Dodano kao podstranica razdjelne stranice za brošure i karte boja."
   },
   "provenance": [
     {

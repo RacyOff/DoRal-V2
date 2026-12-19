@@ -3,13 +3,17 @@
   "translationKey": "page:wood-colour-charts",
   "locale": "sl",
   "status": "review",
-  "title": "Les – brošure, letaki in barvne karte",
+  "title": "Les – brošure in barvne karte",
   "navigationTitle": "Barvne karte",
   "slug": "barvne-karte",
   "description": "Preglejte in prenesite barvne karte za premaze lesenih površin.",
   "eyebrow": "Premazi za les",
   "contentHeading": "Barvne karte",
-  "documentFilter": { "sector": "wood", "type": "colour-chart" },
+  "documentFilter": {
+    "sector": "wood",
+    "type": "colour-chart",
+    "additionalTypes": ["flyer"]
+  },
   "seo": {
     "title": "Barvne karte za les",
     "description": "Barvne karte za premaze lesenih površin.",

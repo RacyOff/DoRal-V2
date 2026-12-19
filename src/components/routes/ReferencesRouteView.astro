@@ -1,0 +1,60 @@
+---
+import ReferencesPage from "@/components/pages/ReferencesPage.astro";
+import { site } from "@/config/site";
+import { referenceIndexUrl } from "@/i18n/utils";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import {
+  getReferenceIndexAlternates,
+  type ReferenceEntry,
+} from "@/lib/references";
+import type { Locale } from "@/types/site";
+
+interface Props {
+  locale: Locale;
+  references: ReferenceEntry[];
+}
+
+const { locale, references } = Astro.props;
+const copy = {
+  sl: {
+    title: "Naše reference",
+    description:
+      "Oglejte si reference podjetja DO-RAL na področju zaščite lesa in kovine.",
+  },
+  en: {
+    title: "Our references",
+    description:
+      "Explore DO-RAL reference projects in wood and metal protection.",
+  },
+  hr: {
+    title: "Naše reference",
+    description:
+      "Pogledajte referentne projekte tvrtke DO-RAL u zaštiti drva i metala.",
+  },
+}[locale];
+const canonicalPath = referenceIndexUrl(locale);
+const alternates = getReferenceIndexAlternates();
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: copy.title,
+  url: new URL(canonicalPath, site.url).toString(),
+  itemListElement: references.map((reference, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: reference.data.title,
+    url: new URL(reference.href, site.url).toString(),
+  })),
+};
+---
+
+<BaseLayout
+  locale={locale}
+  title={copy.title}
+  description={copy.description}
+  canonicalPath={canonicalPath}
+  alternates={alternates}
+  jsonLd={jsonLd}
+>
+  <ReferencesPage locale={locale} references={references} />
+</BaseLayout>

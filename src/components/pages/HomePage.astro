@@ -33,10 +33,10 @@ const bottomSectors = content.metalSection.sectors.slice(3);
       class="hero-branch hero-branch--left"
       href={content.hero.leftAction.href}
     >
-      <span>{content.hero.leftAction.label}</span>
       <svg viewBox="0 0 13 20" aria-hidden="true">
-        <polyline points="0.5 19.5 3 19.5 12.5 10 3 0.5" />
+        <polyline points="12.5 19.5 10 19.5 0.5 10 10 0.5" />
       </svg>
+      <span>{content.hero.leftAction.label}</span>
     </a>
 
     <h1 class="hero-title">{content.hero.title}</h1>
@@ -180,30 +180,45 @@ const bottomSectors = content.metalSection.sectors.slice(3);
   </div>
 </section>
 
-<section class="section section--surface about-section">
+<section id="o-nas" class="section section--surface about-section">
   <div class="container">
-    <div class="about-top">
-      <div>
+    <div class="about-layout">
+      <div class="about-content">
         <p class="eyebrow">{content.aboutSection.eyebrow}</p>
         <h2>{content.aboutSection.title}</h2>
         <span class="accent-bar" aria-hidden="true"></span>
+        <div class="about-copy">
+          {content.aboutSection.paragraphs.map((paragraph) => (
+            <p>{paragraph}</p>
+          ))}
+        </div>
       </div>
-      <div class="about-copy">
-        {content.aboutSection.paragraphs.map((paragraph) => (
-          <p>{paragraph}</p>
-        ))}
+
+      <div class="about-media">
+        <p
+          class:list={[
+            "anniversary-stroke",
+            locale === "hr" && "anniversary-stroke--hr",
+          ]}
+          aria-label={content.aboutSection.anniversaryDisplay}
+        >
+          {content.aboutSection.anniversaryDisplay}
+        </p>
+
+        <div class="about-video-shell">
+          <div class="about-video-frame">
+            <iframe
+              src={content.aboutSection.video.src}
+              title={content.aboutSection.video.title}
+              loading="lazy"
+              allow="autoplay; fullscreen; picture-in-picture"
+              allowfullscreen
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
+        </div>
       </div>
     </div>
-
-    <p
-      class:list={[
-        "anniversary-stroke",
-        locale === "hr" && "anniversary-stroke--hr",
-      ]}
-      aria-label={content.aboutSection.anniversaryDisplay}
-    >
-      {content.aboutSection.anniversaryDisplay}
-    </p>
   </div>
 </section>
 
@@ -218,16 +233,29 @@ const bottomSectors = content.metalSection.sectors.slice(3);
     <div class="references-grid">
       {content.referencesSection.items.map((ref) => (
         <article class="reference-card">
-          <img
-            src={ref.image}
-            alt={ref.imageAlt}
-            width="600"
-            height="420"
-            loading="lazy"
-          />
+          <a
+            class="reference-card__media"
+            href={ref.ctaHref}
+            aria-label={`${ref.ctaLabel}: ${ref.title}`}
+          >
+            <img
+              src={ref.image}
+              alt={ref.imageAlt}
+              width="600"
+              height="420"
+              loading="lazy"
+            />
+          </a>
           <div class="reference-card__body">
-            <h3>{ref.title}</h3>
-            <span class="reference-card__meta">{ref.ctaLabel}</span>
+            <h3>
+              <a href={ref.ctaHref}>{ref.title}</a>
+            </h3>
+            <a class="reference-card__meta" href={ref.ctaHref}>
+              <span>{ref.ctaLabel}</span>
+              <svg viewBox="0 0 13 13" aria-hidden="true">
+                <path d="M1 1l10 10M3 11h8V3" />
+              </svg>
+            </a>
           </div>
         </article>
       ))}
@@ -535,16 +563,20 @@ const bottomSectors = content.metalSection.sectors.slice(3);
     color: var(--color-red);
   }
 
-  .about-top {
+  .about-layout {
     align-items: start;
     display: grid;
-    gap: 2rem 4rem;
-    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: clamp(3rem, 7vw, 7rem);
+    grid-template-columns: minmax(17rem, 0.72fr) minmax(0, 1.4fr);
   }
 
-  .about-top h2 {
+  .about-content h2 {
     font-size: clamp(1.85rem, 3.2vw, 2.55rem);
     margin: 0;
+  }
+
+  .about-copy {
+    margin-top: clamp(2.5rem, 5vw, 5rem);
   }
 
   .about-copy p {
@@ -557,22 +589,60 @@ const bottomSectors = content.metalSection.sectors.slice(3);
     margin-bottom: 0;
   }
 
+  .about-media {
+    display: grid;
+    gap: clamp(1.5rem, 3vw, 2.5rem);
+  }
+
   .anniversary-stroke {
     color: transparent;
     font-family: var(--font-body);
-    font-size: clamp(3.5rem, 15vw, 13.5rem);
+    font-size: clamp(3.5rem, 7.5vw, 7.8rem);
     font-weight: 700;
     letter-spacing: -0.04em;
-    line-height: 1.05;
-    margin: 2rem 0 0;
+    line-height: 0.95;
+    margin: 0;
     opacity: 0.78;
     -webkit-text-stroke: 2px var(--color-red-dark);
     user-select: none;
   }
 
   .anniversary-stroke--hr {
-    font-size: clamp(2.5rem, 11.5vw, 10.5rem);
+    font-size: clamp(2.5rem, 6vw, 6rem);
     letter-spacing: -0.05em;
+  }
+
+  .about-video-shell {
+    background: var(--color-navy-deep);
+    box-shadow: 0 24px 54px rgb(4 28 44 / 0.22);
+    padding: clamp(0.45rem, 1vw, 0.75rem);
+    position: relative;
+  }
+
+  .about-video-shell::before {
+    background: var(--color-red);
+    content: "";
+    height: clamp(3rem, 7vw, 5rem);
+    position: absolute;
+    right: clamp(-1.25rem, -1.5vw, -0.75rem);
+    top: clamp(-1.25rem, -1.5vw, -0.75rem);
+    width: clamp(3rem, 7vw, 5rem);
+    z-index: 0;
+  }
+
+  .about-video-frame {
+    aspect-ratio: 16 / 9;
+    background: #000000;
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+  }
+
+  .about-video-frame iframe {
+    border: 0;
+    display: block;
+    height: 100%;
+    width: 100%;
   }
 
   .references-grid {
@@ -585,31 +655,71 @@ const bottomSectors = content.metalSection.sectors.slice(3);
     background: var(--color-background);
     border: 1px solid var(--color-border);
     box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .reference-card__media {
+    display: block;
     overflow: hidden;
   }
 
   .reference-card img {
     aspect-ratio: 4 / 3;
     object-fit: cover;
+    transition: transform 220ms ease;
     width: 100%;
   }
 
+  .reference-card:hover img {
+    transform: scale(1.025);
+  }
+
   .reference-card__body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
     padding: 1rem 1.1rem 1.2rem;
   }
 
   .reference-card h3 {
     font-size: 1.02rem;
-    margin: 0 0 0.35rem;
+    margin: 0 0 0.8rem;
+  }
+
+  .reference-card h3 a {
+    text-decoration: none;
+  }
+
+  .reference-card h3 a:hover {
+    color: var(--color-red);
   }
 
   .reference-card__meta {
+    align-items: center;
     color: var(--color-red);
+    display: inline-flex;
     font-family: var(--font-display);
     font-size: 0.8rem;
     font-weight: 700;
+    gap: 0.45rem;
     letter-spacing: 0.08em;
+    margin-top: auto;
+    text-decoration: none;
     text-transform: uppercase;
+  }
+
+  .reference-card__meta svg {
+    fill: none;
+    height: 0.65rem;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    width: 0.65rem;
+  }
+
+  .reference-card__meta:hover {
+    color: var(--color-red-dark);
   }
 
   .turnkey-grid {
@@ -776,7 +886,7 @@ const bottomSectors = content.metalSection.sectors.slice(3);
 
     .section-header--split,
     .wood-row,
-    .about-top,
+    .about-layout,
     .turnkey-grid,
     .metal-row-top {
       grid-template-columns: 1fr;

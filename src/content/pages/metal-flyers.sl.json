@@ -3,16 +3,16 @@
   "translationKey": "page:metal-flyers",
   "locale": "sl",
   "status": "review",
-  "title": "Kovina – brošure in letaki",
-  "navigationTitle": "Letaki",
+  "title": "Kovina – brošure in barvne karte",
+  "navigationTitle": "Barvne karte",
   "slug": "letaki",
-  "description": "Preglejte in prenesite letake za industrijske premaze ter zaščito kovinskih površin.",
+  "description": "Preglejte in prenesite barvne karte za industrijske premaze ter zaščito kovinskih površin.",
   "eyebrow": "Premazi za kovino",
-  "contentHeading": "Letaki",
+  "contentHeading": "Barvne karte",
   "documentFilter": { "sector": "metal", "type": "flyer" },
   "seo": {
-    "title": "Letaki za kovino",
-    "description": "Letaki za industrijske premaze in zaščito kovinskih površin.",
+    "title": "Barvne karte za kovino",
+    "description": "Barvne karte za industrijske premaze in zaščito kovinskih površin.",
     "noindex": true
   },
   "migration": {

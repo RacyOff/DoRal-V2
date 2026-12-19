@@ -41,13 +41,21 @@ function coverPath(href: string): string {
 
 function documentPrefix(locale: Locale, type: DocumentType): string {
   const prefixes = {
-    sl: { brochure: "Brošura", flyer: "Letak", "colour-chart": "Barvna karta" },
+    sl: {
+      brochure: "Brošura",
+      flyer: "Barvna karta",
+      "colour-chart": "Barvna karta",
+    },
     en: {
       brochure: "Brochure",
-      flyer: "Flyer",
+      flyer: "Colour chart",
       "colour-chart": "Colour chart",
     },
-    hr: { brochure: "Brošura", flyer: "Letak", "colour-chart": "Karta boja" },
+    hr: {
+      brochure: "Brošura",
+      flyer: "Karta boja",
+      "colour-chart": "Karta boja",
+    },
   };
   return prefixes[locale][type];
 }
@@ -79,6 +87,7 @@ function getDocumentCards(
 ): PageDocumentCard[] {
   const filter = page.documentFilter;
   if (!filter) return [];
+  const filterTypes = [filter.type, ...(filter.additionalTypes ?? [])];
 
   const resolveRoot = buildCategoryRootResolver(categories);
   const rootKey =
@@ -100,7 +109,7 @@ function getDocumentCards(
     for (const document of product.documents) {
       if (
         document.kind !== "brochure" ||
-        documentType(document) !== filter.type
+        !filterTypes.includes(documentType(document))
       ) {
         continue;
       }
@@ -117,7 +126,7 @@ function getDocumentCards(
     if (
       publication.locale !== page.locale ||
       !belongsToSector(publication.locale, publication.categoryKeys) ||
-      documentType(publication.document) !== filter.type
+      !filterTypes.includes(documentType(publication.document))
     ) {
       continue;
     }
@@ -216,7 +225,8 @@ export function getChildPages(
     .filter(
       (page) =>
         page.data.locale === parent.data.locale &&
-        page.data.parentKey === parent.data.translationKey,
+        page.data.parentKey === parent.data.translationKey &&
+        !page.data.navigationHidden,
     )
     .sort((a, b) => a.data.order - b.data.order);
 }

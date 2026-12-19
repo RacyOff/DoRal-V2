@@ -1,0 +1,81 @@
+---
+import ReferencePage from "@/components/pages/ReferencePage.astro";
+import { site } from "@/config/site";
+import { homePath, referenceIndexUrl } from "@/i18n/utils";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import type { ReferenceEntry } from "@/lib/references";
+import type { AlternateLink, Locale } from "@/types/site";
+
+interface Props {
+  locale: Locale;
+  reference: ReferenceEntry;
+  alternates: AlternateLink[];
+}
+
+const { locale, reference, alternates } = Astro.props;
+const home = homePath(locale);
+const sectorAnchor =
+  reference.data.sector === "metal"
+    ? "metal"
+    : locale === "sl"
+      ? "les"
+      : locale === "hr"
+        ? "drvo"
+        : "wood";
+const referencesPath = referenceIndexUrl(locale);
+const referenceAnchor = `${referencesPath}#${sectorAnchor}`;
+const referenceLabel = {
+  sl: "Reference",
+  en: "References",
+  hr: "Reference",
+}[locale];
+const homeLabel = { sl: "Domov", en: "Home", hr: "Početna" }[locale];
+const breadcrumbs = [
+  { label: homeLabel, href: home },
+  { label: referenceLabel, href: referencesPath },
+  { label: reference.data.title, href: reference.href },
+];
+const seoTitle = reference.data.seo.title ?? reference.data.title;
+const seoDescription =
+  reference.data.lead ??
+  reference.data.seo.description ??
+  reference.data.description;
+const heroImage = reference.data.images?.[0];
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: breadcrumbs.map((crumb, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: crumb.label,
+      item: new URL(crumb.href, site.url).toString(),
+    })),
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    name: reference.data.title,
+    description: seoDescription,
+    url: new URL(reference.href, site.url).toString(),
+    image: heroImage ? new URL(heroImage.src, site.url).toString() : undefined,
+  },
+];
+---
+
+<BaseLayout
+  locale={locale}
+  title={seoTitle}
+  description={seoDescription}
+  canonicalPath={reference.href}
+  alternates={alternates}
+  noindex={reference.data.seo.noindex || reference.data.status !== "published"}
+  ogImage={heroImage?.src}
+  jsonLd={jsonLd}
+>
+  <ReferencePage
+    locale={locale}
+    reference={reference}
+    backHref={referenceAnchor}
+  />
+</BaseLayout>

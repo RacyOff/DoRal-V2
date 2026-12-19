@@ -5,15 +5,15 @@
   "status": "review",
   "title": "Drvo",
   "slug": "drvo",
-  "description": "Brošure, letci i karte boja za premaze i zaštitu drvenih površina.",
+  "description": "Brošure i karte boja za premaze i zaštitu drvenih površina.",
   "seo": {
-    "title": "Brošure i letci za drvo",
+    "title": "Brošure i karte boja za drvo",
     "description": "Prezentacijski materijali za premaze i zaštitu drvenih površina.",
     "noindex": true
   },
   "migration": {
     "state": "review",
-    "note": "Dodano kao podstranica razdjelne stranice za brošure i letke."
+    "note": "Dodano kao podstranica razdjelne stranice za brošure i karte boja."
   },
   "provenance": [
     {

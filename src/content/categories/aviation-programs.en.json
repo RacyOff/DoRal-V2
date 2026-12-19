@@ -38,5 +38,37 @@
     "alt": "Aviation programs",
     "width": 1920,
     "height": 1080
+  },
+  "landingContent": {
+    "eyebrow": "AkzoNobel Aerospace Coatings",
+    "intro": {
+      "title": "A story of engineering courage",
+      "paragraphs": [
+        "When Joe Sutter took charge of the 747 development in the mid-1960s, his team faced an unprecedented challenge: create an aircraft that could open long-distance travel to many more people and still serve efficiently as a freighter. Roughly 4,500 engineers listened closely to airlines and created the first wide-body, twin-aisle passenger aircraft. The first 747 flew in 1969. Its robust and adaptable design became a reminder that aviation depends on precision, durable materials and uncompromising protection."
+      ]
+    },
+    "feature": {
+      "title": "Certified coating systems for aviation",
+      "paragraphs": [
+        "DO-RAL is the official representative for AkzoNobel Aerospace Coatings. We provide qualified coating systems, technical guidance and support in selecting products for demanding aviation applications."
+      ],
+      "image": {
+        "src": "/media/partners/akzonobel-aerospace.png",
+        "alt": "AkzoNobel Aerospace Coatings",
+        "width": 1536,
+        "height": 1024
+      },
+      "cta": {
+        "label": "SEND AN INQUIRY",
+        "href": "/en/#inquiry"
+      }
+    },
+    "document": {
+      "title": "AkzoNobel Aerospace qualified products list",
+      "description": "Browse the current Q4 2025 catalogue directly on the page or open the PDF in a separate tab.",
+      "src": "/documents/akzonobel-aerospace-q4-2025-qpl.pdf",
+      "openLabel": "OPEN CATALOGUE (PDF)",
+      "embedTitle": "AkzoNobel Aerospace Coatings Q4 2025 catalogue"
+    }
   }
 }

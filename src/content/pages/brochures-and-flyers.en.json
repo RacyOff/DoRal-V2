@@ -3,12 +3,12 @@
   "translationKey": "page:brochures-and-flyers",
   "locale": "en",
   "status": "review",
-  "title": "Brochures and flyers",
+  "title": "Brochures and colour charts",
   "slug": "brochures-and-flyers",
-  "description": "Choose an area to browse brochures, flyers and other presentation materials for wood or metal.",
+  "description": "Choose an area to browse brochures, colour charts and other presentation materials for wood or metal.",
   "seo": {
-    "title": "Brochures and flyers",
-    "description": "Brochures, flyers and presentation materials for wood and metal coatings.",
+    "title": "Brochures and colour charts",
+    "description": "Brochures, colour charts and presentation materials for wood and metal coatings.",
     "noindex": true
   },
   "migration": {

@@ -38,5 +38,37 @@
     "alt": "Zrakoplovni programi",
     "width": 1920,
     "height": 1080
+  },
+  "landingContent": {
+    "eyebrow": "AkzoNobel Aerospace Coatings",
+    "intro": {
+      "title": "Priča o inženjerskoj hrabrosti",
+      "paragraphs": [
+        "Kada je Joe Sutter sredinom šezdesetih preuzeo vođenje razvoja zrakoplova 747, njegov se tim suočio s dotad neviđenim izazovom: stvoriti zrakoplov koji će međukontinentalna putovanja približiti većem broju putnika, a istodobno učinkovito služiti kao teretni zrakoplov. Oko 4.500 inženjera pažljivo je saslušalo zrakoplovne prijevoznike i osmislilo prvi širokotrupni putnički zrakoplov s dva prolaza. Prvi 747 poletio je 1969. godine. Njegov robustan i prilagodljiv dizajn postao je podsjetnik da zrakoplovstvo ovisi o preciznosti, izdržljivim materijalima i beskompromisnoj zaštiti."
+      ]
+    },
+    "feature": {
+      "title": "Certificirani sustavi premaza za zrakoplovstvo",
+      "paragraphs": [
+        "DO-RAL je službeni zastupnik za AkzoNobel Aerospace Coatings. Pružamo kvalificirane sustave premaza, tehničko savjetovanje i podršku pri odabiru proizvoda za zahtjevne primjene u zrakoplovstvu."
+      ],
+      "image": {
+        "src": "/media/partners/akzonobel-aerospace.png",
+        "alt": "AkzoNobel Aerospace Coatings",
+        "width": 1536,
+        "height": 1024
+      },
+      "cta": {
+        "label": "POŠALJITE UPIT",
+        "href": "/hr/#upit"
+      }
+    },
+    "document": {
+      "title": "Popis kvalificiranih proizvoda AkzoNobel Aerospace",
+      "description": "Aktualni katalog Q4 2025 možete pregledati izravno na stranici ili otvoriti kao PDF u zasebnoj kartici.",
+      "src": "/documents/akzonobel-aerospace-q4-2025-qpl.pdf",
+      "openLabel": "OTVORI KATALOG (PDF)",
+      "embedTitle": "Katalog AkzoNobel Aerospace Coatings Q4 2025"
+    }
   }
 }

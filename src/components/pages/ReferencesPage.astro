@@ -1,0 +1,251 @@
+---
+import type { ReferenceEntry } from "@/lib/references";
+import type { Locale } from "@/types/site";
+
+interface Props {
+  locale: Locale;
+  references: ReferenceEntry[];
+}
+
+const { locale, references } = Astro.props;
+const copy = {
+  sl: {
+    title: "Naše reference",
+    wood: "Les",
+    metal: "Kovina",
+    woodId: "les",
+    metalId: "kovina",
+    more: "Poglej več",
+  },
+  en: {
+    title: "Our references",
+    wood: "Wood",
+    metal: "Metal",
+    woodId: "wood",
+    metalId: "metal",
+    more: "View more",
+  },
+  hr: {
+    title: "Naše reference",
+    wood: "Drvo",
+    metal: "Metal",
+    woodId: "drvo",
+    metalId: "metal",
+    more: "Saznajte više",
+  },
+}[locale];
+
+const sections = [
+  {
+    id: copy.woodId,
+    title: copy.wood,
+    items: references.filter((entry) => entry.data.sector === "wood"),
+  },
+  {
+    id: copy.metalId,
+    title: copy.metal,
+    items: references.filter((entry) => entry.data.sector === "metal"),
+  },
+];
+---
+
+<div class="references-page">
+  <div class="container">
+    <header class="references-page__header">
+      <h1>{copy.title}</h1>
+    </header>
+
+    <div class="references-page__groups">
+      {sections.map((section) => (
+        <section
+          id={section.id}
+          class="reference-group"
+          aria-labelledby={`${section.id}-title`}
+        >
+          <header class="reference-group__header">
+            <h2 id={`${section.id}-title`}>{section.title}</h2>
+            <span class="reference-group__accent" aria-hidden="true" />
+          </header>
+
+          <div class="reference-list-grid">
+            {section.items.map((reference) => {
+              const image = reference.data.images?.[0];
+              return (
+                <article class="reference-list-card">
+                  <a
+                    class="reference-list-card__media"
+                    href={reference.href}
+                    aria-label={`${copy.more}: ${reference.data.title}`}
+                  >
+                    {image && (
+                      <img
+                        src={image.src}
+                        alt={image.alt}
+                        width={image.width}
+                        height={image.height}
+                        loading="lazy"
+                      />
+                    )}
+                  </a>
+                  <div class="reference-list-card__body">
+                    <h3>
+                      <a href={reference.href}>{reference.data.title}</a>
+                    </h3>
+                    <a class="reference-list-card__link" href={reference.href}>
+                      <span>{copy.more}</span>
+                      <svg viewBox="0 0 8 13" aria-hidden="true">
+                        <polyline points="1 1 6.5 6.5 1 12" />
+                      </svg>
+                    </a>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        </section>
+      ))}
+    </div>
+  </div>
+</div>
+
+<style>
+  .references-page {
+    background: #ffffff;
+    color: var(--color-navy-deep);
+    padding-block: clamp(3rem, 6vw, 5.5rem) clamp(5rem, 8vw, 8rem);
+  }
+
+  .references-page__header h1 {
+    font-size: clamp(2.8rem, 6.2vw, 5.25rem);
+    letter-spacing: -0.045em;
+    margin: 0;
+  }
+
+  .references-page__groups {
+    display: grid;
+    gap: clamp(5rem, 9vw, 8rem);
+    margin-top: clamp(5rem, 10vw, 9rem);
+  }
+
+  .reference-group {
+    scroll-margin-top: 9rem;
+  }
+
+  .reference-group__header {
+    margin-bottom: clamp(2rem, 4vw, 3rem);
+  }
+
+  .reference-group__header h2 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    letter-spacing: -0.035em;
+    margin: 0 0 0.75rem;
+  }
+
+  .reference-group__accent {
+    background: linear-gradient(
+      90deg,
+      var(--color-navy-deep) 0 72%,
+      var(--color-red) 72% 100%
+    );
+    display: block;
+    height: 0.3rem;
+    width: 4.5rem;
+  }
+
+  .reference-list-grid {
+    display: grid;
+    gap: clamp(2.75rem, 5vw, 4.5rem) clamp(1.5rem, 3vw, 2.75rem);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .reference-list-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .reference-list-card__media {
+    background: var(--color-surface-soft);
+    display: block;
+    overflow: hidden;
+  }
+
+  .reference-list-card__media img {
+    aspect-ratio: 723 / 441;
+    display: block;
+    height: auto;
+    object-fit: cover;
+    transition: transform 240ms ease;
+    width: 100%;
+  }
+
+  .reference-list-card:hover .reference-list-card__media img {
+    transform: scale(1.025);
+  }
+
+  .reference-list-card__body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding-top: 1.15rem;
+  }
+
+  .reference-list-card h3 {
+    font-size: clamp(1.25rem, 2vw, 1.65rem);
+    letter-spacing: -0.025em;
+    line-height: 1.2;
+    margin: 0 0 1.05rem;
+  }
+
+  .reference-list-card h3 a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .reference-list-card h3 a:hover {
+    color: var(--color-red);
+  }
+
+  .reference-list-card__link {
+    align-items: center;
+    align-self: flex-start;
+    color: var(--color-navy-deep);
+    display: inline-flex;
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+    font-weight: 700;
+    gap: 0.35rem;
+    letter-spacing: 0.02em;
+    margin-top: auto;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  .reference-list-card__link:hover {
+    color: var(--color-red);
+  }
+
+  .reference-list-card__link svg {
+    fill: none;
+    height: 0.65rem;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    width: 0.45rem;
+  }
+
+  @media (max-width: 56rem) {
+    .reference-list-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 38rem) {
+    .references-page__groups {
+      margin-top: 4.5rem;
+    }
+
+    .reference-list-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

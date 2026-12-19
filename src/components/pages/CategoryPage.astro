@@ -1,5 +1,6 @@
 ---
 import DividerCards from "@/components/DividerCards.astro";
+import { categoryHeroPresentations } from "@/config/category-presentation";
 import { homepageContent } from "@/data/homepage";
 import { ui } from "@/i18n/translations";
 import {
@@ -28,15 +29,25 @@ const isWoodExteriorLanding =
 const isWoodExteriorProducts =
   categoryKey === "category:water-materials-lignovit" ||
   categoryKey === "category:solvent-materials-pullex";
-const isWoodExteriorShowcase =
-  isWoodExteriorLanding || isWoodExteriorProducts;
-const isMetalLanding =
-  categoryKey === "category:paints-and-coatings-for-metal";
+const isWoodExteriorShowcase = isWoodExteriorLanding || isWoodExteriorProducts;
+const isMetalLanding = categoryKey === "category:paints-and-coatings-for-metal";
+const categoryHeroPresentation = categoryHeroPresentations[categoryKey];
+const isMetalSector =
+  category.data.parentKey === "category:paints-and-coatings-for-metal" &&
+  categoryHeroPresentation?.variant === "sector";
+const isCategoryShowcase = isWoodExteriorShowcase || isMetalSector;
+const landingContent = category.data.landingContent;
+const landingDocumentSrc = landingContent
+  ? `${landingContent.document.src}#page=1&view=FitH&toolbar=1&navpanes=0`
+  : undefined;
 const heroImage = isWoodExteriorLanding
   ? "/media/categories/wood-exterior-landing-hero.jpg"
   : isWoodExteriorProducts
     ? "/media/categories/wood-exterior-products-hero.jpg"
-    : undefined;
+    : categoryHeroPresentation?.image;
+const heroStyle = heroImage
+  ? `--category-hero-image: url("${heroImage}"); --category-hero-position: ${categoryHeroPresentation?.position ?? "center"}`
+  : undefined;
 const pullexDescriptions: Record<Locale, string> = {
   sl: "Družina Pullex je zasnovana za uporabo profesionalcev kot tudi “domačih mojstrov”. Premazi Pullex so idealni predvsem za prenovo že premazanih lesenih fasad, zunanjega vrtnega pohištva, lesenih ograj ter ostalih lesenih izdelkov, ki so izpostavljeni vremenskim vplivom. Premazi Pullex so na osnovi topil, enostavni za nanašanje in dobro vpojni v les, zaradi česar se skozi čas ne bodo začeli luščiti.",
   en: "The Pullex family is designed for use by professionals as well as “do-it-yourself enthusiasts.” Pullex coatings are ideal for renovating previously coated wooden facades, outdoor garden furniture, wooden fences, and other wooden products exposed to weather conditions. Pullex coatings are solvent-based, easy to apply, and have good absorbency into the wood, ensuring they will not start peeling over time.",
@@ -70,9 +81,11 @@ const subcategoryCards = isMetalLanding
       href: subcategory.href,
       image: resolveCategoryImage(subcategory),
       description: isWoodExteriorLanding
-        ? subcategory.data.translationKey === "category:water-materials-lignovit"
-          ? category.data.description ?? undefined
-          : subcategory.data.translationKey === "category:solvent-materials-pullex"
+        ? subcategory.data.translationKey ===
+          "category:water-materials-lignovit"
+          ? (category.data.description ?? undefined)
+          : subcategory.data.translationKey ===
+              "category:solvent-materials-pullex"
             ? pullexDescriptions[locale]
             : undefined
         : undefined,
@@ -82,20 +95,36 @@ const subcategoryCards = isMetalLanding
 <section
   class:list={[
     "category-page",
-    isWoodExteriorShowcase && "category-page--showcase",
+    isCategoryShowcase && "category-page--showcase",
+    isMetalSector && "category-page--sector",
   ]}
-  style={heroImage ? `--category-hero-image: url("${heroImage}")` : undefined}
+  style={heroStyle}
 >
-  {isWoodExteriorShowcase && (
+  {isCategoryShowcase && (
     <header
       class:list={[
         "category-hero",
-        isWoodExteriorLanding
-          ? "category-hero--landing"
-          : "category-hero--products",
+        isWoodExteriorLanding && "category-hero--landing",
+        isWoodExteriorProducts && "category-hero--products",
+        isMetalSector && "category-hero--sector",
       ]}
     >
       <div class="container category-hero__inner">
+        {isMetalSector && (
+          <nav class="category-hero__breadcrumbs" aria-label={t.breadcrumbs}>
+            <ol class="breadcrumbs">
+              {breadcrumbs.map((crumb, index) => (
+                <li>
+                  {index === breadcrumbs.length - 1 ? (
+                    <span aria-current="page">{crumb.label}</span>
+                  ) : (
+                    <a href={crumb.href}>{crumb.label}</a>
+                  )}
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )}
         <h1>{category.data.title}</h1>
       </div>
     </header>
@@ -104,11 +133,12 @@ const subcategoryCards = isMetalLanding
   <div
     class:list={[
       "container",
-      isWoodExteriorShowcase && "category-content--showcase",
+      isCategoryShowcase && "category-content--showcase",
       isWoodExteriorProducts && "category-content--products",
+      isMetalSector && "category-content--sector",
     ]}
   >
-    {!isWoodExteriorShowcase && (
+    {!isCategoryShowcase && (
       <>
         <nav aria-label={t.breadcrumbs}>
           <ol class="breadcrumbs">
@@ -136,7 +166,84 @@ const subcategoryCards = isMetalLanding
       </>
     )}
 
-    {hasSubcategories && (
+    {landingContent && (
+      <div class="category-landing">
+        <section
+          class="category-landing__intro"
+          aria-labelledby="category-landing-intro-title"
+        >
+          <p class="eyebrow">{landingContent.eyebrow}</p>
+          <h2 id="category-landing-intro-title">
+            {landingContent.intro.title}
+          </h2>
+          {landingContent.intro.paragraphs.map((paragraph) => (
+            <p>{paragraph}</p>
+          ))}
+        </section>
+
+        <section
+          class="category-landing__feature"
+          aria-labelledby="category-landing-feature-title"
+        >
+          <figure class="category-landing__feature-image">
+            <img
+              src={landingContent.feature.image.src}
+              alt={landingContent.feature.image.alt}
+              width={landingContent.feature.image.width}
+              height={landingContent.feature.image.height}
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+          <div class="category-landing__feature-copy">
+            <h2 id="category-landing-feature-title">
+              {landingContent.feature.title}
+            </h2>
+            {landingContent.feature.paragraphs.map((paragraph) => (
+              <p>{paragraph}</p>
+            ))}
+            <a
+              class="category-landing__cta"
+              href={landingContent.feature.cta.href}
+            >
+              {landingContent.feature.cta.label}
+            </a>
+          </div>
+        </section>
+
+        <section
+          class="category-landing__document"
+          aria-labelledby="category-landing-document-title"
+        >
+          <div class="category-landing__document-heading">
+            <div>
+              <h2 id="category-landing-document-title">
+                {landingContent.document.title}
+              </h2>
+              <p>{landingContent.document.description}</p>
+            </div>
+            <a
+              href={landingContent.document.src}
+              target="_blank"
+              rel="noreferrer"
+            >
+              {landingContent.document.openLabel}
+            </a>
+          </div>
+          <iframe
+            src={landingDocumentSrc}
+            title={landingContent.document.embedTitle}
+            loading="lazy"
+          ></iframe>
+        </section>
+      </div>
+    )}
+
+    {!landingContent && isMetalSector && category.data.description && (
+      <p class="category-sector-description">{category.data.description}</p>
+    )}
+
+    {!landingContent && hasSubcategories && (
       <DividerCards
         label={t.catalog.subcategories}
         actionLabel={t.catalog.viewCategory}
@@ -151,7 +258,7 @@ const subcategoryCards = isMetalLanding
       />
     )}
 
-    {hasProducts && (
+    {!landingContent && hasProducts && (
       <div
         class:list={[
           "products-section",
@@ -183,11 +290,11 @@ const subcategoryCards = isMetalLanding
       </div>
     )}
 
-    {!hasSubcategories && !hasProducts && (
+    {!landingContent && !hasSubcategories && !hasProducts && (
       <p class="empty-state">{t.catalog.emptyProducts}</p>
     )}
 
-    {category.isStaged && (
+    {!landingContent && category.isStaged && (
       <p class="staging-banner" role="note">
         {t.catalog.stagingNotice}
         {!category.data.description && ` ${t.catalog.missingCopyNotice}`}
@@ -209,7 +316,8 @@ const subcategoryCards = isMetalLanding
   .category-hero {
     background:
       linear-gradient(rgb(255 255 255 / 0.52), rgb(255 255 255 / 0.52)),
-      var(--category-hero-image) center / cover no-repeat;
+      var(--category-hero-image) var(--category-hero-position, center) / cover
+        no-repeat;
   }
 
   .category-hero--landing {
@@ -220,6 +328,32 @@ const subcategoryCards = isMetalLanding
     min-height: clamp(10rem, 16vw, 13rem);
   }
 
+  .category-hero--sector {
+    background:
+      linear-gradient(
+        90deg,
+        rgb(255 255 255 / 0.88) 0%,
+        rgb(255 255 255 / 0.7) 42%,
+        rgb(255 255 255 / 0.28) 72%,
+        rgb(255 255 255 / 0.12) 100%
+      ),
+      linear-gradient(0deg, rgb(4 28 44 / 0.22), transparent 58%),
+      var(--category-hero-image) var(--category-hero-position, center) / cover
+        no-repeat;
+    min-height: clamp(19rem, 28vw, 25rem);
+    position: relative;
+  }
+
+  .category-hero--sector::after {
+    background: linear-gradient(90deg, var(--color-red), transparent 58%);
+    bottom: 0;
+    content: "";
+    height: 0.25rem;
+    left: 0;
+    position: absolute;
+    right: 0;
+  }
+
   .category-hero__inner {
     align-items: flex-end;
     display: flex;
@@ -227,11 +361,38 @@ const subcategoryCards = isMetalLanding
     padding-bottom: clamp(3rem, 6vw, 5rem);
   }
 
+  .category-hero--sector .category-hero__inner {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-block: clamp(3.75rem, 7vw, 5.75rem);
+  }
+
+  .category-hero__breadcrumbs .breadcrumbs {
+    color: rgb(4 28 44 / 0.76);
+    margin-bottom: clamp(1.25rem, 2.5vw, 2rem);
+  }
+
+  .category-hero__breadcrumbs .breadcrumbs li + li::before {
+    color: rgb(4 28 44 / 0.46);
+  }
+
+  .category-hero__breadcrumbs .breadcrumbs a {
+    color: inherit;
+  }
+
   .category-hero h1 {
     color: var(--color-navy-deep);
     font-size: clamp(2.25rem, 4.3vw, 3.75rem);
     line-height: 1.08;
     max-width: 68rem;
+  }
+
+  .category-hero--sector h1 {
+    font-size: clamp(2.65rem, 5.4vw, 5rem);
+    letter-spacing: -0.035em;
+    max-width: 62rem;
+    text-wrap: balance;
   }
 
   .category-content--showcase {
@@ -244,6 +405,158 @@ const subcategoryCards = isMetalLanding
     background: #ffffff;
     box-shadow: 0 16px 38px rgb(5 28 44 / 0.18);
     padding: clamp(2rem, 4vw, 3rem);
+  }
+
+  .category-content--sector {
+    background: #ffffff;
+    box-shadow: 0 20px 50px rgb(5 28 44 / 0.16);
+    min-height: 9rem;
+    padding: clamp(2rem, 4vw, 3.25rem);
+  }
+
+  .category-sector-description {
+    color: var(--color-text-muted);
+    font-size: clamp(1rem, 1.7vw, 1.125rem);
+    line-height: 1.7;
+    margin: 0 0 clamp(2rem, 4vw, 3rem);
+    max-width: 58rem;
+  }
+
+  .category-landing {
+    display: grid;
+    gap: clamp(3rem, 6vw, 5rem);
+  }
+
+  .category-landing__intro {
+    max-width: 62rem;
+  }
+
+  .category-landing__intro .eyebrow {
+    margin-bottom: 0.9rem;
+  }
+
+  .category-landing__intro h2,
+  .category-landing__feature h2,
+  .category-landing__document h2 {
+    color: var(--color-navy-deep);
+    font-size: clamp(1.55rem, 2.8vw, 2rem);
+    letter-spacing: -0.025em;
+    line-height: 1.2;
+    margin: 0;
+  }
+
+  .category-landing__intro > p:not(.eyebrow),
+  .category-landing__feature-copy p,
+  .category-landing__document-heading p {
+    color: var(--color-text-muted);
+    font-size: 1.05rem;
+    line-height: 1.75;
+  }
+
+  .category-landing__intro > p:not(.eyebrow) {
+    margin: 1.25rem 0 0;
+  }
+
+  .category-landing__feature {
+    align-items: center;
+    background: var(--color-surface-soft);
+    border-left: 0.25rem solid var(--color-red);
+    display: grid;
+    gap: clamp(2rem, 5vw, 4.5rem);
+    grid-template-columns: minmax(15rem, 0.8fr) minmax(0, 1.4fr);
+    padding: clamp(2rem, 4vw, 3rem);
+  }
+
+  .category-landing__feature-image {
+    align-items: center;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    min-height: 16rem;
+    padding: clamp(1rem, 3vw, 2rem);
+  }
+
+  .category-landing__feature-image img {
+    display: block;
+    height: auto;
+    max-height: 14rem;
+    object-fit: contain;
+    width: 100%;
+  }
+
+  .category-landing__feature-copy p {
+    margin: 1.15rem 0 0;
+  }
+
+  .category-landing__cta {
+    background: var(--color-navy-deep);
+    color: #ffffff;
+    display: inline-flex;
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-top: 1.5rem;
+    min-height: 3.2rem;
+    padding: 0.9rem 1.35rem;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+  }
+
+  .category-landing__cta:hover {
+    background: var(--color-red);
+    color: #ffffff;
+  }
+
+  .category-landing__document-heading {
+    align-items: end;
+    display: grid;
+    gap: 1.5rem 3rem;
+    grid-template-columns: minmax(0, 1fr) auto;
+    margin-bottom: 1.5rem;
+  }
+
+  .category-landing__document-heading p {
+    margin: 1rem 0 0;
+    max-width: 52rem;
+  }
+
+  .category-landing__document-heading > a {
+    border-bottom: 1px solid var(--color-red);
+    color: var(--color-navy-deep);
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding-bottom: 0.75rem;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .category-landing__document-heading > a:hover {
+    color: var(--color-red);
+  }
+
+  .category-landing__document iframe {
+    background: var(--color-surface-soft);
+    border: 0;
+    display: block;
+    height: clamp(38rem, 72vw, 62rem);
+    width: 100%;
+  }
+
+  .category-content--sector .product-card {
+    box-shadow: 0 8px 22px rgb(0 43 69 / 0.07);
+    transition:
+      border-color 160ms ease,
+      box-shadow 160ms ease,
+      transform 160ms ease;
+  }
+
+  .category-content--sector .product-card:hover {
+    border-color: rgb(199 30 55 / 0.38);
+    box-shadow: 0 12px 30px rgb(0 43 69 / 0.12);
+    transform: translateY(-2px);
   }
 
   .category-header {
@@ -374,15 +687,69 @@ const subcategoryCards = isMetalLanding
     .product-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+
+    .category-landing__feature {
+      grid-template-columns: minmax(13rem, 0.8fr) minmax(0, 1.2fr);
+    }
   }
 
   @media (max-width: 40rem) {
+    .category-hero--sector {
+      background:
+        linear-gradient(
+          90deg,
+          rgb(255 255 255 / 0.9) 0%,
+          rgb(255 255 255 / 0.72) 70%,
+          rgb(255 255 255 / 0.42) 100%
+        ),
+        var(--category-hero-image) var(--category-hero-position, center) / cover
+          no-repeat;
+      min-height: 18rem;
+    }
+
+    .category-hero--sector .category-hero__inner {
+      padding-block: 3rem 4rem;
+    }
+
+    .category-hero--sector h1 {
+      font-size: clamp(2.15rem, 11vw, 3.25rem);
+    }
+
     .category-hero__inner {
       padding-bottom: 3.25rem;
     }
 
     .category-content--showcase {
       margin-top: -1.25rem;
+    }
+
+    .category-content--sector {
+      padding: 1.5rem;
+    }
+
+    .category-landing__feature,
+    .category-landing__document-heading {
+      grid-template-columns: 1fr;
+    }
+
+    .category-landing__feature {
+      padding: 1.5rem;
+    }
+
+    .category-landing__feature-image {
+      min-height: 12rem;
+    }
+
+    .category-landing__document-heading {
+      align-items: start;
+    }
+
+    .category-landing__document-heading > a {
+      justify-self: start;
+    }
+
+    .category-landing__document iframe {
+      height: 32rem;
     }
 
     .product-grid {

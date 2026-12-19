@@ -3,12 +3,12 @@
   "translationKey": "page:brochures-and-flyers",
   "locale": "sl",
   "status": "review",
-  "title": "Brošure in letaki",
+  "title": "Brošure in barvne karte",
   "slug": "brosure-in-letaki",
-  "description": "Izberite področje in preglejte brošure, letake ter drugo predstavitveno gradivo za les ali kovino.",
+  "description": "Izberite področje in preglejte brošure, barvne karte ter drugo predstavitveno gradivo za les ali kovino.",
   "seo": {
-    "title": "Brošure in letaki",
-    "description": "Brošure, letaki in predstavitveno gradivo za premaze za les in kovino.",
+    "title": "Brošure in barvne karte",
+    "description": "Brošure, barvne karte in predstavitveno gradivo za premaze za les in kovino.",
     "noindex": true
   },
   "migration": {

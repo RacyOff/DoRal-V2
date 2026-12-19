@@ -1,4 +1,4 @@
-import { categoryUrl, pageUrl } from "@/i18n/utils";
+import { categoryUrl, pageUrl, referenceIndexUrl } from "@/i18n/utils";
 import type { Locale, LocalizedText } from "@/types/site";
 
 export const site = {
@@ -275,7 +275,7 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
       ],
     },
     {
-      label: "Brošure in letaki",
+      label: "Brošure in barvne karte",
       href: page("sl", "brosure-in-letaki", ""),
       children: [
         {
@@ -285,10 +285,6 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
             {
               label: "Brošure",
               href: page("sl", "brosure-in-letaki/les/brosure", ""),
-            },
-            {
-              label: "Letaki",
-              href: page("sl", "brosure-in-letaki/les/letaki", ""),
             },
             {
               label: "Barvne karte",
@@ -305,7 +301,7 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
               href: page("sl", "brosure-in-letaki/kovina/brosure", ""),
             },
             {
-              label: "Letaki",
+              label: "Barvne karte",
               href: page("sl", "brosure-in-letaki/kovina/letaki", ""),
             },
           ],
@@ -314,10 +310,10 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
     },
     {
       label: "Reference",
-      href: homeAnchor("sl", "reference"),
+      href: referenceIndexUrl("sl"),
       children: [
-        { label: "Les", href: homeAnchor("sl", "reference") },
-        { label: "Kovina", href: homeAnchor("sl", "reference") },
+        { label: "Les", href: `${referenceIndexUrl("sl")}#les` },
+        { label: "Kovina", href: `${referenceIndexUrl("sl")}#kovina` },
       ],
     },
     {
@@ -562,7 +558,7 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
       ],
     },
     {
-      label: "Brochures and flyers",
+      label: "Brochures and colour charts",
       href: page("en", "", "brochures-and-flyers"),
       children: [
         {
@@ -572,10 +568,6 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
             {
               label: "Brochures",
               href: page("en", "", "brochures-and-flyers/wood/brochures"),
-            },
-            {
-              label: "Flyers",
-              href: page("en", "", "brochures-and-flyers/wood/flyers"),
             },
             {
               label: "Colour charts",
@@ -592,7 +584,7 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
               href: page("en", "", "brochures-and-flyers/metal/brochures"),
             },
             {
-              label: "Flyers",
+              label: "Colour charts",
               href: page("en", "", "brochures-and-flyers/metal/flyers"),
             },
           ],
@@ -601,10 +593,10 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
     },
     {
       label: "References",
-      href: homeAnchor("en", "references"),
+      href: referenceIndexUrl("en"),
       children: [
-        { label: "Wood", href: homeAnchor("en", "references") },
-        { label: "Metal", href: homeAnchor("en", "references") },
+        { label: "Wood", href: `${referenceIndexUrl("en")}#wood` },
+        { label: "Metal", href: `${referenceIndexUrl("en")}#metal` },
       ],
     },
     {
@@ -848,7 +840,7 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
       ],
     },
     {
-      label: "Brošure i letci",
+      label: "Brošure i karte boja",
       href: page("hr", "", "", "brosure-i-letci"),
       children: [
         {
@@ -858,10 +850,6 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
             {
               label: "Brošure",
               href: page("hr", "", "", "brosure-i-letci/drvo/brosure"),
-            },
-            {
-              label: "Letci",
-              href: page("hr", "", "", "brosure-i-letci/drvo/letci"),
             },
             {
               label: "Karte boja",
@@ -878,7 +866,7 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
               href: page("hr", "", "", "brosure-i-letci/metal/brosure"),
             },
             {
-              label: "Letci",
+              label: "Karte boja",
               href: page("hr", "", "", "brosure-i-letci/metal/letci"),
             },
           ],
@@ -887,10 +875,10 @@ export const mainMenuByLocale: Record<Locale, readonly MenuNode[]> = {
     },
     {
       label: "Reference",
-      href: homeAnchor("hr", "reference"),
+      href: referenceIndexUrl("hr"),
       children: [
-        { label: "Drvo", href: homeAnchor("hr", "reference") },
-        { label: "Metal", href: homeAnchor("hr", "reference") },
+        { label: "Drvo", href: `${referenceIndexUrl("hr")}#drvo` },
+        { label: "Metal", href: `${referenceIndexUrl("hr")}#metal` },
       ],
     },
     {
