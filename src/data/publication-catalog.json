@@ -1,0 +1,1766 @@
+{
+  "sl": {
+    "page:wood-brochures": [
+      {
+        "title": "Brošura Lignovit",
+        "href": "/documents/v1-brosura-lignovit.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura premazi Lignovit in Pullex",
+        "href": "/documents/v1-brosura-premazi-lignovit-in-pullex-1.pdf",
+        "image": "/wp-content/uploads/2023/04/premaz_lignovit.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura vrata",
+        "href": "/documents/v1-brosura-vrata.pdf",
+        "image": "/wp-content/uploads/2023/04/vrata.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Pflegenset",
+        "href": "/documents/v1-brosura-pflegenset.pdf",
+        "image": "/wp-content/uploads/2023/04/pflegeset.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura windows coating",
+        "href": "/documents/v1-brosura-windows-coating.pdf",
+        "image": "/wp-content/uploads/2023/04/window.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura premazi Lignovit in Pullex",
+        "href": "/documents/v1-brosura-windows-news.pdf",
+        "image": "/wp-content/uploads/2023/04/window_news.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura ICRO",
+        "href": "/documents/v1-brosura-icro-katalog-produktov.pdf",
+        "image": "/wp-content/uploads/2023/04/icro.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura splošna Vottler",
+        "href": "/documents/v1-splosna-brosura-votteler.pdf",
+        "image": "/wp-content/uploads/2023/04/stains.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Lignatur",
+        "href": "/documents/v1-lignatur-prospekt.pdf",
+        "image": "/wp-content/uploads/2023/04/gut_furs_holz.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Variopur Shine",
+        "href": "/documents/v1-variopur-shine-information.pdf",
+        "image": "/wp-content/uploads/2023/04/varipour.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Hydro poreDesign",
+        "href": "/documents/v1-hydro-poredesign-information.pdf",
+        "image": "/wp-content/uploads/2023/04/hydro.jpg",
+        "download": true
+      },
+      {
+        "title": "Vzdrževalni priročnik za okna in vrata",
+        "href": "/documents/adler-window-door-maintenance-manual-en.pdf",
+        "image": "/media/publications/adler-window-door-maintenance-manual.webp",
+        "download": true
+      },
+      {
+        "title": "ADLER Histo",
+        "href": "/documents/adler-histo-en.pdf",
+        "image": "/media/publications/adler-histo.webp",
+        "download": true
+      },
+      {
+        "title": "Aquawood Terra",
+        "href": "/documents/adler-aquawood-terra-en.pdf",
+        "image": "/media/publications/adler-aquawood-terra.webp",
+        "download": true
+      },
+      {
+        "title": "ADLER CrystalClear Technology",
+        "href": "/documents/adler-crystalclear-technology-en.pdf",
+        "image": "/media/publications/adler-crystalclear-technology.webp",
+        "download": true
+      },
+      {
+        "title": "ADLER Door Coatings",
+        "href": "/documents/adler-door-coatings-en.pdf",
+        "image": "/media/publications/adler-door-coatings.webp",
+        "download": true
+      },
+      {
+        "title": "ADLER Polycolor",
+        "href": "/documents/adler-polycolor-en.pdf",
+        "image": "/media/publications/adler-polycolor.webp",
+        "download": true
+      },
+      {
+        "title": "ADLER Legno olja in voski",
+        "href": "/documents/adler-legno-oils-waxes-en.pdf",
+        "image": "/media/publications/adler-legno-oils-waxes.webp",
+        "download": true
+      },
+      {
+        "title": "ADLER Legno Smart and Natural",
+        "href": "/documents/adler-legno-smart-natural-en.pdf",
+        "image": "/media/publications/adler-legno-smart-natural.webp",
+        "download": true
+      }
+    ],
+    "page:wood-flyers": [
+      {
+        "title": "Lignovit color",
+        "href": "/documents/letak-lignovit-color-2.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit_color.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Lasur",
+        "href": "/documents/letak-lignovit-lasur-2.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit_lesurt.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Platin",
+        "href": "/documents/letak-lignovit-platin-1.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit_platin.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Terra",
+        "href": "/documents/letak-lignovit-terra-2.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit_terra.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Interior UV 100",
+        "href": "/documents/letak-lignovit-interior-uv-100-ng-2.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit_interior.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Plus",
+        "href": "/documents/letak-lignovit-plus-2.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit_plus.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Protect Hartol",
+        "href": "/documents/lignatur-protect-hartol-ng-1.pdf",
+        "image": "/wp-content/uploads/2023/04/lignatur_protect.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Protect",
+        "href": "/documents/letak-sistem-lignovit-protect-ng-2.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit-protect.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Pullex 3v1",
+        "href": "/documents/v1-letak-pullex-3-v-1-1.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-3v1.jpg",
+        "download": true
+      },
+      {
+        "title": "Pullex Bodenol",
+        "href": "/documents/v1-letak-pullex-bodenol.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-bedenol.jpg",
+        "download": true
+      },
+      {
+        "title": "Pullex Holzol",
+        "href": "/documents/letak-pullex-holzol.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-holzol.jpg",
+        "download": true
+      },
+      {
+        "title": "Pullex Impragnier Grund",
+        "href": "/documents/letak-pullex-impragniergrund.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-holzol2.jpg",
+        "download": true
+      },
+      {
+        "title": "Pullex Silverwood",
+        "href": "/documents/v1-letak-pullex-silverwood-1.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-silverwood.jpg",
+        "download": true
+      },
+      {
+        "title": "Pullex Teakol",
+        "href": "/documents/letak-pullex-teakol.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-teakol.jpg",
+        "download": true
+      },
+      {
+        "title": "Pullex Plus Lasure",
+        "href": "/documents/letak-pullex-plus-lasure.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-plus-lasure.jpg",
+        "download": true
+      },
+      {
+        "title": "Variopur Brilliant",
+        "href": "/documents/letak-variopur-brilliant-1.pdf",
+        "image": "/wp-content/uploads/2023/04/variopur.jpg",
+        "download": true
+      },
+      {
+        "title": "Variopur Primo",
+        "href": "/documents/variopur-primo-33055-6-pigm.pdf",
+        "image": "/wp-content/uploads/2023/04/primo.jpg",
+        "download": true
+      },
+      {
+        "title": "Puridur Saphir",
+        "href": "/documents/letak-puridur-saphir.pdf",
+        "image": "/wp-content/uploads/2023/04/puridur.jpg",
+        "download": true
+      },
+      {
+        "title": "Puridur Saphir",
+        "href": "/documents/v1-letak-puridur-saphit.pdf",
+        "image": "/wp-content/uploads/2023/04/puridur-saphir.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignatur",
+        "href": "/documents/v1-lignatur-prospekt-2017.pdf",
+        "image": "/wp-content/uploads/2023/04/zelen.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignatur Protect Hartol",
+        "href": "/documents/lignatur-protect-hartol-ng-1.pdf",
+        "image": "/wp-content/uploads/2023/04/lignatur-protect.jpg",
+        "download": true
+      },
+      {
+        "title": "Soft matt",
+        "href": "/documents/v1-soft-matt-1.pdf",
+        "image": "/wp-content/uploads/2023/04/soft-mat.jpg",
+        "download": true
+      },
+      {
+        "title": "Puridur Holzefekt Matlack",
+        "href": "/documents/puridur-holzeffekt-mattlack-2.pdf",
+        "image": "/wp-content/uploads/2023/04/mattlack.jpg",
+        "download": true
+      }
+    ],
+    "page:wood-colour-charts": [
+      {
+        "title": "Barvna karta Lignovit platin",
+        "href": "/wp-content/uploads/2020/04/platin.png",
+        "image": "/wp-content/uploads/2020/04/platin.png",
+        "download": false
+      },
+      {
+        "title": "Barvna karta Lignovit plus",
+        "href": "/wp-content/uploads/2020/04/lignovit_vsi.png",
+        "image": "/wp-content/uploads/2020/04/lignovit_vsi.png",
+        "download": false
+      },
+      {
+        "title": "Barvna karta Pullex 3 v 1",
+        "href": "/wp-content/uploads/2020/04/pullex-lasur.png",
+        "image": "/wp-content/uploads/2020/04/pullex-lasur.png",
+        "download": false
+      },
+      {
+        "title": "Barvna karta Pullex holzol, bodenol in teakol",
+        "href": "/wp-content/uploads/2020/04/holzol.png",
+        "image": "/wp-content/uploads/2020/04/holzol.png",
+        "download": false
+      },
+      {
+        "title": "Barvna karta Pullex lasure",
+        "href": "/wp-content/uploads/2023/07/Farbfacher_Pullex-Lasuren-scaled.jpg",
+        "image": "/wp-content/uploads/2023/07/Farbfacher_Pullex-Lasuren-scaled.jpg",
+        "download": false
+      },
+      {
+        "title": "Barvna karta Pullex Silverwood",
+        "href": "/wp-content/uploads/2020/04/silverwood.png",
+        "image": "/wp-content/uploads/2020/04/silverwood.png",
+        "download": false
+      },
+      {
+        "title": "Barvna karta Pullex Color in Lignovit Color",
+        "href": "/wp-content/uploads/2023/07/Farbfacher_NCS-Cascade_02.png",
+        "image": "/wp-content/uploads/2023/07/Farbfacher_NCS-Cascade_02.png",
+        "download": false
+      },
+      {
+        "title": "Barvna karta okna, vrata",
+        "href": "/wp-content/uploads/2023/07/DSC_1398-scaled.jpg",
+        "image": "/wp-content/uploads/2023/07/DSC_1398-scaled.jpg",
+        "download": false
+      },
+      {
+        "title": "Barvna karta okna, vrata",
+        "href": "/wp-content/uploads/2023/07/simply-inspiring_Fenster-Farbkarten-1-scaled.jpg",
+        "image": "/wp-content/uploads/2023/07/simply-inspiring_Fenster-Farbkarten-1-scaled.jpg",
+        "download": false
+      },
+      {
+        "title": "Barvna karta Lignovit Interior",
+        "href": "/wp-content/uploads/2023/08/M-Facher-Lignovit-Interior-UV-100_05-scaled.jpg",
+        "image": "/wp-content/uploads/2023/08/M-Facher-Lignovit-Interior-UV-100_05-scaled.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 01/1 SunSun",
+        "href": "/wp-content/uploads/2023/08/ST-01-1-Sunsun.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-01-1-Sunsun.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 01/2 Heart of Gold",
+        "href": "/wp-content/uploads/2023/08/ST-01-2-Heart-of-Gold_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-01-2-Heart-of-Gold_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 01/3 Oh La La!",
+        "href": "/wp-content/uploads/2023/08/ST-01-3-Oh-La-La_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-01-3-Oh-La-La_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 01/4 Lockenkopf",
+        "href": "/wp-content/uploads/2023/08/ST-01-4-Lockenkopf_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-01-4-Lockenkopf_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 01/5 Autumn",
+        "href": "/wp-content/uploads/2023/08/ST-01-5-Autumn_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-01-5-Autumn_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 02/1 Dimension",
+        "href": "/wp-content/uploads/2023/08/ST-02-1-Dimension_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-02-1-Dimension_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 02/2 Frame",
+        "href": "/wp-content/uploads/2023/08/ST-02-2-Frame_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-02-2-Frame_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 02/3 Cube",
+        "href": "/wp-content/uploads/2023/08/ST-02-3-Cube_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-02-3-Cube_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 02/4 Motion",
+        "href": "/wp-content/uploads/2023/08/ST-02-4-Motion_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-02-4-Motion_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 02/5 Abendrot",
+        "href": "/wp-content/uploads/2023/08/ST-02-5-Abendrot_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-02-5-Abendrot_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 03/1 Sanddorngelee",
+        "href": "/wp-content/uploads/2023/08/ST-03-1-Sanddorngelee_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-03-1-Sanddorngelee_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 03/2 Rote Grütze",
+        "href": "/wp-content/uploads/2023/08/ST-03-2-Rote-Gruetze_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-03-2-Rote-Gruetze_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 03/3 Heisse Kirsche",
+        "href": "/wp-content/uploads/2023/08/ST-03-3-Heisse-Kirsche_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-03-3-Heisse-Kirsche_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 03/4 Yoga",
+        "href": "/wp-content/uploads/2023/08/ST-03-4-Yoga_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-03-4-Yoga_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 03/5 Dämmerung",
+        "href": "/wp-content/uploads/2023/08/ST-03-5-Daemmerung_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-03-5-Daemmerung_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 04/1 Spok",
+        "href": "/wp-content/uploads/2023/08/ST-04-1-Spok_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-04-1-Spok_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 04/2 Prinzessin Leia",
+        "href": "/wp-content/uploads/2023/08/ST-04-2-Prinzessin-Leia_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-04-2-Prinzessin-Leia_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 04/3 Uhura",
+        "href": "/wp-content/uploads/2023/08/ST-04-3-Uhura_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-04-3-Uhura_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 04/4 Matrix",
+        "href": "/wp-content/uploads/2023/08/ST-04-4-Matrix_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-04-4-Matrix_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 04/5 Darth Vader",
+        "href": "/wp-content/uploads/2023/08/ST-04-5-Darth-Vader_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-04-5-Darth-Vader_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 05/1 Rennmaus",
+        "href": "/wp-content/uploads/2023/08/ST-05-1-Rennmaus_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-05-1-Rennmaus_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 05/2 Grizzly",
+        "href": "/wp-content/uploads/2023/08/ST-05-2-Grizzly_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-05-2-Grizzly_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 05/3 Känguru",
+        "href": "/wp-content/uploads/2023/08/ST-05-3-Kaenguru_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-05-3-Kaenguru_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 05/4 Silberrücken",
+        "href": "/wp-content/uploads/2023/08/ST-05-4-Silberruecken_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-05-4-Silberruecken_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 05/5 Puma",
+        "href": "/wp-content/uploads/2023/08/ST-05-5-Puma_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-05-5-Puma_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 06/1 Weisser Tiger",
+        "href": "/wp-content/uploads/2023/08/ST-06-1-Weisser-Tiger_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-06-1-Weisser-Tiger_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 06/2 Düne",
+        "href": "/wp-content/uploads/2023/08/ST-06-2-Duene_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-06-2-Duene_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 06/3 Dingo",
+        "href": "/wp-content/uploads/2023/08/ST-06-3-Dingo_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-06-3-Dingo_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 06/4 Wüstenfuchs",
+        "href": "/wp-content/uploads/2023/08/ST-06-4-Wuestenfuchs_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-06-4-Wuestenfuchs_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 06/5 Nomade",
+        "href": "/wp-content/uploads/2023/08/ST-06-5-Nomade_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-06-5-Nomade_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 07/1 Blauer Morpho",
+        "href": "/wp-content/uploads/2023/08/ST-07-1-Blauer-Morpho_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-07-1-Blauer-Morpho_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 07/2 Tulum",
+        "href": "/wp-content/uploads/2023/08/ST-07-2-Tulum.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-07-2-Tulum.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 07/3 Tikal",
+        "href": "/wp-content/uploads/2023/08/ST-07-3-Tikal_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-07-3-Tikal_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 07/4 Kolibri",
+        "href": "/wp-content/uploads/2023/08/ST-07-4-Kolibri_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-07-4-Kolibri_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 07/5 Cocodrilo",
+        "href": "/wp-content/uploads/2023/08/ST-07-5-Cocodrilo_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-07-5-Cocodrilo_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 08/1 Coco",
+        "href": "/wp-content/uploads/2023/08/ST-08-1-Coco_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-08-1-Coco_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 08/2 Mondpyramide",
+        "href": "/wp-content/uploads/2023/08/ST-08-2-Mondpyramide_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-08-2-Mondpyramide_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 08/3 Tukan",
+        "href": "/wp-content/uploads/2023/08/ST-08-3-Tukan_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-08-3-Tukan_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 08/4 Grosser Feuerfalter",
+        "href": "/wp-content/uploads/2023/08/ST-08-4-Grosser-Feuerfalter_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-08-4-Grosser-Feuerfalter_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 08/5 Ara",
+        "href": "/wp-content/uploads/2023/08/ST-08-5-Ara_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-08-5-Ara_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 09/1 Couscous",
+        "href": "/wp-content/uploads/2023/08/ST-09-1-Couscous_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-09-1-Couscous_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 09/2 Cornflakes",
+        "href": "/wp-content/uploads/2023/08/ST-09-2-Cornflakes_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-09-2-Cornflakes_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 09/3 Croissant",
+        "href": "/wp-content/uploads/2023/08/ST-09-3-Croissant_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-09-3-Croissant_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 09/4 Kapuziner",
+        "href": "/wp-content/uploads/2023/08/ST-09-4-Kapuziner_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-09-4-Kapuziner_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 09/5 Brown Sugar",
+        "href": "/wp-content/uploads/2023/08/ST-09-5-Brown-Sugar_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-09-5-Brown-Sugar_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 10/1 Ligurien",
+        "href": "/wp-content/uploads/2023/08/ST-10-1-Ligurien_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-10-1-Ligurien_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 10/2 Navarra",
+        "href": "/wp-content/uploads/2024/02/ST-10-2-Navarra_1.jpg",
+        "image": "/wp-content/uploads/2024/02/ST-10-2-Navarra_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 10/3 Abruzzen",
+        "href": "/wp-content/uploads/2024/02/ST-10-3-Abruzzen_1.jpg",
+        "image": "/wp-content/uploads/2024/02/ST-10-3-Abruzzen_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 10/4 Lombardei",
+        "href": "/wp-content/uploads/2024/02/ST-10-4-Lombardei_1.jpg",
+        "image": "/wp-content/uploads/2024/02/ST-10-4-Lombardei_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 10/5 Katalonien",
+        "href": "/wp-content/uploads/2024/02/ST-10-5-Katalonien_1.jpg",
+        "image": "/wp-content/uploads/2024/02/ST-10-5-Katalonien_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 11/1 Toskana",
+        "href": "/wp-content/uploads/2023/08/ST-11-1-Toskana_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-11-1-Toskana_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 11/2 Nasi Goreng",
+        "href": "/wp-content/uploads/2023/08/ST-11-2-Nasi-Goreng.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-11-2-Nasi-Goreng.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 11/3 Soja",
+        "href": "/wp-content/uploads/2023/08/ST-11-3-Soja_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-11-3-Soja_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 11/4 Shitake",
+        "href": "/wp-content/uploads/2023/08/ST-11-4-Shitake_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-11-4-Shitake_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 11/5 Sashimi",
+        "href": "/wp-content/uploads/2023/08/ST-11-5-Sashimi_1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-11-5-Sashimi_1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 12/1 Helios",
+        "href": "/wp-content/uploads/2023/08/ST-12-1-Helios_1-1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-12-1-Helios_1-1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 12/2 Odysseus' Hoffnung",
+        "href": "/wp-content/uploads/2023/08/ST-12-2-Odysseus-Hoffnung_1-1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-12-2-Odysseus-Hoffnung_1-1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 12/3 Troja",
+        "href": "/wp-content/uploads/2023/08/ST-12-3-Troja_1-1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-12-3-Troja_1-1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 12/4 Circe",
+        "href": "/wp-content/uploads/2023/08/ST-12-4-Circe_1-1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-12-4-Circe_1-1.jpg",
+        "download": false
+      },
+      {
+        "title": "ST 12/5 Poseidon",
+        "href": "/wp-content/uploads/2023/08/ST-12-5-Poseidon_1-1.jpg",
+        "image": "/wp-content/uploads/2023/08/ST-12-5-Poseidon_1-1.jpg",
+        "download": false
+      }
+    ],
+    "page:metal-brochures": [
+      {
+        "title": "Brošura Bridge Track Record",
+        "href": "/documents/v1-brosura-bridge-tr-brochure-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/bridge_track_record-1.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Coatings for Wind Power Assets",
+        "href": "/documents/v1-brosura-coatings-for-wind-power-uk.pdf",
+        "image": "/wp-content/uploads/2023/04/coating_for_wind_power-1.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura ISO 12944",
+        "href": "/documents/v1-brosura-iso-12944.pdf",
+        "image": "/wp-content/uploads/2023/04/ISO-1.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura M&R Market",
+        "href": "/documents/v1-ip0366-mr-market-brochure-4pp-uk-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/maitnance_and_repair-1.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Oil, Gas and Chemical Processing",
+        "href": "/documents/v1-brosura-oil-gas-and-chemical-processing-downstream-4pp-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/oil_gass_and_chemica_processing.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Protective Coatings presentation",
+        "href": "/documents/v1-akzo-nobel-construction-book-publication.pdf",
+        "image": "/wp-content/uploads/2023/04/protective.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Referenzbuch",
+        "href": "/documents/v1-brosura-referenzbuch-dach-2017.pdf",
+        "image": "/wp-content/uploads/2023/04/referenzbuch.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Temperature resistant Coatings",
+        "href": "/documents/v1-brosura-temperature-resistant-range-uk-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/temperature_resistan_coatings.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Thermal Power",
+        "href": "/documents/v1-brosura-thermal-power-brochure-uk-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/coal.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Water and Wastewater",
+        "href": "/documents/v1-brosura-water-and-wastewater-4pp-uk-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/waterwaste.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Wave and Tidal Assets",
+        "href": "/documents/v1-brosura-wave-and-tidal-brochure-uk-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/wave.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Chartek",
+        "href": "/documents/v1-chartek-range-uk.pdf",
+        "image": "/wp-content/uploads/2023/04/chartek.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura International",
+        "href": "/documents/v1-do-ral-brosura-6-net.pdf",
+        "image": "/wp-content/uploads/2023/05/international_brosura2.jpg",
+        "download": true
+      },
+      {
+        "title": "AkzoNobel Aerospace Coatings",
+        "href": "/documents/Akzonobel-Aerospace-Q4-2025-QPL.pdf",
+        "image": "/media/akzonobel-aerospace-q4-2025-thumbnail.png",
+        "download": true
+      }
+    ],
+    "page:metal-flyers": [
+      {
+        "title": "Interchar 404",
+        "href": "/documents/interchar-404-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_404.jpg",
+        "download": true
+      },
+      {
+        "title": "Interchar 1260",
+        "href": "/documents/interchar-1260-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_1260.jpg",
+        "download": true
+      },
+      {
+        "title": "Intergard 251 HS",
+        "href": "/documents/intergard-251hs-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_251.jpg",
+        "download": true
+      },
+      {
+        "title": "Intergard 345",
+        "href": "/documents/intergard-345-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_1091.jpg",
+        "download": true
+      },
+      {
+        "title": "Interseal 670 HS",
+        "href": "/documents/interseal-670hs-slo-tehnicni-list.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_670.jpg",
+        "download": true
+      },
+      {
+        "title": "Interthane 870",
+        "href": "/documents/interthane-870-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_870.jpg",
+        "download": true
+      },
+      {
+        "title": "Interthane 990 SG",
+        "href": "/documents/interthane-990sg-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_990.jpg",
+        "download": true
+      },
+      {
+        "title": "Interthane 1070",
+        "href": "/documents/interthane-1070-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_1070.jpg",
+        "download": true
+      },
+      {
+        "title": "Intergard 1251",
+        "href": "/documents/v1-intergard-1251-grey-part-a.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_1251.jpg",
+        "download": true
+      },
+      {
+        "title": "Intershield 300",
+        "href": "/documents/ip0274-intershield-300-uk-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_300.jpg",
+        "download": true
+      }
+    ]
+  },
+  "en": {
+    "page:wood-brochures": [
+      {
+        "title": "Lignovit brochure",
+        "href": "/documents/v1-brosura-lignovit.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit and Pullex coatings brochure",
+        "href": "/documents/v1-brosura-premazi-lignovit-in-pullex-1.pdf",
+        "image": "/wp-content/uploads/2023/04/premaz_lignovit.jpg",
+        "download": true
+      },
+      {
+        "title": "Door brochure",
+        "href": "/documents/v1-brosura-vrata.pdf",
+        "image": "/wp-content/uploads/2023/04/vrata.jpg",
+        "download": true
+      },
+      {
+        "title": "Pflegenset brochure",
+        "href": "/documents/v1-brosura-pflegenset.pdf",
+        "image": "/wp-content/uploads/2023/04/pflegeset.jpg",
+        "download": true
+      },
+      {
+        "title": "Windows coating brochure",
+        "href": "/documents/v1-brosura-windows-coating.pdf",
+        "image": "/wp-content/uploads/2023/04/window.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit and Pullex coatings brochure",
+        "href": "/documents/v1-brosura-windows-news.pdf",
+        "image": "/wp-content/uploads/2023/04/window_news.jpg",
+        "download": true
+      },
+      {
+        "title": "ICRO brochure",
+        "href": "/documents/v1-brosura-icro-katalog-produktov.pdf",
+        "image": "/wp-content/uploads/2023/04/icro.jpg",
+        "download": true
+      },
+      {
+        "title": "Vottler General Brochure",
+        "href": "/documents/v1-splosna-brosura-votteler.pdf",
+        "image": "/wp-content/uploads/2023/04/stains.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignatur brochure",
+        "href": "/documents/v1-lignatur-prospekt.pdf",
+        "image": "/wp-content/uploads/2023/04/gut_furs_holz.jpg",
+        "download": true
+      },
+      {
+        "title": "Variopur Shine brochure",
+        "href": "/documents/v1-variopur-shine-information.pdf",
+        "image": "/wp-content/uploads/2023/04/varipour.jpg",
+        "download": true
+      },
+      {
+        "title": "Hydro poreDesign brochure",
+        "href": "/documents/v1-hydro-poredesign-information.pdf",
+        "image": "/wp-content/uploads/2023/04/hydro.jpg",
+        "download": true
+      },
+      {
+        "title": "Maintenance manual for windows and doors",
+        "href": "/documents/adler-window-door-maintenance-manual-en.pdf",
+        "image": "/media/publications/adler-window-door-maintenance-manual.webp",
+        "download": true
+      },
+      {
+        "title": "ADLER Histo",
+        "href": "/documents/adler-histo-en.pdf",
+        "image": "/media/publications/adler-histo.webp",
+        "download": true
+      },
+      {
+        "title": "Aquawood Terra",
+        "href": "/documents/adler-aquawood-terra-en.pdf",
+        "image": "/media/publications/adler-aquawood-terra.webp",
+        "download": true
+      },
+      {
+        "title": "ADLER CrystalClear Technology",
+        "href": "/documents/adler-crystalclear-technology-en.pdf",
+        "image": "/media/publications/adler-crystalclear-technology.webp",
+        "download": true
+      },
+      {
+        "title": "ADLER Door Coatings",
+        "href": "/documents/adler-door-coatings-en.pdf",
+        "image": "/media/publications/adler-door-coatings.webp",
+        "download": true
+      },
+      {
+        "title": "ADLER Polycolor",
+        "href": "/documents/adler-polycolor-en.pdf",
+        "image": "/media/publications/adler-polycolor.webp",
+        "download": true
+      },
+      {
+        "title": "ADLER Legno oils and waxes",
+        "href": "/documents/adler-legno-oils-waxes-en.pdf",
+        "image": "/media/publications/adler-legno-oils-waxes.webp",
+        "download": true
+      },
+      {
+        "title": "ADLER Legno Smart and Natural",
+        "href": "/documents/adler-legno-smart-natural-en.pdf",
+        "image": "/media/publications/adler-legno-smart-natural.webp",
+        "download": true
+      }
+    ],
+    "page:wood-flyers": [
+      {
+        "title": "Lignovit colour",
+        "href": "/documents/letak-lignovit-color-2.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit_color.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Lasur",
+        "href": "/documents/letak-lignovit-lasur-2.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit_lesurt.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Platin",
+        "href": "/documents/letak-lignovit-platin-1.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit_platin.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Terra",
+        "href": "/documents/letak-lignovit-terra-2.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit_terra.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Interior UV 100",
+        "href": "/documents/letak-lignovit-interior-uv-100-ng-2.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit_interior.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Plus",
+        "href": "/documents/letak-lignovit-plus-2.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit_plus.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Protect Hartol",
+        "href": "/documents/lignatur-protect-hartol-ng-1.pdf",
+        "image": "/wp-content/uploads/2023/04/lignatur_protect.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Protect",
+        "href": "/documents/letak-sistem-lignovit-protect-ng-2.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit-protect.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Pullex 3in1",
+        "href": "/documents/v1-letak-pullex-3-v-1-1.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-3v1.jpg",
+        "download": true
+      },
+      {
+        "title": "Pullex Bodenol",
+        "href": "/documents/v1-letak-pullex-bodenol.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-bedenol.jpg",
+        "download": true
+      },
+      {
+        "title": "Pullex Holzol",
+        "href": "/documents/letak-pullex-holzol.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-holzol.jpg",
+        "download": true
+      },
+      {
+        "title": "Pullex Impragnier Grund",
+        "href": "/documents/letak-pullex-impragniergrund.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-holzol2.jpg",
+        "download": true
+      },
+      {
+        "title": "Pullex Silverwood",
+        "href": "/documents/v1-letak-pullex-silverwood-1.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-silverwood.jpg",
+        "download": true
+      },
+      {
+        "title": "Pullex Teakol",
+        "href": "/documents/letak-pullex-teakol.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-teakol.jpg",
+        "download": true
+      },
+      {
+        "title": "Pullex Plus Lasure",
+        "href": "/documents/letak-pullex-plus-lasure.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-plus-lasure.jpg",
+        "download": true
+      },
+      {
+        "title": "Variopur Brilliant",
+        "href": "/documents/letak-variopur-brilliant-1.pdf",
+        "image": "/wp-content/uploads/2023/04/variopur.jpg",
+        "download": true
+      },
+      {
+        "title": "Variopur Primo",
+        "href": "/documents/variopur-primo-33055-6-pigm.pdf",
+        "image": "/wp-content/uploads/2023/04/primo.jpg",
+        "download": true
+      },
+      {
+        "title": "Puridur Saphir",
+        "href": "/documents/letak-puridur-saphir.pdf",
+        "image": "/wp-content/uploads/2023/04/puridur.jpg",
+        "download": true
+      },
+      {
+        "title": "Puridur Saphir",
+        "href": "/documents/v1-letak-puridur-saphit.pdf",
+        "image": "/wp-content/uploads/2023/04/puridur-saphir.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignatur",
+        "href": "/documents/v1-lignatur-prospekt-2017.pdf",
+        "image": "/wp-content/uploads/2023/04/zelen.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignatur Protect Hartol",
+        "href": "/documents/lignatur-protect-hartol-ng-1.pdf",
+        "image": "/wp-content/uploads/2023/04/lignatur-protect.jpg",
+        "download": true
+      },
+      {
+        "title": "Soft matt",
+        "href": "/documents/v1-soft-matt-1.pdf",
+        "image": "/wp-content/uploads/2023/04/soft-mat.jpg",
+        "download": true
+      },
+      {
+        "title": "Puridur Holzefekt Matlack",
+        "href": "/documents/puridur-holzeffekt-mattlack-2.pdf",
+        "image": "/wp-content/uploads/2023/04/mattlack.jpg",
+        "download": true
+      }
+    ],
+    "page:wood-colour-charts": [
+      {
+        "title": "Lingnovit platinum colour card",
+        "href": "/wp-content/uploads/2020/04/platin.png",
+        "image": "/wp-content/uploads/2020/04/platin.png",
+        "download": false
+      },
+      {
+        "title": "Lignovit plus colour card",
+        "href": "/wp-content/uploads/2020/04/lignovit_vsi.png",
+        "image": "/wp-content/uploads/2020/04/lignovit_vsi.png",
+        "download": false
+      },
+      {
+        "title": "Pullex 3-in-1 colour card",
+        "href": "/wp-content/uploads/2020/04/pullex-lasur.png",
+        "image": "/wp-content/uploads/2020/04/pullex-lasur.png",
+        "download": false
+      },
+      {
+        "title": "Pullex colour chart holzol and bodenol and teakol",
+        "href": "/wp-content/uploads/2020/04/holzol.png",
+        "image": "/wp-content/uploads/2020/04/holzol.png",
+        "download": false
+      },
+      {
+        "title": "Pullex Silverwood colour card",
+        "href": "/wp-content/uploads/2020/04/silverwood.png",
+        "image": "/wp-content/uploads/2020/04/silverwood.png",
+        "download": false
+      },
+      {
+        "title": "Colour card for windows, doors",
+        "href": "/wp-content/uploads/2023/07/simply-inspiring_Fenster-Farbkarten-1-scaled.jpg",
+        "image": "/wp-content/uploads/2023/07/simply-inspiring_Fenster-Farbkarten-1-scaled.jpg",
+        "download": false
+      },
+      {
+        "title": "Pullex colour card",
+        "href": "/wp-content/uploads/2023/07/Farbfacher_NCS-Cascade_02.png",
+        "image": "/wp-content/uploads/2023/07/Farbfacher_NCS-Cascade_02.png",
+        "download": false
+      },
+      {
+        "title": "Colour card for windows, doors",
+        "href": "/wp-content/uploads/2023/07/DSC_1398-scaled.jpg",
+        "image": "/wp-content/uploads/2023/07/DSC_1398-scaled.jpg",
+        "download": false
+      },
+      {
+        "title": "Pullex lasures colour chart",
+        "href": "/wp-content/uploads/2023/07/Farbfacher_Pullex-Lasuren-scaled.jpg",
+        "image": "/wp-content/uploads/2023/07/Farbfacher_Pullex-Lasuren-scaled.jpg",
+        "download": false
+      },
+      {
+        "title": "Lignovit Interior colour chart",
+        "href": "/wp-content/uploads/2023/08/M-Facher-Lignovit-Interior-UV-100_05-scaled.jpg",
+        "image": "/wp-content/uploads/2023/08/M-Facher-Lignovit-Interior-UV-100_05-scaled.jpg",
+        "download": false
+      }
+    ],
+    "page:metal-brochures": [
+      {
+        "title": "Bridge Track Record brochure",
+        "href": "/documents/v1-brosura-bridge-tr-brochure-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/bridge_track_record-1.jpg",
+        "download": true
+      },
+      {
+        "title": "Brochure Coatings for Wind Power Assets",
+        "href": "/documents/v1-brosura-coatings-for-wind-power-uk.pdf",
+        "image": "/wp-content/uploads/2023/04/coating_for_wind_power-1.jpg",
+        "download": true
+      },
+      {
+        "title": "ISO 12944 brochure",
+        "href": "/documents/v1-brosura-iso-12944.pdf",
+        "image": "/wp-content/uploads/2023/04/ISO-1.jpg",
+        "download": true
+      },
+      {
+        "title": "M&R Market brochure",
+        "href": "/documents/v1-ip0366-mr-market-brochure-4pp-uk-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/maitnance_and_repair-1.jpg",
+        "download": true
+      },
+      {
+        "title": "Brochure Oil, Gas and Chemical Processing",
+        "href": "/documents/v1-brosura-oil-gas-and-chemical-processing-downstream-4pp-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/oil_gass_and_chemica_processing.jpg",
+        "download": true
+      },
+      {
+        "title": "Brochure Protective Coatings presentation",
+        "href": "/documents/v1-akzo-nobel-construction-book-publication.pdf",
+        "image": "/wp-content/uploads/2023/04/protective.jpg",
+        "download": true
+      },
+      {
+        "title": "Referenzbuch brochure",
+        "href": "/documents/v1-brosura-referenzbuch-dach-2017.pdf",
+        "image": "/wp-content/uploads/2023/04/referenzbuch.jpg",
+        "download": true
+      },
+      {
+        "title": "Brochure Temperature resistant Coatings",
+        "href": "/documents/v1-brosura-temperature-resistant-range-uk-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/temperature_resistan_coatings.jpg",
+        "download": true
+      },
+      {
+        "title": "Thermal Power brochure",
+        "href": "/documents/v1-brosura-thermal-power-brochure-uk-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/coal.jpg",
+        "download": true
+      },
+      {
+        "title": "Water and Wastewater brochure",
+        "href": "/documents/v1-brosura-water-and-wastewater-4pp-uk-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/waterwaste.jpg",
+        "download": true
+      },
+      {
+        "title": "Wave and Tidal Assets brochure",
+        "href": "/documents/v1-brosura-wave-and-tidal-brochure-uk-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/wave.jpg",
+        "download": true
+      },
+      {
+        "title": "Chartek brochure",
+        "href": "/documents/v1-chartek-range-uk.pdf",
+        "image": "/wp-content/uploads/2023/04/chartek.jpg",
+        "download": true
+      },
+      {
+        "title": "Brochure International",
+        "href": "/documents/v1-do-ral-brosura-6-net.pdf",
+        "image": "/wp-content/uploads/2023/05/international_brosura2.jpg",
+        "download": true
+      },
+      {
+        "title": "AkzoNobel Aerospace Coatings",
+        "href": "/documents/Akzonobel-Aerospace-Q4-2025-QPL.pdf",
+        "image": "/media/akzonobel-aerospace-q4-2025-thumbnail.png",
+        "download": true
+      }
+    ],
+    "page:metal-flyers": [
+      {
+        "title": "Interchar 404",
+        "href": "/documents/interchar-404-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_404.jpg",
+        "download": true
+      },
+      {
+        "title": "Interchar 1260",
+        "href": "/documents/interchar-1260-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_1260.jpg",
+        "download": true
+      },
+      {
+        "title": "Intergard 251 HS",
+        "href": "/documents/intergard-251hs-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_251.jpg",
+        "download": true
+      },
+      {
+        "title": "Intergard 345",
+        "href": "/documents/intergard-345-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_1091.jpg",
+        "download": true
+      },
+      {
+        "title": "Interseal 670 HS",
+        "href": "/documents/interseal-670hs-slo-tehnicni-list.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_670.jpg",
+        "download": true
+      },
+      {
+        "title": "Interthane 870",
+        "href": "/documents/interthane-870-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_870.jpg",
+        "download": true
+      },
+      {
+        "title": "Interthane 990 SG",
+        "href": "/documents/interthane-990sg-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_990.jpg",
+        "download": true
+      },
+      {
+        "title": "Interthane 1070",
+        "href": "/documents/interthane-1070-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_1070.jpg",
+        "download": true
+      },
+      {
+        "title": "Intergard 1251",
+        "href": "/documents/v1-intergard-1251-grey-part-a.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_1251.jpg",
+        "download": true
+      },
+      {
+        "title": "Intershield 300",
+        "href": "/documents/ip0274-intershield-300-uk-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_300.jpg",
+        "download": true
+      }
+    ]
+  },
+  "hr": {
+    "page:wood-brochures": [
+      {
+        "title": "Lignovit brošura",
+        "href": "/documents/v1-brosura-lignovit.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Lignovit i Pullex premaza",
+        "href": "/documents/v1-brosura-premazi-lignovit-in-pullex-1.pdf",
+        "image": "/wp-content/uploads/2023/04/premaz_lignovit.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura za vrata",
+        "href": "/documents/v1-brosura-vrata.pdf",
+        "image": "/wp-content/uploads/2023/04/vrata.jpg",
+        "download": true
+      },
+      {
+        "title": "Pflegenset brošura",
+        "href": "/documents/v1-brosura-pflegenset.pdf",
+        "image": "/wp-content/uploads/2023/04/pflegeset.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura premazivanja prozora",
+        "href": "/documents/v1-brosura-windows-coating.pdf",
+        "image": "/wp-content/uploads/2023/04/window.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Lignovit i Pullex premaza",
+        "href": "/documents/v1-brosura-windows-news.pdf",
+        "image": "/wp-content/uploads/2023/04/window_news.jpg",
+        "download": true
+      },
+      {
+        "title": "ICRO brošura",
+        "href": "/documents/v1-brosura-icro-katalog-produktov.pdf",
+        "image": "/wp-content/uploads/2023/04/icro.jpg",
+        "download": true
+      },
+      {
+        "title": "Opća brošura Vottlera",
+        "href": "/documents/v1-splosna-brosura-votteler.pdf",
+        "image": "/wp-content/uploads/2023/04/stains.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Lignatur",
+        "href": "/documents/v1-lignatur-prospekt.pdf",
+        "image": "/wp-content/uploads/2023/04/gut_furs_holz.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Variopur Shine",
+        "href": "/documents/v1-variopur-shine-information.pdf",
+        "image": "/wp-content/uploads/2023/04/varipour.jpg",
+        "download": true
+      },
+      {
+        "title": "Hydro poreDesign brošura",
+        "href": "/documents/v1-hydro-poredesign-information.pdf",
+        "image": "/wp-content/uploads/2023/04/hydro.jpg",
+        "download": true
+      },
+      {
+        "title": "Priručnik za održavanje prozora i vrata",
+        "href": "/documents/adler-window-door-maintenance-manual-en.pdf",
+        "image": "/media/publications/adler-window-door-maintenance-manual.webp",
+        "download": true
+      },
+      {
+        "title": "ADLER Histo",
+        "href": "/documents/adler-histo-en.pdf",
+        "image": "/media/publications/adler-histo.webp",
+        "download": true
+      },
+      {
+        "title": "Aquawood Terra",
+        "href": "/documents/adler-aquawood-terra-en.pdf",
+        "image": "/media/publications/adler-aquawood-terra.webp",
+        "download": true
+      },
+      {
+        "title": "ADLER CrystalClear Technology",
+        "href": "/documents/adler-crystalclear-technology-en.pdf",
+        "image": "/media/publications/adler-crystalclear-technology.webp",
+        "download": true
+      },
+      {
+        "title": "ADLER premazi za vrata",
+        "href": "/documents/adler-door-coatings-en.pdf",
+        "image": "/media/publications/adler-door-coatings.webp",
+        "download": true
+      },
+      {
+        "title": "ADLER Polycolor",
+        "href": "/documents/adler-polycolor-en.pdf",
+        "image": "/media/publications/adler-polycolor.webp",
+        "download": true
+      },
+      {
+        "title": "ADLER Legno ulja i voskovi",
+        "href": "/documents/adler-legno-oils-waxes-en.pdf",
+        "image": "/media/publications/adler-legno-oils-waxes.webp",
+        "download": true
+      },
+      {
+        "title": "ADLER Legno Pametno i prirodno",
+        "href": "/documents/adler-legno-smart-natural-en.pdf",
+        "image": "/media/publications/adler-legno-smart-natural.webp",
+        "download": true
+      }
+    ],
+    "page:wood-flyers": [
+      {
+        "title": "Lignovit boja",
+        "href": "/documents/letak-lignovit-color-2.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit_color.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Lasur",
+        "href": "/documents/letak-lignovit-lasur-2.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit_lesurt.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Platin",
+        "href": "/documents/letak-lignovit-platin-1.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit_platin.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Terra",
+        "href": "/documents/letak-lignovit-terra-2.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit_terra.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Interior UV 100",
+        "href": "/documents/letak-lignovit-interior-uv-100-ng-2.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit_interior.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Plus",
+        "href": "/documents/letak-lignovit-plus-2.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit_plus.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Protect Hartol",
+        "href": "/documents/lignatur-protect-hartol-ng-1.pdf",
+        "image": "/wp-content/uploads/2023/04/lignatur_protect.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Protect",
+        "href": "/documents/letak-sistem-lignovit-protect-ng-2.pdf",
+        "image": "/wp-content/uploads/2023/04/lignovit-protect.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignovit Pullex 3in1",
+        "href": "/documents/v1-letak-pullex-3-v-1-1.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-3v1.jpg",
+        "download": true
+      },
+      {
+        "title": "Pullex Bodenol",
+        "href": "/documents/v1-letak-pullex-bodenol.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-bedenol.jpg",
+        "download": true
+      },
+      {
+        "title": "Pullex Holzol",
+        "href": "/documents/letak-pullex-holzol.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-holzol.jpg",
+        "download": true
+      },
+      {
+        "title": "Pullex Impragnier Grund",
+        "href": "/documents/letak-pullex-impragniergrund.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-holzol2.jpg",
+        "download": true
+      },
+      {
+        "title": "Pullex Silverwood",
+        "href": "/documents/v1-letak-pullex-silverwood-1.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-silverwood.jpg",
+        "download": true
+      },
+      {
+        "title": "Pullex Teakol",
+        "href": "/documents/letak-pullex-teakol.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-teakol.jpg",
+        "download": true
+      },
+      {
+        "title": "Pullex Plus Lasure",
+        "href": "/documents/letak-pullex-plus-lasure.pdf",
+        "image": "/wp-content/uploads/2023/04/pullex-plus-lasure.jpg",
+        "download": true
+      },
+      {
+        "title": "Variopur Brilliant",
+        "href": "/documents/letak-variopur-brilliant-1.pdf",
+        "image": "/wp-content/uploads/2023/04/variopur.jpg",
+        "download": true
+      },
+      {
+        "title": "Variopur Primo",
+        "href": "/documents/variopur-primo-33055-6-pigm.pdf",
+        "image": "/wp-content/uploads/2023/04/primo.jpg",
+        "download": true
+      },
+      {
+        "title": "Puridur Saphir",
+        "href": "/documents/letak-puridur-saphir.pdf",
+        "image": "/wp-content/uploads/2023/04/puridur.jpg",
+        "download": true
+      },
+      {
+        "title": "Puridur Saphir",
+        "href": "/documents/v1-letak-puridur-saphit.pdf",
+        "image": "/wp-content/uploads/2023/04/puridur-saphir.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignatur",
+        "href": "/documents/v1-lignatur-prospekt-2017.pdf",
+        "image": "/wp-content/uploads/2023/04/zelen.jpg",
+        "download": true
+      },
+      {
+        "title": "Lignatur Protect Hartol",
+        "href": "/documents/lignatur-protect-hartol-ng-1.pdf",
+        "image": "/wp-content/uploads/2023/04/lignatur-protect.jpg",
+        "download": true
+      },
+      {
+        "title": "Nježni mat",
+        "href": "/documents/v1-soft-matt-1.pdf",
+        "image": "/wp-content/uploads/2023/04/soft-mat.jpg",
+        "download": true
+      },
+      {
+        "title": "Puridur Holzefekt Matlack",
+        "href": "/documents/puridur-holzeffekt-mattlack-2.pdf",
+        "image": "/wp-content/uploads/2023/04/mattlack.jpg",
+        "download": true
+      }
+    ],
+    "page:wood-colour-charts": [
+      {
+        "title": "Lingnovit platinasta karta u boji",
+        "href": "/wp-content/uploads/2020/04/platin.png",
+        "image": "/wp-content/uploads/2020/04/platin.png",
+        "download": false
+      },
+      {
+        "title": "Lignovit plus karta boja",
+        "href": "/wp-content/uploads/2020/04/lignovit_vsi.png",
+        "image": "/wp-content/uploads/2020/04/lignovit_vsi.png",
+        "download": false
+      },
+      {
+        "title": "Pullex 3-u-1 kartica u boji",
+        "href": "/wp-content/uploads/2020/04/pullex-lasur.png",
+        "image": "/wp-content/uploads/2020/04/pullex-lasur.png",
+        "download": false
+      },
+      {
+        "title": "Pullex karta boja holzol i bodenol i teakol",
+        "href": "/wp-content/uploads/2020/04/holzol.png",
+        "image": "/wp-content/uploads/2020/04/holzol.png",
+        "download": false
+      },
+      {
+        "title": "Pullex Silverwood karta boja",
+        "href": "/wp-content/uploads/2020/04/silverwood.png",
+        "image": "/wp-content/uploads/2020/04/silverwood.png",
+        "download": false
+      },
+      {
+        "title": "Karta boja za prozore, vrata",
+        "href": "/wp-content/uploads/2023/07/simply-inspiring_Fenster-Farbkarten-1-scaled.jpg",
+        "image": "/wp-content/uploads/2023/07/simply-inspiring_Fenster-Farbkarten-1-scaled.jpg",
+        "download": false
+      },
+      {
+        "title": "Pullex karta u boji",
+        "href": "/wp-content/uploads/2023/07/Farbfacher_NCS-Cascade_02.png",
+        "image": "/wp-content/uploads/2023/07/Farbfacher_NCS-Cascade_02.png",
+        "download": false
+      },
+      {
+        "title": "Karta boja za prozore, vrata",
+        "href": "/wp-content/uploads/2023/07/DSC_1398-scaled.jpg",
+        "image": "/wp-content/uploads/2023/07/DSC_1398-scaled.jpg",
+        "download": false
+      },
+      {
+        "title": "Pullex lasures karta boja",
+        "href": "/wp-content/uploads/2023/07/Farbfacher_Pullex-Lasuren-scaled.jpg",
+        "image": "/wp-content/uploads/2023/07/Farbfacher_Pullex-Lasuren-scaled.jpg",
+        "download": false
+      },
+      {
+        "title": "Karta boja Lignovit Interior",
+        "href": "/wp-content/uploads/2023/08/M-Facher-Lignovit-Interior-UV-100_05-scaled.jpg",
+        "image": "/wp-content/uploads/2023/08/M-Facher-Lignovit-Interior-UV-100_05-scaled.jpg",
+        "download": false
+      }
+    ],
+    "page:metal-brochures": [
+      {
+        "title": "Brošura o rekordima mosta",
+        "href": "/documents/v1-brosura-bridge-tr-brochure-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/bridge_track_record-1.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Premazi za vjetroelektrane",
+        "href": "/documents/v1-brosura-coatings-for-wind-power-uk.pdf",
+        "image": "/wp-content/uploads/2023/04/coating_for_wind_power-1.jpg",
+        "download": true
+      },
+      {
+        "title": "ISO 12944 brochure",
+        "href": "/documents/v1-brosura-iso-12944.pdf",
+        "image": "/wp-content/uploads/2023/04/ISO-1.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura M&R Market",
+        "href": "/documents/v1-ip0366-mr-market-brochure-4pp-uk-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/maitnance_and_repair-1.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Prerada nafte, plina i kemikalija",
+        "href": "/documents/v1-brosura-oil-gas-and-chemical-processing-downstream-4pp-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/oil_gass_and_chemica_processing.jpg",
+        "download": true
+      },
+      {
+        "title": "Prezentacija brošure Zaštitni premazi",
+        "href": "/documents/v1-akzo-nobel-construction-book-publication.pdf",
+        "image": "/wp-content/uploads/2023/04/protective.jpg",
+        "download": true
+      },
+      {
+        "title": "Referenzbuch brošura",
+        "href": "/documents/v1-brosura-referenzbuch-dach-2017.pdf",
+        "image": "/wp-content/uploads/2023/04/referenzbuch.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Premazi otporni na temperaturu",
+        "href": "/documents/v1-brosura-temperature-resistant-range-uk-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/temperature_resistan_coatings.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Termoelektrane",
+        "href": "/documents/v1-brosura-thermal-power-brochure-uk-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/coal.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura Voda i otpadne vode",
+        "href": "/documents/v1-brosura-water-and-wastewater-4pp-uk-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/waterwaste.jpg",
+        "download": true
+      },
+      {
+        "title": "Brošura o imovini valova i plime",
+        "href": "/documents/v1-brosura-wave-and-tidal-brochure-uk-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/wave.jpg",
+        "download": true
+      },
+      {
+        "title": "Chartek brošura",
+        "href": "/documents/v1-chartek-range-uk.pdf",
+        "image": "/wp-content/uploads/2023/04/chartek.jpg",
+        "download": true
+      },
+      {
+        "title": "Međunarodna brošura",
+        "href": "/documents/v1-do-ral-brosura-6-net.pdf",
+        "image": "/wp-content/uploads/2023/05/international_brosura2.jpg",
+        "download": true
+      },
+      {
+        "title": "AkzoNobel Aerospace Coatings",
+        "href": "/documents/Akzonobel-Aerospace-Q4-2025-QPL.pdf",
+        "image": "/media/akzonobel-aerospace-q4-2025-thumbnail.png",
+        "download": true
+      }
+    ],
+    "page:metal-flyers": [
+      {
+        "title": "Interchar 404",
+        "href": "/documents/interchar-404-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_404.jpg",
+        "download": true
+      },
+      {
+        "title": "Interchar 1260",
+        "href": "/documents/interchar-1260-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_1260.jpg",
+        "download": true
+      },
+      {
+        "title": "Intergard 251 HS",
+        "href": "/documents/intergard-251hs-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_251.jpg",
+        "download": true
+      },
+      {
+        "title": "Intergard 345",
+        "href": "/documents/intergard-345-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_1091.jpg",
+        "download": true
+      },
+      {
+        "title": "Interseal 670 HS",
+        "href": "/documents/interseal-670hs-slo-tehnicni-list.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_670.jpg",
+        "download": true
+      },
+      {
+        "title": "Interthane 870",
+        "href": "/documents/interthane-870-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_870.jpg",
+        "download": true
+      },
+      {
+        "title": "Interthane 990 SG",
+        "href": "/documents/interthane-990sg-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_990.jpg",
+        "download": true
+      },
+      {
+        "title": "Interthane 1070",
+        "href": "/documents/interthane-1070-letak.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_1070.jpg",
+        "download": true
+      },
+      {
+        "title": "Intergard 1251",
+        "href": "/documents/v1-intergard-1251-grey-part-a.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_1251.jpg",
+        "download": true
+      },
+      {
+        "title": "Intershield 300",
+        "href": "/documents/ip0274-intershield-300-uk-lr.pdf",
+        "image": "/wp-content/uploads/2023/04/Letak_300.jpg",
+        "download": true
+      }
+    ]
+  }
+}

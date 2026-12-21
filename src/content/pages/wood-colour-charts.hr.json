@@ -3,7 +3,7 @@
   "translationKey": "page:wood-colour-charts",
   "locale": "hr",
   "status": "review",
-  "title": "Drvo – brošure i karte boja",
+  "title": "Drvo – karte boja",
   "navigationTitle": "Karte boja",
   "slug": "karte-boja",
   "description": "Pregledajte i preuzmite karte boja za premaze drvenih površina.",
@@ -11,8 +11,7 @@
   "contentHeading": "Karte boja",
   "documentFilter": {
     "sector": "wood",
-    "type": "colour-chart",
-    "additionalTypes": ["flyer"]
+    "type": "colour-chart"
   },
   "seo": {
     "title": "Karte boja za drvo",

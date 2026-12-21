@@ -3,16 +3,16 @@
   "translationKey": "page:metal-flyers",
   "locale": "hr",
   "status": "review",
-  "title": "Metal – brošure i karte boja",
-  "navigationTitle": "Karte boja",
+  "title": "Metal – letci",
+  "navigationTitle": "Letci",
   "slug": "letci",
-  "description": "Pregledajte i preuzmite karte boja za industrijske premaze i zaštitu metalnih površina.",
+  "description": "Pregledajte i preuzmite produktne letke za industrijske premaze i zaštitu metalnih površina.",
   "eyebrow": "Premazi za metal",
-  "contentHeading": "Karte boja",
+  "contentHeading": "Letci",
   "documentFilter": { "sector": "metal", "type": "flyer" },
   "seo": {
-    "title": "Karte boja za metal",
-    "description": "Karte boja za industrijske premaze i zaštitu metalnih površina.",
+    "title": "Letci za metal",
+    "description": "Produktni letci za industrijske premaze i zaštitu metalnih površina.",
     "noindex": true
   },
   "migration": {

@@ -48,6 +48,11 @@ export function referenceIndexUrl(locale: Locale): string {
   return locale === "en" ? "/en/references/" : "/hr/references/";
 }
 
+export function contactUrl(locale: Locale): string {
+  if (locale === "sl") return "/kontakt/";
+  return `/${locale}/contact/`;
+}
+
 export function pageUrl(locale: Locale, slugPath: string): string {
   const normalized = slugPath.replace(/^\/+|\/+$/g, "");
   const localePrefix = locale === "sl" ? "" : `/${locale}`;

@@ -302,4 +302,23 @@ const mobileItems = renderMobileItems(menuItems);
       color: var(--color-red);
     }
   }
+
+  @media (max-width: 36rem) {
+    .header-inner {
+      gap: 0.5rem;
+      padding-inline: 1rem;
+    }
+
+    .brand img {
+      width: 6.5rem;
+    }
+
+    .header-actions {
+      gap: 0.4rem;
+    }
+
+    .search-trigger {
+      display: none;
+    }
+  }
 </style>

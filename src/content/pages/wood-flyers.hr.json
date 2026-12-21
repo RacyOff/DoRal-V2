@@ -3,17 +3,16 @@
   "translationKey": "page:wood-flyers",
   "locale": "hr",
   "status": "review",
-  "title": "Drvo – brošure i karte boja",
-  "navigationTitle": "Karte boja",
+  "title": "Drvo – letci",
+  "navigationTitle": "Letci",
   "slug": "letci",
-  "description": "Pregledajte i preuzmite karte boja za premaze i zaštitu drvenih površina.",
+  "description": "Pregledajte i preuzmite produktne letke za premaze i zaštitu drvenih površina.",
   "eyebrow": "Premazi za drvo",
-  "contentHeading": "Karte boja",
-  "navigationHidden": true,
+  "contentHeading": "Letci",
   "documentFilter": { "sector": "wood", "type": "flyer" },
   "seo": {
-    "title": "Karte boja za drvo",
-    "description": "Karte boja za premaze i zaštitu drvenih površina.",
+    "title": "Letci za drvo",
+    "description": "Produktni letci za premaze i zaštitu drvenih površina.",
     "noindex": true
   },
   "migration": {

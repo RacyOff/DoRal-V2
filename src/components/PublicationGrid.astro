@@ -5,11 +5,13 @@ interface Props {
   eyebrow?: string;
   heading: string;
   downloadLabel: string;
+  openLabel: string;
   emptyLabel: string;
   documents: PageDocumentCard[];
 }
 
-const { eyebrow, heading, downloadLabel, emptyLabel, documents } = Astro.props;
+const { eyebrow, heading, downloadLabel, openLabel, emptyLabel, documents } =
+  Astro.props;
 ---
 
 <section class="publications" aria-labelledby="publication-heading">
@@ -22,7 +24,15 @@ const { eyebrow, heading, downloadLabel, emptyLabel, documents } = Astro.props;
     <div class="publications__grid">
       {documents.map((document) => (
         <article class="publication-card">
-          <a class="publication-card__cover" href={document.href} download>
+          <a
+            class="publication-card__cover"
+            href={document.href}
+            download={document.download === false ? undefined : true}
+            target={document.download === false ? "_blank" : undefined}
+            rel={
+              document.download === false ? "noopener noreferrer" : undefined
+            }
+          >
             <img
               src={document.image}
               alt={document.title}
@@ -32,8 +42,16 @@ const { eyebrow, heading, downloadLabel, emptyLabel, documents } = Astro.props;
             />
           </a>
           <h3>{document.title}</h3>
-          <a class="publication-card__download" href={document.href} download>
-            {downloadLabel}
+          <a
+            class="publication-card__download"
+            href={document.href}
+            download={document.download === false ? undefined : true}
+            target={document.download === false ? "_blank" : undefined}
+            rel={
+              document.download === false ? "noopener noreferrer" : undefined
+            }
+          >
+            {document.download === false ? openLabel : downloadLabel}
           </a>
         </article>
       ))}

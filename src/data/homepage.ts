@@ -143,9 +143,9 @@ export const homepageContent: Record<Locale, HomepageContent> = {
         },
         {
           name: "International®",
-          logo: "/media/partners/international.png",
-          width: 400,
-          height: 120,
+          logo: "/media/partners/international-akzonobel.png",
+          width: 2079,
+          height: 756,
           description:
             "Ponosni smo, da smo tretji največji uradni distributer in zastopnik blagovne znamke International®, ki je vodilna na področju antikorozivnih industrijskih premazov in premazov za ladijski program. V našem pestrem prodajnem programu najdete tako International® premaze za antikorozijsko in protipožarno zaščito, kot tudi zaščitne in dekorativne premaze za obalne in morske konstrukcije.",
         },
@@ -424,9 +424,9 @@ export const homepageContent: Record<Locale, HomepageContent> = {
         },
         {
           name: "International®",
-          logo: "/media/partners/international.png",
-          width: 400,
-          height: 120,
+          logo: "/media/partners/international-akzonobel.png",
+          width: 2079,
+          height: 756,
           description:
             "In 2018, we proudly became the official distributor and representative of the International® brand, a leader in anti-corrosive industrial and marine coatings. In our varied sales program, you can find both International® coatings for anti-corrosion and fire protection, as well as protective and decorative coatings for coastal and marine structures.",
         },
@@ -717,9 +717,9 @@ export const homepageContent: Record<Locale, HomepageContent> = {
         },
         {
           name: "International®",
-          logo: "/media/partners/international.png",
-          width: 400,
-          height: 120,
+          logo: "/media/partners/international-akzonobel.png",
+          width: 2079,
+          height: 756,
           description:
             "Godine 2018. s ponosom smo postali službeni distributer i zastupnik marke International®, lidera u antikorozivnim premazima za industriju i brodove. U našoj raznovrsnoj ponudi pronaći ćete International® premaze za antikorozivnu i protupožarnu zaštitu te zaštitne i dekorativne premaze za obalne i morske konstrukcije.",
         },

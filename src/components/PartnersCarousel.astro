@@ -65,7 +65,15 @@ const t = ui[locale];
               {String(index + 1).padStart(2, "0")}
             </span>
           </div>
-          <div class="partner-slide__logo">
+          <div
+            class:list={[
+              "partner-slide__logo",
+              partner.logo.includes("akzonobel-aerospace") &&
+                "partner-slide__logo--aerospace",
+              partner.logo.includes("international-akzonobel") &&
+                "partner-slide__logo--international",
+            ]}
+          >
             <img
               src={partner.logo}
               alt={partner.name}
@@ -126,21 +134,38 @@ const t = ui[locale];
         return first.getBoundingClientRect().width + gap;
       };
 
+      const getMaxIndex = () => {
+        const step = getStepWidth();
+        if (step <= 0) return 0;
+        return Math.max(
+          0,
+          Math.min(
+            slides.length - 1,
+            Math.round((track.scrollWidth - track.clientWidth) / step),
+          ),
+        );
+      };
+
       const getActiveIndex = () => {
         const step = getStepWidth();
         if (step <= 0) return 0;
         return Math.min(
-          slides.length - 1,
+          getMaxIndex(),
           Math.max(0, Math.round(track.scrollLeft / step)),
         );
       };
 
       const syncControls = () => {
         const active = getActiveIndex();
+        const maxIndex = getMaxIndex();
         dots.forEach((dot, idx) => {
+          const isReachable = idx <= maxIndex;
           const selected = idx === active;
+          dot.hidden = !isReachable;
+          dot.tabIndex = isReachable ? 0 : -1;
           dot.classList.toggle("is-active", selected);
           dot.setAttribute("aria-selected", String(selected));
+          dot.setAttribute("aria-hidden", String(!isReachable));
         });
         if (prevBtn) prevBtn.disabled = track.scrollLeft <= 2;
         if (nextBtn) {
@@ -150,7 +175,7 @@ const t = ui[locale];
       };
 
       const scrollToIndex = (index: number) => {
-        const clamped = Math.max(0, Math.min(slides.length - 1, index));
+        const clamped = Math.max(0, Math.min(getMaxIndex(), index));
         track.scrollTo({
           left: clamped * getStepWidth(),
           behavior: prefersReducedMotion ? "auto" : "smooth",
@@ -256,7 +281,7 @@ const t = ui[locale];
     --slide-gap: 1.5rem;
     display: grid;
     gap: var(--slide-gap);
-    grid-auto-columns: calc((100% - (2 * var(--slide-gap))) / 3);
+    grid-auto-columns: calc((100% - var(--slide-gap)) / 2);
     grid-auto-flow: column;
     overflow-x: auto;
     padding-bottom: 0.5rem;
@@ -274,7 +299,7 @@ const t = ui[locale];
     border-bottom: 2px solid var(--color-navy-deep);
     display: flex;
     flex-direction: column;
-    padding: 1.65rem 1.75rem 2rem;
+    padding: 1.9rem 2.15rem 2.35rem;
     scroll-snap-align: start;
     transition: border-bottom-color 160ms ease;
   }
@@ -300,22 +325,41 @@ const t = ui[locale];
   .partner-slide__logo {
     align-items: center;
     display: flex;
-    height: 4.5rem;
+    height: 5.25rem;
     justify-content: flex-start;
     margin-bottom: 1.15rem;
   }
 
   .partner-slide__logo img {
-    max-height: 3.65rem;
-    max-width: 12.5rem;
+    max-height: 4.25rem;
+    max-width: 14.5rem;
     object-fit: contain;
     object-position: left center;
     width: auto;
   }
 
+  .partner-slide__logo--international {
+    height: 5.75rem;
+  }
+
+  .partner-slide__logo--international img {
+    max-height: 5.25rem;
+    max-width: 16.5rem;
+  }
+
+  .partner-slide__logo--aerospace {
+    height: 7rem;
+  }
+
+  .partner-slide__logo--aerospace img {
+    max-height: 6.5rem;
+    max-width: 16rem;
+  }
+
   .partner-slide p {
     color: var(--color-text-muted);
-    font-size: 0.95rem;
+    font-size: 1.05rem;
+    line-height: 1.7;
     margin: 0;
   }
 
@@ -344,15 +388,13 @@ const t = ui[locale];
     width: 2.4rem;
   }
 
-  @media (max-width: 68rem) {
-    .carousel-viewport {
-      grid-auto-columns: calc((100% - var(--slide-gap)) / 2);
-    }
-  }
-
-  @media (max-width: 42rem) {
+  @media (max-width: 52rem) {
     .carousel-viewport {
       grid-auto-columns: 100%;
+    }
+
+    .partner-slide {
+      padding: 1.75rem 1.5rem 2rem;
     }
   }
 </style>

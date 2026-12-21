@@ -21,9 +21,21 @@ const cards = childPages.map((child) => ({
   image: child.data.image,
 }));
 const labels = {
-  sl: { download: "Prenesi", empty: "Gradiva bodo dodana kmalu." },
-  en: { download: "Download", empty: "Materials will be added soon." },
-  hr: { download: "Preuzmi", empty: "Materijali će biti dodani uskoro." },
+  sl: {
+    download: "Prenesi",
+    open: "Odpri",
+    empty: "Gradiva bodo dodana kmalu.",
+  },
+  en: {
+    download: "Download",
+    open: "Open",
+    empty: "Materials will be added soon.",
+  },
+  hr: {
+    download: "Preuzmi",
+    open: "Otvori",
+    empty: "Materijali će biti dodani uskoro.",
+  },
 }[locale];
 ---
 
@@ -67,6 +79,7 @@ const labels = {
           page.data.title
         }
         downloadLabel={labels.download}
+        openLabel={labels.open}
         emptyLabel={labels.empty}
         documents={documents}
       />

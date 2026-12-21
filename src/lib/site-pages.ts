@@ -6,6 +6,7 @@ import type {
   Product,
   Publication,
 } from "@/content-model/schemas";
+import publicationCatalogData from "@/data/publication-catalog.json";
 import { homePath, pageUrl } from "@/i18n/utils";
 import type { AlternateLink, Locale } from "@/types/site";
 
@@ -19,7 +20,13 @@ export interface PageDocumentCard {
   title: string;
   href: string;
   image: string;
+  download?: boolean;
 }
+
+const publicationCatalog = publicationCatalogData as Record<
+  Locale,
+  Record<string, PageDocumentCard[]>
+>;
 
 type DocumentType = NonNullable<Page["documentFilter"]>["type"];
 
@@ -43,17 +50,17 @@ function documentPrefix(locale: Locale, type: DocumentType): string {
   const prefixes = {
     sl: {
       brochure: "Brošura",
-      flyer: "Barvna karta",
+      flyer: "Letak",
       "colour-chart": "Barvna karta",
     },
     en: {
       brochure: "Brochure",
-      flyer: "Colour chart",
+      flyer: "Flyer",
       "colour-chart": "Colour chart",
     },
     hr: {
       brochure: "Brošura",
-      flyer: "Karta boja",
+      flyer: "Letak",
       "colour-chart": "Karta boja",
     },
   };
@@ -85,6 +92,9 @@ function getDocumentCards(
   products: Product[],
   publications: Publication[],
 ): PageDocumentCard[] {
+  const exactCards = publicationCatalog[page.locale]?.[page.translationKey];
+  if (exactCards) return exactCards;
+
   const filter = page.documentFilter;
   if (!filter) return [];
   const filterTypes = [filter.type, ...(filter.additionalTypes ?? [])];

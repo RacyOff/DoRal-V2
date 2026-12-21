@@ -3,7 +3,7 @@
   "translationKey": "page:wood-colour-charts",
   "locale": "en",
   "status": "review",
-  "title": "Wood – brochures and colour charts",
+  "title": "Wood – colour charts",
   "navigationTitle": "Colour charts",
   "slug": "colour-charts",
   "description": "Browse and download colour charts for coatings of wooden surfaces.",
@@ -11,8 +11,7 @@
   "contentHeading": "Colour charts",
   "documentFilter": {
     "sector": "wood",
-    "type": "colour-chart",
-    "additionalTypes": ["flyer"]
+    "type": "colour-chart"
   },
   "seo": {
     "title": "Colour charts for wood",
