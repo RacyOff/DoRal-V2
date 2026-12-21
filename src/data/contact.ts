@@ -127,7 +127,7 @@ export const contactCopy = {
     title: "Contact",
     description:
       "Contact the DO-RAL team. We are happy to help you choose paints, coatings and technical solutions.",
-    heroTitle: "Let’s connect your project with the right solution.",
+    heroTitle: "We are here for you.",
     heroText: "Call us, email the right specialist or visit us in Škofja Loka.",
     callUs: "Call us",
     emailUs: "Email us",
@@ -154,7 +154,7 @@ export const contactCopy = {
     title: "Kontakt",
     description:
       "Kontaktirajte tim DO-RAL. Rado ćemo vam pomoći pri odabiru boja, premaza i tehničkih rješenja.",
-    heroTitle: "Povežimo vaš projekt s pravim rješenjem.",
+    heroTitle: "Tu smo za vas.",
     heroText:
       "Nazovite nas, pišite odgovarajućem stručnjaku ili nas posjetite u Škofjoj Loki.",
     callUs: "Nazovite nas",
