@@ -33,7 +33,10 @@ const validRecords = [
       categoryKeys: ["category:test"],
     },
   ],
-  [referenceSchema, { ...base("reference") }],
+  [
+    referenceSchema,
+    { ...base("reference"), sector: "wood" },
+  ],
   [
     publicationSchema,
     {

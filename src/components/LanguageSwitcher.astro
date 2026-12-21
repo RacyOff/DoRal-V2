@@ -16,15 +16,19 @@ const alternateMap = new Map(
 ---
 
 <nav class="language-switcher" aria-label={label}>
-  {(Object.keys(languageNames) as Locale[]).map((item) => (
-    <a
-      href={alternateMap.get(item) ?? homePath(item)}
-      lang={item}
-      aria-current={item === locale ? "page" : undefined}
-    >
-      {languageNames[item]}
-    </a>
-  ))}
+  {(Object.keys(languageNames) as Locale[]).map((item) => {
+    const href = alternateMap.get(item);
+    if (!href && item !== locale) return null;
+    return (
+      <a
+        href={href ?? homePath(item)}
+        lang={item}
+        aria-current={item === locale ? "page" : undefined}
+      >
+        {languageNames[item]}
+      </a>
+    );
+  })}
 </nav>
 
 <style>

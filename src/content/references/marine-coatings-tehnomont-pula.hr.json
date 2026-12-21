@@ -3,12 +3,12 @@
   "translationKey": "reference:marine-coatings-tehnomont-pula",
   "locale": "hr",
   "status": "published",
-  "title": "Marine coatings: Tehnomont Pula",
+  "title": "Premazi za brodove: Tehnomont Pula",
   "slug": "marine-coatings-tehnomont-pula",
-  "description": "Project: Tehnomont Pula Year: 2022/23",
+  "description": "Projekt: Tehnomont Pula Godina: 2022/23",
   "seo": {
-    "title": "Marine coatings: Tehnomont Pula",
-    "description": "Project: Tehnomont Pula Year: 2022/23",
+    "title": "Premazi za brodove: Tehnomont Pula",
+    "description": "Projekt: Tehnomont Pula Godina: 2022/23",
     "noindex": false,
     "socialImage": "/media/references/marine-coatings-tehnomont-pula/01-pula.jpg"
   },
@@ -48,11 +48,11 @@
   "productKeys": [],
   "facts": [
     {
-      "label": "Project",
+      "label": "Projekt",
       "value": "Tehnomont Pula"
     },
     {
-      "label": "Year",
+      "label": "Godina",
       "value": "2022/23"
     }
   ],
@@ -60,7 +60,7 @@
   "images": [
     {
       "src": "/media/references/marine-coatings-tehnomont-pula/01-pula.jpg",
-      "alt": "Marine coatings: Tehnomont Pula",
+      "alt": "Premazi za brodove: Tehnomont Pula",
       "width": 723,
       "height": 441
     },

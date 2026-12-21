@@ -3,12 +3,12 @@
   "translationKey": "reference:joze-pucnik-airport",
   "locale": "hr",
   "status": "published",
-  "title": "Jože Pučnik Airport",
+  "title": "Zračna luka Jože Pučnik",
   "slug": "joze-pucnik-airport",
-  "description": "Project: Letališče Jožeta Pučnika Material used: Intergard 2509 , Interchar 404, Interthane 870 Location: Brnik Year of manufacture: 2021 Links to the website and articles in the media: Official website Siol.net Delo.si",
+  "description": "Projekt: Letališče Jožeta Pučnika Korišteni materijal: Intergard 2509 , Interchar 404, Interthane 870 Lokacija: Brnik Godina izrade: 2021 Poveznice na mrežne stranice i medijske objave: Službena stranica Siol.net Delo.si",
   "seo": {
-    "title": "Jože Pučnik Airport",
-    "description": "Project: Letališče Jožeta Pučnika Material used: Intergard 2509 , Interchar 404, Interthane 870 Location: Brnik Year of manufacture: 2021 Links to the website and articles in th…",
+    "title": "Zračna luka Jože Pučnik",
+    "description": "Projekt Letališča Jožeta Pučnika u Brniku iz 2021. godine. Korišteni materijali: Intergard 2509, Interchar 404 i Interthane 870.",
     "noindex": false,
     "socialImage": "/media/references/joze-pucnik-airport/01-ljubljana-letalisce.jpg"
   },
@@ -48,25 +48,25 @@
   "productKeys": [],
   "facts": [
     {
-      "label": "Project",
+      "label": "Projekt",
       "value": "Letališče Jožeta Pučnika"
     },
     {
-      "label": "Material used",
+      "label": "Korišteni materijal",
       "value": "Intergard 2509 , Interchar 404, Interthane 870"
     },
     {
-      "label": "Location",
+      "label": "Lokacija",
       "value": "Brnik"
     },
     {
-      "label": "Year of manufacture",
+      "label": "Godina izrade",
       "value": "2021"
     }
   ],
   "links": [
     {
-      "label": "Official website",
+      "label": "Službena stranica",
       "href": "https://www.lju-airport.si/sl/informacije/novice/nov-terminal-ljubljanskega-letalisca-odprl-vrata-za-potnike/"
     },
     {
@@ -81,7 +81,7 @@
   "images": [
     {
       "src": "/media/references/joze-pucnik-airport/01-ljubljana-letalisce.jpg",
-      "alt": "Jože Pučnik Airport",
+      "alt": "Zračna luka Jože Pučnik",
       "width": 723,
       "height": 441
     }

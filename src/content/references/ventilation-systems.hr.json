@@ -3,12 +3,12 @@
   "translationKey": "reference:ventilation-systems",
   "locale": "hr",
   "status": "published",
-  "title": "Ventilation systems",
+  "title": "Ventilacijski sustavi",
   "slug": "ventilation-systems",
-  "description": "Project: Ventilacijski sistemi Material used: Intergard 345 Year of construction: 2020",
+  "description": "Projekt: Ventilacijski sistemi Korišteni materijal: Intergard 345 Godina izgradnje: 2020",
   "seo": {
-    "title": "Ventilation systems",
-    "description": "Project: Ventilacijski sistemi Material used: Intergard 345 Year of construction: 2020",
+    "title": "Ventilacijski sustavi",
+    "description": "Projekt: Ventilacijski sistemi Korišteni materijal: Intergard 345 Godina izgradnje: 2020",
     "noindex": false,
     "socialImage": "/media/references/ventilation-systems/01-ventilacijski.jpg"
   },
@@ -48,15 +48,15 @@
   "productKeys": [],
   "facts": [
     {
-      "label": "Project",
+      "label": "Projekt",
       "value": "Ventilacijski sistemi"
     },
     {
-      "label": "Material used",
+      "label": "Korišteni materijal",
       "value": "Intergard 345"
     },
     {
-      "label": "Year of construction",
+      "label": "Godina izgradnje",
       "value": "2020"
     }
   ],
@@ -64,7 +64,7 @@
   "images": [
     {
       "src": "/media/references/ventilation-systems/01-ventilacijski.jpg",
-      "alt": "Ventilation systems",
+      "alt": "Ventilacijski sustavi",
       "width": 723,
       "height": 441
     }

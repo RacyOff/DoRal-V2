@@ -3,12 +3,12 @@
   "translationKey": "reference:transportation",
   "locale": "hr",
   "status": "published",
-  "title": "Transportation",
+  "title": "Transport",
   "slug": "transportation",
-  "description": "Project: Transport Materials used: Intergard 2509, Interthane 870 Year of construction: 2021",
+  "description": "Projekt: Transport Korišteni materijali: Intergard 2509, Interthane 870 Godina izgradnje: 2021",
   "seo": {
-    "title": "Transportation",
-    "description": "Project: Transport Materials used: Intergard 2509, Interthane 870 Year of construction: 2021",
+    "title": "Transport",
+    "description": "Projekt: Transport Korišteni materijali: Intergard 2509, Interthane 870 Godina izgradnje: 2021",
     "noindex": false,
     "socialImage": "/media/references/transportation/01-innofreight.jpg"
   },
@@ -48,15 +48,15 @@
   "productKeys": [],
   "facts": [
     {
-      "label": "Project",
+      "label": "Projekt",
       "value": "Transport"
     },
     {
-      "label": "Materials used",
+      "label": "Korišteni materijali",
       "value": "Intergard 2509, Interthane 870"
     },
     {
-      "label": "Year of construction",
+      "label": "Godina izgradnje",
       "value": "2021"
     }
   ],
@@ -64,7 +64,7 @@
   "images": [
     {
       "src": "/media/references/transportation/01-innofreight.jpg",
-      "alt": "Transportation",
+      "alt": "Transport",
       "width": 723,
       "height": 441
     },

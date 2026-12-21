@@ -53,6 +53,8 @@ export const ui = {
         "Opis kategorije je v pripravi in čaka na uredniško potrditev.",
       hrGapsNotice:
         "Nekatere tehnične lastnosti še čakajo na pregledan hrvaški prevod.",
+      fallbackNotice:
+        "Celoten prevod tega izdelka še ni objavljen. Prikazuje se izvorni jezik.",
     },
   },
   en: {
@@ -107,6 +109,8 @@ export const ui = {
         "Category description is pending editorial review before publication.",
       hrGapsNotice:
         "Some technical features are awaiting reviewed Croatian translation.",
+      fallbackNotice:
+        "The complete translation of this product has not been published. The source language is shown.",
     },
   },
   hr: {
@@ -161,6 +165,8 @@ export const ui = {
         "Opis kategorije je u pripremi i čeka uredničku potvrdu.",
       hrGapsNotice:
         "Pojedine tehničke značajke još čekaju pregledan hrvatski prijevod.",
+      fallbackNotice:
+        "Cjelovit prijevod ovog proizvoda još nije objavljen. Prikazuje se izvorni jezik.",
     },
   },
 } as const satisfies Record<Locale, Record<string, unknown>>;

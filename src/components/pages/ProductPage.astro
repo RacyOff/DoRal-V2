@@ -116,6 +116,11 @@ const detailSections =
             {locale === "hr" && ` ${t.catalog.hrGapsNotice}`}
           </p>
         )}
+        {product.fallbackUsed && (
+          <p class="staging-note" role="note">
+            {t.catalog.fallbackNotice}
+          </p>
+        )}
       </div>
     </section>
 

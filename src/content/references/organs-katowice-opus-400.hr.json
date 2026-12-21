@@ -3,12 +3,12 @@
   "translationKey": "reference:organs-katowice-opus-400",
   "locale": "hr",
   "status": "published",
-  "title": "Organs Katowice – Opus 400",
+  "title": "Orgulje Katowice – Opus 400",
   "slug": "organs-katowice-opus-400",
-  "description": "Material used: Puridur Saphir Project: Orgle Katowice Location: Katowice, Poljska Year of construction: 2023 Links to the website and media articles: Official website Classical-music.com Orglarstvo Škrabl (Organ Building Škrabl)",
+  "description": "Korišteni materijal: Puridur Saphir Projekt: Orgle Katowice Lokacija: Katowice, Poljska Godina izgradnje: 2023 Poveznice na mrežne stranice i medijske objave: Službena stranica Classical-music.com Orglarstvo Škrabl (Organ Building Škrabl)",
   "seo": {
     "title": "Organs Katowice – Opus 400",
-    "description": "Material used: Puridur Saphir Project: Orgle Katowice Location: Katowice, Poljska Year of construction: 2023 Links to the website and media articles: Official website Classical-…",
+    "description": "Korišteni materijal: Puridur Saphir Projekt: Orgle Katowice Lokacija: Katowice, Poljska Godina izgradnje: 2023 Poveznice na mrežne stranice i medijske objave: Službena stranica...",
     "noindex": false,
     "socialImage": "/media/references/organs-katowice-opus-400/01-organs_katowice.jpg"
   },
@@ -48,26 +48,26 @@
   "productKeys": [],
   "facts": [
     {
-      "label": "Material used",
+      "label": "Korišteni materijal",
       "value": "Puridur Saphir",
       "href": "/izdelek/puridur-saphir-33560/"
     },
     {
-      "label": "Project",
+      "label": "Projekt",
       "value": "Orgle Katowice"
     },
     {
-      "label": "Location",
+      "label": "Lokacija",
       "value": "Katowice, Poljska"
     },
     {
-      "label": "Year of construction",
+      "label": "Godina izgradnje",
       "value": "2023"
     }
   ],
   "links": [
     {
-      "label": "Official website",
+      "label": "Službena stranica",
       "href": "https://organy.nospr.org.pl/en/"
     },
     {

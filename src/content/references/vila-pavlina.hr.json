@@ -5,10 +5,10 @@
   "status": "published",
   "title": "Vila Pavlina",
   "slug": "vila-pavlina",
-  "description": "Material used: Pullex Silverwood Project: Vila Pavlina Location: Kranjska Gora Year of manufacture: 2022 Links to the website and media articles: Delo.si",
+  "description": "Korišteni materijal: Pullex Silverwood Projekt: Vila Pavlina Lokacija: Kranjska Gora Godina izrade: 2022 Poveznice na mrežne stranice i medijske objave: Delo.si",
   "seo": {
     "title": "Vila Pavlina",
-    "description": "Material used: Pullex Silverwood Project: Vila Pavlina Location: Kranjska Gora Year of manufacture: 2022 Links to the website and media articles: Delo.si",
+    "description": "Korišteni materijal: Pullex Silverwood Projekt: Vila Pavlina Lokacija: Kranjska Gora Godina izrade: 2022 Poveznice na mrežne stranice i medijske objave: Delo.si",
     "noindex": false,
     "socialImage": "/media/references/vila-pavlina/01-vila_pavlina.jpg"
   },
@@ -48,20 +48,20 @@
   "productKeys": [],
   "facts": [
     {
-      "label": "Material used",
+      "label": "Korišteni materijal",
       "value": "Pullex Silverwood",
       "href": "/izdelek/pullex-silverwood/"
     },
     {
-      "label": "Project",
+      "label": "Projekt",
       "value": "Vila Pavlina"
     },
     {
-      "label": "Location",
+      "label": "Lokacija",
       "value": "Kranjska Gora"
     },
     {
-      "label": "Year of manufacture",
+      "label": "Godina izrade",
       "value": "2022"
     }
   ],

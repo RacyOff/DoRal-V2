@@ -3,12 +3,12 @@
   "translationKey": "reference:salon-bonboniera-kras",
   "locale": "hr",
   "status": "published",
-  "title": "Salon \"Bonboniera Kraš\"",
+  "title": "Salon Bonboniera Kraš",
   "slug": "salon-bonboniera-kras",
-  "description": "Material used: Puridur Saphir Project: Salon »Bonboniera Kraš« Location: Ljubljana Year of construction: 2018 Links to the website and media articles: Uporabnastran.si (Useful website)",
+  "description": "Korišteni materijal: Puridur Saphir Projekt: Salon »Bonboniera Kraš« Lokacija: Ljubljana Godina izgradnje: 2018 Poveznice na mrežne stranice i medijske objave: Uporabnastran.si (Koristan mrežni sadržaj)",
   "seo": {
     "title": "Salon \"Bonboniera Kraš\"",
-    "description": "Material used: Puridur Saphir Project: Salon »Bonboniera Kraš« Location: Ljubljana Year of construction: 2018 Links to the website and media articles: Uporabnastran.si (Useful w…",
+    "description": "Korišteni materijal: Puridur Saphir Projekt: Salon »Bonboniera Kraš« Lokacija: Ljubljana Godina izgradnje: 2018 Poveznice na mrežne stranice i medijske objave: Uporabnastran.si...",
     "noindex": false,
     "socialImage": "/media/references/salon-bonboniera-kras/01-bonboniera_kras.jpg"
   },
@@ -48,26 +48,26 @@
   "productKeys": [],
   "facts": [
     {
-      "label": "Material used",
+      "label": "Korišteni materijal",
       "value": "Puridur Saphir",
       "href": "/hr/product/puridur-saphir-33560/"
     },
     {
-      "label": "Project",
+      "label": "Projekt",
       "value": "Salon »Bonboniera Kraš«"
     },
     {
-      "label": "Location",
+      "label": "Lokacija",
       "value": "Ljubljana"
     },
     {
-      "label": "Year of construction",
+      "label": "Godina izgradnje",
       "value": "2018"
     }
   ],
   "links": [
     {
-      "label": "Uporabnastran.si (Useful website)",
+      "label": "Uporabnastran.si (Koristan mrežni sadržaj)",
       "href": "https://www.blog.uporabnastran.si/2018/03/19/bonboniera-kras-na-slovenski-cesti-28-ljubljana-je-odprla-svoja-vrata-v-kratkem-bodo-ponudili-tudi-spominke-s-tematiko-ljubljane/"
     }
   ],

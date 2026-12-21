@@ -5,10 +5,10 @@
   "status": "published",
   "title": "Sintal",
   "slug": "sintal",
-  "description": "Project: Sintal Material used:: Intergard 2509 , Interchar 1260 Location: Koper Year of manufacture: 2021",
+  "description": "Projekt: Sintal Korišteni materijal:: Intergard 2509 , Interchar 1260 Lokacija: Koper Godina izrade: 2021",
   "seo": {
     "title": "Sintal",
-    "description": "Project: Sintal Material used:: Intergard 2509 , Interchar 1260 Location: Koper Year of manufacture: 2021",
+    "description": "Projekt: Sintal Korišteni materijal:: Intergard 2509 , Interchar 1260 Lokacija: Koper Godina izrade: 2021",
     "noindex": false,
     "socialImage": "/media/references/sintal/01-sintal_referenca.jpg"
   },
@@ -48,19 +48,19 @@
   "productKeys": [],
   "facts": [
     {
-      "label": "Project",
+      "label": "Projekt",
       "value": "Sintal"
     },
     {
-      "label": "Material used",
+      "label": "Korišteni materijal",
       "value": "Intergard 2509 , Interchar 1260"
     },
     {
-      "label": "Location",
+      "label": "Lokacija",
       "value": "Koper"
     },
     {
-      "label": "Year of manufacture",
+      "label": "Godina izrade",
       "value": "2021"
     }
   ],

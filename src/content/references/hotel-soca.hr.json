@@ -5,10 +5,10 @@
   "status": "published",
   "title": "Hotel Soča",
   "slug": "hotel-soca",
-  "description": "Material used: Pullex Silverwood Project: Hotel Soča Location: Ledina, Bovec Year of manufacture: 2020 Links to the website and articles in the media: Official website Delo.si Novimatajur.it Revija Outsider Sono Arhitekti Youtube",
+  "description": "Korišteni materijal: Pullex Silverwood Projekt: Hotel Soča Lokacija: Ledina, Bovec Godina izrade: 2020 Poveznice na mrežne stranice i medijske objave: Službena stranica Delo.si Novimatajur.it Revija Outsider Sono Arhitekti Youtube",
   "seo": {
     "title": "Hotel Soča",
-    "description": "Material used: Pullex Silverwood Project: Hotel Soča Location: Ledina, Bovec Year of manufacture: 2020 Links to the website and articles in the media: Official website Delo.si N…",
+    "description": "Korišteni materijal: Pullex Silverwood Projekt: Hotel Soča Lokacija: Ledina, Bovec Godina izrade: 2020 Poveznice na mrežne stranice i medijske objave: Službena stranica Delo.si N…",
     "noindex": false,
     "socialImage": "/media/references/hotel-soca/01-hotel_soca.jpg"
   },
@@ -48,26 +48,26 @@
   "productKeys": [],
   "facts": [
     {
-      "label": "Material used",
+      "label": "Korišteni materijal",
       "value": "Pullex Silverwood",
       "href": "/hr/product/pullex-silverwood/"
     },
     {
-      "label": "Project",
+      "label": "Projekt",
       "value": "Hotel Soča"
     },
     {
-      "label": "Location",
+      "label": "Lokacija",
       "value": "Ledina, Bovec"
     },
     {
-      "label": "Year of manufacture",
+      "label": "Godina izrade",
       "value": "2020"
     }
   ],
   "links": [
     {
-      "label": "Official website",
+      "label": "Službena stranica",
       "href": "https://www.hotelsoca.si/"
     },
     {

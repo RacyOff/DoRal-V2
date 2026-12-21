@@ -14,6 +14,8 @@
     "validate:vertical-slice": "node scripts/validate-content-model.mjs --content-root staging/vertical-slice-01/content",
     "test:content-model": "node tests/content-schema-validation.mjs && node tests/content-model-validation.mjs",
     "test:vertical-slice": "node tests/vertical-slice.mjs",
+    "test:i18n": "node tests/i18n-resolver.mjs",
+    "audit:i18n": "node scripts/i18n-audit.mjs",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
   },

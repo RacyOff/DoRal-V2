@@ -71,7 +71,9 @@ const jsonLd = [
   description={seoDescription}
   canonicalPath={product.href}
   alternates={alternates}
-  noindex={product.data.seo.noindex || product.isStaged}
+  noindex={
+    product.data.seo.noindex || product.isStaged || product.fallbackUsed
+  }
   ogImage={images[0]?.src}
   jsonLd={jsonLd}
 >

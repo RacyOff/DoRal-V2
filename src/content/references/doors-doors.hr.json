@@ -3,12 +3,12 @@
   "translationKey": "reference:doors-doors",
   "locale": "hr",
   "status": "published",
-  "title": "Doors \"Doors\"",
+  "title": "Vrata Doors",
   "slug": "doors-doors",
-  "description": "Project: Doors “Doors” Material used: Aquawood Protor (base, finish, covering, and glaze) Links to the website and articles in the media: Official website",
+  "description": "Projekt: Doors “Doors” Korišteni materijal: Aquawood Protor (baza, završni sloj, prekrivni sloj i lazura) Poveznice na mrežne stranice i medijske objave: Službena stranica",
   "seo": {
     "title": "Doors \"Doors\"",
-    "description": "Project: Doors “Doors” Material used: Aquawood Protor (base, finish, covering, and glaze) Links to the website and articles in the media: Official website",
+    "description": "Projekt: Doors “Doors” Korišteni materijal: Aquawood Protor (baza, završni sloj, prekrivni sloj i lazura) Poveznice na mrežne stranice i medijske objave: Službena stranica",
     "noindex": false,
     "socialImage": "/media/references/doors-doors/01-doors_okna_vrata.jpg"
   },
@@ -48,17 +48,17 @@
   "productKeys": [],
   "facts": [
     {
-      "label": "Project",
+      "label": "Projekt",
       "value": "Doors “Doors”"
     },
     {
-      "label": "Material used",
-      "value": "Aquawood Protor (base, finish, covering, and glaze)"
+      "label": "Korišteni materijal",
+      "value": "Aquawood Protor (baza, završni sloj, prekrivni sloj i lazura)"
     }
   ],
   "links": [
     {
-      "label": "Official website",
+      "label": "Službena stranica",
       "href": "https://www.doors.si/"
     }
   ],

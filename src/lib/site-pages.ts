@@ -9,6 +9,10 @@ import type {
 import publicationCatalogData from "@/data/publication-catalog.json";
 import { homePath, pageUrl } from "@/i18n/utils";
 import type { AlternateLink, Locale } from "@/types/site";
+import {
+  getLocalizedAlternates,
+  isBuildRenderableRecord,
+} from "@/i18n/resolver";
 
 export interface SitePageEntry {
   data: Page;
@@ -193,9 +197,16 @@ export function getPageAlternates(
   pages: SitePageEntry[],
   translationKey: string,
 ): AlternateLink[] {
-  return pages
-    .filter((page) => page.data.translationKey === translationKey)
-    .map((page) => ({ locale: page.data.locale, href: page.href }));
+  return getLocalizedAlternates(
+    pages.map((page) => page.data),
+    translationKey,
+    (record) =>
+      pages.find(
+        (page) =>
+          page.data.translationKey === record.translationKey &&
+          page.data.locale === record.locale,
+      )?.href ?? pageUrl(record.locale, record.slug),
+  );
 }
 
 export function getPageBreadcrumbs(
@@ -253,7 +264,11 @@ export async function getPageStaticPathsForLocale(locale: Locale) {
   const products = productEntries.map((entry) => entry.data);
   const publications = publicationEntries.map((entry) => entry.data);
   return pages
-    .filter((page) => page.data.locale === locale)
+    .filter(
+      (page) =>
+        page.data.locale === locale &&
+        isBuildRenderableRecord(page.data),
+    )
     .map((page) => ({
       params: { slug: page.slugPath },
       props: {

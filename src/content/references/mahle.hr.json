@@ -5,10 +5,10 @@
   "status": "published",
   "title": "Mahle",
   "slug": "mahle",
-  "description": "Project: Konstrukcija Mahle Material used: Intergard 2509, Interchar 1260 Location: Nova Gorica Year of manufacture: 2019",
+  "description": "Projekt: Konstrukcija Mahle Korišteni materijal: Intergard 2509, Interchar 1260 Lokacija: Nova Gorica Godina izrade: 2019",
   "seo": {
     "title": "Mahle",
-    "description": "Project: Konstrukcija Mahle Material used: Intergard 2509, Interchar 1260 Location: Nova Gorica Year of manufacture: 2019",
+    "description": "Projekt: Konstrukcija Mahle Korišteni materijal: Intergard 2509, Interchar 1260 Lokacija: Nova Gorica Godina izrade: 2019",
     "noindex": false,
     "socialImage": "/media/references/mahle/01-mahle.jpg"
   },
@@ -48,19 +48,19 @@
   "productKeys": [],
   "facts": [
     {
-      "label": "Project",
+      "label": "Projekt",
       "value": "Konstrukcija Mahle"
     },
     {
-      "label": "Material used",
+      "label": "Korišteni materijal",
       "value": "Intergard 2509, Interchar 1260"
     },
     {
-      "label": "Location",
+      "label": "Lokacija",
       "value": "Nova Gorica"
     },
     {
-      "label": "Year of manufacture",
+      "label": "Godina izrade",
       "value": "2019"
     }
   ],

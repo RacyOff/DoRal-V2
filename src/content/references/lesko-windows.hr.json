@@ -3,12 +3,12 @@
   "translationKey": "reference:lesko-windows",
   "locale": "hr",
   "status": "published",
-  "title": "Lesko Windows",
+  "title": "Prozori Lesko",
   "slug": "lesko-windows",
-  "description": "Material used: premazi Lignovit in Aquawood Project: Okna Lesko Links to the website and media articles: Official website",
+  "description": "Korišteni materijal: premazi Lignovit in Aquawood Projekt: Okna Lesko Poveznice na mrežne stranice i medijske objave: Službena stranica",
   "seo": {
-    "title": "Lesko Windows",
-    "description": "Material used: premazi Lignovit in Aquawood Project: Okna Lesko Links to the website and media articles: Official website",
+    "title": "Prozori Lesko",
+    "description": "Korišteni materijal: premazi Lignovit in Aquawood Projekt: Okna Lesko Poveznice na mrežne stranice i medijske objave: Službena stranica",
     "noindex": false,
     "socialImage": "/media/references/lesko-windows/01-lesko_prikazna.jpg"
   },
@@ -48,24 +48,24 @@
   "productKeys": [],
   "facts": [
     {
-      "label": "Material used",
+      "label": "Korišteni materijal",
       "value": "premazi Lignovit in Aquawood"
     },
     {
-      "label": "Project",
+      "label": "Projekt",
       "value": "Okna Lesko"
     }
   ],
   "links": [
     {
-      "label": "Official website",
+      "label": "Službena stranica",
       "href": "https://lesko.si/"
     }
   ],
   "images": [
     {
       "src": "/media/references/lesko-windows/01-lesko_prikazna.jpg",
-      "alt": "Lesko Windows",
+      "alt": "Prozori Lesko",
       "width": 723,
       "height": 441
     },

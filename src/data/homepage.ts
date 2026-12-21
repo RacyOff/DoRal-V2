@@ -678,7 +678,7 @@ export const homepageContent: Record<Locale, HomepageContent> = {
   hr: {
     seoTitle: "Početna - DO-RAL d.o.o.",
     seoDescription:
-      "Savjetovanje i prodaja profesionalnih sustava premaza za drvo, metal, protupožarnu zaštitu i zrakoplovstvo. Više od 23 godine tradicije i 1.000+ završenih projekata.",
+      "Savjetovanje i prodaja profesionalnih sustava premaza za drvo, metal, protupožarnu zaštitu i zrakoplovstvo. Više od 23 godina tradicije i više od 1.000 završenih projekata.",
     anchorMetal: "metal",
     anchorPartners: "partneri",
     anchorReferences: "reference",

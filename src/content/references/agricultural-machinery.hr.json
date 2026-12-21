@@ -3,12 +3,12 @@
   "translationKey": "reference:agricultural-machinery",
   "locale": "hr",
   "status": "published",
-  "title": "Agricultural machinery",
+  "title": "Poljoprivredna mehanizacija",
   "slug": "agricultural-machinery",
-  "description": "Project: Agricultural machinery Material used: Intergard 251HS, Interhane 990 Year of manufacture: 2020",
+  "description": "Projekt: Poljoprivredna mehanizacija Korišteni materijal: Intergard 251HS, Interhane 990 Godina izrade: 2020",
   "seo": {
-    "title": "Agricultural machinery",
-    "description": "Project: Agricultural machinery Material used: Intergard 251HS, Interhane 990 Year of manufacture: 2020",
+    "title": "Poljoprivredna mehanizacija",
+    "description": "Projekt: Poljoprivredna mehanizacija Korišteni materijal: Intergard 251HS, Interhane 990 Godina izrade: 2020",
     "noindex": false,
     "socialImage": "/media/references/agricultural-machinery/01-kmetijska-meh.jpg"
   },
@@ -48,15 +48,15 @@
   "productKeys": [],
   "facts": [
     {
-      "label": "Project",
-      "value": "Agricultural machinery"
+      "label": "Projekt",
+      "value": "Poljoprivredna mehanizacija"
     },
     {
-      "label": "Material used",
+      "label": "Korišteni materijal",
       "value": "Intergard 251HS, Interhane 990"
     },
     {
-      "label": "Year of manufacture",
+      "label": "Godina izrade",
       "value": "2020"
     }
   ],
@@ -64,7 +64,7 @@
   "images": [
     {
       "src": "/media/references/agricultural-machinery/01-kmetijska-meh.jpg",
-      "alt": "Agricultural machinery",
+      "alt": "Poljoprivredna mehanizacija",
       "width": 723,
       "height": 441
     }

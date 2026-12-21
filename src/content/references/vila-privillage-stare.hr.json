@@ -5,10 +5,10 @@
   "status": "published",
   "title": "Apartmaji Privillage - Stare",
   "slug": "vila-privillage-stare",
-  "description": "Material used: Pullex Holzol Project: Apartmaji Privillage – Stare Location: Ukanc Year of manufacture: 2024 Links to the website and articles in the media: Official website",
+  "description": "Korišteni materijal: Pullex Holzol Projekt: Apartmaji Privillage – Stare Lokacija: Ukanc Godina izrade: 2024 Poveznice na mrežne stranice i medijske objave: Službena stranica",
   "seo": {
     "title": "Apartmaji Privillage - Stare",
-    "description": "Material used: Pullex Holzol Project: Apartmaji Privillage – Stare Location: Ukanc Year of manufacture: 2024 Links to the website and articles in the media: Official website",
+    "description": "Korišteni materijal: Pullex Holzol Projekt: Apartmaji Privillage – Stare Lokacija: Ukanc Godina izrade: 2024 Poveznice na mrežne stranice i medijske objave: Službena stranica",
     "noindex": false,
     "socialImage": "/media/references/vila-privillage-stare/01-Stare-avgust-2023-Foto-Ziga-Intihar-173-scaled.jpg"
   },
@@ -48,26 +48,26 @@
   "productKeys": [],
   "facts": [
     {
-      "label": "Material used",
+      "label": "Korišteni materijal",
       "value": "Pullex Holzol",
       "href": "/hr/product/pullex-holzol/"
     },
     {
-      "label": "Project",
+      "label": "Projekt",
       "value": "Apartmaji Privillage – Stare"
     },
     {
-      "label": "Location",
+      "label": "Lokacija",
       "value": "Ukanc"
     },
     {
-      "label": "Year of manufacture",
+      "label": "Godina izrade",
       "value": "2024"
     }
   ],
   "links": [
     {
-      "label": "Official website",
+      "label": "Službena stranica",
       "href": "https://privillage-stare.com/luksuzna-alpska-vila-bohinj/"
     }
   ],

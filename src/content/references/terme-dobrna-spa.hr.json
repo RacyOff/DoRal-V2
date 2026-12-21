@@ -3,12 +3,12 @@
   "translationKey": "reference:terme-dobrna-spa",
   "locale": "hr",
   "status": "published",
-  "title": "Terme Dobrna Spa",
+  "title": "Terme Dobrna",
   "slug": "terme-dobrna-spa",
-  "description": "Material used: Aquawood Fineline Project: Terme Dobrna Location: Dobrna Year of construction: 2021 Links to the website and media articles: Official website",
+  "description": "Korišteni materijal: Aquawood Fineline Projekt: Terme Dobrna Lokacija: Dobrna Godina izgradnje: 2021 Poveznice na mrežne stranice i medijske objave: Službena stranica",
   "seo": {
     "title": "Terme Dobrna Spa",
-    "description": "Material used: Aquawood Fineline Project: Terme Dobrna Location: Dobrna Year of construction: 2021 Links to the website and media articles: Official website",
+    "description": "Korišteni materijal: Aquawood Fineline Projekt: Terme Dobrna Lokacija: Dobrna Godina izgradnje: 2021 Poveznice na mrežne stranice i medijske objave: Službena stranica",
     "noindex": false,
     "socialImage": "/media/references/terme-dobrna-spa/01-terme_dobrna_prikazna.jpg"
   },
@@ -48,25 +48,25 @@
   "productKeys": [],
   "facts": [
     {
-      "label": "Material used",
+      "label": "Korišteni materijal",
       "value": "Aquawood Fineline"
     },
     {
-      "label": "Project",
+      "label": "Projekt",
       "value": "Terme Dobrna"
     },
     {
-      "label": "Location",
+      "label": "Lokacija",
       "value": "Dobrna"
     },
     {
-      "label": "Year of construction",
+      "label": "Godina izgradnje",
       "value": "2021"
     }
   ],
   "links": [
     {
-      "label": "Official website",
+      "label": "Službena stranica",
       "href": "https://www.terme-dobrna.si/"
     }
   ],

@@ -3,12 +3,12 @@
   "translationKey": "reference:intergenerational-center-bled",
   "locale": "hr",
   "status": "published",
-  "title": "Intergenerational Center Bled",
+  "title": "Međugeneracijski centar Bled",
   "slug": "intergenerational-center-bled",
-  "description": "Material used: Pullex 3 v 1 Project: Medgeneracijski center Vezenine Bled Location: Radovljica Year of manufacture: 2021 Links to the website and articles in the media: Official website Odprte hiše Slovenije Spletna stran Gužič – Trplan Arhitekti",
+  "description": "Korišteni materijal: Pullex 3 v 1 Projekt: Medgeneracijski center Vezenine Bled Lokacija: Radovljica Godina izrade: 2021 Poveznice na mrežne stranice i medijske objave: Službena stranica Odprte hiše Slovenije Spletna stran Gužič – Trplan Arhitekti",
   "seo": {
-    "title": "Intergenerational Center Bled",
-    "description": "Material used: Pullex 3 v 1 Project: Medgeneracijski center Vezenine Bled Location: Radovljica Year of manufacture: 2021 Links to the website and articles in the media: Official…",
+    "title": "Međugeneracijski centar Bled",
+    "description": "Korišteni materijal: Pullex 3 v 1 Projekt: Medgeneracijski center Vezenine Bled Lokacija: Radovljica Godina izrade: 2021 Poveznice na mrežne stranice i medijske objave: Official…",
     "noindex": false,
     "socialImage": "/media/references/intergenerational-center-bled/01-center_bled.jpg"
   },
@@ -48,21 +48,21 @@
   "productKeys": [],
   "facts": [
     {
-      "label": "Project",
+      "label": "Projekt",
       "value": "Medgeneracijski center Vezenine Bled"
     },
     {
-      "label": "Location",
+      "label": "Lokacija",
       "value": "Radovljica"
     },
     {
-      "label": "Year of manufacture",
+      "label": "Godina izrade",
       "value": "2021"
     }
   ],
   "links": [
     {
-      "label": "Official website",
+      "label": "Službena stranica",
       "href": "https://lu-r.si/izobrazevanja/medgeneracijski-programi/medgeneracijski-center-bled/"
     },
     {
@@ -77,7 +77,7 @@
   "images": [
     {
       "src": "/media/references/intergenerational-center-bled/01-center_bled.jpg",
-      "alt": "Intergenerational Center Bled",
+      "alt": "Međugeneracijski centar Bled",
       "width": 723,
       "height": 441
     },

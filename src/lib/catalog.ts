@@ -7,6 +7,11 @@ import {
   type Product,
 } from "@/content-model/schemas";
 import { categoryUrl, homePath, productUrl } from "@/i18n/utils";
+import {
+  getLocalizedAlternates,
+  isBuildRenderableRecord,
+  resolveLocalizedRecord,
+} from "@/i18n/resolver";
 import type { AlternateLink, Locale } from "@/types/site";
 
 export interface CatalogCategory {
@@ -20,6 +25,8 @@ export interface CatalogProduct {
   data: Product;
   href: string;
   isStaged: boolean;
+  sourceLocale?: Locale;
+  fallbackUsed?: boolean;
 }
 
 export interface CatalogDataset {
@@ -125,24 +132,32 @@ export function getCategoryAlternates(
   categories: CatalogCategory[],
   translationKey: string,
 ): AlternateLink[] {
-  return categories
-    .filter((item) => item.data.translationKey === translationKey)
-    .map((item) => ({
-      locale: item.data.locale,
-      href: item.href,
-    }));
+  return getLocalizedAlternates(
+    categories.map((item) => item.data),
+    translationKey,
+    (record) =>
+      categories.find(
+        (item) =>
+          item.data.translationKey === record.translationKey &&
+          item.data.locale === record.locale,
+      )?.href ?? categoryUrl(record.locale, record.slug),
+  );
 }
 
 export function getProductAlternates(
   products: CatalogProduct[],
   translationKey: string,
 ): AlternateLink[] {
-  return products
-    .filter((item) => item.data.translationKey === translationKey)
-    .map((item) => ({
-      locale: item.data.locale,
-      href: item.href,
-    }));
+  return getLocalizedAlternates(
+    products.map((item) => item.data),
+    translationKey,
+    (record) =>
+      products.find(
+        (item) =>
+          item.data.translationKey === record.translationKey &&
+          item.data.locale === record.locale,
+      )?.href ?? productUrl(record.locale, record.slug),
+  );
 }
 
 export function getCategoryBreadcrumbs(
@@ -288,7 +303,11 @@ export function inquiryAnchorPath(locale: Locale): string {
 export async function getCategoryStaticPathsForLocale(locale: Locale) {
   const { categories, products } = await loadCatalog();
   return categories
-    .filter((category) => category.data.locale === locale)
+    .filter(
+      (category) =>
+        category.data.locale === locale &&
+        isBuildRenderableRecord(category.data),
+    )
     .map((category) => ({
       params: { slug: category.slugPath },
       props: {
@@ -306,23 +325,59 @@ export async function getCategoryStaticPathsForLocale(locale: Locale) {
 
 export async function getProductStaticPathsForLocale(locale: Locale) {
   const { categories, products } = await loadCatalog();
-  return products
-    .filter((product) => product.data.locale === locale)
-    .map((product) => {
-      const productCategories = categories.filter(
+  const keys = [
+    ...new Set(
+      products
+        .filter((product) => isBuildRenderableRecord(product.data))
+        .map((product) => product.data.translationKey),
+    ),
+  ];
+  return keys
+    .map((translationKey) => {
+      const resolution = resolveLocalizedRecord(
+        products.map((item) => item.data),
+        locale,
+        translationKey,
+      );
+      if (!resolution) return undefined;
+      const source = resolution.record;
+      const product: CatalogProduct = {
+        data: source,
+        href: productUrl(locale, source.slug),
+        isStaged: false,
+        sourceLocale: resolution.sourceLocale,
+        fallbackUsed: resolution.fallbackUsed,
+      };
+      let productCategories = categories.filter(
         (cat) =>
           cat.data.locale === locale &&
-          product.data.categoryKeys.includes(cat.data.translationKey),
+          source.categoryKeys.includes(cat.data.translationKey),
       );
-      const relatedProducts = products.filter(
-        (candidate) =>
-          candidate.data.locale === locale &&
-          product.data.relatedProductKeys.includes(
-            candidate.data.translationKey,
+      if (productCategories.length === 0) {
+        productCategories = categories.filter(
+          (cat) =>
+            cat.data.locale === source.locale &&
+            source.categoryKeys.includes(cat.data.translationKey),
+        );
+      }
+      const relatedProducts = source.relatedProductKeys
+        .map((relatedKey) =>
+          resolveLocalizedRecord(
+            products.map((item) => item.data),
+            locale,
+            relatedKey,
           ),
-      );
+        )
+        .filter((item): item is NonNullable<typeof item> => Boolean(item))
+        .map((item) => ({
+          data: item.record,
+          href: productUrl(locale, item.record.slug),
+          isStaged: false,
+          sourceLocale: item.sourceLocale,
+          fallbackUsed: item.fallbackUsed,
+        }));
       return {
-        params: { slug: product.data.slug },
+        params: { slug: source.slug },
         props: {
           product,
           productCategories,
@@ -334,5 +389,10 @@ export async function getProductStaticPathsForLocale(locale: Locale) {
           allCategories: categories,
         },
       };
-    });
+    })
+    .filter(
+      (
+        item,
+      ): item is NonNullable<(typeof item)> => Boolean(item),
+    );
 }

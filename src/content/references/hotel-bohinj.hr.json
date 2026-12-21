@@ -5,10 +5,10 @@
   "status": "published",
   "title": "Hotel Bohinj",
   "slug": "hotel-bohinj",
-  "description": "Material used: Pullex Silverwood Project: Hotel Bohinj Location: Bohinj Year of manufacture: 2021 Links to the website and articles in the media: Official website Odprte hiše Ofis arhitekti Siol.net",
+  "description": "Korišteni materijal: Pullex Silverwood Projekt: Hotel Bohinj Lokacija: Bohinj Godina izrade: 2021 Poveznice na mrežne stranice i medijske objave: Službena stranica Odprte hiše Ofis arhitekti Siol.net",
   "seo": {
     "title": "Hotel Bohinj",
-    "description": "Material used: Pullex Silverwood Project: Hotel Bohinj Location: Bohinj Year of manufacture: 2021 Links to the website and articles in the media: Official website Odprte hiše Of…",
+    "description": "Korišteni materijal: Pullex Silverwood Projekt: Hotel Bohinj Lokacija: Bohinj Godina izrade: 2021 Poveznice na mrežne stranice i medijske objave: Službena stranica Odprte hiše Of…",
     "noindex": false,
     "socialImage": "/media/references/hotel-bohinj/01-hotel-bohinj.jpg"
   },
@@ -48,26 +48,26 @@
   "productKeys": [],
   "facts": [
     {
-      "label": "Material used",
+      "label": "Korišteni materijal",
       "value": "Pullex Silverwood",
       "href": "/hr/product/pullex-silverwood/"
     },
     {
-      "label": "Project",
+      "label": "Projekt",
       "value": "Hotel Bohinj"
     },
     {
-      "label": "Location",
+      "label": "Lokacija",
       "value": "Bohinj"
     },
     {
-      "label": "Year of manufacture",
+      "label": "Godina izrade",
       "value": "2021"
     }
   ],
   "links": [
     {
-      "label": "Official website",
+      "label": "Službena stranica",
       "href": "https://hotelbohinj.si/"
     },
     {
