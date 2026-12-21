@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 
 import {
   getLocalizedAlternates,
+  getLocalizedNavigationAlternates,
   isBuildRenderableRecord,
   resolveLocalizedRecord,
 } from "../src/i18n/resolver.ts";
@@ -39,6 +40,17 @@ const alternates = getLocalizedAlternates(
 assert.deepEqual(
   alternates.map((item) => item.locale),
   ["sl", "en"],
+);
+
+const review = record("hr", "review", true);
+const navigationAlternates = getLocalizedNavigationAlternates(
+  [sl, en, review],
+  "product:test",
+  (item) => `/${item.locale}/product/${item.slug}/`,
+);
+assert.deepEqual(
+  navigationAlternates.map((item) => item.locale),
+  ["sl", "en", "hr"],
 );
 
 const missing = resolveLocalizedRecord([sl], "hr", "product:missing");

@@ -11,6 +11,7 @@ import { homePath, pageUrl } from "@/i18n/utils";
 import type { AlternateLink, Locale } from "@/types/site";
 import {
   getLocalizedAlternates,
+  getLocalizedNavigationAlternates,
   isBuildRenderableRecord,
 } from "@/i18n/resolver";
 
@@ -209,6 +210,22 @@ export function getPageAlternates(
   );
 }
 
+export function getPageLanguageAlternates(
+  pages: SitePageEntry[],
+  translationKey: string,
+): AlternateLink[] {
+  return getLocalizedNavigationAlternates(
+    pages.map((page) => page.data),
+    translationKey,
+    (record) =>
+      pages.find(
+        (page) =>
+          page.data.translationKey === record.translationKey &&
+          page.data.locale === record.locale,
+      )?.href ?? pageUrl(record.locale, record.slug),
+  );
+}
+
 export function getPageBreadcrumbs(
   pages: SitePageEntry[],
   page: SitePageEntry,
@@ -266,8 +283,7 @@ export async function getPageStaticPathsForLocale(locale: Locale) {
   return pages
     .filter(
       (page) =>
-        page.data.locale === locale &&
-        isBuildRenderableRecord(page.data),
+        page.data.locale === locale && isBuildRenderableRecord(page.data),
     )
     .map((page) => ({
       params: { slug: page.slugPath },
@@ -281,6 +297,10 @@ export async function getPageStaticPathsForLocale(locale: Locale) {
           publications,
         ),
         alternates: getPageAlternates(pages, page.data.translationKey),
+        languageAlternates: getPageLanguageAlternates(
+          pages,
+          page.data.translationKey,
+        ),
         allPages: pages,
       },
     }));

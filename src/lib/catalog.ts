@@ -9,10 +9,11 @@ import {
 import { categoryUrl, homePath, productUrl } from "@/i18n/utils";
 import {
   getLocalizedAlternates,
+  getLocalizedNavigationAlternates,
   isBuildRenderableRecord,
   resolveLocalizedRecord,
 } from "@/i18n/resolver";
-import type { AlternateLink, Locale } from "@/types/site";
+import { locales, type AlternateLink, type Locale } from "@/types/site";
 
 export interface CatalogCategory {
   data: Category;
@@ -144,6 +145,22 @@ export function getCategoryAlternates(
   );
 }
 
+export function getCategoryLanguageAlternates(
+  categories: CatalogCategory[],
+  translationKey: string,
+): AlternateLink[] {
+  return getLocalizedNavigationAlternates(
+    categories.map((item) => item.data),
+    translationKey,
+    (record) =>
+      categories.find(
+        (item) =>
+          item.data.translationKey === record.translationKey &&
+          item.data.locale === record.locale,
+      )?.href ?? categoryUrl(record.locale, record.slug),
+  );
+}
+
 export function getProductAlternates(
   products: CatalogProduct[],
   translationKey: string,
@@ -158,6 +175,25 @@ export function getProductAlternates(
           item.data.locale === record.locale,
       )?.href ?? productUrl(record.locale, record.slug),
   );
+}
+
+export function getProductLanguageAlternates(
+  products: CatalogProduct[],
+  translationKey: string,
+): AlternateLink[] {
+  const records = products.map((item) => item.data);
+
+  return locales.flatMap((locale) => {
+    const resolution = resolveLocalizedRecord(records, locale, translationKey);
+    if (!resolution || !isBuildRenderableRecord(resolution.record)) return [];
+
+    return [
+      {
+        locale,
+        href: productUrl(locale, resolution.record.slug),
+      },
+    ];
+  });
 }
 
 export function getCategoryBreadcrumbs(
@@ -244,8 +280,10 @@ export function getCategoryProducts(
     const aOrder = orderByKey.get(a.data.translationKey);
     const bOrder = orderByKey.get(b.data.translationKey);
     if (aOrder !== undefined || bOrder !== undefined) {
-      return (aOrder ?? Number.MAX_SAFE_INTEGER) -
-        (bOrder ?? Number.MAX_SAFE_INTEGER);
+      return (
+        (aOrder ?? Number.MAX_SAFE_INTEGER) -
+        (bOrder ?? Number.MAX_SAFE_INTEGER)
+      );
     }
     return a.data.title.localeCompare(b.data.title);
   });
@@ -318,6 +356,10 @@ export async function getCategoryStaticPathsForLocale(locale: Locale) {
           categories,
           category.data.translationKey,
         ),
+        languageAlternates: getCategoryLanguageAlternates(
+          categories,
+          category.data.translationKey,
+        ),
         allCategories: categories,
       },
     }));
@@ -386,13 +428,13 @@ export async function getProductStaticPathsForLocale(locale: Locale) {
             products,
             product.data.translationKey,
           ),
+          languageAlternates: getProductLanguageAlternates(
+            products,
+            product.data.translationKey,
+          ),
           allCategories: categories,
         },
       };
     })
-    .filter(
-      (
-        item,
-      ): item is NonNullable<(typeof item)> => Boolean(item),
-    );
+    .filter((item): item is NonNullable<typeof item> => Boolean(item));
 }

@@ -43,15 +43,17 @@ export function getAvailableLocales<T extends LocalizedRecord>(
   records: readonly T[],
   translationKey: string,
 ): Locale[] {
-  return [...new Set(
-    records
-      .filter(
-        (record) =>
-          record.translationKey === translationKey &&
-          record.status !== "retired",
-      )
-      .map((record) => record.locale),
-  )];
+  return [
+    ...new Set(
+      records
+        .filter(
+          (record) =>
+            record.translationKey === translationKey &&
+            record.status !== "retired",
+        )
+        .map((record) => record.locale),
+    ),
+  ];
 }
 
 export function resolveLocalizedRecord<T extends LocalizedRecord>(
@@ -61,8 +63,7 @@ export function resolveLocalizedRecord<T extends LocalizedRecord>(
 ): LocalizedResolution<T> | undefined {
   const matching = records.filter(
     (record) =>
-      record.translationKey === translationKey &&
-      record.status !== "retired",
+      record.translationKey === translationKey && record.status !== "retired",
   );
   const resolvedByLocale: Partial<Record<Locale, T>> = {};
 
@@ -108,10 +109,30 @@ export function getLocalizedAlternates<T extends LocalizedRecord>(
   return records
     .filter(
       (record) =>
-        record.translationKey === translationKey &&
-        record.status !== "retired",
+        record.translationKey === translationKey && record.status !== "retired",
     )
     .filter(isIndexableLocalizedRecord)
+    .map((record) => ({
+      locale: record.locale,
+      href: hrefFor(record),
+    }));
+}
+
+/**
+ * Returns links for the visible language switcher.
+ *
+ * Navigation availability is intentionally separate from SEO indexability:
+ * review/noindex records can still have buildable preview routes and must not
+ * disappear from the language switcher when their localized page exists.
+ */
+export function getLocalizedNavigationAlternates<T extends LocalizedRecord>(
+  records: readonly T[],
+  translationKey: string,
+  hrefFor: (record: T) => string,
+): AlternateLink[] {
+  return records
+    .filter((record) => record.translationKey === translationKey)
+    .filter(isBuildRenderableRecord)
     .map((record) => ({
       locale: record.locale,
       href: hrefFor(record),

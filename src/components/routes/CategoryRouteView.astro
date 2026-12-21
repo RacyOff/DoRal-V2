@@ -16,11 +16,19 @@ interface Props {
   subcategories: CatalogCategory[];
   products: CatalogProduct[];
   alternates: AlternateLink[];
+  languageAlternates: AlternateLink[];
   allCategories: CatalogCategory[];
 }
 
-const { locale, category, subcategories, products, alternates, allCategories } =
-  Astro.props;
+const {
+  locale,
+  category,
+  subcategories,
+  products,
+  alternates,
+  languageAlternates,
+  allCategories,
+} = Astro.props;
 const t = ui[locale];
 const breadcrumbs = getCategoryBreadcrumbs(
   allCategories,
@@ -51,6 +59,7 @@ const breadcrumbJsonLd = {
   description={seoDescription}
   canonicalPath={category.href}
   alternates={alternates}
+  languageAlternates={languageAlternates}
   noindex={category.data.seo.noindex || category.isStaged}
   jsonLd={breadcrumbJsonLd}
 >

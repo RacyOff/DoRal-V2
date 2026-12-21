@@ -1,5 +1,4 @@
 ---
-import { homePath } from "@/i18n/utils";
 import type { AlternateLink, Locale } from "@/types/site";
 
 interface Props {
@@ -13,6 +12,7 @@ const languageNames: Record<Locale, string> = { sl: "SL", en: "EN", hr: "HR" };
 const alternateMap = new Map(
   alternates.map((item) => [item.locale, item.href]),
 );
+const currentPath = Astro.url.pathname;
 ---
 
 <nav class="language-switcher" aria-label={label}>
@@ -21,7 +21,7 @@ const alternateMap = new Map(
     if (!href && item !== locale) return null;
     return (
       <a
-        href={href ?? homePath(item)}
+        href={href ?? currentPath}
         lang={item}
         aria-current={item === locale ? "page" : undefined}
       >

@@ -13,6 +13,7 @@ interface Props {
   description: string;
   canonicalPath: string;
   alternates?: AlternateLink[];
+  languageAlternates?: AlternateLink[];
   noindex?: boolean;
   ogImage?: string;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
@@ -24,6 +25,7 @@ const {
   description,
   canonicalPath,
   alternates = [],
+  languageAlternates = alternates,
   noindex = false,
   ogImage,
   jsonLd,
@@ -81,7 +83,7 @@ const jsonLdPayload = Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [];
     <a class="skip-link" href="#main">
       {ui[locale].skipToContent}
     </a>
-    <Header locale={locale} alternates={alternates} />
+    <Header locale={locale} alternates={languageAlternates} />
     <main id="main">
       <slot />
     </main>

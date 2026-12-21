@@ -16,11 +16,19 @@ interface Props {
   childPages: SitePageEntry[];
   documents: PageDocumentCard[];
   alternates: AlternateLink[];
+  languageAlternates: AlternateLink[];
   allPages: SitePageEntry[];
 }
 
-const { locale, page, childPages, documents, alternates, allPages } =
-  Astro.props;
+const {
+  locale,
+  page,
+  childPages,
+  documents,
+  alternates,
+  languageAlternates,
+  allPages,
+} = Astro.props;
 const t = ui[locale];
 const breadcrumbs = getPageBreadcrumbs(allPages, page, t.catalog.home);
 const seoTitle = page.data.seo.title ?? page.data.title;
@@ -43,6 +51,7 @@ const breadcrumbJsonLd = {
   description={seoDescription}
   canonicalPath={page.href}
   alternates={alternates}
+  languageAlternates={languageAlternates}
   noindex={page.data.seo.noindex}
   ogImage={page.data.image?.src}
   jsonLd={breadcrumbJsonLd}

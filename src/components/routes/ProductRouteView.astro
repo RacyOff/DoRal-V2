@@ -18,6 +18,7 @@ interface Props {
   productCategories: CatalogCategory[];
   relatedProducts: CatalogProduct[];
   alternates: AlternateLink[];
+  languageAlternates: AlternateLink[];
   allCategories: CatalogCategory[];
 }
 
@@ -27,6 +28,7 @@ const {
   productCategories,
   relatedProducts,
   alternates,
+  languageAlternates,
   allCategories,
 } = Astro.props;
 const t = ui[locale];
@@ -71,9 +73,8 @@ const jsonLd = [
   description={seoDescription}
   canonicalPath={product.href}
   alternates={alternates}
-  noindex={
-    product.data.seo.noindex || product.isStaged || product.fallbackUsed
-  }
+  languageAlternates={languageAlternates}
+  noindex={product.data.seo.noindex || product.isStaged || product.fallbackUsed}
   ogImage={images[0]?.src}
   jsonLd={jsonLd}
 >
