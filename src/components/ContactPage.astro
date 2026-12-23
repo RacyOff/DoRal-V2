@@ -23,6 +23,29 @@ const homeLabels: Record<Locale, string> = {
   en: "Home",
   hr: "Početna",
 };
+const mapConsentCopy: Record<
+  Locale,
+  { title: string; text: string; button: string }
+> = {
+  sl: {
+    title: "Prikaži zemljevid",
+    text: "Zemljevid zagotavlja Google. Naloži se šele po vašem kliku, pri čemer Google lahko prejme tehnične podatke o vašem obisku.",
+    button: "Naloži Google Maps",
+  },
+  en: {
+    title: "Show the map",
+    text: "The map is provided by Google. It loads only after you click, at which point Google may receive technical data about your visit.",
+    button: "Load Google Maps",
+  },
+  hr: {
+    title: "Prikaži kartu",
+    text: "Kartu pruža Google. Učitava se tek nakon vašeg klika, pri čemu Google može primiti tehničke podatke o vašem posjetu.",
+    button: "Učitaj Google Maps",
+  },
+};
+const mapConsent = mapConsentCopy[locale];
+const mapEmbedSrc =
+  "https://maps.google.com/maps?q=Kidri%C4%8Deva%20cesta%2094%2C%204220%20%C5%A0kofja%20Loka&t=m&z=15&output=embed&iwloc=near";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -225,12 +248,31 @@ const jsonLd = {
       </div>
 
       <div class="company-map">
+        <div class="company-map__consent" data-map-consent>
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"></path>
+              <circle cx="12" cy="10" r="2.5"></circle>
+            </svg>
+          </span>
+          <h3>{mapConsent.title}</h3>
+          <p>{mapConsent.text}</p>
+          <button
+            class="button button--primary"
+            type="button"
+            data-map-load
+            data-map-src={mapEmbedSrc}
+          >
+            {mapConsent.button}
+          </button>
+        </div>
         <iframe
-          src="https://maps.google.com/maps?q=Kidri%C4%8Deva%20cesta%2094%2C%204220%20%C5%A0kofja%20Loka&t=m&z=15&output=embed&iwloc=near"
+          data-map-frame
           title={copy.mapTitle}
           loading="lazy"
           referrerpolicy="no-referrer-when-downgrade"
           allowfullscreen
+          hidden
         ></iframe>
         <a
           href={mapsHref}
@@ -244,6 +286,23 @@ const jsonLd = {
     </div>
   </section>
 </BaseLayout>
+
+<script>
+  document.querySelectorAll<HTMLElement>("[data-map-consent]").forEach((panel) => {
+    const button = panel.querySelector<HTMLButtonElement>("[data-map-load]");
+    const frame = panel.parentElement?.querySelector<HTMLIFrameElement>(
+      "[data-map-frame]",
+    );
+
+    button?.addEventListener("click", () => {
+      const source = button.dataset.mapSrc;
+      if (!frame || !source) return;
+      frame.src = source;
+      frame.hidden = false;
+      panel.hidden = true;
+    });
+  });
+</script>
 
 <style>
   .contact-hero {
@@ -579,6 +638,40 @@ const jsonLd = {
     display: block;
     min-height: 25rem;
     width: 100%;
+  }
+
+  .company-map iframe[hidden] {
+    display: none;
+  }
+
+  .company-map__consent {
+    align-items: center;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 25rem;
+    padding: clamp(2rem, 5vw, 4rem);
+    text-align: center;
+  }
+
+  .company-map__consent .contact-icon {
+    background: rgb(255 255 255 / 0.1);
+    color: #ffffff;
+    margin-bottom: 1.15rem;
+  }
+
+  .company-map__consent h3 {
+    color: #ffffff;
+    font-size: clamp(1.4rem, 2.8vw, 2rem);
+    margin: 0;
+  }
+
+  .company-map__consent p {
+    color: #d4e0e8;
+    line-height: 1.65;
+    margin: 0.85rem auto 1.4rem;
+    max-width: 32rem;
   }
 
   .company-map > a {

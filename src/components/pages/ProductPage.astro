@@ -28,6 +28,7 @@ const rawUses = product.data.uses ?? [];
 const features = product.data.features ?? [];
 const specifications = product.data.specifications ?? [];
 const documents = product.data.documents ?? [];
+const resources = product.data.resources ?? [];
 const externalLink = product.data.externalLink;
 const detailSections =
   rawDetailSections.length > 0
@@ -96,6 +97,17 @@ const detailSections =
               rel="noopener noreferrer"
             >
               {doc.label}
+            </a>
+          ))}
+          {resources.map((resource) => (
+            <a
+              class="product-action-link"
+              href={resource.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-resource-kind={resource.kind}
+            >
+              {resource.label}
             </a>
           ))}
           {externalLink && (

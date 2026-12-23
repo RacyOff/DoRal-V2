@@ -83,6 +83,13 @@
       "fileSizeBytes": 240565
     }
   ],
+  "resources": [
+    {
+      "label": "Video",
+      "href": "https://www.youtube.com/watch?v=UQ58EhoqSk8",
+      "kind": "video"
+    }
+  ],
   "uses": [],
   "detailSections": [],
   "relatedProductKeys": []

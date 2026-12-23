@@ -26,11 +26,9 @@
   --container: 83.75rem;
 
   --font-display:
-    "DM Sans", "Manrope", ui-sans-serif, system-ui, -apple-system,
-    BlinkMacSystemFont, "Segoe UI", sans-serif;
+    "Segoe UI", Roboto, Helvetica, Arial, ui-sans-serif, system-ui, sans-serif;
   --font-body:
-    "Nunito Sans", "DM Sans", ui-sans-serif, system-ui, -apple-system,
-    BlinkMacSystemFont, "Segoe UI", sans-serif;
+    "Segoe UI", Roboto, Helvetica, Arial, ui-sans-serif, system-ui, sans-serif;
 
   font-family: var(--font-body);
   font-synthesis: none;

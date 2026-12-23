@@ -99,6 +99,12 @@ const documentSchema = z.object({
   fileSizeBytes: z.number().int().positive().optional(),
 });
 
+const resourceLinkSchema = z.object({
+  label: z.string().min(1),
+  href: z.union([z.string().startsWith("/"), z.url()]),
+  kind: z.enum(["video", "colorChart", "website"]).default("website"),
+});
+
 const localizedShape = (kind: string) => ({
   entityId: z.string().regex(new RegExp(`^${kind}:${keyPart}:(?:sl|en|hr)$`)),
   translationKey: z.string().regex(new RegExp(`^${kind}:${keyPart}$`)),
@@ -180,6 +186,7 @@ export const productSchema = addIdentityCheck("product", {
     .default([]),
   images: z.array(imageSchema).default([]),
   documents: z.array(documentSchema).default([]),
+  resources: z.array(resourceLinkSchema).default([]),
   externalLink: z
     .object({
       label: z.string().min(1),

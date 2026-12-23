@@ -92,6 +92,18 @@
       "fileSizeBytes": 605060
     }
   ],
+  "resources": [
+    {
+      "label": "Video",
+      "href": "https://www.youtube.com/watch?v=E215ViJEWIk",
+      "kind": "video"
+    },
+    {
+      "label": "Color chart",
+      "href": "/wp-content/uploads/2020/04/silverwood.png",
+      "kind": "colorChart"
+    }
+  ],
   "uses": [],
   "detailSections": [],
   "relatedProductKeys": []

@@ -97,6 +97,18 @@
       "fileSizeBytes": 605060
     }
   ],
+  "resources": [
+    {
+      "label": "Video posnetek",
+      "href": "https://www.youtube.com/watch?v=E215ViJEWIk",
+      "kind": "video"
+    },
+    {
+      "label": "Barvna karta",
+      "href": "/wp-content/uploads/2020/04/silverwood.png",
+      "kind": "colorChart"
+    }
+  ],
   "uses": [],
   "detailSections": [],
   "relatedProductKeys": []

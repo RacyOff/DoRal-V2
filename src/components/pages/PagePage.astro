@@ -37,9 +37,10 @@ const labels = {
     empty: "Materijali će biti dodani uskoro.",
   },
 }[locale];
+const hasSections = page.data.sections.length > 0;
 ---
 
-<section class="page-index">
+<section class:list={["page-index", { "page-index--legal": page.data.pageType === "legal" }]}>
   <div class="container">
     <nav aria-label={t.breadcrumbs}>
       <ol class="breadcrumbs">
@@ -84,6 +85,46 @@ const labels = {
         documents={documents}
       />
     )}
+
+    {hasSections && (
+      <div class="page-sections">
+        {page.data.sections.map((section) => (
+          <section class:list={["page-section", `page-section--${section.type}`]} id={section.id}>
+            {section.heading && <h2>{section.heading}</h2>}
+
+            {section.type === "richText" && (
+              <div class="page-section__body" set:html={section.body} />
+            )}
+
+            {section.type === "callout" && (
+              <>
+                <div class="page-section__body" set:html={section.body} />
+                {section.link && (
+                  <a class="button button--primary" href={section.link.href}>
+                    {section.link.label}
+                  </a>
+                )}
+              </>
+            )}
+
+            {section.type === "media" && (
+              <div class="page-section__media-grid">
+                {section.body && (
+                  <div class="page-section__body" set:html={section.body} />
+                )}
+                <img
+                  src={section.image.src}
+                  alt={section.image.alt}
+                  width={section.image.width}
+                  height={section.image.height}
+                  loading="lazy"
+                />
+              </div>
+            )}
+          </section>
+        ))}
+      </div>
+    )}
   </div>
 </section>
 
@@ -115,5 +156,84 @@ const labels = {
     font-size: 1.08rem;
     margin: 1rem 0 0;
     max-width: 48rem;
+  }
+
+  .page-index--legal .page-header {
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
+  }
+
+  .page-sections {
+    display: grid;
+    gap: clamp(2rem, 4vw, 3.25rem);
+    max-width: 54rem;
+  }
+
+  .page-section {
+    scroll-margin-top: 7rem;
+  }
+
+  .page-section h2 {
+    color: var(--color-navy-deep);
+    font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+    margin: 0 0 1rem;
+  }
+
+  .page-section__body {
+    color: var(--color-text-muted);
+    line-height: 1.75;
+  }
+
+  .page-section__body :global(p) {
+    margin: 0 0 1rem;
+  }
+
+  .page-section__body :global(p:last-child) {
+    margin-bottom: 0;
+  }
+
+  .page-section__body :global(ul),
+  .page-section__body :global(ol) {
+    display: grid;
+    gap: 0.55rem;
+    margin: 0.75rem 0 1rem;
+    padding-left: 1.35rem;
+  }
+
+  .page-section__body :global(strong) {
+    color: var(--color-navy-deep);
+  }
+
+  .page-section__body :global(a) {
+    color: var(--color-red);
+    text-underline-offset: 0.18em;
+  }
+
+  .page-section--callout {
+    background: var(--color-surface-soft);
+    border-left: 4px solid var(--color-red);
+    padding: clamp(1.25rem, 3vw, 2rem);
+  }
+
+  .page-section--callout .button {
+    margin-top: 1.25rem;
+  }
+
+  .page-section__media-grid {
+    align-items: start;
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: minmax(0, 1fr) minmax(16rem, 0.75fr);
+  }
+
+  .page-section__media-grid img {
+    height: auto;
+    width: 100%;
+  }
+
+  @media (max-width: 42rem) {
+    .page-section__media-grid {
+      grid-template-columns: 1fr;
+    }
   }
 </style>

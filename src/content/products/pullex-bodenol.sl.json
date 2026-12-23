@@ -88,6 +88,13 @@
       "fileSizeBytes": 240565
     }
   ],
+  "resources": [
+    {
+      "label": "Video posnetek",
+      "href": "https://www.youtube.com/watch?v=UQ58EhoqSk8",
+      "kind": "video"
+    }
+  ],
   "uses": [],
   "detailSections": [],
   "relatedProductKeys": []

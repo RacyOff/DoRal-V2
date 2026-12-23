@@ -97,6 +97,18 @@
       "fileSizeBytes": 556154
     }
   ],
+  "resources": [
+    {
+      "label": "Video posnetek",
+      "href": "https://www.adler-farbenmeister.com/holzschutz/holzoele-fuer-aussen/pullex-teakoel-fuer-gartenmoebel",
+      "kind": "video"
+    },
+    {
+      "label": "Barvna karta",
+      "href": "/wp-content/uploads/2020/04/holzol.png",
+      "kind": "colorChart"
+    }
+  ],
   "uses": [],
   "detailSections": [],
   "relatedProductKeys": []

@@ -80,6 +80,13 @@
       "fileSizeBytes": 710199
     }
   ],
+  "resources": [
+    {
+      "label": "Color chart",
+      "href": "/wp-content/uploads/2020/04/platin.png",
+      "kind": "colorChart"
+    }
+  ],
   "uses": [],
   "detailSections": [],
   "relatedProductKeys": []

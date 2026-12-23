@@ -307,7 +307,7 @@ export const homepageContent: Record<Locale, HomepageContent> = {
       ],
       anniversaryDisplay: "že 23 let",
       video: {
-        src: "https://player.vimeo.com/video/830532022?color&autopause=0&loop=0&muted=0&title=1&portrait=0&byline=0&h=3d8aab3f91",
+        src: "/media/home/company-video-2026.mp4",
         title: "Predstavitveni video podjetja DO-RAL",
       },
     },
@@ -600,7 +600,7 @@ export const homepageContent: Record<Locale, HomepageContent> = {
       ],
       anniversaryDisplay: "for 23 years",
       video: {
-        src: "https://player.vimeo.com/video/830532022?color&autopause=0&loop=0&muted=0&title=1&portrait=0&byline=0&h=3d8aab3f91",
+        src: "/media/home/company-video-2026.mp4",
         title: "DO-RAL company presentation video",
       },
     },
@@ -893,7 +893,7 @@ export const homepageContent: Record<Locale, HomepageContent> = {
       ],
       anniversaryDisplay: "već 23 godine",
       video: {
-        src: "https://player.vimeo.com/video/830532022?color&autopause=0&loop=0&muted=0&title=1&portrait=0&byline=0&h=3d8aab3f91",
+        src: "/media/home/company-video-2026.mp4",
         title: "Predstavljanje tvrtke DO-RAL",
       },
     },

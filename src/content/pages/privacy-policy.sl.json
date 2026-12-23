@@ -1,0 +1,109 @@
+{
+  "entityId": "page:privacy-policy:sl",
+  "translationKey": "page:privacy-policy",
+  "locale": "sl",
+  "status": "published",
+  "title": "Politika zasebnosti in varstvo osebnih podatkov",
+  "slug": "splosni-pogoji",
+  "description": "Informacije o tem, kako DO-RAL d.o.o. obdeluje osebne podatke obiskovalcev spletne strani ter kako lahko uveljavljate svoje pravice.",
+  "seo": {
+    "title": "Politika zasebnosti | DO-RAL",
+    "description": "Politika zasebnosti družbe DO-RAL d.o.o., informacije o obdelavi osebnih podatkov, piškotkih in pravicah posameznikov.",
+    "noindex": false
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Aktualizirana politika zasebnosti za novo statično spletno stran; ohranjena je stara javna pot. Pred uporabo v produkciji je priporočljiv pravni pregled."
+  },
+  "provenance": [
+    {
+      "kind": "editorial",
+      "fields": ["title", "description", "sections", "seo", "legacyRoutes"],
+      "sourcePath": "src/content/pages/privacy-policy.sl.json",
+      "sourceUrl": "https://doral.si/splosni-pogoji/",
+      "sourceLocale": "sl",
+      "observedAt": "2026-12-23T17:30:00.000Z",
+      "note": "Pripravljeno glede na dejansko delovanje V2 ter zahteve 13. in 14. člena GDPR in ZVOP-2."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/splosni-pogoji/",
+      "disposition": "canonical"
+    }
+  ],
+  "pageType": "legal",
+  "navigationTitle": "Politika zasebnosti",
+  "eyebrow": "Pravno obvestilo",
+  "sections": [
+    {
+      "type": "callout",
+      "id": "uvod",
+      "heading": "Na kratko",
+      "body": "<p>Spletna stran je zasnovana po načelu najmanjšega obsega podatkov. Ne uporablja analitičnih ali oglaševalskih piškotkov in nima spletnega kontaktnega obrazca. Google zemljevid se naloži šele, ko ga sami izrecno aktivirate.</p>"
+    },
+    {
+      "type": "richText",
+      "id": "upravljavec",
+      "heading": "1. Upravljavec osebnih podatkov",
+      "body": "<p><strong>DO-RAL d.o.o.</strong><br>Ulica Pohorskega bataljona 211, 1000 Ljubljana<br>Poslovna enota: Kidričeva cesta 94, 4220 Škofja Loka<br>Davčna številka: SI46203338<br>Matična številka: 1946102000<br>Telefon: <a href=\"tel:+38659335340\">059 335 340</a><br>E-pošta: <a href=\"mailto:info@doral.si\">info@doral.si</a></p><p>Za vprašanja glede zasebnosti ali uveljavljanje pravic nam pišite na navedeni e-naslov.</p>"
+    },
+    {
+      "type": "richText",
+      "id": "podatki",
+      "heading": "2. Katere podatke obdelujemo",
+      "body": "<ul><li><strong>Tehnični podatki ob obisku:</strong> IP-naslov, datum in čas zahteve, zahtevani naslov, podatki o brskalniku in napravi, napake ter podobni varnostni dnevniki, ki jih lahko obdelujeta spletni strežnik in ponudnik gostovanja.</li><li><strong>Podatki pri komunikaciji:</strong> ime, kontaktni podatki, vsebina sporočila in drugi podatki, ki nam jih prostovoljno posredujete po telefonu ali e-pošti.</li><li><strong>Podatki zunanjih storitev:</strong> če aktivirate Google Maps ali obiščete zunanjo povezavo, podatke obdeluje izbrani zunanji ponudnik v skladu s svojo politiko zasebnosti.</li></ul><p>Na tej spletni strani ne izvajamo profiliranja ali avtomatiziranega odločanja.</p>"
+    },
+    {
+      "type": "richText",
+      "id": "nameni",
+      "heading": "3. Nameni in pravne podlage",
+      "body": "<ul><li><strong>Delovanje in varnost strani:</strong> preprečevanje zlorab, odpravljanje napak in zagotavljanje razpoložljivosti na podlagi zakonitega interesa upravljavca (člen 6(1)(f) GDPR).</li><li><strong>Odgovor na povpraševanje:</strong> komunikacija in priprava ponudbe na vašo zahtevo oziroma izvajanje ukrepov pred sklenitvijo pogodbe (člen 6(1)(b) GDPR).</li><li><strong>Poslovno in zakonsko evidentiranje:</strong> izpolnjevanje pogodbenih ter zakonskih obveznosti, kadar je to potrebno (člen 6(1)(b) in (c) GDPR).</li><li><strong>Uveljavljanje ali obramba zahtevkov:</strong> zakoniti interes upravljavca (člen 6(1)(f) GDPR).</li></ul>"
+    },
+    {
+      "type": "richText",
+      "id": "prejemniki",
+      "heading": "4. Prejemniki in prenosi podatkov",
+      "body": "<p>Do podatkov dostopajo le pooblaščene osebe pri DO-RAL ter pogodbeni ponudniki, ki jih potrebujemo za gostovanje, vzdrževanje, varnost in e-poštno komunikacijo. Ponudniki nastopajo kot obdelovalci ali samostojni upravljavci skladno s svojo vlogo. Podatke razkrijemo državnim organom samo, kadar to zahteva zakon.</p><p>DO-RAL podatkov obiskovalcev ne prodaja. Pri aktivaciji storitev ponudnikov izven Evropskega gospodarskega prostora lahko pride do prenosa v tretje države na podlagi mehanizmov, ki jih zagotavlja posamezni ponudnik.</p>"
+    },
+    {
+      "type": "richText",
+      "id": "zunanje-storitve",
+      "heading": "5. Google Maps in zunanje povezave",
+      "body": "<p>Na kontaktni strani je zemljevid privzeto izklopljen. Šele ko izberete »Naloži Google Maps«, se vzpostavi povezava z Googlom. Google lahko pri tem prejme vaš IP-naslov, podatke o napravi in brskalniku ter nastavi svoje piškotke. Več je opisano v <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Googlovi politiki zasebnosti</a>.</p><p>Povezave do Facebooka, YouTuba, proizvajalcev in drugih spletnih mest so navadne zunanje povezave. Podatki se tem ponudnikom posredujejo šele, ko povezavo odprete. Za njihovo obdelavo je odgovoren zunanji ponudnik.</p>"
+    },
+    {
+      "type": "richText",
+      "id": "piskotki",
+      "heading": "6. Piškotki",
+      "body": "<p>Sama spletna stran DO-RAL trenutno ne uporablja analitičnih, oglaševalskih ali drugih nenujnih piškotkov. Zato ob običajnem ogledu ne prikazujemo splošne pasice za soglasje. Zunanja storitev Google Maps se ne naloži brez vašega dejanja. Če bomo v prihodnje uvedli nenujne piškotke, bomo pred njihovim zapisom zahtevali ustrezno soglasje in to politiko posodobili.</p>"
+    },
+    {
+      "type": "richText",
+      "id": "hramba",
+      "heading": "7. Obdobja hrambe",
+      "body": "<ul><li>Tehnične dnevnike hranimo le toliko časa, kolikor je potrebno za delovanje, varnost in odpravo incidentov, nato jih izbrišemo ali anonimiziramo, razen če je daljša hramba potrebna zaradi konkretnega varnostnega dogodka.</li><li>Običajno poslovno komunikacijo hranimo do zaključka obravnave in nato v okviru rokov, potrebnih za dokazovanje dogovorov ter obrambo pravnih zahtevkov.</li><li>Dokumentacijo, ki jo moramo hraniti zaradi računovodskih, davčnih ali drugih predpisov, hranimo v zakonsko določenih rokih.</li></ul><p>Merilo je vedno najkrajši rok, ki še omogoča dosego konkretnega namena ali izpolnitev zakonske obveznosti.</p>"
+    },
+    {
+      "type": "richText",
+      "id": "pravice",
+      "heading": "8. Vaše pravice",
+      "body": "<p>Pod pogoji GDPR lahko zahtevate dostop do svojih podatkov, popravek, izbris, omejitev obdelave, prenosljivost podatkov ter ugovarjate obdelavi, ki temelji na zakonitem interesu. Kadar obdelava temelji na privolitvi, jo lahko kadar koli prekličete, ne da bi to vplivalo na zakonitost pretekle obdelave.</p><p>Zahtevo pošljite na <a href=\"mailto:info@doral.si\">info@doral.si</a>. Pred izvedbo lahko zaradi varnosti preverimo vašo identiteto. Na zahtevo bomo odgovorili brez nepotrebnega odlašanja in praviloma najpozneje v enem mesecu.</p>"
+    },
+    {
+      "type": "richText",
+      "id": "pritozba",
+      "heading": "9. Pritožba in varnost",
+      "body": "<p>Če menite, da vaše podatke obdelujemo v nasprotju s predpisi, se lahko obrnete na <a href=\"https://www.ip-rs.si/\" target=\"_blank\" rel=\"noopener noreferrer\">Informacijskega pooblaščenca Republike Slovenije</a>, Dunajska cesta 22, 1000 Ljubljana, e-pošta: gp.ip@ip-rs.si.</p><p>Uporabljamo primerne organizacijske in tehnične ukrepe za zaščito podatkov. Noben elektronski prenos ali sistem hrambe pa ne more zagotoviti popolne varnosti.</p>"
+    },
+    {
+      "type": "richText",
+      "id": "spremembe",
+      "heading": "10. Spremembe politike",
+      "body": "<p>Politiko bomo posodobili ob spremembi načina obdelave ali pravnih zahtev. Veljavna različica je vedno objavljena na tej strani.</p><p><strong>Zadnja posodobitev: 23. december 2026.</strong></p>"
+    }
+  ],
+  "navigationHidden": true,
+  "parentKey": null,
+  "order": 900
+}

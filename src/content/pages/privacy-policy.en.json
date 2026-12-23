@@ -1,0 +1,109 @@
+{
+  "entityId": "page:privacy-policy:en",
+  "translationKey": "page:privacy-policy",
+  "locale": "en",
+  "status": "published",
+  "title": "Privacy and personal data protection policy",
+  "slug": "general-terms-and-conditions",
+  "description": "Information on how DO-RAL d.o.o. processes website visitors' personal data and how you can exercise your rights.",
+  "seo": {
+    "title": "Privacy policy | DO-RAL",
+    "description": "DO-RAL d.o.o. privacy policy, including information about personal data processing, cookies and data subject rights.",
+    "noindex": false
+  },
+  "migration": {
+    "state": "approved",
+    "note": "Updated privacy policy for the new static website; the former public URL has been retained. Legal review before production use is recommended."
+  },
+  "provenance": [
+    {
+      "kind": "editorial",
+      "fields": ["title", "description", "sections", "seo", "legacyRoutes"],
+      "sourcePath": "src/content/pages/privacy-policy.en.json",
+      "sourceUrl": "https://doral.si/en/general-terms-and-conditions/",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-23T17:30:00.000Z",
+      "note": "Prepared for the actual V2 website behaviour and the transparency requirements of Articles 13 and 14 GDPR."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/en/general-terms-and-conditions/",
+      "disposition": "canonical"
+    }
+  ],
+  "pageType": "legal",
+  "navigationTitle": "Privacy policy",
+  "eyebrow": "Legal notice",
+  "sections": [
+    {
+      "type": "callout",
+      "id": "summary",
+      "heading": "In brief",
+      "body": "<p>The website follows the data minimisation principle. It does not use analytics or advertising cookies and has no web contact form. Google Maps is loaded only after you explicitly activate it.</p>"
+    },
+    {
+      "type": "richText",
+      "id": "controller",
+      "heading": "1. Data controller",
+      "body": "<p><strong>DO-RAL d.o.o.</strong><br>Ulica Pohorskega bataljona 211, 1000 Ljubljana, Slovenia<br>Business unit: Kidričeva cesta 94, 4220 Škofja Loka, Slovenia<br>VAT number: SI46203338<br>Registration number: 1946102000<br>Telephone: <a href=\"tel:+38659335340\">+386 59 335 340</a><br>Email: <a href=\"mailto:info@doral.si\">info@doral.si</a></p><p>For privacy questions or to exercise your rights, contact us at the email address above.</p>"
+    },
+    {
+      "type": "richText",
+      "id": "data",
+      "heading": "2. Data we process",
+      "body": "<ul><li><strong>Technical visit data:</strong> IP address, request date and time, requested URL, browser and device information, errors and similar security logs that may be processed by the web server and hosting provider.</li><li><strong>Communication data:</strong> your name, contact details, message and any other data you voluntarily provide by telephone or email.</li><li><strong>External service data:</strong> if you activate Google Maps or follow an external link, the selected provider processes data under its own privacy policy.</li></ul><p>We do not perform profiling or automated decision-making on this website.</p>"
+    },
+    {
+      "type": "richText",
+      "id": "purposes",
+      "heading": "3. Purposes and legal bases",
+      "body": "<ul><li><strong>Website operation and security:</strong> preventing abuse, resolving errors and ensuring availability on the basis of the controller's legitimate interests (Article 6(1)(f) GDPR).</li><li><strong>Responding to enquiries:</strong> communicating and preparing an offer at your request or taking steps before entering into a contract (Article 6(1)(b) GDPR).</li><li><strong>Business and statutory records:</strong> meeting contractual and legal obligations where applicable (Article 6(1)(b) and (c) GDPR).</li><li><strong>Establishing or defending claims:</strong> the controller's legitimate interests (Article 6(1)(f) GDPR).</li></ul>"
+    },
+    {
+      "type": "richText",
+      "id": "recipients",
+      "heading": "4. Recipients and international transfers",
+      "body": "<p>Data is accessible only to authorised DO-RAL personnel and contracted providers needed for hosting, maintenance, security and email communication. Providers act as processors or independent controllers according to their role. We disclose data to public authorities only where required by law.</p><p>DO-RAL does not sell visitor data. Activating services from providers outside the European Economic Area may result in an international transfer under the safeguards provided by the relevant provider.</p>"
+    },
+    {
+      "type": "richText",
+      "id": "external-services",
+      "heading": "5. Google Maps and external links",
+      "body": "<p>The map on the contact page is disabled by default. A connection to Google is established only after you select “Load Google Maps”. Google may then receive your IP address and device and browser data and may set its own cookies. See the <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Google Privacy Policy</a> for details.</p><p>Links to Facebook, YouTube, manufacturers and other websites are ordinary external links. Data is transmitted to those providers only when you open the link. The external provider is responsible for its processing.</p>"
+    },
+    {
+      "type": "richText",
+      "id": "cookies",
+      "heading": "6. Cookies",
+      "body": "<p>The DO-RAL website currently does not use analytics, advertising or other non-essential cookies. We therefore do not display a general consent banner during an ordinary visit. Google Maps is not loaded without your action. If non-essential cookies are introduced in the future, we will request appropriate consent before storing them and update this policy.</p>"
+    },
+    {
+      "type": "richText",
+      "id": "retention",
+      "heading": "7. Retention periods",
+      "body": "<ul><li>Technical logs are retained only for as long as needed for operation, security and incident handling and are then deleted or anonymised, unless a specific security event requires longer retention.</li><li>Ordinary business communication is retained until the matter is completed and then for the period needed to demonstrate agreements and defend legal claims.</li><li>Records subject to accounting, tax or other statutory retention requirements are retained for the periods required by law.</li></ul><p>We always apply the shortest period that still enables the specific purpose or legal obligation to be met.</p>"
+    },
+    {
+      "type": "richText",
+      "id": "rights",
+      "heading": "8. Your rights",
+      "body": "<p>Subject to the GDPR conditions, you may request access, rectification, erasure, restriction of processing and data portability, and object to processing based on legitimate interests. Where processing is based on consent, you may withdraw it at any time without affecting the lawfulness of processing before withdrawal.</p><p>Send your request to <a href=\"mailto:info@doral.si\">info@doral.si</a>. We may verify your identity before acting on a request. We will respond without undue delay and normally within one month.</p>"
+    },
+    {
+      "type": "richText",
+      "id": "complaint",
+      "heading": "9. Complaints and security",
+      "body": "<p>If you believe that your data is being processed unlawfully, you may lodge a complaint with the <a href=\"https://www.ip-rs.si/en/\" target=\"_blank\" rel=\"noopener noreferrer\">Information Commissioner of the Republic of Slovenia</a>, Dunajska cesta 22, 1000 Ljubljana, Slovenia, email: gp.ip@ip-rs.si.</p><p>We use appropriate organisational and technical safeguards. However, no electronic transmission or storage system can guarantee absolute security.</p>"
+    },
+    {
+      "type": "richText",
+      "id": "changes",
+      "heading": "10. Policy changes",
+      "body": "<p>We will update this policy when our processing or legal requirements change. The current version is always published on this page.</p><p><strong>Last updated: 23 December 2026.</strong></p>"
+    }
+  ],
+  "navigationHidden": true,
+  "parentKey": null,
+  "order": 900
+}

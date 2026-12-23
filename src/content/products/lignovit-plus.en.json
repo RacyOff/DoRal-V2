@@ -80,6 +80,13 @@
       "fileSizeBytes": 2152940
     }
   ],
+  "resources": [
+    {
+      "label": "Color chart",
+      "href": "/wp-content/uploads/2020/04/lignovit_vsi.png",
+      "kind": "colorChart"
+    }
+  ],
   "uses": [],
   "detailSections": [],
   "relatedProductKeys": []

@@ -10,6 +10,15 @@ interface Props {
 const { locale } = Astro.props;
 const t = ui[locale];
 const year = new Date().getFullYear();
+const privacyLinks: Record<Locale, { href: string; label: string }> = {
+  sl: { href: "/splosni-pogoji/", label: "Politika zasebnosti" },
+  en: {
+    href: "/en/general-terms-and-conditions/",
+    label: "Privacy policy",
+  },
+  hr: { href: "/hr/politika-privatnosti/", label: "Politika privatnosti" },
+};
+const privacyLink = privacyLinks[locale];
 ---
 
 <footer class="site-footer">
@@ -124,6 +133,7 @@ const year = new Date().getFullYear();
       <p>
         DO-RAL © {year}. {t.rightsReserved}
       </p>
+      <a href={privacyLink.href}>{privacyLink.label}</a>
     </div>
   </div>
 </footer>
@@ -255,6 +265,16 @@ const year = new Date().getFullYear();
 
   .bottom-inner p {
     margin: 0;
+  }
+
+  .bottom-inner a {
+    color: #ffffff;
+    text-decoration: none;
+  }
+
+  .bottom-inner a:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
   }
 
   @media (max-width: 58rem) {

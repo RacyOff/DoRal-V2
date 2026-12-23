@@ -207,14 +207,15 @@ const bottomSectors = content.metalSection.sectors.slice(3);
 
         <div class="about-video-shell">
           <div class="about-video-frame">
-            <iframe
-              src={content.aboutSection.video.src}
-              title={content.aboutSection.video.title}
-              loading="lazy"
-              allow="autoplay; fullscreen; picture-in-picture"
-              allowfullscreen
-              referrerpolicy="strict-origin-when-cross-origin"
-            ></iframe>
+            <video
+              controls
+              playsinline
+              preload="metadata"
+              poster="/media/home/company-video-2026-poster.webp"
+              aria-label={content.aboutSection.video.title}
+            >
+              <source src={content.aboutSection.video.src} type="video/mp4" />
+            </video>
           </div>
         </div>
       </div>
@@ -644,10 +645,10 @@ const bottomSectors = content.metalSection.sectors.slice(3);
     z-index: 1;
   }
 
-  .about-video-frame iframe {
-    border: 0;
+  .about-video-frame video {
     display: block;
     height: 100%;
+    object-fit: cover;
     width: 100%;
   }
 
