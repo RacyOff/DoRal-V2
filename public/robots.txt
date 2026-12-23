@@ -1,4 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
 
-# The V2 scaffold is intentionally not indexable until content migration and QA are complete.
+Sitemap: https://doral.si/sitemap.xml
