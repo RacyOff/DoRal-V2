@@ -1,0 +1,138 @@
+{
+  "entityId": "product:norflam-w313:hr",
+  "translationKey": "product:norflam-w313",
+  "locale": "hr",
+  "status": "review",
+  "title": "NORFLAM® W313",
+  "slug": "norflam-w313",
+  "description": "Zapaljivi premaz na biološkoj bazi za unutarnje i vanjske površine od termički modificirane smreke i bora. Čuva prirodni izgled drva s prozirnom ili toniranom završnom obradom.",
+  "seo": {
+    "title": "NORFLAM® W313",
+    "description": "Flame retardant for thermally modified timber",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Machine-translated Croatian draft from the approved EN product record; requires human editorial and technical review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/en/product/norflam-w313/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    },
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote"
+      ],
+      "sourcePath": "src/content/products",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-23T17:44:27.736Z",
+      "note": "Generated Croatian draft; technical review required."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/norflam-w313/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "NORFLAM W313",
+  "eyebrow": "Usporivač plamena za termički modificirano drvo",
+  "categoryKeys": [
+    "category:external-fire-protection-for-wood"
+  ],
+  "summary": "Usporivač plamena za termički modificirano drvo",
+  "features": [
+    {
+      "label": "Primjena",
+      "value": "Unutarnje i vanjske obloge, lamperije i letvice"
+    },
+    {
+      "label": "Podloga",
+      "value": "Termički modificirana smreka i bor"
+    },
+    {
+      "label": "Reakcija na požar",
+      "value": "D-s1, d0 prema EN 13501-1"
+    },
+    {
+      "label": "Proizvođač",
+      "value": "Drvo"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/norflam-w313-package.png",
+      "alt": "NORFLAM® W313",
+      "width": 894,
+      "height": 895
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:norflam-timber-brochure",
+      "label": "Brošura NORFLAM drvene fasade i interijeri (PDF)",
+      "href": "/documents/norflam-timber-facades-interiors-brochure-en-2025.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1607767
+    }
+  ],
+  "externalLink": {
+    "label": "DRVO",
+    "href": "https://www.treet.solutions/"
+  },
+  "uses": [
+    "Unutarnje i vanjske obloge, lamperije i letvice",
+    "Termički modificirana smreka i bor"
+  ],
+  "detailSections": [
+    {
+      "title": "Ključne značajke",
+      "items": [
+        "jednokomponentni sustav na bazi vode",
+        "za unutarnju i vanjsku upotrebu",
+        "jasan ili toniran izgled",
+        "pogodan za LEED i BREEAM projekte"
+      ]
+    },
+    {
+      "title": "Namjena",
+      "items": [
+        "Unutarnje i vanjske obloge, lamperije i letvice",
+        "Termički modificirana smreka i bor"
+      ]
+    },
+    {
+      "title": "Primjena i dokumentacija",
+      "items": [
+        "Konačna protupožarna klasifikacija ovisi o podlozi, količini nanošenja i odobrenom sustavu premaza."
+      ]
+    }
+  ],
+  "importantNote": "Konačna protupožarna klasifikacija ovisi o podlozi, količini nanošenja i odobrenom sustavu premaza.",
+  "relatedProductKeys": []
+}

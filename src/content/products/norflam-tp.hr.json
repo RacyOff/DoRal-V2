@@ -1,0 +1,133 @@
+{
+  "entityId": "product:norflam-tp:hr",
+  "translationKey": "product:norflam-tp",
+  "locale": "hr",
+  "status": "review",
+  "title": "NORFLAM® TP",
+  "slug": "norflam-tp",
+  "description": "NORFLAM® TP je bezbojna transparentna zaštita za unutarnju protupožarnu zaštitu drva.",
+  "seo": {
+    "title": "NORFLAM® TP",
+    "description": "Colourless transparent protection for interior wooden surfaces",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Machine-translated Croatian draft from the approved EN product record; requires human editorial and technical review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/en/product/norflam-tp/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    },
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote"
+      ],
+      "sourcePath": "src/content/products",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-23T17:44:27.736Z",
+      "note": "Generated Croatian draft; technical review required."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/norflam-tp/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "NORFLAM TP",
+  "eyebrow": "Protupožarna zaštita unutarnjih drvenih površina",
+  "categoryKeys": [
+    "category:internal-fire-protection-for-wood"
+  ],
+  "summary": "Bezbojna transparentna zaštita za unutarnje drvene površine",
+  "features": [
+    {
+      "label": "Primjena",
+      "value": "Unutarnje drvene površine"
+    },
+    {
+      "label": "Izgled",
+      "value": "Bezbojno i prozirno"
+    },
+    {
+      "label": "Proizvođač",
+      "value": "Drvo"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/treet-logo-transparent.png",
+      "alt": "NORFLAM® TP",
+      "width": 2897,
+      "height": 895
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:norflam-tp-tds",
+      "label": "NORFLAM TP tehnički list v6.1 (PDF)",
+      "href": "/documents/norflam-tp-tds-v6-1-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 113905
+    }
+  ],
+  "externalLink": {
+    "label": "DRVO",
+    "href": "https://www.treet.solutions/"
+  },
+  "uses": [
+    "unutarnje drvene površine",
+    "zaštita od požara za drvo"
+  ],
+  "detailSections": [
+    {
+      "title": "Namjena",
+      "items": [
+        "unutarnje drvene površine",
+        "zaštita od požara za drvo"
+      ]
+    },
+    {
+      "title": "Izgled",
+      "items": [
+        "bezbojna zaštita",
+        "prozirna završna obrada"
+      ]
+    },
+    {
+      "title": "Dokumentacija",
+      "items": [
+        "trenutni tehnički list dostupan je uz ovaj materijal",
+        "provjerite tehnički list za uvjete primjene i izgradnju sustava"
+      ]
+    }
+  ],
+  "importantNote": "Pri specifikaciji i primjeni proizvoda pridržavajte se važećeg tehničkog lista proizvođača.",
+  "relatedProductKeys": []
+}

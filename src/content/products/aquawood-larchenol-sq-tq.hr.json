@@ -1,0 +1,104 @@
+{
+  "entityId": "product:aquawood-larchenol-sq-tq:hr",
+  "translationKey": "product:aquawood-larchenol-sq-tq",
+  "locale": "hr",
+  "status": "review",
+  "title": "Aquawood Lärchenöl SQ / TQ",
+  "slug": "aquawood-larchenol-sq-tq",
+  "description": "Lärchenöl je ulje koje najbolje djeluje na drvo ariša. Daje plemeniti, svilenkasti sjaj i prirodan izgled. Adler predstavlja dva rješenja: Ulje verzije SQ: spremno je za prskanje, stoga je idealno rješenje za industrijsku proizvodnju drvenih / ALU prozora Ulje verzije TQ: spremno je za uranjanje, dobro prodire u drvo i dobro je vodoodbojno, što omogućuje zaštitu prozora izloženih vremenskim prilikama (velike visine) bez ljuštenja. Glavne značajke: + može se prskati i pigmentirati u svim prozirnim nijansama + pogodan je za prelijevanje / umakanje bez ljuštenja + ima kratko vrijeme sušenja",
+  "seo": {
+    "title": "Aquawood Lärchenöl SQ / TQ",
+    "description": "Oil for the protection of wooden windows and doors with the possibility of spraying (SQ) and pouring (TQ)",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Machine-translated Croatian draft from the approved EN product record; requires human editorial and technical review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "detailSections",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__aquawood-larchenol-sq-tq.html",
+      "sourceUrl": "https://doral.si/en/product/aquawood-larchenol-sq-tq/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    },
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote"
+      ],
+      "sourcePath": "src/content/products",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-23T17:44:27.736Z",
+      "note": "Generated Croatian draft; technical review required."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/aquawood-larchenol-sq-tq/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": [
+    "category:windows"
+  ],
+  "summary": "Ulje za zaštitu drvenih prozora i vrata s mogućnošću prskanja (SQ) i lijevanja (TQ)",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "Aquawood Larchenol SQ 4 KG, 22 KG; Aquawood Larchenol TQ 25 KG"
+    },
+    {
+      "label": "Članak br.",
+      "value": "Aquawood Larchenol SQ 53173, Aquawood Larchenol TQ 53179"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/sq.jpg",
+      "alt": "Aquawood Lärchenöl SQ / TQ",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:letak-okna",
+      "label": "letak (SI)",
+      "href": "/documents/letak-okna.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1045306
+    }
+  ],
+  "uses": [],
+  "detailSections": [
+    {
+      "title": "Lastnosti",
+      "items": [
+        "Ulje SQ verzije: spremno je za prskanje pa je idealno rješenje za industrijsku proizvodnju Drvo/ALU prozora",
+        "Ulje TQ verzije: spremno za uranjanje, dobro prodire u drvo i dobro je vodoodbojno, što omogućuje zaštitu prozora izloženih vremenskim prilikama (velike nadmorske visine) bez ljuštenja."
+      ]
+    }
+  ],
+  "relatedProductKeys": []
+}

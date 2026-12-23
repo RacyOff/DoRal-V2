@@ -1,0 +1,89 @@
+{
+  "entityId": "product:pgsm-8400-soft-matt:hr",
+  "translationKey": "product:pgsm-8400-soft-matt",
+  "locale": "hr",
+  "status": "review",
+  "title": "PGSM 8400 – Soft mat",
+  "slug": "pgsm-8400-soft-matt",
+  "description": "Ultra-mat poliuretanski premaz PGSM 8400 stvara čvrstu površinu koja je mekana na dodir.",
+  "seo": {
+    "title": "PGSM 8400 – Soft matt",
+    "description": "PU ultra mat",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Machine-translated Croatian draft from the approved EN product record; requires human editorial and technical review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__pgsm-8400-soft-matt.html",
+      "sourceUrl": "https://doral.si/en/product/pgsm-8400-soft-matt/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    },
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote"
+      ],
+      "sourcePath": "src/content/products",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-23T17:44:27.736Z",
+      "note": "Generated Croatian draft; technical review required."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/pgsm-8400-soft-matt/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": [
+    "category:polyurethane-coatings"
+  ],
+  "summary": "PU ultra mat",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "5 L, 25 L"
+    },
+    {
+      "label": "Razrjeđivač",
+      "value": "KONAR 8000"
+    },
+    {
+      "label": "Omjer miješanja",
+      "value": "50 % INUR 3056"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/icro-koncni-lak-1024x1024-1-1-1.jpg",
+      "alt": "PGSM 8400 – Soft mat",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

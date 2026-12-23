@@ -1,0 +1,96 @@
+{
+  "entityId": "product:pflegenset-maintenance-set-for-the-front-door:hr",
+  "translationKey": "product:pflegenset-maintenance-set-for-the-front-door",
+  "locale": "hr",
+  "status": "review",
+  "title": "Pflegenset – set za održavanje ulaznih vrata",
+  "slug": "pflegenset-maintenance-set-for-the-front-door",
+  "description": "Korak 1: Adler top-cleaner ADLER Top-Cleaner se koristi za dubinsko čišćenje lakiranih drvenih površina. Nanesite sredstvo za čišćenje na drvenu površinu krpom za čišćenje ili ga poprskajte isporučenom glavom za prskanje. Isperite toplom, čistom vodom kako biste uklonili prljavštinu. Korak 2: Adler vrata – završni sloj Nakon što je površina očišćena, nanesite završni sloj Adler vrata. Dobro protresite proizvod prije upotrebe, pričvrstite priloženu glavu za prskanje i poprskajte ga. Nakon desetak minuta sušenja, površinu isperite krpom za čišćenje. Ako želite sjajnu površinu, ponovite postupak. Preporučujemo čišćenje i njegu vrata dva puta godišnje. Pflegenset sadrži: ADLER Top-Cleaner 500 ml ADLER Door-Finish 500 ml 2 spreja 2 krpe za čišćenje i poliranje",
+  "seo": {
+    "title": "Pflegenset – maintenance set for the front door",
+    "description": "Set for maintenance of transparent windows and doors",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Machine-translated Croatian draft from the approved EN product record; requires human editorial and technical review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "detailSections",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__pflegenset-maintenance-set-for-the-front-door.html",
+      "sourceUrl": "https://doral.si/en/product/pflegenset-maintenance-set-for-the-front-door/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    },
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote"
+      ],
+      "sourcePath": "src/content/products",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-23T17:44:27.736Z",
+      "note": "Generated Croatian draft; technical review required."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/pflegenset-maintenance-set-for-the-front-door/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": [
+    "category:doors"
+  ],
+  "summary": "Set za održavanje prozirnih prozora i vrata",
+  "features": [
+    {
+      "label": "Članak br.",
+      "value": "51709"
+    },
+    {
+      "label": "Vrijeme sušenja",
+      "value": "oko 15 min"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/windoor.jpg",
+      "alt": "Pflegenset – set za održavanje ulaznih vrata",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [],
+  "uses": [],
+  "detailSections": [
+    {
+      "title": "Pflegenset sadrži",
+      "items": [
+        "ADLER Top-Cleaner 500 ml",
+        "ADLER Door-Finish 500 ml",
+        "2 nanosa prskanjem",
+        "2 krpe za čišćenje i poliranje"
+      ]
+    }
+  ],
+  "relatedProductKeys": []
+}

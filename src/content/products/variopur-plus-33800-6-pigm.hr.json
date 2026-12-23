@@ -1,0 +1,117 @@
+{
+  "entityId": "product:variopur-plus-33800-6-pigm:hr",
+  "translationKey": "product:variopur-plus-33800-6-pigm",
+  "locale": "hr",
+  "status": "review",
+  "title": "Variopur plus 33800-6-pigm",
+  "slug": "variopur-plus-33800-6-pigm",
+  "description": "Testovi",
+  "seo": {
+    "title": "Variopur plus 33800-6-pigm",
+    "description": "Covering PU – acrylic topcoat",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Machine-translated Croatian draft from the approved EN product record; requires human editorial and technical review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "detailSections",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__variopur-plus-33800-6-pigm.html",
+      "sourceUrl": "https://doral.si/en/product/variopur-plus-33800-6-pigm/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    },
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote"
+      ],
+      "sourcePath": "src/content/products",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-23T17:44:27.736Z",
+      "note": "Generated Croatian draft; technical review required."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/variopur-plus-33800-6-pigm/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": [
+    "category:polyurethane-acrylic-coatings"
+  ],
+  "summary": "Pokrivni PU – akrilni završni sloj",
+  "features": [
+    {
+      "label": "Omjer miješanja",
+      "value": "100 dijelova premaza 33800-6 : 10 dijelova učvršćivača 38080-0-0000; 100 dijelova premaza 33800-6 : 15 dijelova učvršćivača 38080-0-0000 (za opterećenije površine)"
+    },
+    {
+      "label": "Razredčilo",
+      "value": "33971-0-0000 Puridur - Verdünnung ili 19947-0-0000 Special - Verdünnung"
+    },
+    {
+      "label": "Sijaj",
+      "value": "6 - starinski"
+    },
+    {
+      "label": "Vrijeme sušenja",
+      "value": "Suho u prahu - 15 min; Dodir - 3 - 4 sata; Potpuno suho - 16 sati"
+    },
+    {
+      "label": "Vrijeme upotrebljivosti mješavine",
+      "value": "24 sata nakon dodavanja učvršćivača"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/votteler-variopur-plus.jpg",
+      "alt": "Variopur plus 33800-6-pigm",
+      "width": 520,
+      "height": 520
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:variopur-plus-33800-6-pigm",
+      "label": "Tehnički list (DE)",
+      "href": "/documents/variopur-plus-33800-6-pigm.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 142828
+    }
+  ],
+  "uses": [],
+  "detailSections": [
+    {
+      "title": "Lastnosti",
+      "items": [
+        "DIN EN 12720",
+        "DIN 4102 – B1",
+        "ONORM 1605; 1B1"
+      ]
+    }
+  ],
+  "relatedProductKeys": []
+}

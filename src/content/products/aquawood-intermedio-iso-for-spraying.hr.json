@@ -1,0 +1,104 @@
+{
+  "entityId": "product:aquawood-intermedio-iso-for-spraying:hr",
+  "translationKey": "product:aquawood-intermedio-iso-for-spraying",
+  "locale": "hr",
+  "status": "review",
+  "title": "Aquawood Intermedio ISO – za prskanje",
+  "slug": "aquawood-intermedio-iso-for-spraying",
+  "description": "Međusloj Aquawood Intermedio ISO za prskanje pomaže upotpuniti izgled High Build sustava. Preporuča se koristiti za drvo s puno smole (npr. ariš) i drvo s dubokim porama (npr. hrast). Može se koristiti s prozirnim ili pokrovnim sustavima. Glavne značajke: + pogodan za prskanje + visoka izvedba + svestran (sve vrste drva)",
+  "seo": {
+    "title": "Aquawood Intermedio ISO – for spraying",
+    "description": "Intermediate spray coating",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Machine-translated Croatian draft from the approved EN product record; requires human editorial and technical review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__aquawood-intermedio-iso-for-spraying.html",
+      "sourceUrl": "https://doral.si/en/product/aquawood-intermedio-iso-for-spraying/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    },
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote"
+      ],
+      "sourcePath": "src/content/products",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-23T17:44:27.736Z",
+      "note": "Generated Croatian draft; technical review required."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/aquawood-intermedio-iso-for-spraying/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": [
+    "category:windows"
+  ],
+  "summary": "Srednji premaz prskanjem",
+  "features": [
+    {
+      "label": "Pakiranje",
+      "value": "5 kg, 25 kg"
+    },
+    {
+      "label": "Članak br.",
+      "value": "53730"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/flow.jpg",
+      "alt": "Aquawood Intermedio ISO – za prskanje",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:aquawood-intermedio-iso-tehnical-specification-en",
+      "label": "Tehnički list (HR)",
+      "href": "/documents/aquawood-intermedio-iso-tehnical-specification-en.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 265850
+    },
+    {
+      "id": "document:letak-okna",
+      "label": "letak (SI)",
+      "href": "/documents/letak-okna.pdf",
+      "kind": "brochure",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 1045306
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}

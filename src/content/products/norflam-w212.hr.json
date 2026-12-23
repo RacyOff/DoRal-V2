@@ -1,0 +1,136 @@
+{
+  "entityId": "product:norflam-w212:hr",
+  "translationKey": "product:norflam-w212",
+  "locale": "hr",
+  "status": "review",
+  "title": "NORFLAM® W212",
+  "slug": "norflam-w212",
+  "description": "NORFLAM® W212 je proziran ili proziran protupožarni sustav na bazi vode za unutarnje drvene obloge i ploče na bazi drva. Impregnira površinu, održava vidljivu teksturu drva i može postići Euroclass B-s1, d0 kao dio odobrenog sustava.",
+  "seo": {
+    "title": "NORFLAM® W212",
+    "description": "Fire-retardant system for interior wood surfaces (B-s1, d0)",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Machine-translated Croatian draft from the approved EN product record; requires human editorial and technical review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/lib/customize-page.mjs",
+      "sourceUrl": "https://doral.si/en/product/norflam-w212/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z"
+    },
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote"
+      ],
+      "sourcePath": "src/content/products",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-23T17:44:27.736Z",
+      "note": "Generated Croatian draft; technical review required."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/norflam-w212/",
+      "disposition": "pending"
+    }
+  ],
+  "code": "NORFLAM W212",
+  "eyebrow": "Vatrootporni sustav za unutarnje drvene površine",
+  "categoryKeys": [
+    "category:internal-fire-protection-for-wood"
+  ],
+  "summary": "Vatrootporni sustav za unutarnje drvene površine (B-s1, d0)",
+  "features": [
+    {
+      "label": "Klasa požara",
+      "value": "B-s1, d0 u odobrenom sustavu"
+    },
+    {
+      "label": "Primjena",
+      "value": "Unutarnje drvene površine"
+    },
+    {
+      "label": "Izgled",
+      "value": "Prozirno ili prozirno tonirano"
+    },
+    {
+      "label": "sustav",
+      "value": "Primer i završni premaz"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/norflam-w212-package.png",
+      "alt": "NORFLAM® W212",
+      "width": 1268,
+      "height": 1241
+    }
+  ],
+  "documents": [],
+  "externalLink": {
+    "label": "DRVO",
+    "href": "https://www.treet.solutions/"
+  },
+  "uses": [
+    "unutarnje zidne i stropne obloge",
+    "šperploča, OSB, MDF i druge ploče na bazi drva",
+    "masivno drvo i unutarnje drvene ploče",
+    "profesionalna protupožarna zaštita vidljivih drvenih površina"
+  ],
+  "detailSections": [
+    {
+      "title": "Namjena",
+      "items": [
+        "unutarnje zidne i stropne obloge",
+        "šperploča, OSB, MDF i druge ploče na bazi drva",
+        "masivno drvo i unutarnje drvene ploče",
+        "profesionalna protupožarna zaštita vidljivih drvenih površina"
+      ]
+    },
+    {
+      "title": "Svojstva",
+      "items": [
+        "Euroklasa B-s1, d0 prema EN 13501-1 u certificiranoj izgradnji",
+        "formulacija na bazi vode s niskim udjelom VOC",
+        "prozirna ili prozirna tonirana završna obrada",
+        "zadržava vidljivu prirodnu teksturu drva",
+        "pogodan za širok raspon vrsta drva i pločastih proizvoda"
+      ]
+    },
+    {
+      "title": "Primjena i dokumentacija",
+      "items": [
+        "temeljni premaz i završni premaz moraju se koristiti kao odobreni sustav",
+        "količina nanošenja, tretirane strane i ugradnja moraju slijediti certifikat",
+        "ne smiju se nanositi neodobreni dodatni završni premazi",
+        "provjerite trenutnu tablicu s podacima o sustavu prije konačne specifikacije"
+      ]
+    }
+  ],
+  "importantNote": "Klasifikacija požara odnosi se samo na ispitani sustav. Podloga, gustoća i debljina, količina nanošenja, tretirane strane i ugradnja moraju odgovarati klasifikacijskom izvješću.",
+  "relatedProductKeys": []
+}

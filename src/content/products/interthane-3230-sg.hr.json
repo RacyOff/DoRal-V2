@@ -1,0 +1,113 @@
+{
+  "entityId": "product:interthane-3230-sg:hr",
+  "translationKey": "product:interthane-3230-sg",
+  "locale": "hr",
+  "status": "review",
+  "title": "Interthane 3230 SG",
+  "slug": "interthane-3230-sg",
+  "description": "Dvokomponentni, polusjajni, s niskim VOC-om, s visokim postotkom krutine, brzo stvrdnjavajući, akrilni poliuretanski temeljni/završni sloj pigmentiran cink-fosfatom za dodatnu antikorozivnu učinkovitost i izdržljivu, dekorativnu završnu obradu.",
+  "seo": {
+    "title": "Interthane 3230 SG",
+    "description": "A two component, semi-gloss, low VOC, high solids, fast curing, acrylic polyurethane primer/finish pigmented with zinc phosphate to provide added anti corrosive performance and a d",
+    "noindex": true
+  },
+  "migration": {
+    "state": "review",
+    "note": "Machine-translated Croatian draft from the approved EN product record; requires human editorial and technical review."
+  },
+  "provenance": [
+    {
+      "kind": "v1",
+      "fields": [
+        "title",
+        "slug",
+        "summary",
+        "description",
+        "categoryKeys",
+        "features",
+        "legacyRoutes"
+      ],
+      "sourcePath": "src/data/mirrored/en__product__interthane-3230-sg.html",
+      "sourceUrl": "https://doral.si/en/product/interthane-3230-sg/",
+      "sourceLocale": "en",
+      "observedAt": "2026-09-17T15:30:56.323Z",
+      "note": "V1 page contained summary only; description mirrored from summary."
+    },
+    {
+      "kind": "translation",
+      "fields": [
+        "title",
+        "summary",
+        "description",
+        "features",
+        "uses",
+        "detailSections",
+        "importantNote"
+      ],
+      "sourcePath": "src/content/products",
+      "sourceLocale": "en",
+      "observedAt": "2026-12-23T17:44:27.736Z",
+      "note": "Generated Croatian draft; technical review required."
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "path": "/hr/product/interthane-3230-sg/",
+      "disposition": "pending"
+    }
+  ],
+  "categoryKeys": [
+    "category:transport-mechanical-engineering-mining"
+  ],
+  "summary": "Dvokomponentni, polusjajni, s niskim VOC-om, s visokim postotkom krutine, brzo stvrdnjavajući, akrilni poliuretanski temeljni/završni sloj pigmentiran cink-fosfatom za dodatnu antikorozivnu učinkovitost i izdržljivu, dekorativnu završnu obradu.",
+  "features": [
+    {
+      "label": "Suha tvar (u %)",
+      "value": "72%±2%"
+    },
+    {
+      "label": "Sjaj",
+      "value": "50-60 sjaj na 60°C"
+    },
+    {
+      "label": "Specifična težina",
+      "value": "1,55 kg/L"
+    },
+    {
+      "label": "Pakiranje",
+      "value": "Dio A: 17,14l Dio B: 2,86l"
+    }
+  ],
+  "specifications": [],
+  "images": [
+    {
+      "src": "/media/products/intergard-intertherm-1024x1024-1.jpg",
+      "alt": "Interthane 3230 SG",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:interthane-3230sg-slo-tehnicni-list",
+      "label": "Tehnički list (SI)",
+      "href": "/documents/interthane-3230sg-slo-tehnicni-list.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 317608
+    },
+    {
+      "id": "document:interthane-3230sg-eng-tehnical-specification",
+      "label": "Tehnički list (HR)",
+      "href": "/documents/interthane-3230sg-eng-tehnical-specification.pdf",
+      "kind": "datasheet",
+      "language": "en",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 277591
+    }
+  ],
+  "uses": [],
+  "detailSections": [],
+  "relatedProductKeys": []
+}
