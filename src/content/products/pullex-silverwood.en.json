@@ -25,7 +25,8 @@
         "description",
         "categoryKeys",
         "features",
-        "legacyRoutes"
+        "legacyRoutes",
+        "images"
       ],
       "sourcePath": "src/data/mirrored/en__product__pullex-silverwood.html",
       "sourceUrl": "https://doral.si/en/product/pullex-silverwood/",
@@ -70,6 +71,12 @@
       "alt": "Pullex Silverwood",
       "width": 1024,
       "height": 1024
+    },
+    {
+      "src": "/media/products/gallery/pullex-silverwood-colors.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "Pullex Silverwood – colour chart"
     }
   ],
   "documents": [

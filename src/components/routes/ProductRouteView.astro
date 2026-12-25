@@ -62,7 +62,10 @@ const jsonLd = [
     description: seoDescription,
     sku: product.data.code,
     url: new URL(product.href, site.url).toString(),
-    image: images[0] ? new URL(images[0].src, site.url).toString() : undefined,
+    image:
+      images.length > 0
+        ? images.map((image) => new URL(image.src, site.url).toString())
+        : undefined,
   },
 ];
 ---

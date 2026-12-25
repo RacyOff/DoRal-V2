@@ -40,7 +40,7 @@
       "type": "callout",
       "id": "uvod",
       "heading": "Na kratko",
-      "body": "<p>Spletna stran je zasnovana po načelu najmanjšega obsega podatkov. Ne uporablja analitičnih ali oglaševalskih piškotkov in nima spletnega kontaktnega obrazca. Google zemljevid se naloži šele, ko ga sami izrecno aktivirate.</p>"
+      "body": "<p>Spletna stran je zasnovana po načelu najmanjšega obsega podatkov in ne uporablja analitičnih ali oglaševalskih piškotkov. Podatke, ki jih vnesete v obrazec za povpraševanje, uporabimo samo za odgovor in pripravo ponudbe. Google Maps se naloži le z vašim dovoljenjem.</p>"
     },
     {
       "type": "richText",
@@ -52,7 +52,7 @@
       "type": "richText",
       "id": "podatki",
       "heading": "2. Katere podatke obdelujemo",
-      "body": "<ul><li><strong>Tehnični podatki ob obisku:</strong> IP-naslov, datum in čas zahteve, zahtevani naslov, podatki o brskalniku in napravi, napake ter podobni varnostni dnevniki, ki jih lahko obdelujeta spletni strežnik in ponudnik gostovanja.</li><li><strong>Podatki pri komunikaciji:</strong> ime, kontaktni podatki, vsebina sporočila in drugi podatki, ki nam jih prostovoljno posredujete po telefonu ali e-pošti.</li><li><strong>Podatki zunanjih storitev:</strong> če aktivirate Google Maps ali obiščete zunanjo povezavo, podatke obdeluje izbrani zunanji ponudnik v skladu s svojo politiko zasebnosti.</li></ul><p>Na tej spletni strani ne izvajamo profiliranja ali avtomatiziranega odločanja.</p>"
+      "body": "<ul><li><strong>Tehnični podatki ob obisku:</strong> IP-naslov, datum in čas zahteve, zahtevani naslov, podatki o brskalniku in napravi, napake ter podobni varnostni dnevniki, ki jih lahko obdelujeta spletni strežnik in ponudnik gostovanja.</li><li><strong>Podatki pri komunikaciji in povpraševanju:</strong> ime, podjetje, e-poštni naslov, telefonska številka, vsebina sporočila in drugi podatki, ki nam jih prostovoljno posredujete prek spletnega obrazca, po telefonu ali e-pošti. Podjetje in telefon v obrazcu nista obvezna.</li><li><strong>Podatki zunanjih storitev:</strong> če dovolite Google Maps ali obiščete zunanjo povezavo, podatke obdeluje izbrani zunanji ponudnik v skladu s svojo politiko zasebnosti.</li></ul><p>Na tej spletni strani ne izvajamo profiliranja ali avtomatiziranega odločanja.</p>"
     },
     {
       "type": "richText",
@@ -70,13 +70,13 @@
       "type": "richText",
       "id": "zunanje-storitve",
       "heading": "5. Google Maps in zunanje povezave",
-      "body": "<p>Na kontaktni strani je zemljevid privzeto izklopljen. Šele ko izberete »Naloži Google Maps«, se vzpostavi povezava z Googlom. Google lahko pri tem prejme vaš IP-naslov, podatke o napravi in brskalniku ter nastavi svoje piškotke. Več je opisano v <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Googlovi politiki zasebnosti</a>.</p><p>Povezave do Facebooka, YouTuba, proizvajalcev in drugih spletnih mest so navadne zunanje povezave. Podatki se tem ponudnikom posredujejo šele, ko povezavo odprete. Za njihovo obdelavo je odgovoren zunanji ponudnik.</p>"
+      "body": "<p>Na kontaktni strani je zemljevid privzeto izklopljen. Povezava z Googlom se vzpostavi šele, ko v pasici ali nastavitvah dovolite zunanje vsebine oziroma izberete »Naloži Google Maps«. Google lahko pri tem prejme vaš IP-naslov, podatke o napravi in brskalniku ter nastavi svoje piškotke. Več je opisano v <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Googlovi politiki zasebnosti</a>.</p><p>Povezave do Facebooka, YouTuba, proizvajalcev in drugih spletnih mest so navadne zunanje povezave. Podatki se tem ponudnikom posredujejo šele, ko povezavo odprete. Za njihovo obdelavo je odgovoren zunanji ponudnik.</p>"
     },
     {
       "type": "richText",
       "id": "piskotki",
       "heading": "6. Piškotki",
-      "body": "<p>Sama spletna stran DO-RAL trenutno ne uporablja analitičnih, oglaševalskih ali drugih nenujnih piškotkov. Zato ob običajnem ogledu ne prikazujemo splošne pasice za soglasje. Zunanja storitev Google Maps se ne naloži brez vašega dejanja. Če bomo v prihodnje uvedli nenujne piškotke, bomo pred njihovim zapisom zahtevali ustrezno soglasje in to politiko posodobili.</p>"
+      "body": "<p>Spletna stran DO-RAL ne uporablja analitičnih ali oglaševalskih piškotkov. Vašo izbiro glede zunanjih vsebin shranimo v lokalno shrambo brskalnika pod ključem <code>doral-privacy-v1</code>; zapis vsebuje izbrano nastavitev in čas posodobitve ter se ne pošilja na naš strežnik. Google Maps se naloži samo po dovoljenju in lahko nato nastavi lastne piškotke. Izbiro lahko kadar koli spremenite prek povezave »Nastavitve zasebnosti« v nogi strani.</p>"
     },
     {
       "type": "richText",
@@ -100,7 +100,7 @@
       "type": "richText",
       "id": "spremembe",
       "heading": "10. Spremembe politike",
-      "body": "<p>Politiko bomo posodobili ob spremembi načina obdelave ali pravnih zahtev. Veljavna različica je vedno objavljena na tej strani.</p><p><strong>Zadnja posodobitev: 23. december 2026.</strong></p>"
+      "body": "<p>Politiko bomo posodobili ob spremembi načina obdelave ali pravnih zahtev. Veljavna različica je vedno objavljena na tej strani.</p><p><strong>Zadnja posodobitev: 25. december 2026.</strong></p>"
     }
   ],
   "navigationHidden": true,

@@ -25,7 +25,8 @@
         "description",
         "categoryKeys",
         "features",
-        "legacyRoutes"
+        "legacyRoutes",
+        "images"
       ],
       "sourcePath": "src/data/mirrored/en__product__pullex-3-in-1.html",
       "sourceUrl": "https://doral.si/en/product/pullex-3-in-1/",
@@ -55,9 +56,7 @@
       "disposition": "pending"
     }
   ],
-  "categoryKeys": [
-    "category:solvent-materials-pullex"
-  ],
+  "categoryKeys": ["category:solvent-materials-pullex"],
   "summary": "Univerzalna mat lazura 3 u 1",
   "features": [
     {
@@ -88,6 +87,12 @@
       "alt": "Pullex 3 u 1",
       "width": 580,
       "height": 580
+    },
+    {
+      "src": "/media/products/gallery/pullex-lasur-colors.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "Pullex lazure – karta boja"
     }
   ],
   "documents": [

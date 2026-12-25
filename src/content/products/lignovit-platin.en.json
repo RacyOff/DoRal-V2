@@ -25,7 +25,8 @@
         "description",
         "categoryKeys",
         "features",
-        "legacyRoutes"
+        "legacyRoutes",
+        "images"
       ],
       "sourcePath": "src/data/mirrored/en__product__lignovit-platin.html",
       "sourceUrl": "https://doral.si/en/product/lignovit-platin/",
@@ -58,6 +59,12 @@
       "alt": "Lignovit Platin",
       "width": 1024,
       "height": 1024
+    },
+    {
+      "src": "/media/products/gallery/lignovit-platin-colors.png",
+      "width": 800,
+      "height": 800,
+      "alt": "Lignovit Platin – colour chart"
     }
   ],
   "documents": [

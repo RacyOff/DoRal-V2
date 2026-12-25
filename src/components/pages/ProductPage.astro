@@ -21,6 +21,11 @@ const { locale, product, categories, breadcrumbs, relatedProducts } =
 const t = ui[locale];
 const images = resolveProductImages(product);
 const primaryImage = images[0];
+const galleryCopy = {
+  sl: { label: "Galerija izdelka", show: "Prikaži sliko" },
+  en: { label: "Product gallery", show: "Show image" },
+  hr: { label: "Galerija proizvoda", show: "Prikaži sliku" },
+}[locale];
 const eyebrow = product.data.eyebrow ?? categories[0]?.data.title;
 const lead = product.data.description || product.data.summary;
 const rawDetailSections = product.data.detailSections ?? [];
@@ -55,14 +60,48 @@ const detailSections =
     </nav>
 
     <section class="product-card" aria-labelledby="product-title">
-      <div class="product-media">
-        {primaryImage && (
-          <img
-            src={primaryImage.src}
-            alt={primaryImage.alt}
-            width={primaryImage.width}
-            height={primaryImage.height}
-          />
+      <div
+        class="product-media"
+        data-product-gallery
+        role="region"
+        aria-label={galleryCopy.label}
+      >
+        <div class="product-media__stage">
+          {primaryImage && (
+            <img
+              src={primaryImage.src}
+              alt={primaryImage.alt}
+              width={primaryImage.width}
+              height={primaryImage.height}
+              data-product-gallery-main
+            />
+          )}
+        </div>
+
+        {images.length > 1 && (
+          <div class="product-media__thumbnails">
+            {images.map((image, index) => (
+              <button
+                type="button"
+                class="product-media__thumbnail"
+                data-product-gallery-thumbnail
+                data-src={image.src}
+                data-alt={image.alt}
+                data-width={image.width}
+                data-height={image.height}
+                aria-label={`${galleryCopy.show}: ${image.alt}`}
+                aria-pressed={index === 0 ? "true" : "false"}
+              >
+                <img
+                  src={image.src}
+                  alt=""
+                  width={image.width}
+                  height={image.height}
+                  loading={index === 0 ? "eager" : "lazy"}
+                />
+              </button>
+            ))}
+          </div>
         )}
       </div>
 
@@ -203,6 +242,36 @@ const detailSections =
   </section>
 )}
 
+<script>
+  document
+    .querySelectorAll<HTMLElement>("[data-product-gallery]")
+    .forEach((gallery) => {
+      const main = gallery.querySelector<HTMLImageElement>(
+        "[data-product-gallery-main]",
+      );
+      const thumbnails = gallery.querySelectorAll<HTMLButtonElement>(
+        "[data-product-gallery-thumbnail]",
+      );
+      if (!main || thumbnails.length < 2) return;
+
+      thumbnails.forEach((thumbnail) => {
+        thumbnail.addEventListener("click", () => {
+          const { src, alt, width, height } = thumbnail.dataset;
+          if (!src || !alt || !width || !height) return;
+
+          main.src = src;
+          main.alt = alt;
+          main.width = Number(width);
+          main.height = Number(height);
+          thumbnails.forEach((item) =>
+            item.setAttribute("aria-pressed", "false"),
+          );
+          thumbnail.setAttribute("aria-pressed", "true");
+        });
+      });
+    });
+</script>
+
 <style>
   .product-section {
     padding-block: clamp(2.5rem, 5vw, 4.0625rem) clamp(3.5rem, 6vw, 6.5625rem);
@@ -221,19 +290,67 @@ const detailSections =
   }
 
   .product-media {
+    align-items: stretch;
     background: #ffffff;
-    display: grid;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    justify-content: center;
     min-height: 610px;
     overflow: hidden;
     padding: clamp(2.25rem, 5vw, 4.5rem);
+  }
+
+  .product-media__stage {
+    display: grid;
+    flex: 1;
+    min-height: 0;
     place-items: center;
   }
 
-  .product-media img {
+  .product-media__stage > img {
     height: auto;
     max-height: 28rem;
     object-fit: contain;
     object-position: center;
+    width: 100%;
+  }
+
+  .product-media__thumbnails {
+    display: grid;
+    gap: 0.75rem;
+    grid-template-columns: repeat(auto-fit, minmax(4rem, 1fr));
+    margin-inline: auto;
+    max-width: 28rem;
+    width: 100%;
+  }
+
+  .product-media__thumbnail {
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #c9d1d6;
+    cursor: pointer;
+    display: flex;
+    height: 4.5rem;
+    justify-content: center;
+    padding: 0.35rem;
+  }
+
+  .product-media__thumbnail:hover,
+  .product-media__thumbnail:focus-visible,
+  .product-media__thumbnail[aria-pressed="true"] {
+    border-color: var(--color-red);
+    box-shadow: inset 0 0 0 1px var(--color-red);
+  }
+
+  .product-media__thumbnail:focus-visible {
+    outline: 3px solid rgb(0 41 64 / 0.18);
+    outline-offset: 2px;
+  }
+
+  .product-media__thumbnail img {
+    height: 100%;
+    object-fit: contain;
     width: 100%;
   }
 
@@ -457,7 +574,6 @@ const detailSections =
     }
 
     .product-media {
-      max-height: 30rem;
       min-height: 22rem;
     }
 

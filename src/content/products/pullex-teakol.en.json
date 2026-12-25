@@ -25,7 +25,8 @@
         "description",
         "categoryKeys",
         "features",
-        "legacyRoutes"
+        "legacyRoutes",
+        "images"
       ],
       "sourcePath": "src/data/mirrored/en__product__pullex-teakol.html",
       "sourceUrl": "https://doral.si/en/product/pullex-teakol/",
@@ -70,6 +71,12 @@
       "alt": "Pullex Teaköl",
       "width": 1024,
       "height": 1024
+    },
+    {
+      "src": "/media/products/gallery/pullex-teakol-colors.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "Pullex Teaköl – colour chart"
     }
   ],
   "documents": [

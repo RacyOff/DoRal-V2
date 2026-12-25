@@ -46,6 +46,18 @@
       "alt": "Lignovit Plus",
       "width": 1024,
       "height": 1024
+    },
+    {
+      "src": "/media/products/gallery/lignovit-colors.png",
+      "width": 800,
+      "height": 800,
+      "alt": "Lignovit – karta boja"
+    },
+    {
+      "src": "/media/products/gallery/adler-mix.png",
+      "width": 800,
+      "height": 800,
+      "alt": "Sustav boja ADLER Mix"
     }
   ],
   "documents": [

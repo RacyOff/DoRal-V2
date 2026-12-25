@@ -1,0 +1,342 @@
+---
+import type { Locale } from "@/types/site";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const copy = {
+  sl: {
+    title: "Vaša zasebnost",
+    text: "Stran uporablja le nujno lokalno shrambo za vašo izbiro. Google Maps se naloži samo z vašim dovoljenjem.",
+    reject: "Samo nujno",
+    accept: "Dovoli zunanje vsebine",
+    settings: "Nastavitve",
+    dialogTitle: "Nastavitve zasebnosti",
+    dialogText:
+      "Izbiro lahko kadar koli spremenite. Analitičnih in oglaševalskih piškotkov ne uporabljamo.",
+    necessaryTitle: "Nujno",
+    necessaryText:
+      "Shrani vašo izbiro zasebnosti v brskalniku. Tega ni mogoče izklopiti.",
+    externalTitle: "Zunanje vsebine",
+    externalText:
+      "Dovoli nalaganje Google Maps. Google lahko pri tem obdela tehnične podatke in nastavi svoje piškotke.",
+    save: "Shrani izbiro",
+    close: "Zapri",
+    policy: "Preberite politiko zasebnosti",
+    policyHref: "/splosni-pogoji/",
+  },
+  en: {
+    title: "Your privacy",
+    text: "This site only uses essential local storage for your choice. Google Maps loads only with your permission.",
+    reject: "Essential only",
+    accept: "Allow external content",
+    settings: "Settings",
+    dialogTitle: "Privacy settings",
+    dialogText:
+      "You can change your choice at any time. We do not use analytics or advertising cookies.",
+    necessaryTitle: "Essential",
+    necessaryText:
+      "Stores your privacy choice in the browser. This cannot be disabled.",
+    externalTitle: "External content",
+    externalText:
+      "Allows Google Maps to load. Google may process technical data and set its own cookies.",
+    save: "Save choice",
+    close: "Close",
+    policy: "Read the privacy policy",
+    policyHref: "/en/general-terms-and-conditions/",
+  },
+  hr: {
+    title: "Vaša privatnost",
+    text: "Stranica upotrebljava samo nužnu lokalnu pohranu za vaš odabir. Google Maps učitava se samo uz vaše dopuštenje.",
+    reject: "Samo nužno",
+    accept: "Dopusti vanjski sadržaj",
+    settings: "Postavke",
+    dialogTitle: "Postavke privatnosti",
+    dialogText:
+      "Svoj odabir možete promijeniti u bilo kojem trenutku. Ne upotrebljavamo analitičke ili oglašivačke kolačiće.",
+    necessaryTitle: "Nužno",
+    necessaryText:
+      "Pohranjuje vaš odabir privatnosti u pregledniku. To se ne može isključiti.",
+    externalTitle: "Vanjski sadržaj",
+    externalText:
+      "Dopušta učitavanje Google Mapsa. Google pritom može obraditi tehničke podatke i postaviti vlastite kolačiće.",
+    save: "Spremi odabir",
+    close: "Zatvori",
+    policy: "Pročitajte politiku privatnosti",
+    policyHref: "/hr/politika-privatnosti/",
+  },
+}[locale];
+---
+
+<aside
+  class="privacy-banner"
+  data-privacy-banner
+  hidden
+  aria-labelledby="privacy-banner-title"
+>
+  <div>
+    <h2 id="privacy-banner-title">{copy.title}</h2>
+    <p>{copy.text}</p>
+  </div>
+  <div class="privacy-actions">
+    <button class="button button--outline" type="button" data-privacy-reject>
+      {copy.reject}
+    </button>
+    <button class="button button--primary" type="button" data-privacy-accept>
+      {copy.accept}
+    </button>
+    <button class="privacy-text-button" type="button" data-privacy-open>
+      {copy.settings}
+    </button>
+  </div>
+</aside>
+
+<dialog
+  class="privacy-dialog"
+  data-privacy-dialog
+  aria-labelledby="privacy-dialog-title"
+>
+  <form method="dialog" class="privacy-dialog__inner" data-privacy-form>
+    <div class="privacy-dialog__heading">
+      <div>
+        <p class="eyebrow">DO-RAL</p>
+        <h2 id="privacy-dialog-title">{copy.dialogTitle}</h2>
+      </div>
+      <button class="privacy-close" value="cancel" aria-label={copy.close}>
+        <span aria-hidden="true">×</span>
+      </button>
+    </div>
+    <p>{copy.dialogText}</p>
+
+    <div class="privacy-option">
+      <div>
+        <strong>{copy.necessaryTitle}</strong>
+        <p>{copy.necessaryText}</p>
+      </div>
+      <input
+        type="checkbox"
+        checked
+        disabled
+        aria-label={copy.necessaryTitle}
+      />
+    </div>
+
+    <label class="privacy-option">
+      <span>
+        <strong>{copy.externalTitle}</strong>
+        <span>{copy.externalText}</span>
+      </span>
+      <input type="checkbox" data-external-media />
+    </label>
+
+    <div class="privacy-dialog__footer">
+      <a href={copy.policyHref}>{copy.policy}</a>
+      <button class="button button--primary" value="save" data-privacy-save>
+        {copy.save}
+      </button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+  import {
+    readPrivacyPreferences,
+    savePrivacyPreferences,
+  } from "@/scripts/privacy-preferences";
+
+  const banner = document.querySelector<HTMLElement>("[data-privacy-banner]");
+  const dialog = document.querySelector<HTMLDialogElement>(
+    "[data-privacy-dialog]",
+  );
+  const externalMedia = dialog?.querySelector<HTMLInputElement>(
+    "[data-external-media]",
+  );
+
+  const closeBanner = () => {
+    if (banner) banner.hidden = true;
+  };
+
+  const save = (allowExternalMedia: boolean) => {
+    savePrivacyPreferences(allowExternalMedia);
+    closeBanner();
+    dialog?.close();
+  };
+
+  const openSettings = () => {
+    if (!dialog || !externalMedia) return;
+    externalMedia.checked = readPrivacyPreferences()?.externalMedia ?? false;
+    if (typeof dialog.showModal === "function") dialog.showModal();
+    else dialog.setAttribute("open", "");
+  };
+
+  if (!readPrivacyPreferences() && banner) banner.hidden = false;
+
+  document
+    .querySelectorAll<HTMLElement>("[data-privacy-open]")
+    .forEach((button) => {
+      button.addEventListener("click", openSettings);
+    });
+  banner
+    ?.querySelector("[data-privacy-reject]")
+    ?.addEventListener("click", () => save(false));
+  banner
+    ?.querySelector("[data-privacy-accept]")
+    ?.addEventListener("click", () => save(true));
+  dialog
+    ?.querySelector("[data-privacy-save]")
+    ?.addEventListener("click", (event) => {
+      event.preventDefault();
+      save(externalMedia?.checked ?? false);
+    });
+</script>
+
+<style>
+  .privacy-banner {
+    align-items: center;
+    background: #ffffff;
+    border-top: 5px solid var(--color-red);
+    bottom: 1rem;
+    box-shadow: var(--shadow-lg);
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: minmax(0, 1fr) auto;
+    left: 50%;
+    max-width: min(74rem, calc(100vw - 2rem));
+    padding: 1.25rem 1.5rem;
+    position: fixed;
+    transform: translateX(-50%);
+    width: 100%;
+    z-index: 100;
+  }
+
+  .privacy-banner[hidden] {
+    display: none;
+  }
+
+  .privacy-banner h2 {
+    font-size: 1.2rem;
+    margin: 0 0 0.3rem;
+  }
+
+  .privacy-banner p,
+  .privacy-dialog p {
+    color: var(--color-text-muted);
+    margin: 0;
+  }
+
+  .privacy-actions {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: flex-end;
+  }
+
+  .privacy-text-button {
+    background: none;
+    border: 0;
+    color: var(--color-navy);
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+    padding: 0.6rem;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .privacy-dialog {
+    border: 0;
+    box-shadow: var(--shadow-lg);
+    max-height: calc(100vh - 2rem);
+    max-width: min(42rem, calc(100vw - 2rem));
+    padding: 0;
+    width: 100%;
+  }
+
+  .privacy-dialog::backdrop {
+    background: rgb(4 28 44 / 0.72);
+  }
+
+  .privacy-dialog__inner {
+    display: grid;
+    gap: 1.25rem;
+    padding: clamp(1.25rem, 4vw, 2rem);
+  }
+
+  .privacy-dialog__heading,
+  .privacy-dialog__footer,
+  .privacy-option {
+    align-items: center;
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+  }
+
+  .privacy-dialog__heading h2 {
+    margin: 0;
+  }
+
+  .privacy-dialog__heading .eyebrow {
+    margin-bottom: 0.35rem;
+  }
+
+  .privacy-close {
+    align-items: center;
+    background: var(--color-surface-soft);
+    border: 0;
+    color: var(--color-navy);
+    cursor: pointer;
+    display: flex;
+    font-size: 1.8rem;
+    height: 2.75rem;
+    justify-content: center;
+    line-height: 1;
+    width: 2.75rem;
+  }
+
+  .privacy-option {
+    border: 1px solid var(--color-border);
+    padding: 1rem;
+  }
+
+  .privacy-option strong {
+    color: var(--color-navy-deep);
+    display: block;
+    margin-bottom: 0.25rem;
+  }
+
+  .privacy-option span span,
+  .privacy-option div p {
+    color: var(--color-text-muted);
+    display: block;
+    font-size: 0.92rem;
+  }
+
+  .privacy-option input {
+    accent-color: var(--color-red);
+    flex: 0 0 auto;
+    height: 1.35rem;
+    width: 1.35rem;
+  }
+
+  .privacy-dialog__footer {
+    flex-wrap: wrap;
+  }
+
+  .privacy-dialog__footer a {
+    color: var(--color-navy);
+    font-weight: 700;
+  }
+
+  @media (max-width: 48rem) {
+    .privacy-banner {
+      grid-template-columns: 1fr;
+    }
+
+    .privacy-actions {
+      justify-content: flex-start;
+    }
+  }
+</style>

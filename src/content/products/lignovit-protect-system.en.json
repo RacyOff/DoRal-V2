@@ -25,7 +25,8 @@
         "description",
         "categoryKeys",
         "features",
-        "legacyRoutes"
+        "legacyRoutes",
+        "images"
       ],
       "sourcePath": "src/data/mirrored/en__product__lignovit-protect-system.html",
       "sourceUrl": "https://doral.si/en/product/lignovit-protect-system/",
@@ -58,6 +59,12 @@
       "alt": "Lignovit Protect System",
       "width": 1100,
       "height": 733
+    },
+    {
+      "src": "/media/products/gallery/lignovit-protect-colors.jpg",
+      "width": 254,
+      "height": 197,
+      "alt": "Lignovit Protect system – colour chart"
     }
   ],
   "documents": [

@@ -5,6 +5,8 @@
 **Nova stran:** trenutni projekt `rebuild DoRal` in zgrajeni `dist`
 
 > **Posodobitev po auditu (23. 12. 2026):** pravna/GDPR vsebina je dodana v SL, EN in HR, vseh 22 manjkajočih povezav do videov in barvnih kart pa je ponovno prikazanih na 18 ustreznih SL/EN produktnih straneh. Spodnje ugotovitve opisujejo stanje ob prvotnem pregledu.
+>
+> **Posodobitev 25. 12. 2026:** dodan je lokaliziran obrazec za povpraševanje z lastno strežniško obdelavo ter globalni vmesnik za nastavitve zasebnosti. Google Maps se naloži samo po dovoljenju, nastavitev je mogoče kadar koli spremeniti v nogi strani, Google Fonts pa se ne nalaga več z zunanjega strežnika.
 
 ## Končna ocena
 
@@ -39,20 +41,20 @@ Primerjava je bila izvedena route-by-route in field-by-field nad V1 HTML ter V2 
 
 ## Rezultat po vrsti vsebine
 
-| Vrsta | Rezultat | Ugotovitev |
-|---|---:|---|
-| Domača stran SL/EN | Delno | Vsi glavni poslovni sklopi so prisotni; številke in partner Nordtreat/Treet so uredniško posodobljeni. |
-| Kontakt SL/EN | Da, z dodatki | Vsi stari vidni kontakti in pravni podatki so prisotni; dodani so novi podatki, ki jih je treba poslovno potrditi. |
-| Kategorije | 50/50 | Vsi stari kategorijski URL-ji imajo vsebinski zapis. 47 naslovov/opisov je identičnih; 3 naslovi so smiselno jezikovno poenoteni. |
-| Produkti – jedrni tekst | 196/196 | Naslov, povzetek, opis, lastnosti in dodatni razdelki veljavnih SL/EN produktov se ujemajo. |
-| Produkti – PDF dokumenti | 302/302 | Vse veljavne aktivne PDF povezave so prenesene. Štirje dodatni PDF-ji pripadajo izločenima test/copy produktoma. |
-| Produkti – video/barvni viri | Ne | Manjka 22 aktivnih ne-PDF virov na 18 lokaliziranih straneh. |
-| Produkti – galerije | Delno | 14 SL strani ima v V1 dodatne slike; V2 prikazuje le glavno sliko. Manjka 18 prikazov oziroma 11 različnih sekundarnih datotek. |
-| Reference | 36/36 | 18 projektov v SL in EN je prisotnih; opisi in zunanje povezave se ujemajo. Ena podvojena enaka fotografija je pravilno deduplicirana. |
-| Brošure in letaki | 58/58 | Vseh 58 starih gradiv je prisotnih in vse ciljne PDF datoteke obstajajo. |
-| Pravna/GDPR vsebina | 0/2 | `/splosni-pogoji/` in `/en/general-terms-and-conditions/` manjkata. |
-| Povpraševalni obrazec | Ne | V1 popup z imenom, e-pošto in sporočilom je zamenjan s CTA do kontaktnih podatkov; obrazca ni. |
-| Cookie/GDPR vmesnik | Ne | Pasica, nastavitve piškotkov in povezava do politike v nogi manjkajo. |
+| Vrsta                        |      Rezultat | Ugotovitev                                                                                                                             |
+| ---------------------------- | ------------: | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Domača stran SL/EN           |         Delno | Vsi glavni poslovni sklopi so prisotni; številke in partner Nordtreat/Treet so uredniško posodobljeni.                                 |
+| Kontakt SL/EN                | Da, z dodatki | Vsi stari vidni kontakti in pravni podatki so prisotni; dodani so novi podatki, ki jih je treba poslovno potrditi.                     |
+| Kategorije                   |         50/50 | Vsi stari kategorijski URL-ji imajo vsebinski zapis. 47 naslovov/opisov je identičnih; 3 naslovi so smiselno jezikovno poenoteni.      |
+| Produkti – jedrni tekst      |       196/196 | Naslov, povzetek, opis, lastnosti in dodatni razdelki veljavnih SL/EN produktov se ujemajo.                                            |
+| Produkti – PDF dokumenti     |       302/302 | Vse veljavne aktivne PDF povezave so prenesene. Štirje dodatni PDF-ji pripadajo izločenima test/copy produktoma.                       |
+| Produkti – video/barvni viri |            Ne | Manjka 22 aktivnih ne-PDF virov na 18 lokaliziranih straneh.                                                                           |
+| Produkti – galerije          |         Delno | 14 SL strani ima v V1 dodatne slike; V2 prikazuje le glavno sliko. Manjka 18 prikazov oziroma 11 različnih sekundarnih datotek.        |
+| Reference                    |         36/36 | 18 projektov v SL in EN je prisotnih; opisi in zunanje povezave se ujemajo. Ena podvojena enaka fotografija je pravilno deduplicirana. |
+| Brošure in letaki            |         58/58 | Vseh 58 starih gradiv je prisotnih in vse ciljne PDF datoteke obstajajo.                                                               |
+| Pravna/GDPR vsebina          |           0/2 | `/splosni-pogoji/` in `/en/general-terms-and-conditions/` manjkata.                                                                    |
+| Povpraševalni obrazec        |            Ne | V1 popup z imenom, e-pošto in sporočilom je zamenjan s CTA do kontaktnih podatkov; obrazca ni.                                         |
+| Cookie/GDPR vmesnik          |            Ne | Pasica, nastavitve piškotkov in povezava do politike v nogi manjkajo.                                                                  |
 
 ## Kritične in visoke vrzeli
 
@@ -106,7 +108,20 @@ Na naslednjih 14 slovenskih produktih V1 prikazuje več slik, V2 pa samo glavno 
 
 Skupaj manjka 18 sekundarnih prikazov, ki predstavljajo 11 različnih datotek. Več datotek je še vedno fizično prisotnih v `public/wp-content`, vendar niso priključene na V2 produktne zapise oziroma galerijo.
 
+> **Posodobitev 25. 12. 2026:** ugotovitev je odpravljena. Vseh 11 izvornih
+> datotek je prenesenih v skupno optimizirano medijsko mapo in povezanih kot 18
+> sekundarnih prikazov na 14 produktih. Povezave so dodane v SL, EN in HR
+> vsebinske zapise, produktna predloga pa zdaj prikaže dostopno galerijo s
+> sličicami.
+
 ### 4. Stari URL-ji niso preusmerjeni
+
+> **Posodobitev 25. 12. 2026:** ugotovitev je odpravljena. V2 zdaj ob vsakem
+> buildu dinamično izdela 124 trajnih preusmeritev iz vsebinskih zapisov in
+> centralnih sistemskih pravil. Preostali dve od prvotnih 126 manjkajočih poti
+> sta pravni strani, ki sta bili dodani kot kanonični strani. Avtomatski test
+> potrjuje, da ima vseh 412 evidentiranih V1 URL-jev kanonično stran ali trajno
+> preusmeritev brez verig.
 
 V trenutnem `dist` neposredno obstaja **286 od 412 starih poti**. Od 126 manjkajočih je 113 podvojenih/testnih/paginacijskih poti, pri 13 pa gre za vsebinsko relevantne stare poti.
 

@@ -1,0 +1,338 @@
+---
+import type { Locale } from "@/types/site";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const copy = {
+  sl: {
+    name: "Ime in priimek",
+    company: "Podjetje (neobvezno)",
+    email: "E-pošta",
+    phone: "Telefon (neobvezno)",
+    message: "Kako vam lahko pomagamo?",
+    consent:
+      "Strinjam se, da DO-RAL moje podatke uporabi za odgovor na povpraševanje.",
+    policy: "Politika zasebnosti",
+    policyHref: "/splosni-pogoji/",
+    submit: "Pošlji povpraševanje",
+    required: "Obvezna polja so označena z *.",
+    success: "Hvala. Vaše povpraševanje je bilo uspešno poslano.",
+    error:
+      "Povpraševanja trenutno ni bilo mogoče poslati. Poskusite znova ali nam pišite na info@doral.si.",
+    fallback:
+      "Strežniška oddaja ni na voljo. Odpiram vaš e-poštni program s pripravljenim sporočilom.",
+    mailSubject: "Povpraševanje prek spletne strani DO-RAL",
+  },
+  en: {
+    name: "Full name",
+    company: "Company (optional)",
+    email: "Email",
+    phone: "Telephone (optional)",
+    message: "How can we help?",
+    consent: "I agree that DO-RAL may use my data to respond to this enquiry.",
+    policy: "Privacy policy",
+    policyHref: "/en/general-terms-and-conditions/",
+    submit: "Send enquiry",
+    required: "Required fields are marked with *.",
+    success: "Thank you. Your enquiry has been sent successfully.",
+    error:
+      "Your enquiry could not be sent at this time. Please try again or email info@doral.si.",
+    fallback:
+      "Server submission is unavailable. Opening your email application with a prepared message.",
+    mailSubject: "Enquiry from the DO-RAL website",
+  },
+  hr: {
+    name: "Ime i prezime",
+    company: "Tvrtka (neobvezno)",
+    email: "E-pošta",
+    phone: "Telefon (neobvezno)",
+    message: "Kako vam možemo pomoći?",
+    consent:
+      "Slažem se da DO-RAL upotrijebi moje podatke za odgovor na ovaj upit.",
+    policy: "Politika privatnosti",
+    policyHref: "/hr/politika-privatnosti/",
+    submit: "Pošalji upit",
+    required: "Obvezna polja označena su s *.",
+    success: "Hvala. Vaš je upit uspješno poslan.",
+    error:
+      "Upit trenutačno nije moguće poslati. Pokušajte ponovno ili nam pišite na info@doral.si.",
+    fallback:
+      "Slanje putem poslužitelja nije dostupno. Otvaram vašu aplikaciju za e-poštu s pripremljenom porukom.",
+    mailSubject: "Upit putem web-stranice DO-RAL",
+  },
+}[locale];
+---
+
+<form
+  class="inquiry-form"
+  method="post"
+  action="/api/inquiry.php"
+  accept-charset="UTF-8"
+  data-inquiry-form
+>
+  <input type="hidden" name="locale" value={locale} />
+  <div
+    class="inquiry-form__status"
+    data-inquiry-status
+    hidden
+    aria-live="polite"
+  ></div>
+
+  <div class="inquiry-form__grid">
+    <label>
+      <span>{copy.name} *</span>
+      <input
+        type="text"
+        name="name"
+        autocomplete="name"
+        minlength="2"
+        maxlength="100"
+        required
+      />
+    </label>
+    <label>
+      <span>{copy.company}</span>
+      <input
+        type="text"
+        name="company"
+        autocomplete="organization"
+        maxlength="120"
+      />
+    </label>
+    <label>
+      <span>{copy.email} *</span>
+      <input
+        type="email"
+        name="email"
+        autocomplete="email"
+        maxlength="160"
+        required
+      />
+    </label>
+    <label>
+      <span>{copy.phone}</span>
+      <input type="tel" name="phone" autocomplete="tel" maxlength="40" />
+    </label>
+  </div>
+
+  <label>
+    <span>{copy.message} *</span>
+    <textarea
+      name="message"
+      rows="6"
+      minlength="10"
+      maxlength="5000"
+      required
+    ></textarea>
+  </label>
+
+  <div class="inquiry-form__trap" aria-hidden="true">
+    <label>
+      Website
+      <input type="text" name="website" tabindex="-1" autocomplete="off" />
+    </label>
+  </div>
+
+  <label class="inquiry-form__consent">
+    <input type="checkbox" name="privacy" value="accepted" required />
+    <span>
+      {copy.consent} * <a href={copy.policyHref}>{copy.policy}</a>
+    </span>
+  </label>
+
+  <div class="inquiry-form__footer">
+    <p>{copy.required}</p>
+    <button class="button button--primary" type="submit">
+      {copy.submit}
+    </button>
+  </div>
+</form>
+
+<script
+  define:vars={{
+    successMessage: copy.success,
+    errorMessage: copy.error,
+    fallbackMessage: copy.fallback,
+    mailSubject: copy.mailSubject,
+  }}
+>
+  const form = document.querySelector("[data-inquiry-form]");
+  const status = form?.querySelector("[data-inquiry-status]");
+  const result = new URLSearchParams(window.location.search).get("inquiry");
+
+  if (status && (result === "success" || result === "error")) {
+    status.hidden = false;
+    status.classList.add(`inquiry-form__status--${result}`);
+    status.textContent = result === "success" ? successMessage : errorMessage;
+    if (result === "success") form?.reset();
+    window.history.replaceState(
+      {},
+      "",
+      window.location.pathname + window.location.hash,
+    );
+  }
+
+  if (form instanceof HTMLFormElement) {
+    form.addEventListener("submit", async (event) => {
+      if (!form.checkValidity()) return;
+
+      event.preventDefault();
+      const submit = form.querySelector('button[type="submit"]');
+      if (submit instanceof HTMLButtonElement) submit.disabled = true;
+
+      const data = new FormData(form);
+
+      try {
+        const response = await fetch(form.action, {
+          method: "POST",
+          body: data,
+          headers: { Accept: "text/html" },
+        });
+
+        if (response.redirected && response.url.includes("inquiry=")) {
+          window.location.assign(response.url);
+          return;
+        }
+
+        throw new Error("The form endpoint did not return a result redirect.");
+      } catch {
+        const lines = [
+          `${data.get("name") ?? ""}`,
+          `${data.get("company") ?? ""}`,
+          `${data.get("email") ?? ""}`,
+          `${data.get("phone") ?? ""}`,
+          "",
+          `${data.get("message") ?? ""}`,
+        ];
+        const mailto = new URL("mailto:info@doral.si");
+        mailto.searchParams.set("subject", mailSubject);
+        mailto.searchParams.set("body", lines.join("\n"));
+
+        if (status instanceof HTMLElement) {
+          status.hidden = false;
+          status.className = "inquiry-form__status inquiry-form__status--error";
+          status.textContent = fallbackMessage;
+        }
+        window.location.href = mailto.toString();
+      } finally {
+        if (submit instanceof HTMLButtonElement) submit.disabled = false;
+      }
+    });
+  }
+</script>
+
+<style>
+  .inquiry-form {
+    background: #ffffff;
+    border-top: 6px solid var(--color-red);
+    box-shadow: var(--shadow-md);
+    display: grid;
+    gap: 1.25rem;
+    padding: clamp(1.25rem, 3vw, 2rem);
+  }
+
+  .inquiry-form__grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .inquiry-form label:not(.inquiry-form__consent) {
+    display: grid;
+    gap: 0.4rem;
+  }
+
+  .inquiry-form label > span:first-child {
+    color: var(--color-navy-deep);
+    font-weight: 700;
+  }
+
+  .inquiry-form input,
+  .inquiry-form textarea {
+    background: #ffffff;
+    border: 1px solid #aebbc4;
+    border-radius: 0;
+    color: var(--color-text);
+    font: inherit;
+    padding: 0.8rem 0.9rem;
+    width: 100%;
+  }
+
+  .inquiry-form input:focus,
+  .inquiry-form textarea:focus {
+    border-color: var(--color-navy);
+    outline: 3px solid rgb(0 41 64 / 0.14);
+  }
+
+  .inquiry-form textarea {
+    resize: vertical;
+  }
+
+  .inquiry-form__consent {
+    align-items: flex-start;
+    display: flex;
+    gap: 0.7rem;
+  }
+
+  .inquiry-form__consent input {
+    accent-color: var(--color-red);
+    flex: 0 0 auto;
+    height: 1.2rem;
+    margin-top: 0.2rem;
+    width: 1.2rem;
+  }
+
+  .inquiry-form__consent a {
+    color: var(--color-navy);
+    font-weight: 700;
+  }
+
+  .inquiry-form__footer {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: space-between;
+  }
+
+  .inquiry-form__footer p {
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+
+  .inquiry-form__status {
+    border: 1px solid;
+    font-weight: 700;
+    padding: 0.9rem 1rem;
+  }
+
+  .inquiry-form__status--success {
+    background: #eaf6ed;
+    border-color: #367946;
+    color: #245c32;
+  }
+
+  .inquiry-form__status--error {
+    background: #fff0f1;
+    border-color: var(--color-red-dark);
+    color: #8d1822;
+  }
+
+  .inquiry-form__trap {
+    height: 1px;
+    left: -10000px;
+    overflow: hidden;
+    position: absolute;
+    width: 1px;
+  }
+
+  @media (max-width: 42rem) {
+    .inquiry-form__grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

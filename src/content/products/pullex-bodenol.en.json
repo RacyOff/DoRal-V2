@@ -25,7 +25,8 @@
         "description",
         "categoryKeys",
         "features",
-        "legacyRoutes"
+        "legacyRoutes",
+        "images"
       ],
       "sourcePath": "src/data/mirrored/en__product__pullex-bodenol.html",
       "sourceUrl": "https://doral.si/en/product/pullex-bodenol/",
@@ -70,6 +71,12 @@
       "alt": "Pullex Bodenöl",
       "width": 1024,
       "height": 1024
+    },
+    {
+      "src": "/media/products/gallery/pullex-bodenol-colors.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "Pullex Bodenöl – colour chart"
     }
   ],
   "documents": [

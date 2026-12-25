@@ -19,6 +19,11 @@ const privacyLinks: Record<Locale, { href: string; label: string }> = {
   hr: { href: "/hr/politika-privatnosti/", label: "Politika privatnosti" },
 };
 const privacyLink = privacyLinks[locale];
+const privacySettingsLabel: Record<Locale, string> = {
+  sl: "Nastavitve zasebnosti",
+  en: "Privacy settings",
+  hr: "Postavke privatnosti",
+};
 ---
 
 <footer class="site-footer">
@@ -133,7 +138,12 @@ const privacyLink = privacyLinks[locale];
       <p>
         DO-RAL © {year}. {t.rightsReserved}
       </p>
-      <a href={privacyLink.href}>{privacyLink.label}</a>
+      <div class="footer-privacy-links">
+        <a href={privacyLink.href}>{privacyLink.label}</a>
+        <button type="button" data-privacy-open>
+          {privacySettingsLabel[locale]}
+        </button>
+      </div>
     </div>
   </div>
 </footer>
@@ -267,14 +277,27 @@ const privacyLink = privacyLinks[locale];
     margin: 0;
   }
 
-  .bottom-inner a {
+  .bottom-inner a,
+  .bottom-inner button {
+    background: none;
+    border: 0;
     color: #ffffff;
+    cursor: pointer;
+    font: inherit;
+    padding: 0;
     text-decoration: none;
   }
 
-  .bottom-inner a:hover {
+  .bottom-inner a:hover,
+  .bottom-inner button:hover {
     text-decoration: underline;
     text-underline-offset: 0.2em;
+  }
+
+  .footer-privacy-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.5rem;
   }
 
   @media (max-width: 58rem) {

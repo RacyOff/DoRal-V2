@@ -25,7 +25,8 @@
         "description",
         "categoryKeys",
         "features",
-        "legacyRoutes"
+        "legacyRoutes",
+        "images"
       ],
       "sourcePath": "src/data/mirrored/izdelek__lignovit-platin.html",
       "sourceUrl": "https://doral.si/izdelek/lignovit-platin/",
@@ -63,6 +64,12 @@
       "alt": "Lignovit Platin",
       "width": 1024,
       "height": 1024
+    },
+    {
+      "src": "/media/products/gallery/lignovit-platin-colors.png",
+      "width": 800,
+      "height": 800,
+      "alt": "Lignovit Platin – barvna karta"
     }
   ],
   "documents": [

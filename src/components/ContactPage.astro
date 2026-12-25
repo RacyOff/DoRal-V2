@@ -288,20 +288,50 @@ const jsonLd = {
 </BaseLayout>
 
 <script>
-  document.querySelectorAll<HTMLElement>("[data-map-consent]").forEach((panel) => {
-    const button = panel.querySelector<HTMLButtonElement>("[data-map-load]");
-    const frame = panel.parentElement?.querySelector<HTMLIFrameElement>(
-      "[data-map-frame]",
-    );
+  import {
+    privacyChangeEvent,
+    readPrivacyPreferences,
+    savePrivacyPreferences,
+    type PrivacyPreferences,
+  } from "@/scripts/privacy-preferences";
 
-    button?.addEventListener("click", () => {
-      const source = button.dataset.mapSrc;
-      if (!frame || !source) return;
-      frame.src = source;
-      frame.hidden = false;
-      panel.hidden = true;
+  document
+    .querySelectorAll<HTMLElement>("[data-map-consent]")
+    .forEach((panel) => {
+      const button = panel.querySelector<HTMLButtonElement>("[data-map-load]");
+      const frame =
+        panel.parentElement?.querySelector<HTMLIFrameElement>(
+          "[data-map-frame]",
+        );
+
+      const loadMap = () => {
+        const source = button?.dataset.mapSrc;
+        if (!frame || !source) return;
+        frame.src = source;
+        frame.hidden = false;
+        panel.hidden = true;
+      };
+
+      const unloadMap = () => {
+        if (!frame) return;
+        frame.removeAttribute("src");
+        frame.hidden = true;
+        panel.hidden = false;
+      };
+
+      button?.addEventListener("click", () => {
+        savePrivacyPreferences(true);
+        loadMap();
+      });
+
+      if (readPrivacyPreferences()?.externalMedia) loadMap();
+
+      document.addEventListener(privacyChangeEvent, (event) => {
+        const preferences = (event as CustomEvent<PrivacyPreferences>).detail;
+        if (preferences.externalMedia) loadMap();
+        else unloadMap();
+      });
     });
-  });
 </script>
 
 <style>

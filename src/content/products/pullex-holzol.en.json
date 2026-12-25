@@ -25,7 +25,8 @@
         "description",
         "categoryKeys",
         "features",
-        "legacyRoutes"
+        "legacyRoutes",
+        "images"
       ],
       "sourcePath": "src/data/mirrored/en__product__pullex-holzol.html",
       "sourceUrl": "https://doral.si/en/product/pullex-holzol/",
@@ -70,6 +71,12 @@
       "alt": "Pullex Holzöl",
       "width": 1024,
       "height": 1024
+    },
+    {
+      "src": "/media/products/gallery/pullex-holzol-colors.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "Pullex Holzöl – colour chart"
     }
   ],
   "documents": [

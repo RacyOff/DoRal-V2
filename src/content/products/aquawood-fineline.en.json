@@ -36,7 +36,8 @@
   "legacyRoutes": [
     {
       "path": "/en/product/aouawood-fineline/",
-      "disposition": "pending"
+      "disposition": "redirect",
+      "redirectTo": "/en/product/aquawood-fineline/"
     }
   ],
   "categoryKeys": ["category:windows"],

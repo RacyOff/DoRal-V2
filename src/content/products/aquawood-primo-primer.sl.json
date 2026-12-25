@@ -37,7 +37,8 @@
   "legacyRoutes": [
     {
       "path": "/izdelek/aqauawood-primo/",
-      "disposition": "pending"
+      "disposition": "redirect",
+      "redirectTo": "/izdelek/aquawood-primo-temelj/"
     },
     {
       "path": "/product/aqauawood-primo/",

@@ -25,7 +25,8 @@
         "description",
         "categoryKeys",
         "features",
-        "legacyRoutes"
+        "legacyRoutes",
+        "images"
       ],
       "sourcePath": "src/data/mirrored/izdelek__sistem-lignovit-protect.html",
       "sourceUrl": "https://doral.si/izdelek/sistem-lignovit-protect/",
@@ -63,6 +64,12 @@
       "alt": "Sistem Lignovit Protect",
       "width": 1100,
       "height": 733
+    },
+    {
+      "src": "/media/products/gallery/lignovit-protect-colors.jpg",
+      "width": 254,
+      "height": 197,
+      "alt": "Sistem Lignovit Protect – barvna karta"
     }
   ],
   "documents": [

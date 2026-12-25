@@ -40,7 +40,7 @@
       "type": "callout",
       "id": "sazetak",
       "heading": "Ukratko",
-      "body": "<p>Web-stranica je oblikovana prema načelu smanjenja količine podataka. Ne upotrebljava analitičke ili oglašivačke kolačiće i nema web-obrazac za kontakt. Google Maps učitava se tek nakon što ga izričito aktivirate.</p>"
+      "body": "<p>Web-stranica je oblikovana prema načelu smanjenja količine podataka i ne upotrebljava analitičke ili oglašivačke kolačiće. Podatke poslane putem obrasca za upit upotrebljavamo samo za odgovor i pripremu ponude. Google Maps učitava se samo uz vaše dopuštenje.</p>"
     },
     {
       "type": "richText",
@@ -52,7 +52,7 @@
       "type": "richText",
       "id": "podaci",
       "heading": "2. Podaci koje obrađujemo",
-      "body": "<ul><li><strong>Tehnički podaci o posjetu:</strong> IP adresa, datum i vrijeme zahtjeva, tražena adresa, podaci o pregledniku i uređaju, pogreške i slični sigurnosni zapisi koje mogu obrađivati web-poslužitelj i pružatelj usluge hostinga.</li><li><strong>Podaci iz komunikacije:</strong> ime, kontaktni podaci, sadržaj poruke i drugi podaci koje nam dobrovoljno pošaljete telefonom ili e-poštom.</li><li><strong>Podaci vanjskih usluga:</strong> ako aktivirate Google Maps ili otvorite vanjsku poveznicu, odabrani pružatelj obrađuje podatke u skladu sa svojom politikom privatnosti.</li></ul><p>Na ovoj web-stranici ne provodimo profiliranje ni automatizirano donošenje odluka.</p>"
+      "body": "<ul><li><strong>Tehnički podaci o posjetu:</strong> IP adresa, datum i vrijeme zahtjeva, tražena adresa, podaci o pregledniku i uređaju, pogreške i slični sigurnosni zapisi koje mogu obrađivati web-poslužitelj i pružatelj usluge hostinga.</li><li><strong>Podaci iz komunikacije i upita:</strong> ime, tvrtka, adresa e-pošte, telefonski broj, sadržaj poruke i drugi podaci koje nam dobrovoljno pošaljete putem web-obrasca, telefonom ili e-poštom. Tvrtka i telefon nisu obvezna polja obrasca.</li><li><strong>Podaci vanjskih usluga:</strong> ako dopustite Google Maps ili otvorite vanjsku poveznicu, odabrani pružatelj obrađuje podatke u skladu sa svojom politikom privatnosti.</li></ul><p>Na ovoj web-stranici ne provodimo profiliranje ni automatizirano donošenje odluka.</p>"
     },
     {
       "type": "richText",
@@ -70,13 +70,13 @@
       "type": "richText",
       "id": "vanjske-usluge",
       "heading": "5. Google Maps i vanjske poveznice",
-      "body": "<p>Karta na kontaktnoj stranici zadano je isključena. Veza s Googleom uspostavlja se tek nakon što odaberete „Učitaj Google Maps”. Google tada može primiti vašu IP adresu te podatke o uređaju i pregledniku i može postaviti vlastite kolačiće. Više pročitajte u <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Googleovoj politici privatnosti</a>.</p><p>Poveznice na Facebook, YouTube, proizvođače i druge stranice obične su vanjske poveznice. Podaci se tim pružateljima prenose tek kada otvorite poveznicu. Za njihovu obradu odgovoran je vanjski pružatelj.</p>"
+      "body": "<p>Karta na kontaktnoj stranici zadano je isključena. Veza s Googleom uspostavlja se tek kada u traci ili postavkama privatnosti dopustite vanjski sadržaj odnosno odaberete „Učitaj Google Maps”. Google tada može primiti vašu IP adresu te podatke o uređaju i pregledniku i može postaviti vlastite kolačiće. Više pročitajte u <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Googleovoj politici privatnosti</a>.</p><p>Poveznice na Facebook, YouTube, proizvođače i druge stranice obične su vanjske poveznice. Podaci se tim pružateljima prenose tek kada otvorite poveznicu. Za njihovu obradu odgovoran je vanjski pružatelj.</p>"
     },
     {
       "type": "richText",
       "id": "kolacici",
       "heading": "6. Kolačići",
-      "body": "<p>Web-stranica DO-RAL trenutačno ne upotrebljava analitičke, oglašivačke ili druge neobavezne kolačiće. Zato pri uobičajenom posjetu ne prikazujemo opću traku za privolu. Google Maps ne učitava se bez vaše radnje. Ako u budućnosti uvedemo neobavezne kolačiće, prije njihova spremanja zatražit ćemo odgovarajuću privolu i ažurirati ovu politiku.</p>"
+      "body": "<p>Web-stranica DO-RAL ne upotrebljava analitičke ili oglašivačke kolačiće. Vaš odabir za vanjski sadržaj pohranjuje se u lokalnoj pohrani preglednika pod ključem <code>doral-privacy-v1</code>; zapis sadržava odabranu postavku i vrijeme ažuriranja te se ne šalje našem poslužitelju. Google Maps učitava se samo nakon dopuštenja i zatim može postaviti vlastite kolačiće. Odabir možete u bilo kojem trenutku promijeniti putem poveznice „Postavke privatnosti” u podnožju stranice.</p>"
     },
     {
       "type": "richText",
@@ -100,7 +100,7 @@
       "type": "richText",
       "id": "promjene",
       "heading": "10. Izmjene politike",
-      "body": "<p>Ovu ćemo politiku ažurirati kada se promijeni način obrade ili pravni zahtjevi. Važeća verzija uvijek je objavljena na ovoj stranici.</p><p><strong>Posljednje ažuriranje: 23. prosinca 2026.</strong></p>"
+      "body": "<p>Ovu ćemo politiku ažurirati kada se promijeni način obrade ili pravni zahtjevi. Važeća verzija uvijek je objavljena na ovoj stranici.</p><p><strong>Posljednje ažuriranje: 25. prosinca 2026.</strong></p>"
     }
   ],
   "navigationHidden": true,

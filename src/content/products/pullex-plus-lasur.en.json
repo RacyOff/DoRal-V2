@@ -25,7 +25,8 @@
         "description",
         "categoryKeys",
         "features",
-        "legacyRoutes"
+        "legacyRoutes",
+        "images"
       ],
       "sourcePath": "src/data/mirrored/en__product__pullex-plus-lasur.html",
       "sourceUrl": "https://doral.si/en/product/pullex-plus-lasur/",
@@ -70,6 +71,12 @@
       "alt": "Pullex Plus – Lasur",
       "width": 1024,
       "height": 1024
+    },
+    {
+      "src": "/media/products/gallery/pullex-lasur-colors.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "Pullex wood stains – colour chart"
     }
   ],
   "documents": [

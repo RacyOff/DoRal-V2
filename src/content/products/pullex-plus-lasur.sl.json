@@ -25,7 +25,8 @@
         "description",
         "categoryKeys",
         "features",
-        "legacyRoutes"
+        "legacyRoutes",
+        "images"
       ],
       "sourcePath": "src/data/mirrored/izdelek__pullex-plus-lasur.html",
       "sourceUrl": "https://doral.si/izdelek/pullex-plus-lasur/",
@@ -75,6 +76,12 @@
       "alt": "Pullex Plus – Lasur",
       "width": 1024,
       "height": 1024
+    },
+    {
+      "src": "/media/products/gallery/pullex-lasur-colors.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "Pullex lazure – barvna karta"
     }
   ],
   "documents": [

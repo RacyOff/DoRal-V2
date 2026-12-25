@@ -40,7 +40,7 @@
       "type": "callout",
       "id": "summary",
       "heading": "In brief",
-      "body": "<p>The website follows the data minimisation principle. It does not use analytics or advertising cookies and has no web contact form. Google Maps is loaded only after you explicitly activate it.</p>"
+      "body": "<p>The website follows the data minimisation principle and does not use analytics or advertising cookies. Data submitted through the enquiry form is used only to respond and prepare an offer. Google Maps loads only with your permission.</p>"
     },
     {
       "type": "richText",
@@ -52,7 +52,7 @@
       "type": "richText",
       "id": "data",
       "heading": "2. Data we process",
-      "body": "<ul><li><strong>Technical visit data:</strong> IP address, request date and time, requested URL, browser and device information, errors and similar security logs that may be processed by the web server and hosting provider.</li><li><strong>Communication data:</strong> your name, contact details, message and any other data you voluntarily provide by telephone or email.</li><li><strong>External service data:</strong> if you activate Google Maps or follow an external link, the selected provider processes data under its own privacy policy.</li></ul><p>We do not perform profiling or automated decision-making on this website.</p>"
+      "body": "<ul><li><strong>Technical visit data:</strong> IP address, request date and time, requested URL, browser and device information, errors and similar security logs that may be processed by the web server and hosting provider.</li><li><strong>Communication and enquiry data:</strong> your name, company, email address, telephone number, message and any other data you voluntarily submit through the web form, by telephone or by email. Company and telephone are optional form fields.</li><li><strong>External service data:</strong> if you allow Google Maps or follow an external link, the selected provider processes data under its own privacy policy.</li></ul><p>We do not perform profiling or automated decision-making on this website.</p>"
     },
     {
       "type": "richText",
@@ -70,13 +70,13 @@
       "type": "richText",
       "id": "external-services",
       "heading": "5. Google Maps and external links",
-      "body": "<p>The map on the contact page is disabled by default. A connection to Google is established only after you select “Load Google Maps”. Google may then receive your IP address and device and browser data and may set its own cookies. See the <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Google Privacy Policy</a> for details.</p><p>Links to Facebook, YouTube, manufacturers and other websites are ordinary external links. Data is transmitted to those providers only when you open the link. The external provider is responsible for its processing.</p>"
+      "body": "<p>The map on the contact page is disabled by default. A connection to Google is established only when you allow external content in the banner or privacy settings, or select “Load Google Maps”. Google may then receive your IP address and device and browser data and may set its own cookies. See the <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Google Privacy Policy</a> for details.</p><p>Links to Facebook, YouTube, manufacturers and other websites are ordinary external links. Data is transmitted to those providers only when you open the link. The external provider is responsible for its processing.</p>"
     },
     {
       "type": "richText",
       "id": "cookies",
       "heading": "6. Cookies",
-      "body": "<p>The DO-RAL website currently does not use analytics, advertising or other non-essential cookies. We therefore do not display a general consent banner during an ordinary visit. Google Maps is not loaded without your action. If non-essential cookies are introduced in the future, we will request appropriate consent before storing them and update this policy.</p>"
+      "body": "<p>The DO-RAL website does not use analytics or advertising cookies. Your external-content choice is stored in your browser's local storage under the key <code>doral-privacy-v1</code>; it contains the selected setting and update time and is not sent to our server. Google Maps loads only after permission and may then set its own cookies. You can change your choice at any time using “Privacy settings” in the footer.</p>"
     },
     {
       "type": "richText",
@@ -100,7 +100,7 @@
       "type": "richText",
       "id": "changes",
       "heading": "10. Policy changes",
-      "body": "<p>We will update this policy when our processing or legal requirements change. The current version is always published on this page.</p><p><strong>Last updated: 23 December 2026.</strong></p>"
+      "body": "<p>We will update this policy when our processing or legal requirements change. The current version is always published on this page.</p><p><strong>Last updated: 25 December 2026.</strong></p>"
     }
   ],
   "navigationHidden": true,

@@ -37,7 +37,8 @@
   "legacyRoutes": [
     {
       "path": "/en/product/aqauawood-primo/",
-      "disposition": "pending"
+      "disposition": "redirect",
+      "redirectTo": "/en/product/aquawood-primo-primer/"
     }
   ],
   "categoryKeys": ["category:doors"],

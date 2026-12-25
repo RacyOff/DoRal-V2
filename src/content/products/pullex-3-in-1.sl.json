@@ -25,7 +25,8 @@
         "description",
         "categoryKeys",
         "features",
-        "legacyRoutes"
+        "legacyRoutes",
+        "images"
       ],
       "sourcePath": "src/data/mirrored/izdelek__pullex-3-v-1-lasure.html",
       "sourceUrl": "https://doral.si/izdelek/pullex-3-v-1-lasure/",
@@ -75,6 +76,12 @@
       "alt": "Pullex 3 v 1",
       "width": 580,
       "height": 580
+    },
+    {
+      "src": "/media/products/gallery/pullex-lasur-colors.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "Pullex lazure – barvna karta"
     }
   ],
   "documents": [

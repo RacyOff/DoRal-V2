@@ -56,9 +56,16 @@ content, classifies the existing document links, removes duplicate downloads,
 and resolves the matching generated cover image. This keeps all three locales
 on one publication template without maintaining card lists in page components.
 
-The eventual route map is a data artifact with these statuses: `pending`,
+The route map is a data artifact with these statuses: `pending`,
 `canonical`, `redirect`, `retired`, or `excluded`. Inventory candidates remain
 `pending` until a reviewed decision is recorded.
+
+Reviewed `redirect` entries are executable configuration, not documentation.
+`scripts/lib/legacy-redirects.mjs` reads them from every content collection at
+build time, merges the small set of site-wide routes which have no content
+owner, rejects conflicts and redirect chains, and feeds one redirect map to
+Astro. A static build emits browser fallback pages plus `_redirects` and
+`.htaccess` rules, so compatible hosts return real permanent HTTP redirects.
 
 ## SEO
 
@@ -75,6 +82,17 @@ dependencies on generated DOM structure.
 
 Astro ships HTML by default. Add client JavaScript only for a real interaction,
 prefer small framework-free modules, and document why hydration is needed.
+
+The home-page enquiry form posts to the same-origin `/api/inquiry.php` endpoint.
+Production hosting must execute PHP and provide a working outbound `mail()`
+transport. If that endpoint is unavailable, the small form script preserves the
+entered data in a prepared email to `info@doral.si` instead of sending it to a
+third-party form service.
+
+Privacy preferences are stored locally under `doral-privacy-v1`. Essential
+site functions never depend on consent; optional external media (currently
+Google Maps) is loaded only after explicit permission and can be disabled again
+from the footer privacy settings.
 
 ## Migration code
 

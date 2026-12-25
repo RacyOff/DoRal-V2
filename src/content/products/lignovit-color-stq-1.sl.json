@@ -25,7 +25,8 @@
         "description",
         "categoryKeys",
         "features",
-        "legacyRoutes"
+        "legacyRoutes",
+        "images"
       ],
       "sourcePath": "src/data/mirrored/izdelek__lignovit-color-stq-1.html",
       "sourceUrl": "https://doral.si/izdelek/lignovit-color-stq-1/",
@@ -63,6 +64,12 @@
       "alt": "Lignovit Color STQ",
       "width": 2480,
       "height": 3507
+    },
+    {
+      "src": "/media/products/gallery/lignovit-color-stq-ral.jpg",
+      "width": 800,
+      "height": 800,
+      "alt": "Lignovit Color STQ – barvna karta RAL"
     }
   ],
   "documents": [
