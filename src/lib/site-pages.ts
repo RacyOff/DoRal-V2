@@ -29,7 +29,7 @@ export interface PageDocumentCard {
 }
 
 const publicationCatalog = publicationCatalogData as Record<
-  Locale,
+  Locale | "shared",
   Record<string, PageDocumentCard[]>
 >;
 
@@ -98,7 +98,12 @@ function getDocumentCards(
   publications: Publication[],
 ): PageDocumentCard[] {
   const exactCards = publicationCatalog[page.locale]?.[page.translationKey];
-  if (exactCards) return exactCards;
+  if (exactCards) {
+    return [
+      ...exactCards,
+      ...(publicationCatalog.shared[page.translationKey] ?? []),
+    ];
+  }
 
   const filter = page.documentFilter;
   if (!filter) return [];

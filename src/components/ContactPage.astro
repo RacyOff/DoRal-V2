@@ -1,4 +1,5 @@
 ---
+import InquirySection from "@/components/InquirySection.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { site } from "@/config/site";
 import { contactCopy, contactTeam } from "@/data/contact";
@@ -23,29 +24,6 @@ const homeLabels: Record<Locale, string> = {
   en: "Home",
   hr: "Početna",
 };
-const mapConsentCopy: Record<
-  Locale,
-  { title: string; text: string; button: string }
-> = {
-  sl: {
-    title: "Prikaži zemljevid",
-    text: "Zemljevid zagotavlja Google. Naloži se šele po vašem kliku, pri čemer Google lahko prejme tehnične podatke o vašem obisku.",
-    button: "Naloži Google Maps",
-  },
-  en: {
-    title: "Show the map",
-    text: "The map is provided by Google. It loads only after you click, at which point Google may receive technical data about your visit.",
-    button: "Load Google Maps",
-  },
-  hr: {
-    title: "Prikaži kartu",
-    text: "Kartu pruža Google. Učitava se tek nakon vašeg klika, pri čemu Google može primiti tehničke podatke o vašem posjetu.",
-    button: "Učitaj Google Maps",
-  },
-};
-const mapConsent = mapConsentCopy[locale];
-const mapEmbedSrc =
-  "https://maps.google.com/maps?q=Kidri%C4%8Deva%20cesta%2094%2C%204220%20%C5%A0kofja%20Loka&t=m&z=15&output=embed&iwloc=near";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -204,135 +182,9 @@ const jsonLd = {
     </div>
   </section>
 
-  <section
-    class="section section--surface company-section"
-    aria-labelledby="company-title"
-  >
-    <div class="container company-grid">
-      <div class="company-copy">
-        <span class="eyebrow">{copy.companyEyebrow}</span>
-        <h2 id="company-title">{copy.companyTitle}</h2>
-        <span class="accent-bar" aria-hidden="true"></span>
-
-        <dl class="company-details">
-          <div>
-            <dt>{copy.headquarters}</dt>
-            <dd>
-              DO-RAL d.o.o.
-              <br />
-              Ulica Pohorskega bataljona 211
-              <br />
-              1000 Ljubljana
-            </dd>
-          </div>
-          <div>
-            <dt>{copy.branch}</dt>
-            <dd>
-              {site.contact.street}
-              <br />
-              {site.contact.postalCity}
-            </dd>
-          </div>
-          <div class="company-details__numbers">
-            <div>
-              <dt>{copy.vat}</dt>
-              <dd>SI46203338</dd>
-            </div>
-            <div>
-              <dt>{copy.registration}</dt>
-              <dd>1946102000</dd>
-            </div>
-          </div>
-        </dl>
-        <p class="company-years">{copy.years}</p>
-      </div>
-
-      <div class="company-map">
-        <div class="company-map__consent" data-map-consent>
-          <span class="contact-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24">
-              <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"></path>
-              <circle cx="12" cy="10" r="2.5"></circle>
-            </svg>
-          </span>
-          <h3>{mapConsent.title}</h3>
-          <p>{mapConsent.text}</p>
-          <button
-            class="button button--primary"
-            type="button"
-            data-map-load
-            data-map-src={mapEmbedSrc}
-          >
-            {mapConsent.button}
-          </button>
-        </div>
-        <iframe
-          data-map-frame
-          title={copy.mapTitle}
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-          allowfullscreen
-          hidden
-        ></iframe>
-        <a
-          href={mapsHref}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label={copy.mapTitle}
-        >
-          DO-RAL · Škofja Loka
-        </a>
-      </div>
-    </div>
-  </section>
+  <InquirySection locale={locale} />
 </BaseLayout>
 
-<script>
-  import {
-    privacyChangeEvent,
-    readPrivacyPreferences,
-    savePrivacyPreferences,
-    type PrivacyPreferences,
-  } from "@/scripts/privacy-preferences";
-
-  document
-    .querySelectorAll<HTMLElement>("[data-map-consent]")
-    .forEach((panel) => {
-      const button = panel.querySelector<HTMLButtonElement>("[data-map-load]");
-      const frame =
-        panel.parentElement?.querySelector<HTMLIFrameElement>(
-          "[data-map-frame]",
-        );
-
-      const loadMap = () => {
-        const source = button?.dataset.mapSrc;
-        if (!frame || !source) return;
-        frame.src = source;
-        frame.hidden = false;
-        panel.hidden = true;
-      };
-
-      const unloadMap = () => {
-        if (!frame) return;
-        frame.removeAttribute("src");
-        frame.hidden = true;
-        panel.hidden = false;
-      };
-
-      button?.addEventListener("click", () => {
-        savePrivacyPreferences(true);
-        loadMap();
-      });
-
-      if (readPrivacyPreferences()?.externalMedia) loadMap();
-
-      document.addEventListener(privacyChangeEvent, (event) => {
-        const preferences = (event as CustomEvent<PrivacyPreferences>).detail;
-        if (preferences.externalMedia) loadMap();
-        else unloadMap();
-      });
-    });
-</script>
 
 <style>
   .contact-hero {
@@ -590,145 +442,11 @@ const jsonLd = {
     width: 1rem;
   }
 
-  .company-grid {
-    align-items: center;
-    display: grid;
-    gap: clamp(2.5rem, 6vw, 6rem);
-    grid-template-columns: minmax(18rem, 0.85fr) minmax(0, 1.45fr);
-  }
-
-  .company-copy h2 {
-    font-size: clamp(2.1rem, 4vw, 3.5rem);
-    margin: 0;
-  }
-
-  .company-details {
-    display: grid;
-    gap: 1.4rem;
-    margin: 2.2rem 0 0;
-  }
-
-  .company-details > div {
-    border-top: 1px solid rgb(4 28 44 / 0.18);
-    padding-top: 1rem;
-  }
-
-  .company-details dt {
-    color: var(--color-navy-deep);
-    font-family: var(--font-display);
-    font-size: 0.76rem;
-    font-weight: 800;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-  }
-
-  .company-details dd {
-    color: var(--color-text-muted);
-    margin: 0.35rem 0 0;
-  }
-
-  .company-details__numbers {
-    display: grid;
-    gap: 1rem;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .company-years {
-    color: var(--color-red);
-    font-family: var(--font-display);
-    font-size: clamp(1.15rem, 2vw, 1.45rem);
-    font-weight: 700;
-    line-height: 1.35;
-    margin: 2rem 0 0;
-  }
-
-  .company-map {
-    background: var(--color-navy-deep);
-    box-shadow: var(--shadow-lg);
-    overflow: hidden;
-    position: relative;
-  }
-
-  .company-map::before {
-    background: linear-gradient(
-      90deg,
-      var(--color-navy-deep) 0 82%,
-      var(--color-red) 82% 100%
-    );
-    content: "";
-    height: 6px;
-    inset: 0 0 auto;
-    position: absolute;
-    z-index: 1;
-  }
-
-  .company-map iframe {
-    aspect-ratio: 16 / 8.2;
-    border: 0;
-    display: block;
-    min-height: 25rem;
-    width: 100%;
-  }
-
-  .company-map iframe[hidden] {
-    display: none;
-  }
-
-  .company-map__consent {
-    align-items: center;
-    color: #ffffff;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    min-height: 25rem;
-    padding: clamp(2rem, 5vw, 4rem);
-    text-align: center;
-  }
-
-  .company-map__consent .contact-icon {
-    background: rgb(255 255 255 / 0.1);
-    color: #ffffff;
-    margin-bottom: 1.15rem;
-  }
-
-  .company-map__consent h3 {
-    color: #ffffff;
-    font-size: clamp(1.4rem, 2.8vw, 2rem);
-    margin: 0;
-  }
-
-  .company-map__consent p {
-    color: #d4e0e8;
-    line-height: 1.65;
-    margin: 0.85rem auto 1.4rem;
-    max-width: 32rem;
-  }
-
-  .company-map > a {
-    background: var(--color-navy-deep);
-    color: #ffffff;
-    display: block;
-    font-family: var(--font-display);
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    padding: 0.85rem 1rem;
-    text-decoration: none;
-    text-transform: uppercase;
-  }
-
-  .company-map > a:hover {
-    background: var(--color-red);
-  }
-
   @media (max-width: 64rem) {
     .team-card {
       flex-basis: calc((100% - 1.25rem) / 2);
     }
 
-    .company-grid {
-      grid-template-columns: 1fr;
-    }
   }
 
   @media (max-width: 48rem) {
@@ -758,12 +476,5 @@ const jsonLd = {
       min-height: 16rem;
     }
 
-    .company-details__numbers {
-      grid-template-columns: 1fr;
-    }
-
-    .company-map iframe {
-      min-height: 20rem;
-    }
   }
 </style>

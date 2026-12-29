@@ -1,0 +1,115 @@
+---
+import InquiryForm from "@/components/InquiryForm.astro";
+import { site } from "@/config/site";
+import { homepageContent } from "@/data/homepage";
+import type { Locale } from "@/types/site";
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const content = homepageContent[locale];
+---
+
+<section id={content.anchorInquiry} class="section section--soft">
+  <div class="container inquiry-box">
+    <div>
+      <p class="eyebrow">{content.inquirySection.eyebrow}</p>
+      <h2>{content.inquirySection.title}</h2>
+      <span class="accent-bar" aria-hidden="true"></span>
+      <p class="inquiry-copy">{content.inquirySection.description}</p>
+    </div>
+
+    <div class="inquiry-cards">
+      <article class="contact-card">
+        <h3>{content.inquirySection.phoneLabel}</h3>
+        <a href={site.contact.phoneHref}>{site.contact.phoneDisplay}</a>
+      </article>
+
+      <article class="contact-card">
+        <h3>{content.inquirySection.emailLabel}</h3>
+        <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>
+      </article>
+
+      <article class="contact-card">
+        <h3>{content.inquirySection.addressLabel}</h3>
+        <p>
+          {site.contact.street}
+          <br />
+          {site.contact.postalCity}
+        </p>
+      </article>
+    </div>
+
+    <InquiryForm locale={locale} />
+  </div>
+</section>
+
+<style>
+  .inquiry-box {
+    display: grid;
+    gap: 2rem;
+  }
+
+  .inquiry-box h2 {
+    font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+    margin: 0;
+  }
+
+  .inquiry-copy {
+    color: var(--color-text-muted);
+    margin: 1rem 0 0;
+    max-width: 44rem;
+  }
+
+  .inquiry-cards {
+    display: grid;
+    gap: 1.35rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .contact-card {
+    background: var(--color-background);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-sm);
+    padding: 1.8rem 1.5rem;
+    position: relative;
+  }
+
+  .contact-card::before {
+    background: linear-gradient(
+      90deg,
+      #000000 0 82%,
+      var(--color-red) 82% 100%
+    );
+    content: "";
+    height: 6px;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+  }
+
+  .contact-card h3 {
+    color: var(--color-navy);
+    font-size: 1.15rem;
+    margin: 0 0 0.55rem;
+    text-transform: uppercase;
+  }
+
+  .contact-card a {
+    color: var(--color-text);
+    font-weight: 700;
+    text-underline-offset: 3px;
+  }
+
+  .contact-card a:hover {
+    color: var(--color-red);
+  }
+
+  .contact-card p {
+    margin: 0;
+  }
+
+  @media (max-width: 38rem) {
+    .inquiry-cards { grid-template-columns: 1fr; }
+  }
+</style>

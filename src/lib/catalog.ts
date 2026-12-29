@@ -333,9 +333,9 @@ export function resolveCategoryImage(
 }
 
 export function inquiryAnchorPath(locale: Locale): string {
-  if (locale === "sl") return "/#povprasevanje";
-  if (locale === "en") return "/en/#inquiry";
-  return "/hr/#upit";
+  if (locale === "sl") return "/kontakt/#povprasevanje";
+  if (locale === "en") return "/en/contact/#inquiry";
+  return "/hr/contact/#upit";
 }
 
 export async function getCategoryStaticPathsForLocale(locale: Locale) {
